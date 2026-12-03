@@ -1,0 +1,2234 @@
+{"id": "bieu:84#1", "text": "Lò phản ứng hạt nhân, nồi hơi, máy và thiết bị cơ khí; các bộ phận của chúng"}
+{"id": "bieu:8401#1", "text": "Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị"}
+{"id": "bieu:840110#1", "text": "- Lò phản ứng hạt nhân"}
+{"id": "bieu:84011000#1", "text": "- Lò phản ứng hạt nhân"}
+{"id": "bieu:840120#1", "text": "- Máy và thiết bị để tách chất đồng vị, và bộ phận của chúng"}
+{"id": "bieu:84012000#1", "text": "- Máy và thiết bị để tách chất đồng vị, và bộ phận của chúng"}
+{"id": "bieu:840130#1", "text": "- Bộ phận chứa nhiên liệu (cartridges), không bị bức xạ"}
+{"id": "bieu:84013000#1", "text": "- Bộ phận chứa nhiên liệu (cartridges), không bị bức xạ"}
+{"id": "bieu:840140#1", "text": "- Các bộ phận của lò phản ứng hạt nhân"}
+{"id": "bieu:84014000#1", "text": "- Các bộ phận của lò phản ứng hạt nhân"}
+{"id": "bieu:8402#1", "text": "Nồi hơi tạo ra hơi nước hoặc tạo ra hơi khác (trừ các nồi hơi đun nóng nước trung tâm có khả năng sản xuất ra hơi với áp suất thấp); nồi hơi nước quá nhiệt"}
+{"id": "bieu:84021#1", "text": "- Nồi hơi tạo ra hơi nước hoặc tạo ra hơi khác:"}
+{"id": "bieu:840211#1", "text": "- - Nồi hơi dạng ống nước với công suất hơi nước trên 45 tấn/giờ:"}
+{"id": "bieu:84021110#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84021120#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:840212#1", "text": "- - Nồi hơi dạng ống nước với công suất hơi nước không quá 45 tấn/giờ:"}
+{"id": "bieu:8402121#1", "text": "- - - Hoạt động bằng điện:"}
+{"id": "bieu:84021211#1", "text": "- - - - Nồi hơi với công suất hơi nước trên 15 tấn/giờ"}
+{"id": "bieu:84021219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8402122#1", "text": "- - - Không hoạt động bằng điện:"}
+{"id": "bieu:84021221#1", "text": "- - - - Nồi hơi với công suất hơi nước trên 15 tấn/giờ"}
+{"id": "bieu:84021229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:840219#1", "text": "- - Nồi hơi tạo ra hơi khác, kể cả loại nồi hơi kiểu lai ghép:"}
+{"id": "bieu:8402191#1", "text": "- - - Hoạt động bằng điện:"}
+{"id": "bieu:84021911#1", "text": "- - - - Nồi hơi với công suất hơi trên 15 tấn/giờ"}
+{"id": "bieu:84021919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8402192#1", "text": "- - - Không hoạt động bằng điện:"}
+{"id": "bieu:84021921#1", "text": "- - - - Nồi hơi với công suất hơi trên 15 tấn/giờ"}
+{"id": "bieu:84021929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:840220#1", "text": "- Nồi hơi nước quá nhiệt:"}
+{"id": "bieu:84022010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84022020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:840290#1", "text": "- Bộ phận:"}
+{"id": "bieu:84029010#1", "text": "- - Thân, vỏ hoặc vỏ bọc nồi hơi (SEN)"}
+{"id": "bieu:84029090#1", "text": "- - Loại khác"}
+{"id": "bieu:8403#1", "text": "Nồi hơi nước sưởi trung tâm trừ các loại thuộc nhóm 84.02"}
+{"id": "bieu:840310#1", "text": "- Nồi hơi"}
+{"id": "bieu:84031000#1", "text": "- Nồi hơi"}
+{"id": "bieu:840390#1", "text": "- Bộ phận:"}
+{"id": "bieu:84039010#1", "text": "- - Thân, vỏ hoặc vỏ bọc nồi hơi (SEN)"}
+{"id": "bieu:84039090#1", "text": "- - Loại khác"}
+{"id": "bieu:8404#1", "text": "Thiết bị phụ trợ dùng cho các loại nồi hơi thuộc nhóm 84.02 hoặc 84.03 (ví dụ, bộ tiết kiệm nhiên liệu, thiết bị quá nhiệt, máy cạo rửa nồi hơi, thiết bị thu hồi chất khí); thiết bị ngưng tụ dùng cho các tổ máy động lực hơi nước hoặc hơi khác"}
+{"id": "bieu:840410#1", "text": "- Thiết bị phụ trợ dùng cho các loại nồi hơi thuộc nhóm 84.02 hoặc 84.03:"}
+{"id": "bieu:8404101#1", "text": "- - Dùng cho nồi hơi thuộc nhóm 84.02:"}
+{"id": "bieu:84041011#1", "text": "- - - Thiết bị loại bỏ muội (máy thổi muội)"}
+{"id": "bieu:84041019#1", "text": "- - - Loại khác"}
+{"id": "bieu:84041020#1", "text": "- - Dùng cho nồi hơi thuộc nhóm 84.03"}
+{"id": "bieu:840420#1", "text": "- Thiết bị ngưng tụ dùng cho tổ máy động lực hơi nước hoặc hơi khác"}
+{"id": "bieu:84042000#1", "text": "- Thiết bị ngưng tụ dùng cho tổ máy động lực hơi nước hoặc hơi khác"}
+{"id": "bieu:840490#1", "text": "- Bộ phận:"}
+{"id": "bieu:8404901#1", "text": "- - Của hàng hóa thuộc phân nhóm 8404.10.11 và 8404.10.19:"}
+{"id": "bieu:84049011#1", "text": "- - - Thân, vỏ hoặc vỏ bọc nồi hơi (SEN)"}
+{"id": "bieu:84049019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8404902#1", "text": "- - Của hàng hóa thuộc phân nhóm 8404.10.20:"}
+{"id": "bieu:84049021#1", "text": "- - - Thân, vỏ hoặc vỏ bọc nồi hơi (SEN)"}
+{"id": "bieu:84049029#1", "text": "- - - Loại khác"}
+{"id": "bieu:84049090#1", "text": "- - Loại khác"}
+{"id": "bieu:8405#1", "text": "Máy sản xuất chất khí hoặc hơi nước, có hoặc không kèm theo bộ lọc; máy sản xuất khí axetylen và các loại máy sản xuất chất khí theo quy trình xử lý bằng nước tương tự, có hoặc không kèm theo bộ lọc"}
+{"id": "bieu:840510#1", "text": "- Máy sản xuất chất khí hoặc hơi nước, có hoặc không kèm theo bộ lọc; máy sản xuất khí axetylen và các loại máy sản xuất chất khí theo quy trình xử lý bằng nước tương tự, có hoặc không kèm theo bộ lọc"}
+{"id": "bieu:84051000#1", "text": "- Máy sản xuất chất khí hoặc hơi nước, có hoặc không kèm theo bộ lọc; máy sản xuất khí axetylen và các loại máy sản xuất chất khí theo quy trình xử lý bằng nước tương tự, có hoặc không kèm theo bộ lọc"}
+{"id": "bieu:840590#1", "text": "- Bộ phận"}
+{"id": "bieu:84059000#1", "text": "- Bộ phận"}
+{"id": "bieu:8406#1", "text": "Tua bin hơi nước và các loại tua bin hơi khác"}
+{"id": "bieu:840610#1", "text": "- Tua bin dùng cho máy thủy"}
+{"id": "bieu:84061000#1", "text": "- Tua bin dùng cho máy thủy"}
+{"id": "bieu:84068#1", "text": "- Tua bin loại khác:"}
+{"id": "bieu:840681#1", "text": "- - Công suất đầu ra trên 40 MW"}
+{"id": "bieu:84068100#1", "text": "- - Công suất đầu ra trên 40 MW"}
+{"id": "bieu:840682#1", "text": "- - Công suất đầu ra không quá 40 MW:"}
+{"id": "bieu:84068210#1", "text": "- - - Công suất đầu ra không quá 5 MW"}
+{"id": "bieu:84068290#1", "text": "- - - Loại khác"}
+{"id": "bieu:840690#1", "text": "- Bộ phận"}
+{"id": "bieu:84069000#1", "text": "- Bộ phận"}
+{"id": "bieu:8407#1", "text": "Động cơ đốt trong kiểu piston chuyển động tịnh tiến hoặc kiểu piston chuyển động quay đốt cháy bằng tia lửa điện"}
+{"id": "bieu:840710#1", "text": "- Động cơ phương tiện bay"}
+{"id": "bieu:84071000#1", "text": "- Động cơ phương tiện bay"}
+{"id": "bieu:84072#1", "text": "- Động cơ máy thủy:"}
+{"id": "bieu:840721#1", "text": "- - Động cơ gắn ngoài:"}
+{"id": "bieu:84072110#1", "text": "- - - Công suất không quá 22,38 kW"}
+{"id": "bieu:84072190#1", "text": "- - - Loại khác"}
+{"id": "bieu:840729#1", "text": "- - Loại khác:"}
+{"id": "bieu:84072920#1", "text": "- - - Công suất không quá 22,38 kW"}
+{"id": "bieu:84072990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84073#1", "text": "- Động cơ đốt trong kiểu piston chuyển động tịnh tiến dùng để tạo động lực cho các loại xe thuộc Chương 87:"}
+{"id": "bieu:840731#1", "text": "- - Dung tích xi lanh không quá 50 cc"}
+{"id": "bieu:84073100#1", "text": "- - Dung tích xi lanh không quá 50 cc"}
+{"id": "bieu:840732#1", "text": "- - Dung tích xi lanh trên 50 cc nhưng không quá 250 cc:"}
+{"id": "bieu:8407321#1", "text": "- - - Dung tích xilanh trên 50 cc nhưng không quá 110 cc:"}
+{"id": "bieu:84073211#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:84073212#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.11"}
+{"id": "bieu:84073219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8407322#1", "text": "- - - Dung tích xilanh trên 110 cc nhưng không quá 250 cc:"}
+{"id": "bieu:84073222#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.11"}
+{"id": "bieu:84073229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:840733#1", "text": "- - Dung tích xi lanh trên 250 cc nhưng không quá 1.000 cc:"}
+{"id": "bieu:84073310#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:84073320#1", "text": "- - - Dùng cho xe thuộc nhóm 87.11"}
+{"id": "bieu:84073390#1", "text": "- - - Loại khác"}
+{"id": "bieu:840734#1", "text": "- - Dung tích xi lanh trên 1.000 cc:"}
+{"id": "bieu:840734:td1#1", "text": "- - - Đã lắp ráp hoàn chỉnh:"}
+{"id": "bieu:84073440#1", "text": "- - - - Dùng cho máy kéo cầm tay, dung tích xi lanh không quá 1.100 cc"}
+{"id": "bieu:84073450#1", "text": "- - - - Dùng cho xe khác thuộc nhóm 87.01"}
+{"id": "bieu:84073460#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.11"}
+{"id": "bieu:8407347#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:84073471#1", "text": "- - - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:84073472#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:84073473#1", "text": "- - - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8407349#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84073491#1", "text": "- - - - Dùng cho máy kéo cầm tay, dung tích xi lanh không quá 1.100 cc"}
+{"id": "bieu:84073492#1", "text": "- - - - Dùng cho xe khác thuộc nhóm 87.01"}
+{"id": "bieu:84073493#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.11"}
+{"id": "bieu:8407349:td1#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:84073494#1", "text": "- - - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:84073495#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:84073499#1", "text": "- - - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:840790#1", "text": "- Động cơ khác:"}
+{"id": "bieu:84079010#1", "text": "- - Công suất không quá 18,65 kW"}
+{"id": "bieu:84079020#1", "text": "- - Công suất trên 18,65 kW nhưng không quá 22,38 kW"}
+{"id": "bieu:84079090#1", "text": "- - Loại khác"}
+{"id": "bieu:8408#1", "text": "Động cơ đốt trong kiểu piston cháy do nén (động cơ diesel hoặc bán diesel)"}
+{"id": "bieu:840810#1", "text": "- Động cơ máy thủy:"}
+{"id": "bieu:84081010#1", "text": "- - Công suất không quá 22,38 kW"}
+{"id": "bieu:84081020#1", "text": "- - Công suất trên 22,38 kW nhưng không quá 100 kW"}
+{"id": "bieu:84081030#1", "text": "- - Công suất trên 100 kW nhưng không quá 750 kW"}
+{"id": "bieu:84081090#1", "text": "- - Loại khác"}
+{"id": "bieu:840820#1", "text": "- Động cơ dùng để tạo động lực cho các loại xe thuộc Chương 87:"}
+{"id": "bieu:840820:td1#1", "text": "- - Đã lắp ráp hoàn chỉnh:"}
+{"id": "bieu:84082010#1", "text": "- - - Dùng cho xe thuộc phân nhóm 8701.10"}
+{"id": "bieu:8408202#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84082021#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:84082022#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 3.500 cc"}
+{"id": "bieu:84082023#1", "text": "- - - - Dung tích xi lanh trên 3.500 cc"}
+{"id": "bieu:8408209#1", "text": "- - Loại khác:"}
+{"id": "bieu:84082093#1", "text": "- - - Dùng cho xe thuộc phân nhóm 8701.10"}
+{"id": "bieu:8408209:td1#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84082094#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:84082095#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 3.500 cc"}
+{"id": "bieu:84082096#1", "text": "- - - - Dung tích xi lanh trên 3.500 cc"}
+{"id": "bieu:840890#1", "text": "- Động cơ khác:"}
+{"id": "bieu:84089010#1", "text": "- - Công suất không quá 18,65 kW"}
+{"id": "bieu:8408905#1", "text": "- - Công suất trên 100 kW:"}
+{"id": "bieu:84089051#1", "text": "- - - Của loại sử dụng cho máy thuộc nhóm 84.29 hoặc 84.30"}
+{"id": "bieu:84089052#1", "text": "- - - Của loại sử dụng cho đầu máy di chuyển trên đường sắt hoặc tàu điện"}
+{"id": "bieu:84089059#1", "text": "- - - Loại khác"}
+{"id": "bieu:8408909#1", "text": "- - Loại khác:"}
+{"id": "bieu:84089091#1", "text": "- - - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30"}
+{"id": "bieu:84089092#1", "text": "- - - Của loại sử dụng cho đầu máy di chuyển trên đường sắt hoặc tàu điện"}
+{"id": "bieu:84089099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8409#1", "text": "Các bộ phận chỉ dùng hoặc chủ yếu dùng cho các loại động cơ thuộc nhóm 84.07 hoặc 84.08"}
+{"id": "bieu:840910#1", "text": "- Dùng cho động cơ phương tiện bay"}
+{"id": "bieu:84091000#1", "text": "- Dùng cho động cơ phương tiện bay"}
+{"id": "bieu:84099#1", "text": "- Loại khác:"}
+{"id": "bieu:840991#1", "text": "- - Chỉ dùng hoặc chủ yếu dùng cho động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện:"}
+{"id": "bieu:8409911#1", "text": "- - - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30:"}
+{"id": "bieu:84099111#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099112#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099113#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099114#1", "text": "- - - - Ống xi lanh khác"}
+{"id": "bieu:84099115#1", "text": "- - - - Quy lát và nắp quy lát"}
+{"id": "bieu:84099116#1", "text": "- - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099117#1", "text": "- - - - Piston khác"}
+{"id": "bieu:84099118#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8409912#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01:"}
+{"id": "bieu:84099121#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099122#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099123#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099124#1", "text": "- - - - Ống xi lanh khác"}
+{"id": "bieu:84099126#1", "text": "- - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099128#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8409913#1", "text": "- - - Dùng cho xe của nhóm 87.11:"}
+{"id": "bieu:84099131#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099132#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099134#1", "text": "- - - - Ống xi lanh"}
+{"id": "bieu:84099135#1", "text": "- - - - Quy lát và nắp quy lát"}
+{"id": "bieu:84099137#1", "text": "- - - - Piston"}
+{"id": "bieu:84099138#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099139#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8409914#1", "text": "- - - Dùng cho xe khác thuộc Chương 87:"}
+{"id": "bieu:84099141#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099142#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099143#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099144#1", "text": "- - - - Ống xi lanh khác"}
+{"id": "bieu:84099145#1", "text": "- - - - Quy lát và nắp quy lát"}
+{"id": "bieu:84099146#1", "text": "- - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099147#1", "text": "- - - - Piston khác"}
+{"id": "bieu:84099148#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099149#1", "text": "- - - - Loại khác"}
+{"id": "bieu:840991:td1#1", "text": "- - - Dùng cho tàu thuyền thuộc Chương 89:"}
+{"id": "bieu:8409915#1", "text": "- - - - Cho động cơ máy thủy công suất không quá 22,38 kW:"}
+{"id": "bieu:84099151#1", "text": "- - - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099152#1", "text": "- - - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099153#1", "text": "- - - - - Ống xi lanh khác"}
+{"id": "bieu:84099154#1", "text": "- - - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099155#1", "text": "- - - - - Piston khác"}
+{"id": "bieu:84099159#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8409916#1", "text": "- - - - Cho động cơ máy thủy công suất trên 22,38 kW:"}
+{"id": "bieu:84099161#1", "text": "- - - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099162#1", "text": "- - - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099163#1", "text": "- - - - - Ống xi lanh khác"}
+{"id": "bieu:84099164#1", "text": "- - - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099169#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8409917#1", "text": "- - - Dùng cho động cơ khác:"}
+{"id": "bieu:84099171#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099172#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099173#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099174#1", "text": "- - - - Ống xi lanh khác"}
+{"id": "bieu:84099176#1", "text": "- - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099177#1", "text": "- - - - Piston khác"}
+{"id": "bieu:84099178#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099179#1", "text": "- - - - Loại khác"}
+{"id": "bieu:840999#1", "text": "- - Loại khác:"}
+{"id": "bieu:8409991#1", "text": "- - - Dùng cho động cơ của máy thuộc nhóm 84.29 hoặc 84.30:"}
+{"id": "bieu:84099911#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099912#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099913#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099914#1", "text": "- - - - Ống xi lanh khác"}
+{"id": "bieu:84099915#1", "text": "- - - - Quy lát và nắp quy lát"}
+{"id": "bieu:84099916#1", "text": "- - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099917#1", "text": "- - - - Piston khác"}
+{"id": "bieu:84099918#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8409992#1", "text": "- - - Dùng cho động cơ của xe thuộc nhóm 87.01:"}
+{"id": "bieu:84099921#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099922#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099923#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099924#1", "text": "- - - - Ống xi lanh khác"}
+{"id": "bieu:84099925#1", "text": "- - - - Quy lát và nắp quy lát"}
+{"id": "bieu:84099926#1", "text": "- - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099927#1", "text": "- - - - Piston khác"}
+{"id": "bieu:84099929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8409993#1", "text": "- - - Dùng cho động cơ của xe thuộc nhóm 87.11:"}
+{"id": "bieu:84099931#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099932#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099934#1", "text": "- - - - Quy lát và nắp quy lát"}
+{"id": "bieu:84099936#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099937#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm; piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099938#1", "text": "- - - - Ống xi lanh và piston khác"}
+{"id": "bieu:84099939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8409994#1", "text": "- - - Dùng cho động cơ của xe khác thuộc Chương 87:"}
+{"id": "bieu:84099941#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099942#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099943#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099944#1", "text": "- - - - Ống xi lanh khác"}
+{"id": "bieu:84099945#1", "text": "- - - - Quy lát và nắp quy lát"}
+{"id": "bieu:84099946#1", "text": "- - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099947#1", "text": "- - - - Piston khác"}
+{"id": "bieu:84099948#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099949#1", "text": "- - - - Loại khác"}
+{"id": "bieu:840999:td1#1", "text": "- - - Dùng cho động cơ tàu thuyền thuộc Chương 89:"}
+{"id": "bieu:8409995#1", "text": "- - - - Cho động cơ máy thủy công suất không quá 22,38 kW:"}
+{"id": "bieu:84099951#1", "text": "- - - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099952#1", "text": "- - - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099953#1", "text": "- - - - - Ống xi lanh khác"}
+{"id": "bieu:84099954#1", "text": "- - - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099955#1", "text": "- - - - - Piston khác"}
+{"id": "bieu:84099959#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8409996#1", "text": "- - - - Cho động cơ máy thủy công suất trên 22,38 kW:"}
+{"id": "bieu:84099961#1", "text": "- - - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099962#1", "text": "- - - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099963#1", "text": "- - - - - Ống xi lanh khác"}
+{"id": "bieu:84099964#1", "text": "- - - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099965#1", "text": "- - - - - Piston khác"}
+{"id": "bieu:84099969#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8409997#1", "text": "- - - Dùng cho động cơ khác:"}
+{"id": "bieu:84099971#1", "text": "- - - - Chế hòa khí và bộ phận của chúng"}
+{"id": "bieu:84099972#1", "text": "- - - - Thân động cơ (cylinder block); hộp trục khuỷu"}
+{"id": "bieu:84099973#1", "text": "- - - - Ống xi lanh, có đường kính trong từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099974#1", "text": "- - - - Ống xi lanh khác"}
+{"id": "bieu:84099975#1", "text": "- - - - Quy lát và nắp quy lát"}
+{"id": "bieu:84099976#1", "text": "- - - - Piston, có đường kính ngoài từ 50 mm trở lên, nhưng không quá 155 mm"}
+{"id": "bieu:84099977#1", "text": "- - - - Piston khác"}
+{"id": "bieu:84099978#1", "text": "- - - - Bạc piston và chốt piston"}
+{"id": "bieu:84099979#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8410#1", "text": "Tua bin thủy lực, bánh xe guồng nước, và các bộ điều chỉnh của chúng"}
+{"id": "bieu:84101#1", "text": "- Tua bin thủy lực và bánh xe guồng nước:"}
+{"id": "bieu:841011#1", "text": "- - Công suất không quá 1.000 kW"}
+{"id": "bieu:84101100#1", "text": "- - Công suất không quá 1.000 kW"}
+{"id": "bieu:841012#1", "text": "- - Công suất trên 1.000 kW nhưng không quá 10.000 kW"}
+{"id": "bieu:84101200#1", "text": "- - Công suất trên 1.000 kW nhưng không quá 10.000 kW"}
+{"id": "bieu:841013#1", "text": "- - Công suất trên 10.000 kW"}
+{"id": "bieu:84101300#1", "text": "- - Công suất trên 10.000 kW"}
+{"id": "bieu:841090#1", "text": "- Bộ phận, kể cả bộ điều chỉnh"}
+{"id": "bieu:84109000#1", "text": "- Bộ phận, kể cả bộ điều chỉnh"}
+{"id": "bieu:8411#1", "text": "Tua bin phản lực, tua bin cánh quạt và các loại tua bin khí khác"}
+{"id": "bieu:84111#1", "text": "- Tua bin phản lực:"}
+{"id": "bieu:841111#1", "text": "- - Có lực đẩy không quá 25 kN"}
+{"id": "bieu:84111100#1", "text": "- - Có lực đẩy không quá 25 kN"}
+{"id": "bieu:841112#1", "text": "- - Có lực đẩy trên 25 kN"}
+{"id": "bieu:84111200#1", "text": "- - Có lực đẩy trên 25 kN"}
+{"id": "bieu:84112#1", "text": "- Tua bin cánh quạt:"}
+{"id": "bieu:841121#1", "text": "- - Công suất không quá 1.100 kW"}
+{"id": "bieu:84112100#1", "text": "- - Công suất không quá 1.100 kW"}
+{"id": "bieu:841122#1", "text": "- - Công suất trên 1.100 kW"}
+{"id": "bieu:84112200#1", "text": "- - Công suất trên 1.100 kW"}
+{"id": "bieu:84118#1", "text": "- Các loại tua bin khí khác:"}
+{"id": "bieu:841181#1", "text": "- - Công suất không quá 5.000 kW"}
+{"id": "bieu:84118100#1", "text": "- - Công suất không quá 5.000 kW"}
+{"id": "bieu:841182#1", "text": "- - Công suất trên 5.000 kW"}
+{"id": "bieu:84118200#1", "text": "- - Công suất trên 5.000 kW"}
+{"id": "bieu:84119#1", "text": "- Bộ phận:"}
+{"id": "bieu:841191#1", "text": "- - Của tua bin phản lực hoặc tua bin cánh quạt"}
+{"id": "bieu:84119100#1", "text": "- - Của tua bin phản lực hoặc tua bin cánh quạt"}
+{"id": "bieu:841199#1", "text": "- - Loại khác"}
+{"id": "bieu:84119900#1", "text": "- - Loại khác"}
+{"id": "bieu:8412#1", "text": "Động cơ và mô tơ khác"}
+{"id": "bieu:841210#1", "text": "- Động cơ phản lực trừ tua bin phản lực"}
+{"id": "bieu:84121000#1", "text": "- Động cơ phản lực trừ tua bin phản lực"}
+{"id": "bieu:84122#1", "text": "- Động cơ và mô tơ thủy lực:"}
+{"id": "bieu:841221#1", "text": "- - Chuyển động tịnh tiến (xi lanh)"}
+{"id": "bieu:84122100#1", "text": "- - Chuyển động tịnh tiến (xi lanh)"}
+{"id": "bieu:841229#1", "text": "- - Loại khác"}
+{"id": "bieu:84122900#1", "text": "- - Loại khác"}
+{"id": "bieu:84123#1", "text": "- Động cơ và mô tơ dùng khí nén:"}
+{"id": "bieu:841231#1", "text": "- - Chuyển động tịnh tiến (xi lanh)"}
+{"id": "bieu:84123100#1", "text": "- - Chuyển động tịnh tiến (xi lanh)"}
+{"id": "bieu:841239#1", "text": "- - Loại khác"}
+{"id": "bieu:84123900#1", "text": "- - Loại khác"}
+{"id": "bieu:841280#1", "text": "- Loại khác"}
+{"id": "bieu:84128000#1", "text": "- Loại khác"}
+{"id": "bieu:841290#1", "text": "- Bộ phận:"}
+{"id": "bieu:84129010#1", "text": "- - Của động cơ thuộc phân nhóm 8412.10"}
+{"id": "bieu:84129020#1", "text": "- - Của động cơ/mô tơ dùng cho tổ máy động lực hơi nước hoặc hơi khác gắn với nồi hơi"}
+{"id": "bieu:84129090#1", "text": "- - Loại khác"}
+{"id": "bieu:8413#1", "text": "Bơm chất lỏng, có hoặc không lắp thiết bị đo; máy đẩy chất lỏng"}
+{"id": "bieu:84131#1", "text": "- Bơm có lắp hoặc thiết kế để lắp thiết bị đo:"}
+{"id": "bieu:841311#1", "text": "- - Bơm phân phối nhiên liệu hoặc dầu bôi trơn, loại dùng cho trạm đổ xăng hoặc cho gara"}
+{"id": "bieu:84131100#1", "text": "- - Bơm phân phối nhiên liệu hoặc dầu bôi trơn, loại dùng cho trạm đổ xăng hoặc cho gara"}
+{"id": "bieu:841319#1", "text": "- - Loại khác:"}
+{"id": "bieu:84131910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84131920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:841320#1", "text": "- Bơm tay, trừ loại thuộc phân nhóm 8413.11 hoặc 8413.19:"}
+{"id": "bieu:84132010#1", "text": "- - Bơm nước"}
+{"id": "bieu:84132020#1", "text": "- - Bơm hút sữa"}
+{"id": "bieu:84132090#1", "text": "- - Loại khác"}
+{"id": "bieu:841330#1", "text": "- Bơm nhiên liệu, dầu bôi trơn hoặc bơm chất làm mát, dùng cho động cơ đốt trong kiểu piston:"}
+{"id": "bieu:84133030#1", "text": "- - Bơm nhiên liệu loại sử dụng cho động cơ của xe có động cơ thuộc nhóm 87.02, 87.03 hoặc 87.04"}
+{"id": "bieu:84133040#1", "text": "- - Bơm nước loại được sử dụng cho động cơ của xe có động cơ thuộc nhóm 87.02, 87.03 hoặc 87.04 (SEN)"}
+{"id": "bieu:8413305#1", "text": "- - Loại khác, loại ly tâm:"}
+{"id": "bieu:84133051#1", "text": "- - - Với đường kính cửa hút không quá 200 mm"}
+{"id": "bieu:84133052#1", "text": "- - - Với đường kính cửa hút trên 200 mm"}
+{"id": "bieu:84133090#1", "text": "- - Loại khác"}
+{"id": "bieu:841340#1", "text": "- Bơm bê tông"}
+{"id": "bieu:84134000#1", "text": "- Bơm bê tông"}
+{"id": "bieu:841350#1", "text": "- Bơm hoạt động kiểu piston chuyển động tịnh tiến khác:"}
+{"id": "bieu:8413503#1", "text": "- - Bơm nước, với lưu lượng không quá 8.000 m³/h:"}
+{"id": "bieu:84135031#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84135032#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84135040#1", "text": "- - Bơm nước, với lưu lượng trên 8.000 m³/h nhưng không quá 13.000 m³/h"}
+{"id": "bieu:84135090#1", "text": "- - Loại khác"}
+{"id": "bieu:841360#1", "text": "- Bơm hoạt động kiểu piston quay khác:"}
+{"id": "bieu:8413603#1", "text": "- - Bơm nước, với lưu lượng không quá 8.000 m³/h:"}
+{"id": "bieu:84136031#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84136032#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84136040#1", "text": "- - Bơm nước, với lưu lượng trên 8.000 m³/h nhưng không quá 13.000 m³/h"}
+{"id": "bieu:84136090#1", "text": "- - Loại khác"}
+{"id": "bieu:841370#1", "text": "- Bơm ly tâm khác:"}
+{"id": "bieu:8413701#1", "text": "- - Bơm nước một tầng, một chiều hút, trục ngang được truyền động bằng dây đai hoặc khớp nối trực tiếp, trừ loại bơm đồng trục với động cơ:"}
+{"id": "bieu:84137011#1", "text": "- - - Với đường kính cửa hút không quá 200 mm (SEN)"}
+{"id": "bieu:84137019#1", "text": "- - - Loại khác (SEN)"}
+{"id": "bieu:8413703#1", "text": "- - Bơm nước được thiết kế đặt chìm dưới nước:"}
+{"id": "bieu:84137031#1", "text": "- - - Với đường kính cửa hút không quá 200 mm"}
+{"id": "bieu:84137039#1", "text": "- - - Loại khác"}
+{"id": "bieu:8413704#1", "text": "- - Bơm nước khác, với lưu lượng không quá 8.000 m³/h:"}
+{"id": "bieu:84137042#1", "text": "- - - Với đường kính cửa hút không quá 200 mm, hoạt động bằng điện"}
+{"id": "bieu:84137043#1", "text": "- - - Với đường kính cửa hút không quá 200 mm, không hoạt động bằng điện"}
+{"id": "bieu:84137049#1", "text": "- - - Loại khác"}
+{"id": "bieu:8413705#1", "text": "- - Bơm nước khác, với lưu lượng trên 8.000 m³/h nhưng không quá 13.000 m³/h:"}
+{"id": "bieu:84137051#1", "text": "- - - Với đường kính cửa hút không quá 200 mm"}
+{"id": "bieu:84137059#1", "text": "- - - Loại khác"}
+{"id": "bieu:8413709#1", "text": "- - Loại khác:"}
+{"id": "bieu:84137091#1", "text": "- - - Với đường kính cửa hút không quá 200 mm"}
+{"id": "bieu:84137099#1", "text": "- - - Loại khác"}
+{"id": "bieu:84138#1", "text": "- Bơm khác; máy đẩy chất lỏng:"}
+{"id": "bieu:841381#1", "text": "- - Bơm:"}
+{"id": "bieu:84138113#1", "text": "- - - Bơm nước, với lưu lượng không quá 8.000 m³/h, hoạt động bằng điện"}
+{"id": "bieu:84138114#1", "text": "- - - Bơm nước, với lưu lượng không quá 8.000 m³/h, không hoạt động bằng điện"}
+{"id": "bieu:84138115#1", "text": "- - - Bơm nước, với lưu lượng trên 8.000 m³/h nhưng không quá 13.000 m³/h"}
+{"id": "bieu:84138119#1", "text": "- - - Loại khác"}
+{"id": "bieu:841382#1", "text": "- - Máy đẩy chất lỏng:"}
+{"id": "bieu:84138210#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84138220#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84139#1", "text": "- Bộ phận:"}
+{"id": "bieu:841391#1", "text": "- - Của bơm:"}
+{"id": "bieu:84139110#1", "text": "- - - Của bơm thuộc phân nhóm 8413.20.10"}
+{"id": "bieu:84139120#1", "text": "- - - Của bơm thuộc phân nhóm 8413.20.20 và 8413.20.90"}
+{"id": "bieu:84139130#1", "text": "- - - Của bơm thuộc phân nhóm 8413.70.11 và 8413.70.19"}
+{"id": "bieu:84139140#1", "text": "- - - Của bơm ly tâm khác"}
+{"id": "bieu:84139190#1", "text": "- - - Của bơm khác"}
+{"id": "bieu:841392#1", "text": "- - Của máy đẩy chất lỏng"}
+{"id": "bieu:84139200#1", "text": "- - Của máy đẩy chất lỏng"}
+{"id": "bieu:8414#1", "text": "Bơm không khí hoặc bơm chân không, máy nén không khí hoặc chất khí khác và quạt; nắp chụp hút tuần hoàn gió hoặc thông gió có kèm theo quạt, có hoặc không lắp bộ phận lọc; tủ an toàn sinh học kín khí, có hoặc không lắp bộ phận lọc"}
+{"id": "bieu:841410#1", "text": "- Bơm chân không"}
+{"id": "bieu:84141000#1", "text": "- Bơm chân không"}
+{"id": "bieu:841420#1", "text": "- Bơm không khí điều khiển bằng tay hoặc chân:"}
+{"id": "bieu:84142010#1", "text": "- - Bơm xe đạp"}
+{"id": "bieu:84142090#1", "text": "- - Loại khác"}
+{"id": "bieu:841430#1", "text": "- Máy nén sử dụng trong thiết bị làm lạnh:"}
+{"id": "bieu:84143040#1", "text": "- - Có công suất làm lạnh trên 21,10 kW, hoặc có dung tích làm việc trên một chu kỳ từ 220 cc trở lên"}
+{"id": "bieu:84143090#1", "text": "- - Loại khác"}
+{"id": "bieu:841440#1", "text": "- Máy nén không khí lắp trên khung có bánh xe di chuyển"}
+{"id": "bieu:84144000#1", "text": "- Máy nén không khí lắp trên khung có bánh xe di chuyển"}
+{"id": "bieu:84145#1", "text": "- Quạt:"}
+{"id": "bieu:841451#1", "text": "- - Quạt bàn, quạt sàn, quạt tường, quạt cửa sổ, quạt trần hoặc quạt mái, có động cơ điện gắn liền với công suất không quá 125 W:"}
+{"id": "bieu:84145110#1", "text": "- - - Quạt bàn và quạt dạng hộp"}
+{"id": "bieu:8414519#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84145191#1", "text": "- - - - Có lưới bảo vệ"}
+{"id": "bieu:84145199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:841459#1", "text": "- - Loại khác:"}
+{"id": "bieu:841459:td1#1", "text": "- - - Công suất không quá 125 kW:"}
+{"id": "bieu:84145910#1", "text": "- - - - Quạt, loại chỉ sử dụng hoặc chủ yếu sử dụng để làm mát bộ vi xử lý, thiết bị viễn thông, máy xử lý dữ liệu tự động hoặc các khối chức năng của máy xử lý dữ liệu tự động (SEN)"}
+{"id": "bieu:84145920#1", "text": "- - - - Quạt gió phòng nổ, loại sử dụng trong hầm lò"}
+{"id": "bieu:84145930#1", "text": "- - - - Máy thổi khí (SEN)"}
+{"id": "bieu:8414594#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:84145941#1", "text": "- - - - - Có lưới bảo vệ"}
+{"id": "bieu:84145949#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:841459:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84145950#1", "text": "- - - - Máy thổi khí (SEN)"}
+{"id": "bieu:8414599#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:84145991#1", "text": "- - - - - Có lưới bảo vệ"}
+{"id": "bieu:84145992#1", "text": "- - - - - Quạt gió phòng nổ, loại sử dụng trong hầm lò"}
+{"id": "bieu:84145999#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:841460#1", "text": "- Nắp chụp hút có kích thước chiều ngang tối đa không quá 120 cm:"}
+{"id": "bieu:8414601#1", "text": "- - Đã lắp bộ phận lọc:"}
+{"id": "bieu:84146011#1", "text": "- - - Tủ hút, lọc không khí sử dụng trong phòng thí nghiệm (SEN)"}
+{"id": "bieu:84146019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8414609#1", "text": "- - Chưa lắp bộ phận lọc:"}
+{"id": "bieu:84146091#1", "text": "- - - Phù hợp dùng trong công nghiệp"}
+{"id": "bieu:84146099#1", "text": "- - - Loại khác"}
+{"id": "bieu:841470#1", "text": "- Tủ an toàn sinh học kín khí:"}
+{"id": "bieu:8414701#1", "text": "- - Đã lắp bộ phận lọc:"}
+{"id": "bieu:84147011#1", "text": "- - - Có nắp chụp hút với kích thước chiều ngang tối đa không quá 120 cm"}
+{"id": "bieu:84147019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8414702#1", "text": "- - Chưa lắp bộ phận lọc:"}
+{"id": "bieu:84147021#1", "text": "- - - Có nắp chụp hút với kích thước chiều ngang tối đa không quá 120 cm"}
+{"id": "bieu:84147029#1", "text": "- - - Loại khác"}
+{"id": "bieu:841480#1", "text": "- Loại khác:"}
+{"id": "bieu:841480:td1#1", "text": "- - Nắp chụp hút có kích thước chiều ngang tối đa trên 120 cm:"}
+{"id": "bieu:8414801#1", "text": "- - - Đã lắp bộ phận lọc:"}
+{"id": "bieu:84148011#1", "text": "- - - - Tủ hút, lọc không khí sử dụng trong phòng thí nghiệm (SEN)"}
+{"id": "bieu:84148019#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8414802#1", "text": "- - - Chưa lắp bộ phận lọc:"}
+{"id": "bieu:84148021#1", "text": "- - - - Phù hợp dùng trong công nghiệp"}
+{"id": "bieu:84148029#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84148030#1", "text": "- - Thiết bị tạo gió có cơ cấu piston dịch chuyển tự do dùng cho tua bin khí"}
+{"id": "bieu:8414804#1", "text": "- - Máy nén trừ loại thuộc phân nhóm 8414.30 hoặc 8414.40:"}
+{"id": "bieu:84148041#1", "text": "- - - Mô-đun nén khí sử dụng trong khoan dầu mỏ"}
+{"id": "bieu:84148042#1", "text": "- - - Dùng cho máy điều hòa không khí của ô tô (SEN)"}
+{"id": "bieu:84148043#1", "text": "- - - Dạng kín dùng cho máy điều hòa không khí (SEN)"}
+{"id": "bieu:84148049#1", "text": "- - - Loại khác"}
+{"id": "bieu:84148050#1", "text": "- - Máy bơm không khí"}
+{"id": "bieu:84148090#1", "text": "- - Loại khác"}
+{"id": "bieu:841490#1", "text": "- Bộ phận:"}
+{"id": "bieu:8414902#1", "text": "- - Của quạt:"}
+{"id": "bieu:84149021#1", "text": "- - - Của hàng hóa thuộc nhóm 84.15, 84.18, 85.09 hoặc 85.16"}
+{"id": "bieu:84149022#1", "text": "- - - Của máy thổi khí"}
+{"id": "bieu:84149029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8414903#1", "text": "- - Của nắp chụp hút:"}
+{"id": "bieu:84149031#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8414.60"}
+{"id": "bieu:84149032#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8414.80"}
+{"id": "bieu:8414904#1", "text": "- - Của hàng hóa thuộc phân nhóm 8414.10:"}
+{"id": "bieu:84149041#1", "text": "- - - Dùng cho máy hoạt động bằng điện"}
+{"id": "bieu:84149042#1", "text": "- - - Dùng cho máy không hoạt động bằng điện"}
+{"id": "bieu:84149050#1", "text": "- - Của hàng hóa thuộc phân nhóm 8414.20"}
+{"id": "bieu:84149060#1", "text": "- - Của hàng hóa thuộc phân nhóm 8414.30"}
+{"id": "bieu:84149070#1", "text": "- - Của hàng hóa thuộc phân nhóm 8414.40"}
+{"id": "bieu:84149080#1", "text": "- - Của hàng hóa thuộc phân nhóm 8414.70"}
+{"id": "bieu:84149090#1", "text": "- - Của máy bơm hoặc máy nén khác"}
+{"id": "bieu:8415#1", "text": "Máy điều hòa không khí, gồm có một quạt chạy bằng mô tơ và các bộ phận làm thay đổi nhiệt độ và độ ẩm, kể cả loại máy không điều chỉnh độ ẩm một cách riêng biệt"}
+{"id": "bieu:841510#1", "text": "- Loại thiết kế để lắp vào cửa sổ, tường, trần hoặc sàn, kiểu một khối (lắp liền trong cùng một vỏ, một cục) hoặc \"hệ thống nhiều khối chức năng\" (cục nóng, cục lạnh tách biệt) :"}
+{"id": "bieu:84151020#1", "text": "- - Công suất làm mát không quá 21,10 kW"}
+{"id": "bieu:84151030#1", "text": "- - Công suất làm mát trên 21,10 kW nhưng không quá 26,38 kW"}
+{"id": "bieu:84151090#1", "text": "- - Loại khác"}
+{"id": "bieu:841520#1", "text": "- Loại sử dụng cho người, trong xe có động cơ:"}
+{"id": "bieu:84152010#1", "text": "- - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84152090#1", "text": "- - Loại khác"}
+{"id": "bieu:84158#1", "text": "- Loại khác:"}
+{"id": "bieu:841581#1", "text": "- - Kèm theo một bộ phận làm lạnh và một van đảo chiều chu trình nóng/lạnh (bơm nhiệt có đảo chiều):"}
+{"id": "bieu:8415811#1", "text": "- - - Loại sử dụng cho phương tiện bay:"}
+{"id": "bieu:84158111#1", "text": "- - - - Công suất làm mát không quá 21,10 kW"}
+{"id": "bieu:84158112#1", "text": "- - - - Công suất làm mát trên 21,10 kW và có lưu lượng không khí của mỗi dàn bay hơi trên 67,96 m3/phút (1)"}
+{"id": "bieu:84158119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415812#1", "text": "- - - Sử dụng cho phương tiện giao thông đường sắt:"}
+{"id": "bieu:84158121#1", "text": "- - - - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84158129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415813#1", "text": "- - - Sử dụng cho xe có động cơ (trừ loại thuộc phân nhóm 8415.20):"}
+{"id": "bieu:84158131#1", "text": "- - - - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84158139#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415819#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84158195#1", "text": "- - - - Công suất làm mát trên 21,10 kW nhưng không quá 26,38 kW và có lưu lượng khí của mỗi dàn bay hơi trên 67,96 m3/phút (1)"}
+{"id": "bieu:84158196#1", "text": "- - - - Công suất làm mát trên 26,38 kW và có lưu lượng khí của mỗi dàn bay hơi trên 67,96 m3/phút (1)"}
+{"id": "bieu:8415819:td1#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:84158197#1", "text": "- - - - - Công suất làm mát không quá 21,10 kW"}
+{"id": "bieu:84158198#1", "text": "- - - - - Công suất làm mát trên 21,10 kW nhưng không quá 26,38 kW"}
+{"id": "bieu:84158199#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:841582#1", "text": "- - Loại khác, có kèm theo bộ phận làm lạnh:"}
+{"id": "bieu:8415821#1", "text": "- - - Loại sử dụng cho phương tiện bay:"}
+{"id": "bieu:84158211#1", "text": "- - - - Công suất làm mát trên 21,10 kW và có lưu lượng không khí của mỗi dàn bay hơi trên 67,96 m3/phút (1)"}
+{"id": "bieu:84158219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415822#1", "text": "- - - Sử dụng cho phương tiện giao thông đường sắt:"}
+{"id": "bieu:84158221#1", "text": "- - - - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84158229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415823#1", "text": "- - - Sử dụng cho xe có động cơ (trừ loại thuộc phân nhóm 8415.20):"}
+{"id": "bieu:84158231#1", "text": "- - - - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84158239#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415829#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84158291#1", "text": "- - - - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84158299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:841583#1", "text": "- - Không gắn kèm bộ phận làm lạnh:"}
+{"id": "bieu:8415831#1", "text": "- - - Loại sử dụng cho phương tiện bay:"}
+{"id": "bieu:84158311#1", "text": "- - - - Công suất làm mát trên 21,10 kW và có lưu lượng không khí của mỗi dàn bay hơi trên 67,96 m3/phút (1)"}
+{"id": "bieu:84158319#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415832#1", "text": "- - - Sử dụng cho phương tiện giao thông đường sắt:"}
+{"id": "bieu:84158321#1", "text": "- - - - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84158329#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415833#1", "text": "- - - Sử dụng cho xe có động cơ (trừ loại thuộc phân nhóm 8415.20):"}
+{"id": "bieu:84158331#1", "text": "- - - - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84158339#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415839#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84158391#1", "text": "- - - - Công suất làm mát không quá 26,38 kW"}
+{"id": "bieu:84158399#1", "text": "- - - - Loại khác"}
+{"id": "bieu:841590#1", "text": "- Bộ phận:"}
+{"id": "bieu:8415901#1", "text": "- - Của máy có công suất làm mát không quá 21,10 kW:"}
+{"id": "bieu:84159013#1", "text": "- - - Loại dùng cho phương tiện bay hoặc phương tiện giao thông đường sắt"}
+{"id": "bieu:84159014#1", "text": "- - - Thiết bị làm bay hơi hoặc ngưng tụ dùng cho máy điều hòa không khí lắp trên xe có động cơ"}
+{"id": "bieu:84159015#1", "text": "- - - Khung vỏ, đã hàn và sơn, trừ loại thuộc phân nhóm 8415.90.13"}
+{"id": "bieu:84159019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8415902#1", "text": "- - Của máy có công suất làm mát trên 21,10 kW nhưng không quá 26,38 kW:"}
+{"id": "bieu:8415902:td1#1", "text": "- - - Có lưu lượng không khí của mỗi dàn bay hơi trên 67,96 m3/phút (1):"}
+{"id": "bieu:84159024#1", "text": "- - - - Loại dùng cho phương tiện bay hoặc phương tiện giao thông đường sắt"}
+{"id": "bieu:84159025#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415902:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84159026#1", "text": "- - - - Loại dùng cho phương tiện bay hoặc phương tiện giao thông đường sắt"}
+{"id": "bieu:84159029#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415903#1", "text": "- - Của máy có công suất làm mát trên 26,38 kW nhưng không quá 52,75 kW:"}
+{"id": "bieu:8415903:td1#1", "text": "- - - Có lưu lượng không khí của mỗi dàn bay hơi trên 67,96 m3/phút (1):"}
+{"id": "bieu:84159034#1", "text": "- - - - Loại dùng cho phương tiện bay hoặc phương tiện giao thông đường sắt"}
+{"id": "bieu:84159035#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415903:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84159036#1", "text": "- - - - Loại dùng cho phương tiện bay hoặc phương tiện giao thông đường sắt"}
+{"id": "bieu:84159039#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415904#1", "text": "- - Của máy có công suất làm mát trên 52,75 kW:"}
+{"id": "bieu:8415904:td1#1", "text": "- - - Có lưu lượng không khí của mỗi dàn bay hơi trên 67,96 m3/phút (1):"}
+{"id": "bieu:84159044#1", "text": "- - - - Loại dùng cho phương tiện bay hoặc phương tiện giao thông đường sắt"}
+{"id": "bieu:84159045#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8415904:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84159046#1", "text": "- - - - Loại dùng cho phương tiện bay hoặc phương tiện giao thông đường sắt"}
+{"id": "bieu:84159049#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8416#1", "text": "Đầu đốt dùng cho lò luyện, nung sử dụng nhiên liệu lỏng, nhiên liệu rắn dạng bột hoặc nhiên liệu khí; máy nạp nhiên liệu cơ khí, kể cả ghi lò, bộ phận xả tro xỉ và các bộ phận tương tự của chúng"}
+{"id": "bieu:841610#1", "text": "- Đầu đốt cho lò luyện, nung sử dụng nhiên liệu lỏng"}
+{"id": "bieu:84161000#1", "text": "- Đầu đốt cho lò luyện, nung sử dụng nhiên liệu lỏng"}
+{"id": "bieu:841620#1", "text": "- Đầu đốt cho lò luyện, nung khác, kể cả lò luyện, nung dùng nhiên liệu kết hợp"}
+{"id": "bieu:84162000#1", "text": "- Đầu đốt cho lò luyện, nung khác, kể cả lò luyện, nung dùng nhiên liệu kết hợp"}
+{"id": "bieu:841630#1", "text": "- Máy nạp nhiên liệu cơ khí, kể cả ghi lò, bộ phận xả tro xỉ và các bộ phận tương tự của chúng"}
+{"id": "bieu:84163000#1", "text": "- Máy nạp nhiên liệu cơ khí, kể cả ghi lò, bộ phận xả tro xỉ và các bộ phận tương tự của chúng"}
+{"id": "bieu:841690#1", "text": "- Bộ phận"}
+{"id": "bieu:84169000#1", "text": "- Bộ phận"}
+{"id": "bieu:8417#1", "text": "Lò luyện, nung và lò dùng trong công nghiệp hoặc trong phòng thí nghiệm, kể cả lò thiêu, không dùng điện"}
+{"id": "bieu:841710#1", "text": "- Lò luyện, nung và lò dùng để nung, nấu chảy hoặc xử lý nhiệt các loại quặng, quặng pirit hoặc kim loại"}
+{"id": "bieu:84171000#1", "text": "- Lò luyện, nung và lò dùng để nung, nấu chảy hoặc xử lý nhiệt các loại quặng, quặng pirit hoặc kim loại"}
+{"id": "bieu:841720#1", "text": "- Lò nướng bánh, kể cả lò nướng bánh quy"}
+{"id": "bieu:84172000#1", "text": "- Lò nướng bánh, kể cả lò nướng bánh quy"}
+{"id": "bieu:841780#1", "text": "- Loại khác:"}
+{"id": "bieu:84178010#1", "text": "- - Lò đốt rác thải"}
+{"id": "bieu:84178090#1", "text": "- - Loại khác"}
+{"id": "bieu:841790#1", "text": "- Bộ phận"}
+{"id": "bieu:84179000#1", "text": "- Bộ phận"}
+{"id": "bieu:8418#1", "text": "Tủ lạnh, tủ kết đông (1) và thiết bị làm lạnh hoặc kết đông khác, loại dùng điện hoặc loại khác; bơm nhiệt trừ máy điều hòa không khí thuộc nhóm 84.15"}
+{"id": "bieu:841810#1", "text": "- Tủ kết đông lạnh (1) liên hợp (dạng thiết bị có buồng làm đá và làm lạnh riêng biệt), có các cửa mở riêng biệt hoặc ngăn kéo ngoài riêng biệt, hoặc dạng kết hợp của chúng:"}
+{"id": "bieu:8418103#1", "text": "- - Chỉ có các cửa mở riêng biệt:"}
+{"id": "bieu:84181031#1", "text": "- - - Loại gia dụng, có dung tích không quá 230 lít"}
+{"id": "bieu:84181032#1", "text": "- - - Loại gia dụng khác, có dung tích trên 230 lít"}
+{"id": "bieu:84181039#1", "text": "- - - Loại khác"}
+{"id": "bieu:84181040#1", "text": "- - Loại khác, phù hợp dùng trong y tế, phẫu thuật hoặc phòng thí nghiệm"}
+{"id": "bieu:8418109#1", "text": "- - Loại khác:"}
+{"id": "bieu:84181091#1", "text": "- - - Quầy hàng, tủ bày hàng và các loại tương tự, có lắp thiết bị làm lạnh, dung tích trên 200 lít"}
+{"id": "bieu:84181099#1", "text": "- - - Loại khác"}
+{"id": "bieu:84182#1", "text": "- Tủ lạnh (1), loại sử dụng trong gia đình:"}
+{"id": "bieu:841821#1", "text": "- - Loại sử dụng máy nén:"}
+{"id": "bieu:84182110#1", "text": "- - - Dung tích không quá 230 lít"}
+{"id": "bieu:84182190#1", "text": "- - - Loại khác"}
+{"id": "bieu:841829#1", "text": "- - Loại khác"}
+{"id": "bieu:84182900#1", "text": "- - Loại khác"}
+{"id": "bieu:841830#1", "text": "- Tủ kết đông (1), loại cửa trên, dung tích không quá 800 lít:"}
+{"id": "bieu:84183010#1", "text": "- - Dung tích không quá 200 lít"}
+{"id": "bieu:84183090#1", "text": "- - Loại khác"}
+{"id": "bieu:841840#1", "text": "- Tủ kết đông (1), loại cửa trước, dung tích không quá 900 lít:"}
+{"id": "bieu:84184010#1", "text": "- - Dung tích không quá 200 lít"}
+{"id": "bieu:84184090#1", "text": "- - Loại khác"}
+{"id": "bieu:841850#1", "text": "- Loại có kiểu dáng nội thất khác (tủ, tủ ngăn, quầy hàng, tủ bày hàng và loại tương tự) để bảo quản và trưng bày, có lắp thiết bị làm lạnh hoặc kết đông:"}
+{"id": "bieu:8418501#1", "text": "- - Quầy hàng, tủ bày hàng và các loại tương tự, có lắp thiết bị làm lạnh, dung tích trên 200 lít:"}
+{"id": "bieu:84185011#1", "text": "- - - Loại phù hợp dùng trong y tế, phẫu thuật hoặc phòng thí nghiệm"}
+{"id": "bieu:84185019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8418509#1", "text": "- - Loại khác:"}
+{"id": "bieu:84185091#1", "text": "- - - Loại phù hợp dùng trong y tế, phẫu thuật hoặc phòng thí nghiệm"}
+{"id": "bieu:84185099#1", "text": "- - - Loại khác"}
+{"id": "bieu:84186#1", "text": "- Thiết bị làm lạnh hoặc kết đông khác; bơm nhiệt:"}
+{"id": "bieu:841861#1", "text": "- - Bơm nhiệt trừ loại máy điều hòa không khí của nhóm 84.15"}
+{"id": "bieu:84186100#1", "text": "- - Bơm nhiệt trừ loại máy điều hòa không khí của nhóm 84.15"}
+{"id": "bieu:841869#1", "text": "- - Loại khác:"}
+{"id": "bieu:84186910#1", "text": "- - - Thiết bị làm lạnh đồ uống"}
+{"id": "bieu:84186930#1", "text": "- - - Thiết bị cấp nước lạnh (cold water dispenser)"}
+{"id": "bieu:8418694#1", "text": "- - - Thiết bị làm lạnh nước có công suất làm lạnh trên 21,10 kW:"}
+{"id": "bieu:84186941#1", "text": "- - - - Dùng cho máy điều hòa không khí"}
+{"id": "bieu:84186949#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84186950#1", "text": "- - - Thiết bị sản xuất đá vảy"}
+{"id": "bieu:84186990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84189#1", "text": "- Bộ phận:"}
+{"id": "bieu:841891#1", "text": "- - Có kiểu dáng nội thất được thiết kế để lắp đặt thiết bị làm lạnh hoặc kết đông"}
+{"id": "bieu:84189100#1", "text": "- - Có kiểu dáng nội thất được thiết kế để lắp đặt thiết bị làm lạnh hoặc kết đông"}
+{"id": "bieu:841899#1", "text": "- - Loại khác:"}
+{"id": "bieu:84189910#1", "text": "- - - Thiết bị làm bay hơi hoặc ngưng tụ"}
+{"id": "bieu:84189940#1", "text": "- - - Panel nhôm cán-ghép dùng cho hàng hóa thuộc phân nhóm 8418.10.31, 8418.10.32, 8418.21.10, 8418.21.90 hoặc 8418.29.00 (SEN)"}
+{"id": "bieu:84189990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8419#1", "text": "Thiết bị cho phòng thí nghiệm hoặc máy, thiết bị, gia nhiệt bằng điện hoặc không bằng điện (trừ lò luyện, nung, sấy và các thiết bị khác thuộc nhóm 85.14) để xử lý các loại vật liệu bằng quá trình thay đổi nhiệt như làm nóng, nấu, rang, chưng cất, tinh cất, sát trùng, thanh trùng, phun hơi nước, sấy, làm bay hơi, làm khô, ngưng tụ hoặc làm mát trừ các loại máy hoặc thiết bị dùng cho gia đình; thiết bị đun nước nóng nhanh hoặc thiết bị đun nước nóng có dự trữ (1), không dùng điện"}
+{"id": "bieu:84191#1", "text": "- Thiết bị đun nước nóng nhanh hoặc thiết bị đun nước nóng có dự trữ (1), không dùng điện:"}
+{"id": "bieu:841911#1", "text": "- - Thiết bị đun nước nóng nhanh bằng ga:"}
+{"id": "bieu:84191110#1", "text": "- - - Loại sử dụng trong gia đình"}
+{"id": "bieu:84191190#1", "text": "- - - Loại khác"}
+{"id": "bieu:841912#1", "text": "- - Thiết bị đun nước nóng bằng năng lượng mặt trời"}
+{"id": "bieu:84191200#1", "text": "- - Thiết bị đun nước nóng bằng năng lượng mặt trời"}
+{"id": "bieu:841919#1", "text": "- - Loại khác:"}
+{"id": "bieu:84191910#1", "text": "- - - Loại sử dụng trong gia đình"}
+{"id": "bieu:84191990#1", "text": "- - - Loại khác"}
+{"id": "bieu:841920#1", "text": "- Thiết bị khử trùng trong y tế, phẫu thuật hoặc phòng thí nghiệm"}
+{"id": "bieu:84192000#1", "text": "- Thiết bị khử trùng trong y tế, phẫu thuật hoặc phòng thí nghiệm"}
+{"id": "bieu:84193#1", "text": "- Máy làm khô:"}
+{"id": "bieu:841933#1", "text": "- - Máy đông khô, khô lạnh và máy làm khô kiểu phun:"}
+{"id": "bieu:84193310#1", "text": "- - - Dùng cho các sản phẩm nông nghiệp; cho gỗ, bột giấy, giấy hoặc bìa"}
+{"id": "bieu:84193390#1", "text": "- - - Loại khác"}
+{"id": "bieu:841934#1", "text": "- - Loại khác, dùng cho các sản phẩm nông nghiệp:"}
+{"id": "bieu:84193410#1", "text": "- - - Thiết bị làm bay hơi"}
+{"id": "bieu:84193420#1", "text": "- - - Loại khác, hoạt động bằng điện"}
+{"id": "bieu:84193490#1", "text": "- - - Loại khác"}
+{"id": "bieu:841935#1", "text": "- - Loại khác, dùng cho gỗ, bột giấy, giấy hoặc bìa:"}
+{"id": "bieu:84193510#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84193520#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:841939#1", "text": "- - Loại khác:"}
+{"id": "bieu:84193930#1", "text": "- - - Máy xử lý vật liệu bằng quá trình gia nhiệt, để sản xuất tấm mạch in, tấm dây in hoặc mạch in đã lắp ráp, hoạt động bằng điện"}
+{"id": "bieu:84193990#1", "text": "- - - Loại khác"}
+{"id": "bieu:841940#1", "text": "- Thiết bị chưng cất hoặc tinh cất:"}
+{"id": "bieu:84194010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84194020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:841950#1", "text": "- Bộ phận trao đổi nhiệt:"}
+{"id": "bieu:84195010#1", "text": "- - Tháp làm mát"}
+{"id": "bieu:84195020#1", "text": "- - Bộ trao đổi nhiệt làm bằng các ống fluoropolyme, với ống đầu vào và ống ra có đường kính trong từ 3 cm trở xuống (SEN)"}
+{"id": "bieu:8419509#1", "text": "- - Loại khác:"}
+{"id": "bieu:84195091#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84195092#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:841960#1", "text": "- Máy hóa lỏng không khí hoặc các loại chất khí khác"}
+{"id": "bieu:84196000#1", "text": "- Máy hóa lỏng không khí hoặc các loại chất khí khác"}
+{"id": "bieu:84198#1", "text": "- Máy và thiết bị khác:"}
+{"id": "bieu:841981#1", "text": "- - Để làm nóng đồ uống hoặc nấu hoặc hâm nóng thực phẩm:"}
+{"id": "bieu:84198110#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84198120#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:841989#1", "text": "- - Loại khác:"}
+{"id": "bieu:8419891#1", "text": "- - - Hoạt động bằng điện:"}
+{"id": "bieu:84198913#1", "text": "- - - - Máy xử lý vật liệu bằng quá trình gia nhiệt, để sản xuất tấm mạch in, tấm dây in hoặc mạch in đã lắp ráp"}
+{"id": "bieu:84198919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84198920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:841990#1", "text": "- Bộ phận:"}
+{"id": "bieu:8419901#1", "text": "- - Của thiết bị hoạt động bằng điện:"}
+{"id": "bieu:84199012#1", "text": "- - - Của máy xử lý vật liệu bằng quá trình gia nhiệt, để sản xuất tấm mạch in, tấm dây in hoặc mạch in đã lắp ráp"}
+{"id": "bieu:84199013#1", "text": "- - - Vỏ của tháp làm mát"}
+{"id": "bieu:84199019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8419902#1", "text": "- - Của thiết bị không hoạt động bằng điện:"}
+{"id": "bieu:84199022#1", "text": "- - - Của thiết bị đun nước nóng nhanh bằng ga, loại sử dụng trong gia đình"}
+{"id": "bieu:84199029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8420#1", "text": "Các loại máy cán là hoặc máy cán ép phẳng kiểu trục lăn khác, trừ các loại máy dùng để cán, ép kim loại hoặc thủy tinh, và các loại trục cán của chúng"}
+{"id": "bieu:842010#1", "text": "- Máy cán là hoặc máy cán ép phẳng kiểu trục lăn khác:"}
+{"id": "bieu:84201010#1", "text": "- - Loại chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất tấm nền mạch in hoặc mạch in"}
+{"id": "bieu:84201020#1", "text": "- - Máy là hoặc máy vắt phù hợp sử dụng cho gia đình"}
+{"id": "bieu:84201090#1", "text": "- - Loại khác"}
+{"id": "bieu:84209#1", "text": "- Bộ phận:"}
+{"id": "bieu:842091#1", "text": "- - Trục cán:"}
+{"id": "bieu:84209110#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8420.10.10"}
+{"id": "bieu:84209190#1", "text": "- - - Loại khác"}
+{"id": "bieu:842099#1", "text": "- - Loại khác:"}
+{"id": "bieu:84209910#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8420.10.10"}
+{"id": "bieu:84209990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8421#1", "text": "Máy ly tâm, kể cả máy làm khô bằng ly tâm; máy và thiết bị lọc hoặc tinh chế chất lỏng hoặc chất khí"}
+{"id": "bieu:84211#1", "text": "- Máy ly tâm, kể cả máy làm khô bằng ly tâm:"}
+{"id": "bieu:842111#1", "text": "- - Máy tách kem"}
+{"id": "bieu:84211100#1", "text": "- - Máy tách kem"}
+{"id": "bieu:842112#1", "text": "- - Máy làm khô quần áo"}
+{"id": "bieu:84211200#1", "text": "- - Máy làm khô quần áo"}
+{"id": "bieu:842119#1", "text": "- - Loại khác:"}
+{"id": "bieu:84211910#1", "text": "- - - Loại sử dụng trong sản xuất đường"}
+{"id": "bieu:84211990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84212#1", "text": "- Máy và thiết bị lọc hoặc tinh chế chất lỏng:"}
+{"id": "bieu:842121#1", "text": "- - Để lọc hoặc tinh chế nước:"}
+{"id": "bieu:8421211#1", "text": "- - - Công suất lọc không quá 500 lít/giờ:"}
+{"id": "bieu:84212111#1", "text": "- - - - Máy và thiết bị lọc sử dụng trong gia đình"}
+{"id": "bieu:84212119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8421212#1", "text": "- - - Công suất lọc trên 500 lít/giờ:"}
+{"id": "bieu:84212122#1", "text": "- - - - Hoạt động bằng điện"}
+{"id": "bieu:84212123#1", "text": "- - - - Không hoạt động bằng điện"}
+{"id": "bieu:842122#1", "text": "- - Để lọc hoặc tinh chế đồ uống trừ nước:"}
+{"id": "bieu:84212230#1", "text": "- - - Hoạt động bằng điện, công suất trên 500 lít/giờ"}
+{"id": "bieu:84212290#1", "text": "- - - Loại khác"}
+{"id": "bieu:842123#1", "text": "- - Bộ lọc dầu hoặc xăng cho động cơ đốt trong:"}
+{"id": "bieu:8421231#1", "text": "- - - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30:"}
+{"id": "bieu:84212311#1", "text": "- - - - Bộ lọc dầu"}
+{"id": "bieu:84212319#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8421232#1", "text": "- - - Dùng cho xe có động cơ thuộc Chương 87:"}
+{"id": "bieu:84212321#1", "text": "- - - - Bộ lọc dầu"}
+{"id": "bieu:84212329#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8421239#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84212391#1", "text": "- - - - Bộ lọc dầu"}
+{"id": "bieu:84212399#1", "text": "- - - - Loại khác"}
+{"id": "bieu:842129#1", "text": "- - Loại khác:"}
+{"id": "bieu:84212910#1", "text": "- - - Loại phù hợp dùng trong y tế, phẫu thuật hoặc phòng thí nghiệm"}
+{"id": "bieu:84212920#1", "text": "- - - Loại sử dụng trong sản xuất đường"}
+{"id": "bieu:84212930#1", "text": "- - - Loại sử dụng trong hoạt động khoan dầu"}
+{"id": "bieu:84212940#1", "text": "- - - Loại khác, bộ lọc xăng"}
+{"id": "bieu:84212950#1", "text": "- - - Loại khác, bộ lọc dầu"}
+{"id": "bieu:84212960#1", "text": "- - - Loại khác, bằng fluoropolyme và có màng lọc hoặc màng tinh chế với độ dày không quá 140 micron (SEN)"}
+{"id": "bieu:84212990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84213#1", "text": "- Máy và thiết bị lọc hoặc tinh chế các loại khí:"}
+{"id": "bieu:842131#1", "text": "- - Bộ lọc khí nạp cho động cơ đốt trong:"}
+{"id": "bieu:84213110#1", "text": "- - - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30"}
+{"id": "bieu:84213120#1", "text": "- - - Dùng cho xe có động cơ thuộc Chương 87"}
+{"id": "bieu:84213190#1", "text": "- - - Loại khác"}
+{"id": "bieu:842132#1", "text": "- - Bộ chuyển đổi xúc tác hoặc bộ lọc hạt, có hoặc không kết hợp, để tinh chế hoặc lọc khí thải từ động cơ đốt trong"}
+{"id": "bieu:84213200#1", "text": "- - Bộ chuyển đổi xúc tác hoặc bộ lọc hạt, có hoặc không kết hợp, để tinh chế hoặc lọc khí thải từ động cơ đốt trong"}
+{"id": "bieu:842139#1", "text": "- - Loại khác:"}
+{"id": "bieu:84213920#1", "text": "- - - Máy lọc không khí"}
+{"id": "bieu:84213930#1", "text": "- - - Loại khác, có vỏ bằng thép không gỉ và có lỗ ống đầu vào và đầu ra có đường kính trong không quá 1,3 cm"}
+{"id": "bieu:84213990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84219#1", "text": "- Bộ phận:"}
+{"id": "bieu:842191#1", "text": "- - Của máy ly tâm, kể cả máy làm khô bằng ly tâm:"}
+{"id": "bieu:84219110#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8421.12.00"}
+{"id": "bieu:84219120#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8421.19.10"}
+{"id": "bieu:84219190#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8421.11.00 hoặc 8421.19.90"}
+{"id": "bieu:842199#1", "text": "- - Loại khác:"}
+{"id": "bieu:8421992#1", "text": "- - - Lõi lọc của thiết bị lọc thuộc phân nhóm 8421.23:"}
+{"id": "bieu:84219921#1", "text": "- - - - Của phân nhóm 8421.23.11 hoặc 8421.23.21 (SEN)"}
+{"id": "bieu:84219929#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:84219930#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8421.31"}
+{"id": "bieu:84219940#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8421.29.50"}
+{"id": "bieu:84219950#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8421.29.60"}
+{"id": "bieu:84219960#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8421.39.30"}
+{"id": "bieu:84219970#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8421.39.90"}
+{"id": "bieu:8421999#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84219991#1", "text": "- - - - Của hàng hóa thuộc phân nhóm 8421.29.20"}
+{"id": "bieu:84219994#1", "text": "- - - - Của hàng hóa thuộc phân nhóm 8421.21.11"}
+{"id": "bieu:84219996#1", "text": "- - - - Của hàng hóa thuộc phân nhóm 8421.23.11 hoặc 8421.23.91"}
+{"id": "bieu:84219997#1", "text": "- - - - Của hàng hóa thuộc phân nhóm 8421.23.19 hoặc 8421.23.99"}
+{"id": "bieu:84219999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8422#1", "text": "Máy rửa bát đĩa; máy làm sạch hoặc làm khô chai lọ hoặc các loại đồ chứa khác; máy rót, đóng kín, gắn xi, đóng nắp hoặc dán nhãn vào các chai, lon, hộp, túi hoặc đồ chứa khác; máy bọc chai lọ, ống và các loại đồ chứa tương tự; máy đóng gói hoặc bao gói khác (kể cả máy bọc màng co nhiệt); máy nạp ga cho đồ uống"}
+{"id": "bieu:84221#1", "text": "- Máy rửa bát đĩa:"}
+{"id": "bieu:842211#1", "text": "- - Loại sử dụng trong gia đình"}
+{"id": "bieu:84221100#1", "text": "- - Loại sử dụng trong gia đình"}
+{"id": "bieu:842219#1", "text": "- - Loại khác"}
+{"id": "bieu:84221900#1", "text": "- - Loại khác"}
+{"id": "bieu:842220#1", "text": "- Máy làm sạch hoặc làm khô chai lọ hoặc các loại đồ chứa khác"}
+{"id": "bieu:84222000#1", "text": "- Máy làm sạch hoặc làm khô chai lọ hoặc các loại đồ chứa khác"}
+{"id": "bieu:842230#1", "text": "- Máy rót, đóng kín, đóng nắp, làm kín hoặc dán nhãn vào các chai, lon, hộp, túi hoặc đồ chứa khác; máy bọc chai, lọ, ống và các đồ chứa tương tự; máy nạp ga cho đồ uống"}
+{"id": "bieu:84223000#1", "text": "- Máy rót, đóng kín, đóng nắp, làm kín hoặc dán nhãn vào các chai, lon, hộp, túi hoặc đồ chứa khác; máy bọc chai, lọ, ống và các đồ chứa tương tự; máy nạp ga cho đồ uống"}
+{"id": "bieu:842240#1", "text": "- Máy đóng gói khác hoặc bao gói khác (kể cả máy bọc màng co nhiệt)"}
+{"id": "bieu:84224000#1", "text": "- Máy đóng gói khác hoặc bao gói khác (kể cả máy bọc màng co nhiệt)"}
+{"id": "bieu:842290#1", "text": "- Bộ phận:"}
+{"id": "bieu:84229010#1", "text": "- - Của các máy thuộc phân nhóm 8422.11"}
+{"id": "bieu:84229090#1", "text": "- - Loại khác"}
+{"id": "bieu:8423#1", "text": "Cân (trừ loại cân đo có độ nhạy 5 cg hoặc nhạy hơn), kể cả máy đếm hoặc máy kiểm tra, hoạt động bằng nguyên lý cân; các loại quả cân"}
+{"id": "bieu:842310#1", "text": "- Cân người, kể cả cân trẻ em; cân sử dụng trong gia đình:"}
+{"id": "bieu:84231010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84231020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:842320#1", "text": "- Cân băng tải:"}
+{"id": "bieu:84232010#1", "text": "- - Cân điện tử"}
+{"id": "bieu:84232090#1", "text": "- - Loại khác"}
+{"id": "bieu:842330#1", "text": "- Cân trọng lượng cố định và cân dùng cho việc đóng gói vật liệu với trọng lượng xác định trước vào bao túi hoặc đồ chứa, kể cả cân phễu:"}
+{"id": "bieu:84233010#1", "text": "- - Cân điện tử"}
+{"id": "bieu:84233090#1", "text": "- - Loại khác"}
+{"id": "bieu:84238#1", "text": "- Cân trọng lượng khác:"}
+{"id": "bieu:842381#1", "text": "- - Có khả năng cân tối đa không quá 30 kg:"}
+{"id": "bieu:84238110#1", "text": "- - - Cân điện tử"}
+{"id": "bieu:84238190#1", "text": "- - - Loại khác"}
+{"id": "bieu:842382#1", "text": "- - Có khả năng cân tối đa trên 30 kg nhưng không quá 5.000 kg:"}
+{"id": "bieu:8423823#1", "text": "- - - Có khả năng cân tối đa không quá 1.000 kg:"}
+{"id": "bieu:84238231#1", "text": "- - - - Cân điện tử, dùng để cân xe có động cơ"}
+{"id": "bieu:84238232#1", "text": "- - - - Cân điện tử khác"}
+{"id": "bieu:84238239#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8423824#1", "text": "- - - Có khả năng cân tối đa trên 1.000 kg:"}
+{"id": "bieu:84238241#1", "text": "- - - - Cân điện tử, dùng để cân xe có động cơ"}
+{"id": "bieu:84238242#1", "text": "- - - - Cân điện tử khác"}
+{"id": "bieu:84238249#1", "text": "- - - - Loại khác"}
+{"id": "bieu:842389#1", "text": "- - Loại khác:"}
+{"id": "bieu:84238910#1", "text": "- - - Cân điện tử"}
+{"id": "bieu:84238990#1", "text": "- - - Loại khác"}
+{"id": "bieu:842390#1", "text": "- Quả cân của các loại cân; các bộ phận của cân:"}
+{"id": "bieu:84239010#1", "text": "- - Quả cân"}
+{"id": "bieu:84239030#1", "text": "- - Bộ phận của cân điện tử, trừ loại sử dụng để cân xe có động cơ (SEN)"}
+{"id": "bieu:84239040#1", "text": "- - Bộ phận của các loại cân khác"}
+{"id": "bieu:8424#1", "text": "Thiết bị cơ khí (hoạt động bằng tay hoặc không) để phun bắn, phun rải hoặc phun áp lực các chất lỏng hoặc chất bột; bình dập lửa, đã hoặc chưa nạp; súng phun và các thiết bị tương tự; máy phun bắn hơi nước hoặc cát và các loại máy phun bắn tia tương tự"}
+{"id": "bieu:842410#1", "text": "- Bình dập lửa, đã hoặc chưa nạp:"}
+{"id": "bieu:84241010#1", "text": "- - Loại sử dụng cho phương tiện bay"}
+{"id": "bieu:84241090#1", "text": "- - Loại khác"}
+{"id": "bieu:842420#1", "text": "- Súng phun và các thiết bị tương tự:"}
+{"id": "bieu:8424201#1", "text": "- - Hoạt động bằng điện:"}
+{"id": "bieu:84242011#1", "text": "- - - Dùng trong nông nghiệp hoặc làm vườn"}
+{"id": "bieu:84242019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8424202#1", "text": "- - Không hoạt động bằng điện:"}
+{"id": "bieu:84242021#1", "text": "- - - Dùng trong nông nghiệp hoặc làm vườn"}
+{"id": "bieu:84242029#1", "text": "- - - Loại khác"}
+{"id": "bieu:842430#1", "text": "- Máy phun bắn hơi nước hoặc cát và các loại máy phun bắn tia tương tự"}
+{"id": "bieu:84243000#1", "text": "- Máy phun bắn hơi nước hoặc cát và các loại máy phun bắn tia tương tự"}
+{"id": "bieu:84244#1", "text": "- Thiết bị phun dùng trong nông nghiệp hoặc làm vườn:"}
+{"id": "bieu:842441#1", "text": "- - Thiết bị phun xách tay:"}
+{"id": "bieu:84244110#1", "text": "- - - Thiết bị phun thuốc trừ sâu hoạt động bằng tay"}
+{"id": "bieu:84244120#1", "text": "- - - Loại khác, không hoạt động bằng điện"}
+{"id": "bieu:84244190#1", "text": "- - - Loại khác"}
+{"id": "bieu:842449#1", "text": "- - Loại khác:"}
+{"id": "bieu:84244910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84244920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84248#1", "text": "- Thiết bị khác:"}
+{"id": "bieu:842482#1", "text": "- - Dùng trong nông nghiệp hoặc làm vườn:"}
+{"id": "bieu:84248210#1", "text": "- - - Hệ thống tưới kiểu nhỏ giọt"}
+{"id": "bieu:84248220#1", "text": "- - - Loại khác, hoạt động bằng điện"}
+{"id": "bieu:84248230#1", "text": "- - - Loại khác, không hoạt động bằng điện"}
+{"id": "bieu:842489#1", "text": "- - Loại khác:"}
+{"id": "bieu:84248910#1", "text": "- - - Thiết bị phun, xịt hoạt động bằng tay sử dụng trong gia đình có dung tích không quá 3 lít"}
+{"id": "bieu:84248920#1", "text": "- - - Đầu bình phun, xịt có gắn vòi"}
+{"id": "bieu:84248940#1", "text": "- - - Loại khác, chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất tấm nền của tấm mạch in hoặc tấm dây in hoặc linh kiện của chúng"}
+{"id": "bieu:84248950#1", "text": "- - - Loại khác, hoạt động bằng điện"}
+{"id": "bieu:84248990#1", "text": "- - - Loại khác, không hoạt động bằng điện"}
+{"id": "bieu:842490#1", "text": "- Bộ phận:"}
+{"id": "bieu:84249010#1", "text": "- - Của bình dập lửa"}
+{"id": "bieu:8424902#1", "text": "- - Của súng phun và các thiết bị tương tự:"}
+{"id": "bieu:8424902:td1#1", "text": "- - - Hoạt động bằng điện:"}
+{"id": "bieu:84249021#1", "text": "- - - - Của hàng hóa thuộc phân nhóm 8424.20.11"}
+{"id": "bieu:84249023#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8424902:td2#1", "text": "- - - Không hoạt động bằng điện:"}
+{"id": "bieu:84249024#1", "text": "- - - - Của hàng hóa thuộc phân nhóm 8424.20.21"}
+{"id": "bieu:84249029#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84249030#1", "text": "- - Của máy phun bắn hơi nước hoặc cát và các loại máy phun bắn tia tương tự"}
+{"id": "bieu:8424909#1", "text": "- - Của thiết bị khác:"}
+{"id": "bieu:84249093#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8424.82.10"}
+{"id": "bieu:84249094#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8424.41.10, 8424.41.20, 8424.49.20 hoặc 8424.82.30"}
+{"id": "bieu:84249095#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8424.41.90, 8424.49.10 hoặc 8424.82.20"}
+{"id": "bieu:84249096#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8424.89.40"}
+{"id": "bieu:84249099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8425#1", "text": "Hệ ròng rọc và hệ tời trừ tời nâng kiểu gầu nâng (trục tải thùng kíp); tời ngang và tời dọc; kích các loại"}
+{"id": "bieu:84251#1", "text": "- Hệ ròng rọc và hệ tời trừ tời nâng kiểu gầu nâng (trục tải thùng kíp) hoặc hệ tời dùng để nâng xe:"}
+{"id": "bieu:842511#1", "text": "- - Loại chạy bằng động cơ điện"}
+{"id": "bieu:84251100#1", "text": "- - Loại chạy bằng động cơ điện"}
+{"id": "bieu:842519#1", "text": "- - Loại khác"}
+{"id": "bieu:84251900#1", "text": "- - Loại khác"}
+{"id": "bieu:84253#1", "text": "- Tời ngang; tời dọc:"}
+{"id": "bieu:842531#1", "text": "- - Loại chạy bằng động cơ điện"}
+{"id": "bieu:84253100#1", "text": "- - Loại chạy bằng động cơ điện"}
+{"id": "bieu:842539#1", "text": "- - Loại khác"}
+{"id": "bieu:84253900#1", "text": "- - Loại khác"}
+{"id": "bieu:84254#1", "text": "- Kích; tời nâng xe:"}
+{"id": "bieu:842541#1", "text": "- - Hệ thống kích tầng dùng trong ga ra"}
+{"id": "bieu:84254100#1", "text": "- - Hệ thống kích tầng dùng trong ga ra"}
+{"id": "bieu:842542#1", "text": "- - Loại kích và tời khác, dùng thủy lực:"}
+{"id": "bieu:84254210#1", "text": "- - - Kích nâng dùng cho cơ cấu tự đổ của xe tải"}
+{"id": "bieu:84254290#1", "text": "- - - Loại khác"}
+{"id": "bieu:842549#1", "text": "- - Loại khác:"}
+{"id": "bieu:84254910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84254920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:8426#1", "text": "Cổng trục của tàu thủy; cần trục, kể cả cần trục cáp; khung nâng di động, xe chuyên chở kiểu khung đỡ cột chống và xe công xưởng có lắp cần cẩu"}
+{"id": "bieu:84261#1", "text": "- Cần trục trượt trên giàn trượt (cần trục cổng di động), cần trục vận tải, cổng trục, cầu trục, khung nâng di động và xe chuyên chở kiểu khung đỡ cột chống:"}
+{"id": "bieu:842611#1", "text": "- - Cần trục cầu di chuyển trên đế cố định"}
+{"id": "bieu:84261100#1", "text": "- - Cần trục cầu di chuyển trên đế cố định"}
+{"id": "bieu:842612#1", "text": "- - Khung nâng di động bằng bánh lốp xe và xe chuyên chở kiểu khung đỡ cột chống"}
+{"id": "bieu:84261200#1", "text": "- - Khung nâng di động bằng bánh lốp xe và xe chuyên chở kiểu khung đỡ cột chống"}
+{"id": "bieu:842619#1", "text": "- - Loại khác:"}
+{"id": "bieu:84261920#1", "text": "- - - Cầu trục"}
+{"id": "bieu:84261930#1", "text": "- - - Cổng trục"}
+{"id": "bieu:84261990#1", "text": "- - - Loại khác"}
+{"id": "bieu:842620#1", "text": "- Cần trục tháp"}
+{"id": "bieu:84262000#1", "text": "- Cần trục tháp"}
+{"id": "bieu:842630#1", "text": "- Cần trục cổng hoặc cần trục cánh xoay"}
+{"id": "bieu:84263000#1", "text": "- Cần trục cổng hoặc cần trục cánh xoay"}
+{"id": "bieu:84264#1", "text": "- Máy khác, loại tự hành:"}
+{"id": "bieu:842641#1", "text": "- - Chạy bánh lốp"}
+{"id": "bieu:84264100#1", "text": "- - Chạy bánh lốp"}
+{"id": "bieu:842649#1", "text": "- - Loại khác"}
+{"id": "bieu:84264900#1", "text": "- - Loại khác"}
+{"id": "bieu:84269#1", "text": "- Máy khác:"}
+{"id": "bieu:842691#1", "text": "- - Thiết kế để nâng xe cơ giới đường bộ"}
+{"id": "bieu:84269100#1", "text": "- - Thiết kế để nâng xe cơ giới đường bộ"}
+{"id": "bieu:842699#1", "text": "- - Loại khác"}
+{"id": "bieu:84269900#1", "text": "- - Loại khác"}
+{"id": "bieu:8427#1", "text": "Xe nâng hạ xếp tầng hàng bằng cơ cấu càng nâng; các loại xe công xưởng khác có lắp thiết bị nâng hạ hoặc xếp hàng"}
+{"id": "bieu:842710#1", "text": "- Xe tự hành chạy bằng mô tơ điện"}
+{"id": "bieu:84271000#1", "text": "- Xe tự hành chạy bằng mô tơ điện"}
+{"id": "bieu:842720#1", "text": "- Xe tự hành khác"}
+{"id": "bieu:84272000#1", "text": "- Xe tự hành khác"}
+{"id": "bieu:842790#1", "text": "- Các loại xe khác"}
+{"id": "bieu:84279000#1", "text": "- Các loại xe khác"}
+{"id": "bieu:8428#1", "text": "Máy nâng hạ, giữ, xếp hoặc dỡ hàng khác (ví dụ, thang máy (lift), thang cuốn, băng tải, thùng cáp treo)"}
+{"id": "bieu:842810#1", "text": "- Thang máy (lift) và tời nâng kiểu gầu nâng (trục tải thùng kíp):"}
+{"id": "bieu:8428103#1", "text": "- - Thang máy (lift):"}
+{"id": "bieu:84281031#1", "text": "- - - Để chở người"}
+{"id": "bieu:84281039#1", "text": "- - - Loại khác"}
+{"id": "bieu:84281040#1", "text": "- - Tời nâng kiểu gầu nâng (trục tải thùng kíp)"}
+{"id": "bieu:842820#1", "text": "- Máy nâng hạ và băng tải dùng khí nén:"}
+{"id": "bieu:84282010#1", "text": "- - Loại sử dụng trong nông nghiệp"}
+{"id": "bieu:84282090#1", "text": "- - Loại khác"}
+{"id": "bieu:84283#1", "text": "- Máy nâng hạ và băng tải hoạt động liên tục khác, để vận tải hàng hóa hoặc vật liệu:"}
+{"id": "bieu:842831#1", "text": "- - Thiết kế chuyên sử dụng dưới lòng đất"}
+{"id": "bieu:84283100#1", "text": "- - Thiết kế chuyên sử dụng dưới lòng đất"}
+{"id": "bieu:842832#1", "text": "- - Loại khác, dạng gàu:"}
+{"id": "bieu:84283210#1", "text": "- - - Loại sử dụng trong nông nghiệp"}
+{"id": "bieu:84283290#1", "text": "- - - Loại khác"}
+{"id": "bieu:842833#1", "text": "- - Loại khác, dạng băng tải:"}
+{"id": "bieu:84283310#1", "text": "- - - Loại sử dụng trong nông nghiệp"}
+{"id": "bieu:84283390#1", "text": "- - - Loại khác"}
+{"id": "bieu:842839#1", "text": "- - Loại khác:"}
+{"id": "bieu:84283910#1", "text": "- - - Loại sử dụng trong nông nghiệp"}
+{"id": "bieu:84283990#1", "text": "- - - Loại khác"}
+{"id": "bieu:842840#1", "text": "- Thang cuốn và băng tải tự động dùng cho người đi bộ"}
+{"id": "bieu:84284000#1", "text": "- Thang cuốn và băng tải tự động dùng cho người đi bộ"}
+{"id": "bieu:842860#1", "text": "- Thùng cáp treo, ghế treo, cơ cấu kéo người trượt tuyết lên cao dùng trong môn trượt tuyết; cơ cấu kéo dùng cho đường sắt leo núi"}
+{"id": "bieu:84286000#1", "text": "- Thùng cáp treo, ghế treo, cơ cấu kéo người trượt tuyết lên cao dùng trong môn trượt tuyết; cơ cấu kéo dùng cho đường sắt leo núi"}
+{"id": "bieu:842870#1", "text": "- Rô bốt công nghiệp"}
+{"id": "bieu:84287000#1", "text": "- Rô bốt công nghiệp"}
+{"id": "bieu:842890#1", "text": "- Máy khác:"}
+{"id": "bieu:84289020#1", "text": "- - Máy tự động để dịch chuyển, xử lý và kẹp giữ tấm mạch in, tấm dây in hoặc mạch in đã lắp ráp"}
+{"id": "bieu:84289030#1", "text": "- - Thiết bị đẩy xe goòng trong hầm mỏ, thanh ngang xe goòng hoặc đầu máy, thiết bị lật toa xe và các thiết bị giữ xe goòng chạy đường sắt tương tự"}
+{"id": "bieu:84289090#1", "text": "- - Loại khác"}
+{"id": "bieu:8429#1", "text": "Máy ủi đất lưỡi thẳng, máy ủi đất lưỡi nghiêng, máy san đất, máy cạp đất, máy xúc, máy đào đất, máy chuyển đất bằng gàu tự xúc, máy đầm và xe lu lăn đường, loại tự hành"}
+{"id": "bieu:84291#1", "text": "- Máy ủi đất lưỡi thẳng và máy ủi đất lưỡi nghiêng:"}
+{"id": "bieu:842911#1", "text": "- - Loại bánh xích"}
+{"id": "bieu:84291100#1", "text": "- - Loại bánh xích"}
+{"id": "bieu:842919#1", "text": "- - Loại khác"}
+{"id": "bieu:84291900#1", "text": "- - Loại khác"}
+{"id": "bieu:842920#1", "text": "- Máy san đất"}
+{"id": "bieu:84292000#1", "text": "- Máy san đất"}
+{"id": "bieu:842930#1", "text": "- Máy cạp đất"}
+{"id": "bieu:84293000#1", "text": "- Máy cạp đất"}
+{"id": "bieu:842940#1", "text": "- Máy đầm và xe lu lăn đường:"}
+{"id": "bieu:84294030#1", "text": "- - Máy đầm"}
+{"id": "bieu:84294040#1", "text": "- - Xe lu rung, với lực rung của trống không quá 20 tấn tính theo khối lượng"}
+{"id": "bieu:84294050#1", "text": "- - Các loại xe lu rung lăn đường khác"}
+{"id": "bieu:84294090#1", "text": "- - Loại khác"}
+{"id": "bieu:84295#1", "text": "- Máy xúc, máy đào đất và máy chuyển đất bằng gàu tự xúc:"}
+{"id": "bieu:842951#1", "text": "- - Máy chuyển đất bằng gàu tự xúc lắp phía trước"}
+{"id": "bieu:84295100#1", "text": "- - Máy chuyển đất bằng gàu tự xúc lắp phía trước"}
+{"id": "bieu:842952#1", "text": "- - Máy có cơ cấu phần trên quay được 360o"}
+{"id": "bieu:84295200#1", "text": "- - Máy có cơ cấu phần trên quay được 360o"}
+{"id": "bieu:842959#1", "text": "- - Loại khác"}
+{"id": "bieu:84295900#1", "text": "- - Loại khác"}
+{"id": "bieu:8430#1", "text": "Các máy ủi xúc dọn, cào, san, cạp, đào, đầm, nén, bóc tách hoặc khoan khác dùng trong công việc về đất, khoáng hoặc quặng; máy đóng cọc và nhổ cọc; máy xới tuyết và dọn tuyết"}
+{"id": "bieu:843010#1", "text": "- Máy đóng cọc và nhổ cọc"}
+{"id": "bieu:84301000#1", "text": "- Máy đóng cọc và nhổ cọc"}
+{"id": "bieu:843020#1", "text": "- Máy xới và dọn tuyết"}
+{"id": "bieu:84302000#1", "text": "- Máy xới và dọn tuyết"}
+{"id": "bieu:84303#1", "text": "- Máy đào đường hầm và máy cắt vỉa than hoặc đá:"}
+{"id": "bieu:843031#1", "text": "- - Loại tự hành"}
+{"id": "bieu:84303100#1", "text": "- - Loại tự hành"}
+{"id": "bieu:843039#1", "text": "- - Loại khác"}
+{"id": "bieu:84303900#1", "text": "- - Loại khác"}
+{"id": "bieu:84304#1", "text": "- Máy khoan hoặc máy đào sâu khác:"}
+{"id": "bieu:843041#1", "text": "- - Loại tự hành"}
+{"id": "bieu:84304100#1", "text": "- - Loại tự hành"}
+{"id": "bieu:843049#1", "text": "- - Loại khác:"}
+{"id": "bieu:84304910#1", "text": "- - - Bệ giàn khoan có các mô-đun tích hợp phù hợp sử dụng trong vận hành khoan (SEN)"}
+{"id": "bieu:84304990#1", "text": "- - - Loại khác"}
+{"id": "bieu:843050#1", "text": "- Máy khác, loại tự hành"}
+{"id": "bieu:84305000#1", "text": "- Máy khác, loại tự hành"}
+{"id": "bieu:84306#1", "text": "- Máy khác, loại không tự hành:"}
+{"id": "bieu:843061#1", "text": "- - Máy đầm hoặc máy nén"}
+{"id": "bieu:84306100#1", "text": "- - Máy đầm hoặc máy nén"}
+{"id": "bieu:843069#1", "text": "- - Loại khác"}
+{"id": "bieu:84306900#1", "text": "- - Loại khác"}
+{"id": "bieu:8431#1", "text": "Các bộ phận chỉ sử dụng hoặc chủ yếu sử dụng cho các loại máy thuộc các nhóm từ 84.25 đến 84.30"}
+{"id": "bieu:843110#1", "text": "- Của máy thuộc nhóm 84.25:"}
+{"id": "bieu:8431101#1", "text": "- - Của máy hoạt động bằng điện:"}
+{"id": "bieu:84311013#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8425.11.00, 8425.31.00 hoặc 8425.49.10"}
+{"id": "bieu:84311019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8431102#1", "text": "- - Của máy không hoạt động bằng điện:"}
+{"id": "bieu:84311022#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8425.19.00, 8425.39.00, 8425.41.00, 8425.42.10 hoặc 8425.42.90"}
+{"id": "bieu:84311029#1", "text": "- - - Loại khác"}
+{"id": "bieu:843120#1", "text": "- Của máy thuộc nhóm 84.27:"}
+{"id": "bieu:84312010#1", "text": "- - Thuộc phân nhóm 8427.10 hoặc 8427.20"}
+{"id": "bieu:84312090#1", "text": "- - Loại khác"}
+{"id": "bieu:84313#1", "text": "- Của máy thuộc nhóm 84.28:"}
+{"id": "bieu:843131#1", "text": "- - Của thang máy (lift), tời nâng kiểu gầu nâng (trục tải thùng kíp) hoặc thang cuốn:"}
+{"id": "bieu:84313110#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8428.10.39 hoặc 8428.10.40"}
+{"id": "bieu:84313120#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8428.10.31 hoặc 8428.40.00"}
+{"id": "bieu:843139#1", "text": "- - Loại khác:"}
+{"id": "bieu:84313910#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8428.20.10, 8428.32.10, 8428.33.10 hoặc 8428.39.10"}
+{"id": "bieu:84313940#1", "text": "- - - Của máy tự động dùng để dịch chuyển, xử lý và kẹp giữ các tấm mạch in, tấm dây in hoặc mạch in đã lắp ráp"}
+{"id": "bieu:84313950#1", "text": "- - - Loại khác, của hàng hóa thuộc phân nhóm 8428.90"}
+{"id": "bieu:84313990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84314#1", "text": "- Của máy thuộc nhóm 84.26, 84.29 hoặc 84.30:"}
+{"id": "bieu:843141#1", "text": "- - Gầu xúc, xẻng xúc, gầu ngoạm và gầu kẹp:"}
+{"id": "bieu:84314110#1", "text": "- - - Dùng cho máy thuộc nhóm 84.26"}
+{"id": "bieu:84314190#1", "text": "- - - Loại khác"}
+{"id": "bieu:843142#1", "text": "- - Lưỡi của máy ủi đất lưỡi thẳng hoặc máy ủi đất lưỡi nghiêng"}
+{"id": "bieu:84314200#1", "text": "- - Lưỡi của máy ủi đất lưỡi thẳng hoặc máy ủi đất lưỡi nghiêng"}
+{"id": "bieu:843143#1", "text": "- - Bộ phận của máy khoan hoặc máy đào sâu thuộc phân nhóm 8430.41 hoặc 8430.49"}
+{"id": "bieu:84314300#1", "text": "- - Bộ phận của máy khoan hoặc máy đào sâu thuộc phân nhóm 8430.41 hoặc 8430.49"}
+{"id": "bieu:843149#1", "text": "- - Loại khác:"}
+{"id": "bieu:84314910#1", "text": "- - - Bộ phận của máy thuộc nhóm 84.26"}
+{"id": "bieu:84314920#1", "text": "- - - Lưỡi cắt hoặc mũi lưỡi cắt dùng cho máy cào, máy san hoặc máy cạp"}
+{"id": "bieu:84314940#1", "text": "- - - Lưỡi cắt hoặc mũi lưỡi cắt dùng cho máy ủi đất lưỡi thẳng hoặc máy ủi đất lưỡi nghiêng"}
+{"id": "bieu:84314950#1", "text": "- - - Của xe lu lăn đường"}
+{"id": "bieu:84314960#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8430.20.00"}
+{"id": "bieu:84314990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8432#1", "text": "Máy nông nghiệp, làm vườn hoặc lâm nghiệp dùng cho việc làm đất hoặc trồng trọt; máy cán cho bãi cỏ hoặc cho sân chơi thể thao"}
+{"id": "bieu:843210#1", "text": "- Máy cày"}
+{"id": "bieu:84321000#1", "text": "- Máy cày"}
+{"id": "bieu:84322#1", "text": "- Máy bừa, máy cào, máy xới đất từ dưới lên (cultivators), máy làm cỏ và máy xới đất từ trên xuống (hoes):"}
+{"id": "bieu:843221#1", "text": "- - Bừa đĩa"}
+{"id": "bieu:84322100#1", "text": "- - Bừa đĩa"}
+{"id": "bieu:843229#1", "text": "- - Loại khác"}
+{"id": "bieu:84322900#1", "text": "- - Loại khác"}
+{"id": "bieu:84323#1", "text": "- Máy gieo hạt, máy trồng cây và máy cấy:"}
+{"id": "bieu:843231#1", "text": "- - Máy gieo hạt, máy trồng cây và máy cấy trực tiếp không cần xới đất (no-till)"}
+{"id": "bieu:84323100#1", "text": "- - Máy gieo hạt, máy trồng cây và máy cấy trực tiếp không cần xới đất (no-till)"}
+{"id": "bieu:843239#1", "text": "- - Loại khác"}
+{"id": "bieu:84323900#1", "text": "- - Loại khác"}
+{"id": "bieu:84324#1", "text": "- Máy rải phân hữu cơ và máy rắc phân bón:"}
+{"id": "bieu:843241#1", "text": "- - Máy rải phân hữu cơ"}
+{"id": "bieu:84324100#1", "text": "- - Máy rải phân hữu cơ"}
+{"id": "bieu:843242#1", "text": "- - Máy rắc phân bón"}
+{"id": "bieu:84324200#1", "text": "- - Máy rắc phân bón"}
+{"id": "bieu:843280#1", "text": "- Máy khác:"}
+{"id": "bieu:84328010#1", "text": "- - Dùng trong nông nghiệp hoặc làm vườn"}
+{"id": "bieu:84328020#1", "text": "- - Máy cán cho bãi cỏ hoặc cho sân chơi thể thao"}
+{"id": "bieu:84328090#1", "text": "- - Loại khác"}
+{"id": "bieu:843290#1", "text": "- Bộ phận:"}
+{"id": "bieu:84329010#1", "text": "- - Của máy thuộc phân nhóm 8432.80.90"}
+{"id": "bieu:84329020#1", "text": "- - Của máy cán cho bãi cỏ hoặc cho sân chơi thể thao"}
+{"id": "bieu:84329090#1", "text": "- - Loại khác"}
+{"id": "bieu:8433#1", "text": "Máy thu hoạch hoặc máy đập, kể cả máy đóng bó, bánh (kiện) rơm hoặc cỏ khô; máy cắt cỏ tươi hoặc cỏ khô; máy làm sạch, phân loại hoặc lựa chọn trứng, hoa quả hoặc nông sản khác, trừ các loại máy thuộc nhóm 84.37"}
+{"id": "bieu:84331#1", "text": "- Máy cắt cỏ dùng cho các bãi cỏ, công viên hoặc sân chơi thể thao:"}
+{"id": "bieu:843311#1", "text": "- - Chạy bằng động cơ, với chi tiết cắt quay trên mặt phẳng ngang"}
+{"id": "bieu:84331100#1", "text": "- - Chạy bằng động cơ, với chi tiết cắt quay trên mặt phẳng ngang"}
+{"id": "bieu:843319#1", "text": "- - Loại khác:"}
+{"id": "bieu:84331910#1", "text": "- - - Không dùng động cơ"}
+{"id": "bieu:84331990#1", "text": "- - - Loại khác"}
+{"id": "bieu:843320#1", "text": "- Máy cắt cỏ khác, kể cả các thanh cắt lắp vào máy kéo"}
+{"id": "bieu:84332000#1", "text": "- Máy cắt cỏ khác, kể cả các thanh cắt lắp vào máy kéo"}
+{"id": "bieu:843330#1", "text": "- Máy dọn cỏ khô khác"}
+{"id": "bieu:84333000#1", "text": "- Máy dọn cỏ khô khác"}
+{"id": "bieu:843340#1", "text": "- Máy đóng bó, bánh (kiện) rơm hoặc cỏ khô, kể cả máy nâng (thu dọn) các kiện đã được đóng"}
+{"id": "bieu:84334000#1", "text": "- Máy đóng bó, bánh (kiện) rơm hoặc cỏ khô, kể cả máy nâng (thu dọn) các kiện đã được đóng"}
+{"id": "bieu:84335#1", "text": "- Máy thu hoạch khác; máy đập:"}
+{"id": "bieu:843351#1", "text": "- - Máy gặt đập liên hợp"}
+{"id": "bieu:84335100#1", "text": "- - Máy gặt đập liên hợp"}
+{"id": "bieu:843352#1", "text": "- - Máy đập khác"}
+{"id": "bieu:84335200#1", "text": "- - Máy đập khác"}
+{"id": "bieu:843353#1", "text": "- - Máy thu hoạch sản phẩm củ hoặc rễ"}
+{"id": "bieu:84335300#1", "text": "- - Máy thu hoạch sản phẩm củ hoặc rễ"}
+{"id": "bieu:843359#1", "text": "- - Loại khác:"}
+{"id": "bieu:84335920#1", "text": "- - - Máy hái bông (cotton)"}
+{"id": "bieu:84335990#1", "text": "- - - Loại khác"}
+{"id": "bieu:843360#1", "text": "- Máy làm sạch, phân loại hoặc chọn trứng, hoa quả hoặc nông sản khác:"}
+{"id": "bieu:84336010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84336020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:843390#1", "text": "- Bộ phận:"}
+{"id": "bieu:84339010#1", "text": "- - Bánh xe đẩy (castor), có đường kính (gồm cả lốp) trên 100 mm nhưng không quá 250 mm, với điều kiện là bánh xe hoặc lốp lắp vào đó có chiều rộng trên 30 mm"}
+{"id": "bieu:84339020#1", "text": "- - Loại khác, của hàng hóa thuộc phân nhóm 8433.11.00 hoặc 8433.19.90"}
+{"id": "bieu:84339030#1", "text": "- - Loại khác, của hàng hóa thuộc phân nhóm 8433.19.10"}
+{"id": "bieu:84339090#1", "text": "- - Loại khác"}
+{"id": "bieu:8434#1", "text": "Máy vắt sữa và máy chế biến sữa"}
+{"id": "bieu:843410#1", "text": "- Máy vắt sữa"}
+{"id": "bieu:84341000#1", "text": "- Máy vắt sữa"}
+{"id": "bieu:843420#1", "text": "- Máy chế biến sữa"}
+{"id": "bieu:84342000#1", "text": "- Máy chế biến sữa"}
+{"id": "bieu:843490#1", "text": "- Bộ phận"}
+{"id": "bieu:84349000#1", "text": "- Bộ phận"}
+{"id": "bieu:8435#1", "text": "Máy ép, máy nghiền và các loại máy tương tự dùng trong sản xuất rượu vang, rượu táo, nước trái cây hoặc các loại đồ uống tương tự"}
+{"id": "bieu:843510#1", "text": "- Máy:"}
+{"id": "bieu:84351010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84351020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:843590#1", "text": "- Bộ phận:"}
+{"id": "bieu:84359010#1", "text": "- - Của máy hoạt động bằng điện"}
+{"id": "bieu:84359020#1", "text": "- - Của máy không hoạt động bằng điện"}
+{"id": "bieu:8436#1", "text": "Các loại máy khác dùng trong nông nghiệp, làm vườn, lâm nghiệp, chăn nuôi gia cầm hoặc nuôi ong, kể cả máy ươm hạt giống có lắp thiết bị cơ khí hoặc thiết bị nhiệt; máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở"}
+{"id": "bieu:843610#1", "text": "- Máy chế biến thức ăn cho động vật:"}
+{"id": "bieu:84361010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84361020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:84362#1", "text": "- Máy chăm sóc gia cầm; máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở:"}
+{"id": "bieu:843621#1", "text": "- - Máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở:"}
+{"id": "bieu:84362110#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84362120#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:843629#1", "text": "- - Loại khác:"}
+{"id": "bieu:84362910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84362920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:843680#1", "text": "- Máy khác:"}
+{"id": "bieu:8436801#1", "text": "- - Hoạt động bằng điện:"}
+{"id": "bieu:84368011#1", "text": "- - - Dùng trong nông nghiệp hoặc làm vườn"}
+{"id": "bieu:84368019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8436802#1", "text": "- - Không hoạt động bằng điện:"}
+{"id": "bieu:84368021#1", "text": "- - - Dùng trong nông nghiệp hoặc làm vườn"}
+{"id": "bieu:84368029#1", "text": "- - - Loại khác"}
+{"id": "bieu:84369#1", "text": "- Bộ phận:"}
+{"id": "bieu:843691#1", "text": "- - Của máy chăm sóc gia cầm hoặc máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở"}
+{"id": "bieu:84369100#1", "text": "- - Của máy chăm sóc gia cầm hoặc máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở"}
+{"id": "bieu:843699#1", "text": "- - Loại khác:"}
+{"id": "bieu:8436991#1", "text": "- - - Của máy và thiết bị hoạt động bằng điện:"}
+{"id": "bieu:84369911#1", "text": "- - - - Dùng trong nông nghiệp hoặc làm vườn"}
+{"id": "bieu:84369919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8436992#1", "text": "- - - Của máy và thiết bị không hoạt động bằng điện:"}
+{"id": "bieu:84369921#1", "text": "- - - - Dùng trong nông nghiệp hoặc làm vườn"}
+{"id": "bieu:84369929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8437#1", "text": "Máy làm sạch, tuyển chọn hoặc phân loại hạt giống, hạt hoặc các loại rau đậu đã được làm khô; máy dùng trong công nghiệp xay sát hoặc dùng cho chế biến ngũ cốc hoặc rau đậu đã được làm khô, trừ các loại máy nông nghiệp"}
+{"id": "bieu:843710#1", "text": "- Máy làm sạch, tuyển chọn hoặc phân loại hạt giống, hạt hoặc các loại rau đậu đã được làm khô:"}
+{"id": "bieu:84371010#1", "text": "- - Dùng cho các loại hạt, hoạt động bằng điện; máy sàng sảy hạt và các loại máy làm sạch tương tự, hoạt động bằng điện"}
+{"id": "bieu:84371020#1", "text": "- - Dùng cho các loại hạt, không hoạt động bằng điện; máy sàng sảy hạt và các loại máy làm sạch tương tự, không hoạt động bằng điện"}
+{"id": "bieu:84371030#1", "text": "- - Loại khác, hoạt động bằng điện"}
+{"id": "bieu:84371040#1", "text": "- - Loại khác, không hoạt động bằng điện"}
+{"id": "bieu:843780#1", "text": "- Máy khác:"}
+{"id": "bieu:84378010#1", "text": "- - Máy bóc vỏ trấu và máy xát gạo hình côn, hoạt động bằng điện"}
+{"id": "bieu:84378020#1", "text": "- - Máy bóc vỏ trấu và máy xát gạo hình côn, không hoạt động bằng điện"}
+{"id": "bieu:84378030#1", "text": "- - Máy nghiền cà phê và ngô dạng công nghiệp, hoạt động bằng điện"}
+{"id": "bieu:84378040#1", "text": "- - Máy nghiền cà phê và ngô dạng công nghiệp, không hoạt động bằng điện"}
+{"id": "bieu:8437805#1", "text": "- - Loại khác, hoạt động bằng điện:"}
+{"id": "bieu:84378051#1", "text": "- - - Máy đánh bóng gạo, máy giần, sàng, rây, máy làm sạch cám và máy bóc vỏ"}
+{"id": "bieu:84378059#1", "text": "- - - Loại khác"}
+{"id": "bieu:8437806#1", "text": "- - Loại khác, không hoạt động bằng điện:"}
+{"id": "bieu:84378061#1", "text": "- - - Máy đánh bóng gạo, máy giần, sàng, rây, máy làm sạch cám và máy bóc vỏ"}
+{"id": "bieu:84378069#1", "text": "- - - Loại khác"}
+{"id": "bieu:843790#1", "text": "- Bộ phận:"}
+{"id": "bieu:8437901#1", "text": "- - Của máy hoạt động bằng điện:"}
+{"id": "bieu:84379011#1", "text": "- - - Của máy thuộc phân nhóm 8437.10"}
+{"id": "bieu:84379019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8437902#1", "text": "- - Của máy không hoạt động bằng điện:"}
+{"id": "bieu:84379021#1", "text": "- - - Của máy thuộc phân nhóm 8437.10"}
+{"id": "bieu:84379029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8438#1", "text": "Máy chế biến công nghiệp hoặc sản xuất thực phẩm hoặc đồ uống, chưa được ghi hoặc chi tiết ở nơi khác trong Chương này, trừ các loại máy để chiết xuất hoặc chế biến dầu hoặc mỡ động vật hoặc dầu hoặc chất béo không bay hơi của thực vật hoặc vi sinh vật"}
+{"id": "bieu:843810#1", "text": "- Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự"}
+{"id": "bieu:84381000#1", "text": "- Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự"}
+{"id": "bieu:843820#1", "text": "- Máy sản xuất mứt kẹo, ca cao hoặc sô cô la:"}
+{"id": "bieu:84382010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84382020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:843830#1", "text": "- Máy sản xuất đường:"}
+{"id": "bieu:84383010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84383020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:843840#1", "text": "- Máy sản xuất bia"}
+{"id": "bieu:84384000#1", "text": "- Máy sản xuất bia"}
+{"id": "bieu:843850#1", "text": "- Máy chế biến thịt gia súc hoặc gia cầm"}
+{"id": "bieu:84385000#1", "text": "- Máy chế biến thịt gia súc hoặc gia cầm"}
+{"id": "bieu:843860#1", "text": "- Máy chế biến hoa quả, quả hạch hoặc rau"}
+{"id": "bieu:84386000#1", "text": "- Máy chế biến hoa quả, quả hạch hoặc rau"}
+{"id": "bieu:843880#1", "text": "- Máy khác:"}
+{"id": "bieu:8438801#1", "text": "- - Máy xát vỏ cà phê:"}
+{"id": "bieu:84388011#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84388012#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:8438802#1", "text": "- - Máy chế biến cá, động vật giáp xác hoặc động vật thân mềm:"}
+{"id": "bieu:84388021#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84388022#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:8438809#1", "text": "- - Loại khác:"}
+{"id": "bieu:84388091#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84388092#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:843890#1", "text": "- Bộ phận:"}
+{"id": "bieu:8438901#1", "text": "- - Của máy hoạt động bằng điện:"}
+{"id": "bieu:84389011#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8438.30.10"}
+{"id": "bieu:84389012#1", "text": "- - - Của máy xát vỏ cà phê"}
+{"id": "bieu:84389019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8438902#1", "text": "- - Của máy không hoạt động bằng điện:"}
+{"id": "bieu:84389021#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8438.30.20"}
+{"id": "bieu:84389022#1", "text": "- - - Của máy xát vỏ cà phê"}
+{"id": "bieu:84389029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8439#1", "text": "Máy chế biến bột giấy từ vật liệu sợi xenlulô hoặc máy dùng cho quá trình sản xuất hoặc hoàn thiện giấy hoặc bìa"}
+{"id": "bieu:843910#1", "text": "- Máy chế biến bột giấy từ vật liệu sợi xenlulô"}
+{"id": "bieu:84391000#1", "text": "- Máy chế biến bột giấy từ vật liệu sợi xenlulô"}
+{"id": "bieu:843920#1", "text": "- Máy dùng sản xuất giấy hoặc bìa"}
+{"id": "bieu:84392000#1", "text": "- Máy dùng sản xuất giấy hoặc bìa"}
+{"id": "bieu:843930#1", "text": "- Máy dùng để hoàn thiện giấy hoặc bìa"}
+{"id": "bieu:84393000#1", "text": "- Máy dùng để hoàn thiện giấy hoặc bìa"}
+{"id": "bieu:84399#1", "text": "- Bộ phận:"}
+{"id": "bieu:843991#1", "text": "- - Của máy chế biến bột giấy từ vật liệu sợi xenlulô"}
+{"id": "bieu:84399100#1", "text": "- - Của máy chế biến bột giấy từ vật liệu sợi xenlulô"}
+{"id": "bieu:843999#1", "text": "- - Loại khác"}
+{"id": "bieu:84399900#1", "text": "- - Loại khác"}
+{"id": "bieu:8440#1", "text": "Máy đóng sách, kể cả máy khâu sách"}
+{"id": "bieu:844010#1", "text": "- Máy:"}
+{"id": "bieu:84401010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84401020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:844090#1", "text": "- Bộ phận"}
+{"id": "bieu:84409000#1", "text": "- Bộ phận"}
+{"id": "bieu:8441#1", "text": "Các máy khác dùng để sản xuất bột giấy, giấy hoặc bìa, kể cả máy cắt xén các loại"}
+{"id": "bieu:844110#1", "text": "- Máy cắt xén các loại:"}
+{"id": "bieu:84411010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84411020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:844120#1", "text": "- Máy làm túi, bao hoặc phong bì"}
+{"id": "bieu:84412000#1", "text": "- Máy làm túi, bao hoặc phong bì"}
+{"id": "bieu:844130#1", "text": "- Máy làm thùng bìa, hộp, hòm, thùng hình ống, hình trống hoặc đồ chứa tương tự, trừ loại máy sử dụng phương pháp đúc khuôn"}
+{"id": "bieu:84413000#1", "text": "- Máy làm thùng bìa, hộp, hòm, thùng hình ống, hình trống hoặc đồ chứa tương tự, trừ loại máy sử dụng phương pháp đúc khuôn"}
+{"id": "bieu:844140#1", "text": "- Máy làm các sản phẩm từ bột giấy, giấy hoặc bìa bằng phương pháp đúc khuôn"}
+{"id": "bieu:84414000#1", "text": "- Máy làm các sản phẩm từ bột giấy, giấy hoặc bìa bằng phương pháp đúc khuôn"}
+{"id": "bieu:844180#1", "text": "- Máy khác:"}
+{"id": "bieu:84418010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84418020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:844190#1", "text": "- Bộ phận"}
+{"id": "bieu:84419000#1", "text": "- Bộ phận"}
+{"id": "bieu:8442#1", "text": "Máy, thiết bị và dụng cụ (trừ loại máy thuộc các nhóm từ 84.56 đến 84.65) dùng để đúc chữ hoặc chế bản, làm khuôn in (bát chữ), ống in và các bộ phận in ấn khác; khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)"}
+{"id": "bieu:844230#1", "text": "- Máy, thiết bị và dụng cụ"}
+{"id": "bieu:84423000#1", "text": "- Máy, thiết bị và dụng cụ"}
+{"id": "bieu:844240#1", "text": "- Bộ phận của các máy, thiết bị hoặc dụng cụ kể trên"}
+{"id": "bieu:84424000#1", "text": "- Bộ phận của các máy, thiết bị hoặc dụng cụ kể trên"}
+{"id": "bieu:844250#1", "text": "- Khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)"}
+{"id": "bieu:84425000#1", "text": "- Khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)"}
+{"id": "bieu:8443#1", "text": "Máy in sử dụng các bộ phận in như khuôn in (bát chữ), ống in và các bộ phận in khác của nhóm 84.42; máy in khác, máy copy (copying machines) và máy fax, có hoặc không kết hợp với nhau; bộ phận và các phụ kiện của chúng"}
+{"id": "bieu:84431#1", "text": "- Máy in sử dụng các bộ phận in như khuôn in (bát chữ), ống in và các bộ phận in khác thuộc nhóm 84.42:"}
+{"id": "bieu:844311#1", "text": "- - Máy in offset, in cuộn"}
+{"id": "bieu:84431100#1", "text": "- - Máy in offset, in cuộn"}
+{"id": "bieu:844312#1", "text": "- - Máy in offset, in theo tờ, loại sử dụng trong văn phòng (sử dụng giấy với kích thước giấy ở dạng không gấp một chiều không quá 22 cm và chiều kia không quá 36 cm)"}
+{"id": "bieu:84431200#1", "text": "- - Máy in offset, in theo tờ, loại sử dụng trong văn phòng (sử dụng giấy với kích thước giấy ở dạng không gấp một chiều không quá 22 cm và chiều kia không quá 36 cm)"}
+{"id": "bieu:844313#1", "text": "- - Máy in offset khác"}
+{"id": "bieu:84431300#1", "text": "- - Máy in offset khác"}
+{"id": "bieu:844314#1", "text": "- - Máy in letterpress, in cuộn, trừ loại máy in flexo(1)"}
+{"id": "bieu:84431400#1", "text": "- - Máy in letterpress, in cuộn, trừ loại máy in flexo(1)"}
+{"id": "bieu:844315#1", "text": "- - Máy in letterpress, trừ loại in cuộn, trừ loại máy in flexo(1)"}
+{"id": "bieu:84431500#1", "text": "- - Máy in letterpress, trừ loại in cuộn, trừ loại máy in flexo(1)"}
+{"id": "bieu:844316#1", "text": "- - Máy in flexo(1)"}
+{"id": "bieu:84431600#1", "text": "- - Máy in flexo(1)"}
+{"id": "bieu:844317#1", "text": "- - Máy in ống đồng(1) (*)"}
+{"id": "bieu:84431700#1", "text": "- - Máy in ống đồng(1) (*)"}
+{"id": "bieu:844319#1", "text": "- - Loại khác"}
+{"id": "bieu:84431900#1", "text": "- - Loại khác"}
+{"id": "bieu:84433#1", "text": "- Máy in khác, máy copy và máy fax, có hoặc không kết hợp với nhau:"}
+{"id": "bieu:844331#1", "text": "- - Máy kết hợp hai hoặc nhiều chức năng in, copy hoặc fax, có khả năng kết nối với máy xử lý dữ liệu tự động hoặc kết nối mạng:"}
+{"id": "bieu:8443311#1", "text": "- - - Máy in-copy, in bằng công nghệ in phun:"}
+{"id": "bieu:84433111#1", "text": "- - - - Loại màu"}
+{"id": "bieu:84433119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8443312#1", "text": "- - - Máy in-copy, in bằng công nghệ laser:"}
+{"id": "bieu:84433121#1", "text": "- - - - Loại màu"}
+{"id": "bieu:84433129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8443313#1", "text": "- - - Máy in-copy-fax kết hợp:"}
+{"id": "bieu:84433131#1", "text": "- - - - Loại màu"}
+{"id": "bieu:84433139#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8443319#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84433191#1", "text": "- - - - Máy in-copy-scan-fax kết hợp"}
+{"id": "bieu:84433199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:844332#1", "text": "- - Loại khác, có khả năng kết nối với máy xử lý dữ liệu tự động hoặc kết nối mạng:"}
+{"id": "bieu:8443321#1", "text": "- - - Máy in kim:"}
+{"id": "bieu:84433211#1", "text": "- - - - Loại màu"}
+{"id": "bieu:84433219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8443322#1", "text": "- - - Máy in phun:"}
+{"id": "bieu:84433221#1", "text": "- - - - Loại màu"}
+{"id": "bieu:84433229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8443323#1", "text": "- - - Máy in laser:"}
+{"id": "bieu:84433231#1", "text": "- - - - Loại màu"}
+{"id": "bieu:84433239#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84433240#1", "text": "- - - Máy fax"}
+{"id": "bieu:84433250#1", "text": "- - - Máy in kiểu lưới dùng để sản xuất các tấm mạch in hoặc tấm dây in"}
+{"id": "bieu:84433260#1", "text": "- - - Máy vẽ (Plotters)"}
+{"id": "bieu:84433290#1", "text": "- - - Loại khác"}
+{"id": "bieu:844339#1", "text": "- - Loại khác:"}
+{"id": "bieu:84433910#1", "text": "- - - Máy photocopy tĩnh điện, hoạt động bằng cách tái tạo hình ảnh gốc trực tiếp lên bản sao (quá trình tái tạo trực tiếp)"}
+{"id": "bieu:84433920#1", "text": "- - - Máy photocopy tĩnh điện, hoạt động bằng cách tái tạo hình ảnh gốc lên bản sao thông qua bước trung gian (quá trình tái tạo gián tiếp)"}
+{"id": "bieu:84433930#1", "text": "- - - Máy photocopy khác kết hợp hệ thống quang học"}
+{"id": "bieu:84433940#1", "text": "- - - Máy in phun"}
+{"id": "bieu:84433990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84439#1", "text": "- Bộ phận và phụ kiện:"}
+{"id": "bieu:844391#1", "text": "- - Bộ phận và phụ kiện của máy in sử dụng các bộ phận in như khuôn in (bát chữ), ống in và các bộ phận in khác của nhóm 84.42"}
+{"id": "bieu:84439100#1", "text": "- - Bộ phận và phụ kiện của máy in sử dụng các bộ phận in như khuôn in (bát chữ), ống in và các bộ phận in khác của nhóm 84.42"}
+{"id": "bieu:844399#1", "text": "- - Loại khác:"}
+{"id": "bieu:84439910#1", "text": "- - - Của máy in kiểu lưới dùng để sản xuất tấm mạch in hoặc tấm dây in"}
+{"id": "bieu:84439920#1", "text": "- - - Hộp mực in đã có mực in"}
+{"id": "bieu:84439930#1", "text": "- - - Bộ phận cung cấp giấy; bộ phận sắp xếp giấy"}
+{"id": "bieu:84439990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8444#1", "text": "Máy ép đùn, kéo chuỗi, tạo dún hoặc máy cắt vật liệu dệt nhân tạo"}
+{"id": "bieu:844400#1", "text": "Máy ép đùn, kéo chuỗi, tạo dún hoặc máy cắt vật liệu dệt nhân tạo"}
+{"id": "bieu:84440010#1", "text": "- Hoạt động bằng điện"}
+{"id": "bieu:84440020#1", "text": "- Không hoạt động bằng điện"}
+{"id": "bieu:8445#1", "text": "Máy chuẩn bị xơ sợi dệt; máy kéo sợi, máy đậu sợi hoặc máy xe sợi và các loại máy khác dùng cho sản xuất sợi dệt; máy guồng hoặc máy đánh ống sợi dệt (kể cả máy đánh suốt sợi ngang) và các loại máy chuẩn bị sợi dệt dùng cho máy thuộc nhóm 84.46 hoặc 84.47"}
+{"id": "bieu:84451#1", "text": "- Máy chuẩn bị xơ sợi dệt:"}
+{"id": "bieu:844511#1", "text": "- - Máy chải thô:"}
+{"id": "bieu:84451110#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84451120#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:844512#1", "text": "- - Máy chải kỹ"}
+{"id": "bieu:84451200#1", "text": "- - Máy chải kỹ"}
+{"id": "bieu:844513#1", "text": "- - Máy ghép cúi hoặc máy sợi thô"}
+{"id": "bieu:84451300#1", "text": "- - Máy ghép cúi hoặc máy sợi thô"}
+{"id": "bieu:844519#1", "text": "- - Loại khác:"}
+{"id": "bieu:84451930#1", "text": "- - - Máy tách hạt bông"}
+{"id": "bieu:84451940#1", "text": "- - - Loại khác, hoạt động bằng điện"}
+{"id": "bieu:84451950#1", "text": "- - - Loại khác, không hoạt động bằng điện"}
+{"id": "bieu:844520#1", "text": "- Máy kéo sợi:"}
+{"id": "bieu:84452010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84452020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:844530#1", "text": "- Máy đậu hoặc máy xe sợi:"}
+{"id": "bieu:84453010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84453020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:844540#1", "text": "- Máy đánh ống (kể cả máy đánh suốt sợi ngang) hoặc máy guồng sợi:"}
+{"id": "bieu:84454010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84454020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:844590#1", "text": "- Loại khác:"}
+{"id": "bieu:84459010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84459020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:8446#1", "text": "Máy dệt"}
+{"id": "bieu:844610#1", "text": "- Cho vải dệt có khổ rộng không quá 30 cm:"}
+{"id": "bieu:84461010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84461020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:84462#1", "text": "- Cho vải dệt có khổ rộng trên 30 cm, loại dệt thoi:"}
+{"id": "bieu:844621#1", "text": "- - Máy dệt khung cửi có động cơ"}
+{"id": "bieu:84462100#1", "text": "- - Máy dệt khung cửi có động cơ"}
+{"id": "bieu:844629#1", "text": "- - Loại khác"}
+{"id": "bieu:84462900#1", "text": "- - Loại khác"}
+{"id": "bieu:844630#1", "text": "- Cho vải dệt có khổ rộng trên 30 cm, loại dệt không thoi"}
+{"id": "bieu:84463000#1", "text": "- Cho vải dệt có khổ rộng trên 30 cm, loại dệt không thoi"}
+{"id": "bieu:8447#1", "text": "Máy dệt kim, máy khâu đính và máy tạo sợi quấn, sản xuất vải tuyn, ren, thêu, trang trí, dây tết hoặc lưới và máy tạo búi"}
+{"id": "bieu:84471#1", "text": "- Máy dệt kim tròn:"}
+{"id": "bieu:844711#1", "text": "- - Có đường kính trục cuốn không quá 165 mm"}
+{"id": "bieu:84471100#1", "text": "- - Có đường kính trục cuốn không quá 165 mm"}
+{"id": "bieu:844712#1", "text": "- - Có đường kính trục cuốn trên 165 mm"}
+{"id": "bieu:84471200#1", "text": "- - Có đường kính trục cuốn trên 165 mm"}
+{"id": "bieu:844720#1", "text": "- Máy dệt kim phẳng; máy khâu đính:"}
+{"id": "bieu:84472010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84472020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:844790#1", "text": "- Loại khác:"}
+{"id": "bieu:84479010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84479020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:8448#1", "text": "Máy phụ trợ dùng với các máy thuộc nhóm 84.44, 84.45, 84.46 hoặc 84.47 (ví dụ, đầu tay kéo, đầu Jacquard, cơ cấu tự dừng, cơ cấu thay thoi); các bộ phận và phụ kiện phù hợp để chỉ dùng hoặc chủ yếu dùng cho các máy thuộc nhóm này hoặc của nhóm 84.44, 84.45, 84.46 hoặc 84.47 (ví dụ, cọc sợi và gàng, kim chải, lược chải kỹ, phễu đùn sợi, thoi, go và khung go, kim dệt)"}
+{"id": "bieu:84481#1", "text": "- Máy phụ trợ dùng cho các loại máy thuộc nhóm 84.44, 84.45, 84.46 hoặc 84.47:"}
+{"id": "bieu:844811#1", "text": "- - Đầu tay kéo và đầu Jacquard; máy thu nhỏ bìa, máy sao bìa, máy đục lỗ hoặc các máy ghép bìa được sử dụng cho mục đích trên:"}
+{"id": "bieu:84481110#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84481120#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:844819#1", "text": "- - Loại khác:"}
+{"id": "bieu:84481910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84481920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:844820#1", "text": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.44 hoặc các máy phụ trợ của chúng"}
+{"id": "bieu:84482000#1", "text": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.44 hoặc các máy phụ trợ của chúng"}
+{"id": "bieu:84483#1", "text": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.45 hoặc các máy phụ trợ của chúng:"}
+{"id": "bieu:844831#1", "text": "- - Kim chải"}
+{"id": "bieu:84483100#1", "text": "- - Kim chải"}
+{"id": "bieu:844832#1", "text": "- - Của máy chuẩn bị xơ sợi dệt, trừ kim chải"}
+{"id": "bieu:84483200#1", "text": "- - Của máy chuẩn bị xơ sợi dệt, trừ kim chải"}
+{"id": "bieu:844833#1", "text": "- - Cọc sợi, gàng, nồi và khuyên"}
+{"id": "bieu:84483300#1", "text": "- - Cọc sợi, gàng, nồi và khuyên"}
+{"id": "bieu:844839#1", "text": "- - Loại khác"}
+{"id": "bieu:84483900#1", "text": "- - Loại khác"}
+{"id": "bieu:84484#1", "text": "- Bộ phận và phụ kiện của máy dệt (khung cửi) hoặc máy phụ trợ của chúng:"}
+{"id": "bieu:844842#1", "text": "- - Lược dệt, go và khung go"}
+{"id": "bieu:84484200#1", "text": "- - Lược dệt, go và khung go"}
+{"id": "bieu:844849#1", "text": "- - Loại khác:"}
+{"id": "bieu:8448491#1", "text": "- - - Thoi:"}
+{"id": "bieu:84484911#1", "text": "- - - - Dùng cho máy hoạt động bằng điện"}
+{"id": "bieu:84484912#1", "text": "- - - - Dùng cho máy không hoạt động bằng điện"}
+{"id": "bieu:84484990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84485#1", "text": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.47 hoặc máy phụ trợ của chúng:"}
+{"id": "bieu:844851#1", "text": "- - Platin tạo vòng (sinker), kim dệt và các chi tiết tạo vòng khác"}
+{"id": "bieu:84485100#1", "text": "- - Platin tạo vòng (sinker), kim dệt và các chi tiết tạo vòng khác"}
+{"id": "bieu:844859#1", "text": "- - Loại khác"}
+{"id": "bieu:84485900#1", "text": "- - Loại khác"}
+{"id": "bieu:8449#1", "text": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ"}
+{"id": "bieu:844900#1", "text": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ"}
+{"id": "bieu:84490000#1", "text": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ"}
+{"id": "bieu:8450#1", "text": "Máy giặt gia đình hoặc trong hiệu giặt, kể cả máy giặt có chức năng sấy khô"}
+{"id": "bieu:84501#1", "text": "- Máy giặt, có sức chứa không quá 10 kg vải khô một lần giặt:"}
+{"id": "bieu:845011#1", "text": "- - Máy tự động hoàn toàn:"}
+{"id": "bieu:84501110#1", "text": "- - - Loại có sức chứa không quá 6 kg vải khô một lần giặt"}
+{"id": "bieu:84501190#1", "text": "- - - Loại khác"}
+{"id": "bieu:845012#1", "text": "- - Máy giặt khác, có chức năng sấy ly tâm:"}
+{"id": "bieu:84501210#1", "text": "- - - Loại có sức chứa không quá 6 kg vải khô một lần giặt"}
+{"id": "bieu:84501290#1", "text": "- - - Loại khác"}
+{"id": "bieu:845019#1", "text": "- - Loại khác:"}
+{"id": "bieu:8450191#1", "text": "- - - Hoạt động bằng điện:"}
+{"id": "bieu:84501911#1", "text": "- - - - Loại có sức chứa không quá 6 kg vải khô một lần giặt"}
+{"id": "bieu:84501919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8450199#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84501991#1", "text": "- - - - Loại có sức chứa không quá 6 kg vải khô một lần giặt"}
+{"id": "bieu:84501999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:845020#1", "text": "- Máy giặt, có sức chứa trên 10 kg vải khô một lần giặt"}
+{"id": "bieu:84502000#1", "text": "- Máy giặt, có sức chứa trên 10 kg vải khô một lần giặt"}
+{"id": "bieu:845090#1", "text": "- Bộ phận:"}
+{"id": "bieu:84509010#1", "text": "- - Của máy thuộc phân nhóm 8450.20.00"}
+{"id": "bieu:84509020#1", "text": "- - Của máy thuộc phân nhóm 8450.11, 8450.12 hoặc 8450.19"}
+{"id": "bieu:8451#1", "text": "Các loại máy (trừ máy thuộc nhóm 84.50) dùng để giặt, làm sạch, vắt, sấy, là hơi, ép (kể cả ép mếch), tẩy trắng, nhuộm, hồ bóng, hoàn tất, tráng phủ hoặc ngâm tẩm sợi, vải dệt hoặc hàng dệt đã hoàn thiện và các máy dùng để phết hồ lên lớp vải đế hoặc lớp vải nền khác, dùng trong sản xuất hàng trải sàn như vải sơn lót sàn; máy để quấn, tở (xả), gấp, cắt hoặc cắt hình răng cưa vải dệt"}
+{"id": "bieu:845110#1", "text": "- Máy giặt khô"}
+{"id": "bieu:84511000#1", "text": "- Máy giặt khô"}
+{"id": "bieu:84512#1", "text": "- Máy sấy:"}
+{"id": "bieu:845121#1", "text": "- - Sức chứa không quá 10 kg vải khô mỗi lần sấy"}
+{"id": "bieu:84512100#1", "text": "- - Sức chứa không quá 10 kg vải khô mỗi lần sấy"}
+{"id": "bieu:845129#1", "text": "- - Loại khác"}
+{"id": "bieu:84512900#1", "text": "- - Loại khác"}
+{"id": "bieu:845130#1", "text": "- Máy là và là hơi ép (kể cả ép mếch):"}
+{"id": "bieu:84513010#1", "text": "- - Máy là trục đơn, loại gia dụng (SEN)"}
+{"id": "bieu:84513090#1", "text": "- - Loại khác"}
+{"id": "bieu:845140#1", "text": "- Máy giặt, tẩy trắng hoặc nhuộm"}
+{"id": "bieu:84514000#1", "text": "- Máy giặt, tẩy trắng hoặc nhuộm"}
+{"id": "bieu:845150#1", "text": "- Máy để quấn, tở (xả), gấp, cắt hoặc cắt hình răng cưa vải dệt"}
+{"id": "bieu:84515000#1", "text": "- Máy để quấn, tở (xả), gấp, cắt hoặc cắt hình răng cưa vải dệt"}
+{"id": "bieu:845180#1", "text": "- Máy khác"}
+{"id": "bieu:84518000#1", "text": "- Máy khác"}
+{"id": "bieu:845190#1", "text": "- Bộ phận:"}
+{"id": "bieu:84519010#1", "text": "- - Của máy có sức chứa không quá 10 kg vải khô mỗi lượt"}
+{"id": "bieu:84519090#1", "text": "- - Loại khác"}
+{"id": "bieu:8452#1", "text": "Máy khâu, trừ các loại máy khâu sách thuộc nhóm 84.40; bàn, tủ, chân máy và nắp thiết kế chuyên dùng cho các loại máy khâu; kim máy khâu"}
+{"id": "bieu:845210#1", "text": "- Máy khâu dùng cho gia đình"}
+{"id": "bieu:84521000#1", "text": "- Máy khâu dùng cho gia đình"}
+{"id": "bieu:84522#1", "text": "- Máy khâu khác:"}
+{"id": "bieu:845221#1", "text": "- - Loại tự động"}
+{"id": "bieu:84522100#1", "text": "- - Loại tự động"}
+{"id": "bieu:845229#1", "text": "- - Loại khác"}
+{"id": "bieu:84522900#1", "text": "- - Loại khác"}
+{"id": "bieu:845230#1", "text": "- Kim máy khâu"}
+{"id": "bieu:84523000#1", "text": "- Kim máy khâu"}
+{"id": "bieu:845290#1", "text": "- Bàn, tủ, chân máy và nắp cho máy khâu và các bộ phận của chúng; bộ phận khác của máy khâu:"}
+{"id": "bieu:8452901#1", "text": "- - Của máy thuộc phân nhóm 8452.10.00:"}
+{"id": "bieu:84529011#1", "text": "- - - Thân trên và thân dưới máy; đế đỡ có hoặc không có khung; bánh đà; bộ phận che chắn dây đai; bàn đạp các loại"}
+{"id": "bieu:84529012#1", "text": "- - - Bàn, tủ, chân máy và nắp và các bộ phận của chúng"}
+{"id": "bieu:84529019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8452909#1", "text": "- - Loại khác:"}
+{"id": "bieu:84529091#1", "text": "- - - Thân trên và thân dưới máy; đế đỡ có hoặc không có khung; bánh đà; bộ phận che chắn dây đai; bàn đạp các loại"}
+{"id": "bieu:84529092#1", "text": "- - - Bàn, tủ, chân máy và nắp và các bộ phận của chúng"}
+{"id": "bieu:84529099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8453#1", "text": "Máy dùng để sơ chế, thuộc da hoặc chế biến da sống hoặc da thuộc hoặc máy để sản xuất hoặc sửa chữa giày dép hoặc các sản phẩm khác từ da sống hoặc da thuộc, trừ các loại máy khâu"}
+{"id": "bieu:845310#1", "text": "- Máy dùng để sơ chế, thuộc da hoặc chế biến da sống hoặc da thuộc:"}
+{"id": "bieu:84531010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84531020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:845320#1", "text": "- Máy để sản xuất hoặc sửa chữa giày dép:"}
+{"id": "bieu:84532010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84532020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:845380#1", "text": "- Máy khác:"}
+{"id": "bieu:84538010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84538020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:845390#1", "text": "- Bộ phận"}
+{"id": "bieu:84539000#1", "text": "- Bộ phận"}
+{"id": "bieu:8454#1", "text": "Lò thổi, nồi rót, khuôn đúc thỏi và máy đúc, dùng trong luyện kim hoặc đúc kim loại"}
+{"id": "bieu:845410#1", "text": "- Lò thổi"}
+{"id": "bieu:84541000#1", "text": "- Lò thổi"}
+{"id": "bieu:845420#1", "text": "- Khuôn đúc thỏi và nồi rót"}
+{"id": "bieu:84542000#1", "text": "- Khuôn đúc thỏi và nồi rót"}
+{"id": "bieu:845430#1", "text": "- Máy đúc"}
+{"id": "bieu:84543000#1", "text": "- Máy đúc"}
+{"id": "bieu:845490#1", "text": "- Bộ phận"}
+{"id": "bieu:84549000#1", "text": "- Bộ phận"}
+{"id": "bieu:8455#1", "text": "Máy cán kim loại và trục cán của nó"}
+{"id": "bieu:845510#1", "text": "- Máy cán ống"}
+{"id": "bieu:84551000#1", "text": "- Máy cán ống"}
+{"id": "bieu:84552#1", "text": "- Máy cán khác:"}
+{"id": "bieu:845521#1", "text": "- - Máy cán nóng hoặc máy cán nóng và nguội kết hợp"}
+{"id": "bieu:84552100#1", "text": "- - Máy cán nóng hoặc máy cán nóng và nguội kết hợp"}
+{"id": "bieu:845522#1", "text": "- - Máy cán nguội"}
+{"id": "bieu:84552200#1", "text": "- - Máy cán nguội"}
+{"id": "bieu:845530#1", "text": "- Trục cán dùng cho máy cán"}
+{"id": "bieu:84553000#1", "text": "- Trục cán dùng cho máy cán"}
+{"id": "bieu:845590#1", "text": "- Bộ phận khác"}
+{"id": "bieu:84559000#1", "text": "- Bộ phận khác"}
+{"id": "bieu:8456#1", "text": "Máy công cụ để gia công mọi loại vật liệu bằng cách bóc tách vật liệu, bằng các quy trình sử dụng tia laser hoặc tia sáng khác hoặc chùm phô-tông, siêu âm, phóng điện, điện hóa, chùm tia điện tử, chùm tia i-on hoặc quá trình xử lý plasma hồ quang; máy cắt bằng tia nước"}
+{"id": "bieu:84561#1", "text": "- Hoạt động bằng tia laser hoặc tia sáng khác hoặc chùm phô-tông:"}
+{"id": "bieu:845611#1", "text": "- - Hoạt động bằng tia laser:"}
+{"id": "bieu:84561110#1", "text": "- - - Loại chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất mạch in, mạch in đã lắp ráp, bộ phận của nhóm 85.17, hoặc bộ phận của máy xử lý dữ liệu tự động"}
+{"id": "bieu:84561190#1", "text": "- - - Loại khác"}
+{"id": "bieu:845612#1", "text": "- - Hoạt động bằng tia sáng khác hoặc chùm phô-tông:"}
+{"id": "bieu:84561210#1", "text": "- - - Loại chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất mạch in, mạch in đã lắp ráp, bộ phận của nhóm 85.17, hoặc bộ phận của máy xử lý dữ liệu tự động"}
+{"id": "bieu:84561290#1", "text": "- - - Loại khác"}
+{"id": "bieu:845620#1", "text": "- Hoạt động bằng phương pháp siêu âm"}
+{"id": "bieu:84562000#1", "text": "- Hoạt động bằng phương pháp siêu âm"}
+{"id": "bieu:845630#1", "text": "- Hoạt động bằng phương pháp phóng điện"}
+{"id": "bieu:84563000#1", "text": "- Hoạt động bằng phương pháp phóng điện"}
+{"id": "bieu:845640#1", "text": "- Hoạt động bằng quá trình xử lý plasma hồ quang:"}
+{"id": "bieu:84564010#1", "text": "- - Máy công cụ, điều khiển số, để gia công vật liệu bằng phương pháp bóc tách vật liệu, bằng quá trình xử lý plasma hồ quang, để sản xuất các tấm mạch in hoặc tấm dây in"}
+{"id": "bieu:84564020#1", "text": "- - Máy làm sạch bằng plasma sử dụng để loại bỏ các chất ô nhiễm hữu cơ khỏi các mẫu kính hiển vi điện tử và giá đỡ mẫu"}
+{"id": "bieu:84564090#1", "text": "- - Loại khác"}
+{"id": "bieu:845650#1", "text": "- Máy cắt bằng tia nước"}
+{"id": "bieu:84565000#1", "text": "- Máy cắt bằng tia nước"}
+{"id": "bieu:845690#1", "text": "- Loại khác:"}
+{"id": "bieu:84569020#1", "text": "- - Thiết bị gia công ướt ứng dụng công nghệ nhúng dung dịch điện hóa, dùng để tách vật liệu trên các tấm mạch in hoặc tấm dây in"}
+{"id": "bieu:84569090#1", "text": "- - Loại khác"}
+{"id": "bieu:8457#1", "text": "Trung tâm gia công, máy kết cấu nguyên khối (một vị trí gia công) và máy gia công chuyển dịch đa vị trí để gia công kim loại"}
+{"id": "bieu:845710#1", "text": "- Trung tâm gia công:"}
+{"id": "bieu:84571010#1", "text": "- - Của loại có công suất trục (spindle power) không quá 4 kW"}
+{"id": "bieu:84571090#1", "text": "- - Loại khác"}
+{"id": "bieu:845720#1", "text": "- Máy kết cấu nguyên khối (một vị trí gia công)"}
+{"id": "bieu:84572000#1", "text": "- Máy kết cấu nguyên khối (một vị trí gia công)"}
+{"id": "bieu:845730#1", "text": "- Máy gia công chuyển dịch đa vị trí"}
+{"id": "bieu:84573000#1", "text": "- Máy gia công chuyển dịch đa vị trí"}
+{"id": "bieu:8458#1", "text": "Máy tiện (kể cả trung tâm gia công tiện) để bóc tách kim loại"}
+{"id": "bieu:84581#1", "text": "- Máy tiện ngang:"}
+{"id": "bieu:845811#1", "text": "- - Điều khiển số:"}
+{"id": "bieu:84581110#1", "text": "- - - Của loại có công suất trục (spindle power) không quá 4 kW"}
+{"id": "bieu:84581190#1", "text": "- - - Loại khác"}
+{"id": "bieu:845819#1", "text": "- - Loại khác:"}
+{"id": "bieu:84581910#1", "text": "- - - Có bán kính gia công tiện không quá 300 mm"}
+{"id": "bieu:84581990#1", "text": "- - - Loại khác"}
+{"id": "bieu:84589#1", "text": "- Máy tiện khác:"}
+{"id": "bieu:845891#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84589100#1", "text": "- - Điều khiển số"}
+{"id": "bieu:845899#1", "text": "- - Loại khác:"}
+{"id": "bieu:84589910#1", "text": "- - - Có bán kính gia công tiện không quá 300 mm"}
+{"id": "bieu:84589990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8459#1", "text": "Máy công cụ (kể cả đầu gia công tổ hợp có thể di chuyển được) dùng để khoan, doa, phay, ren hoặc ta rô bằng phương pháp bóc tách kim loại, trừ các loại máy tiện (kể cả trung tâm gia công tiện) thuộc nhóm 84.58"}
+{"id": "bieu:845910#1", "text": "- Đầu gia công tổ hợp có thể di chuyển được"}
+{"id": "bieu:84591000#1", "text": "- Đầu gia công tổ hợp có thể di chuyển được"}
+{"id": "bieu:84592#1", "text": "- Máy khoan khác:"}
+{"id": "bieu:845921#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84592100#1", "text": "- - Điều khiển số"}
+{"id": "bieu:845929#1", "text": "- - Loại khác:"}
+{"id": "bieu:84592910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84592920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84593#1", "text": "- Máy doa-phay khác:"}
+{"id": "bieu:845931#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84593100#1", "text": "- - Điều khiển số"}
+{"id": "bieu:845939#1", "text": "- - Loại khác:"}
+{"id": "bieu:84593910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84593920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84594#1", "text": "- Máy doa khác:"}
+{"id": "bieu:845941#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84594100#1", "text": "- - Điều khiển số"}
+{"id": "bieu:845949#1", "text": "- - Loại khác:"}
+{"id": "bieu:84594910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84594920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84595#1", "text": "- Máy phay, kiểu công xôn:"}
+{"id": "bieu:845951#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84595100#1", "text": "- - Điều khiển số"}
+{"id": "bieu:845959#1", "text": "- - Loại khác:"}
+{"id": "bieu:84595910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84595920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84596#1", "text": "- Máy phay khác:"}
+{"id": "bieu:845961#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84596100#1", "text": "- - Điều khiển số"}
+{"id": "bieu:845969#1", "text": "- - Loại khác:"}
+{"id": "bieu:84596910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84596920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:845970#1", "text": "- Máy ren hoặc máy ta rô khác:"}
+{"id": "bieu:84597010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84597020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:8460#1", "text": "Máy công cụ dùng để mài bavia, mài sắc, mài nhẵn, mài khôn, mài rà, đánh bóng hoặc bằng cách khác để gia công hoàn thiện kim loại hoặc gốm kim loại bằng các loại đá mài, vật liệu mài hoặc các chất đánh bóng, trừ các loại máy cắt răng, mài răng hoặc gia công hoàn thiện bánh răng thuộc nhóm 84.61"}
+{"id": "bieu:84601#1", "text": "- Máy mài phẳng:"}
+{"id": "bieu:846012#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84601200#1", "text": "- - Điều khiển số"}
+{"id": "bieu:846019#1", "text": "- - Loại khác"}
+{"id": "bieu:84601900#1", "text": "- - Loại khác"}
+{"id": "bieu:84602#1", "text": "- Máy mài khác:"}
+{"id": "bieu:846022#1", "text": "- - Máy mài không tâm, loại điều khiển số"}
+{"id": "bieu:84602200#1", "text": "- - Máy mài không tâm, loại điều khiển số"}
+{"id": "bieu:846023#1", "text": "- - Máy mài trụ khác, loại điều khiển số"}
+{"id": "bieu:84602300#1", "text": "- - Máy mài trụ khác, loại điều khiển số"}
+{"id": "bieu:846024#1", "text": "- - Loại khác, điều khiển số"}
+{"id": "bieu:84602400#1", "text": "- - Loại khác, điều khiển số"}
+{"id": "bieu:846029#1", "text": "- - Loại khác:"}
+{"id": "bieu:84602910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84602920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:84603#1", "text": "- Máy mài sắc (mài dụng cụ làm việc hoặc lưỡi cắt):"}
+{"id": "bieu:846031#1", "text": "- - Điều khiển số:"}
+{"id": "bieu:84603110#1", "text": "- - - Máy công cụ, điều khiển số, có bộ phận đồ gá kẹp mẫu gia công hình ống lắp cố định và có công suất không quá 0,74 kW, để mài sắc các mũi khoan bằng vật liệu carbua với đường kính chuôi không quá 3,175 mm"}
+{"id": "bieu:84603190#1", "text": "- - - Loại khác"}
+{"id": "bieu:846039#1", "text": "- - Loại khác:"}
+{"id": "bieu:84603910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84603920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:846040#1", "text": "- Máy mài khôn hoặc máy mài rà"}
+{"id": "bieu:84604000#1", "text": "- Máy mài khôn hoặc máy mài rà"}
+{"id": "bieu:846090#1", "text": "- Loại khác:"}
+{"id": "bieu:84609010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84609020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:8461#1", "text": "Máy bào, máy bào ngang, máy xọc, máy chuốt, máy cắt bánh răng, mài hoặc máy gia công răng lần cuối, máy cưa, máy cắt đứt và các loại máy công cụ khác gia công bằng cách bóc tách kim loại hoặc gốm kim loại, chưa được ghi hoặc chi tiết ở nơi khác"}
+{"id": "bieu:846120#1", "text": "- Máy bào ngang hoặc máy xọc"}
+{"id": "bieu:84612000#1", "text": "- Máy bào ngang hoặc máy xọc"}
+{"id": "bieu:846130#1", "text": "- Máy chuốt"}
+{"id": "bieu:84613000#1", "text": "- Máy chuốt"}
+{"id": "bieu:846140#1", "text": "- Máy cắt bánh răng, mài hoặc gia công răng lần cuối"}
+{"id": "bieu:84614000#1", "text": "- Máy cắt bánh răng, mài hoặc gia công răng lần cuối"}
+{"id": "bieu:846150#1", "text": "- Máy cưa hoặc máy cắt đứt"}
+{"id": "bieu:84615000#1", "text": "- Máy cưa hoặc máy cắt đứt"}
+{"id": "bieu:846190#1", "text": "- Loại khác:"}
+{"id": "bieu:84619020#1", "text": "- - Máy bào"}
+{"id": "bieu:84619090#1", "text": "- - Loại khác"}
+{"id": "bieu:8462#1", "text": "Máy công cụ (kể cả máy ép) dùng để gia công kim loại bằng cách rèn, gò hoặc dập khuôn (trừ máy cán kim loại); máy công cụ (kể cả máy ép, dây chuyền xẻ cuộn và dây chuyền cắt xén thành đoạn) để gia công kim loại bằng cách uốn, gấp, kéo thẳng, dát phẳng, cắt xén, đột dập, cắt rãnh hoặc cắt dập liên tục (trừ các loại máy kéo kim loại); máy ép để gia công kim loại hoặc carbua kim loại chưa được chi tiết ở trên"}
+{"id": "bieu:84621#1", "text": "- Máy tạo hình nóng để rèn, dập khuôn (kể cả máy ép) và búa máy nóng:"}
+{"id": "bieu:846211#1", "text": "- - Máy rèn khuôn kín"}
+{"id": "bieu:84621100#1", "text": "- - Máy rèn khuôn kín"}
+{"id": "bieu:846219#1", "text": "- - Loại khác"}
+{"id": "bieu:84621900#1", "text": "- - Loại khác"}
+{"id": "bieu:84622#1", "text": "- Máy uốn, gấp, kéo thẳng hoặc dát phẳng (kể cả máy chấn) cho các sản phẩm phẳng:"}
+{"id": "bieu:846222#1", "text": "- - Máy định hình (Profile forming machines):"}
+{"id": "bieu:84622210#1", "text": "- - - Điều khiển số"}
+{"id": "bieu:84622290#1", "text": "- - - Loại khác"}
+{"id": "bieu:846223#1", "text": "- - Máy chấn điều khiển số"}
+{"id": "bieu:84622300#1", "text": "- - Máy chấn điều khiển số"}
+{"id": "bieu:846224#1", "text": "- - Máy uốn bảng điều khiển số"}
+{"id": "bieu:84622400#1", "text": "- - Máy uốn bảng điều khiển số"}
+{"id": "bieu:846225#1", "text": "- - Máy uốn định hình lăn điều khiển số"}
+{"id": "bieu:84622500#1", "text": "- - Máy uốn định hình lăn điều khiển số"}
+{"id": "bieu:846226#1", "text": "- - Các máy uốn, gấp, kéo thẳng hoặc dát phẳng điều khiển số khác"}
+{"id": "bieu:84622600#1", "text": "- - Các máy uốn, gấp, kéo thẳng hoặc dát phẳng điều khiển số khác"}
+{"id": "bieu:846229#1", "text": "- - Loại khác"}
+{"id": "bieu:84622900#1", "text": "- - Loại khác"}
+{"id": "bieu:84623#1", "text": "- Dây chuyền xẻ cuộn, dây chuyền cắt xén thành đoạn và các máy cắt xén khác (trừ máy ép) dùng cho các sản phẩm phẳng, trừ loại máy cắt xén và đột dập kết hợp:"}
+{"id": "bieu:846232#1", "text": "- - Dây chuyền xẻ cuộn, dây chuyền cắt xén thành đoạn:"}
+{"id": "bieu:84623210#1", "text": "- - - Điều khiển số"}
+{"id": "bieu:84623290#1", "text": "- - - Loại khác"}
+{"id": "bieu:846233#1", "text": "- - Máy cắt xén điều khiển số"}
+{"id": "bieu:84623300#1", "text": "- - Máy cắt xén điều khiển số"}
+{"id": "bieu:846239#1", "text": "- - Loại khác"}
+{"id": "bieu:84623900#1", "text": "- - Loại khác"}
+{"id": "bieu:84624#1", "text": "- Máy đột dập, máy cắt rãnh theo hình hoặc máy cắt dập liên tục (trừ máy ép) dùng cho các sản phẩm phẳng kể cả loại máy cắt xén và đột dập kết hợp:"}
+{"id": "bieu:846242#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84624200#1", "text": "- - Điều khiển số"}
+{"id": "bieu:846249#1", "text": "- - Loại khác"}
+{"id": "bieu:84624900#1", "text": "- - Loại khác"}
+{"id": "bieu:84625#1", "text": "- Máy gia công ống, ống dẫn, dạng hình rỗng và dạng thanh (trừ máy ép):"}
+{"id": "bieu:846251#1", "text": "- - Điều khiển số"}
+{"id": "bieu:84625100#1", "text": "- - Điều khiển số"}
+{"id": "bieu:846259#1", "text": "- - Loại khác"}
+{"id": "bieu:84625900#1", "text": "- - Loại khác"}
+{"id": "bieu:84626#1", "text": "- Máy gia công ép nguội kim loại:"}
+{"id": "bieu:846261#1", "text": "- - Máy ép thuỷ lực:"}
+{"id": "bieu:8462611#1", "text": "- - - Điều khiển số:"}
+{"id": "bieu:84626111#1", "text": "- - - - Máy rèn khuôn hoặc máy dập khuôn"}
+{"id": "bieu:84626119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8462619#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84626191#1", "text": "- - - - Máy rèn khuôn hoặc máy dập khuôn"}
+{"id": "bieu:84626199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:846262#1", "text": "- - Máy ép cơ khí:"}
+{"id": "bieu:8462621#1", "text": "- - - Điều khiển số:"}
+{"id": "bieu:84626211#1", "text": "- - - - Máy rèn khuôn hoặc máy dập khuôn"}
+{"id": "bieu:84626219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8462629#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84626291#1", "text": "- - - - Máy rèn khuôn hoặc máy dập khuôn"}
+{"id": "bieu:84626299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:846263#1", "text": "- - Máy ép Servo:"}
+{"id": "bieu:84626310#1", "text": "- - - Máy rèn khuôn hoặc máy dập khuôn"}
+{"id": "bieu:84626390#1", "text": "- - - Loại khác"}
+{"id": "bieu:846269#1", "text": "- - Loại khác:"}
+{"id": "bieu:84626910#1", "text": "- - - Máy rèn khuôn hoặc máy dập khuôn"}
+{"id": "bieu:84626990#1", "text": "- - - Loại khác"}
+{"id": "bieu:846290#1", "text": "- Loại khác:"}
+{"id": "bieu:84629010#1", "text": "- - Máy rèn khuôn hoặc máy dập khuôn"}
+{"id": "bieu:84629090#1", "text": "- - Loại khác"}
+{"id": "bieu:8463#1", "text": "Máy công cụ khác để gia công kim loại hoặc gốm kim loại, không cần bóc tách vật liệu"}
+{"id": "bieu:846310#1", "text": "- Máy kéo thanh, ống, hình, dây hoặc loại tương tự:"}
+{"id": "bieu:84631010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84631020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:846320#1", "text": "- Máy lăn ren:"}
+{"id": "bieu:84632010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84632020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:846330#1", "text": "- Máy gia công dây:"}
+{"id": "bieu:84633010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84633020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:846390#1", "text": "- Loại khác:"}
+{"id": "bieu:84639010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84639020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:8464#1", "text": "Máy công cụ để gia công đá, gốm, bê tông, xi măng - amiăng hoặc các loại khoáng vật tương tự hoặc máy dùng để gia công nguội thủy tinh"}
+{"id": "bieu:846410#1", "text": "- Máy cưa:"}
+{"id": "bieu:84641010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84641020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:846420#1", "text": "- Máy mài hoặc máy đánh bóng:"}
+{"id": "bieu:84642010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84642020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:846490#1", "text": "- Loại khác:"}
+{"id": "bieu:84649010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84649020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:8465#1", "text": "Máy công cụ (kể cả máy đóng đinh, đóng ghim, dán hoặc lắp ráp bằng cách khác) dùng để gia công gỗ, lie, xương, cao su cứng, plastic cứng hoặc các vật liệu cứng tương tự"}
+{"id": "bieu:846510#1", "text": "- Máy có thể thực hiện các nguyên công gia công cơ khác nhau mà không cần thay dụng cụ giữa các nguyên công"}
+{"id": "bieu:84651000#1", "text": "- Máy có thể thực hiện các nguyên công gia công cơ khác nhau mà không cần thay dụng cụ giữa các nguyên công"}
+{"id": "bieu:846520#1", "text": "- Trung tâm gia công"}
+{"id": "bieu:84652000#1", "text": "- Trung tâm gia công"}
+{"id": "bieu:84659#1", "text": "- Loại khác:"}
+{"id": "bieu:846591#1", "text": "- - Máy cưa:"}
+{"id": "bieu:84659110#1", "text": "- - - Để khắc vạch lên các tấm mạch in hoặc tấm dây in hoặc tấm nền của tấm mạch in hoặc tấm nền của tấm dây in"}
+{"id": "bieu:84659190#1", "text": "- - - Loại khác"}
+{"id": "bieu:846592#1", "text": "- - Máy bào, máy phay hoặc máy tạo khuôn (bằng phương pháp cắt):"}
+{"id": "bieu:84659210#1", "text": "- - - Để khắc vạch lên các tấm mạch in hoặc tấm dây in hoặc tấm nền của tấm mạch in hoặc tấm nền của tấm dây in, có thể lắp vừa được mũi khắc có đường kính chuôi không quá 3,175 mm, dùng để khắc vạch lên các tấm mạch in hoặc tấm dây in hoặc tấm nền của tấm mạch in hoặc tấm nền của tấm dây in"}
+{"id": "bieu:84659290#1", "text": "- - - Loại khác"}
+{"id": "bieu:846593#1", "text": "- - Máy mài, máy chà nhám hoặc máy đánh bóng:"}
+{"id": "bieu:84659310#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84659320#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:846594#1", "text": "- - Máy uốn hoặc máy lắp ráp"}
+{"id": "bieu:84659400#1", "text": "- - Máy uốn hoặc máy lắp ráp"}
+{"id": "bieu:846595#1", "text": "- - Máy khoan hoặc đục mộng:"}
+{"id": "bieu:84659510#1", "text": "- - - Máy khoan để sản xuất các tấm mạch in hoặc tấm dây in, có tốc độ quay trên 50.000 vòng/phút và có thể lắp vừa được mũi khoan có đường kính chuôi không quá 3,175 mm"}
+{"id": "bieu:84659590#1", "text": "- - - Loại khác"}
+{"id": "bieu:846596#1", "text": "- - Máy xẻ, lạng hoặc máy bóc tách"}
+{"id": "bieu:84659600#1", "text": "- - Máy xẻ, lạng hoặc máy bóc tách"}
+{"id": "bieu:846599#1", "text": "- - Loại khác:"}
+{"id": "bieu:84659910#1", "text": "- - - Máy tiện"}
+{"id": "bieu:84659950#1", "text": "- - - Máy để đẽo bavia bề mặt của tấm mạch in hoặc tấm dây in trong quá trình sản xuất; máy để khắc vạch lên tấm mạch in hoặc tấm dây in hoặc tấm nền của tấm mạch in hoặc tấm nền của tấm dây in; máy ép lớp mỏng để sản xuất tấm mạch in hoặc tấm dây in"}
+{"id": "bieu:84659960#1", "text": "- - - Loại khác, hoạt động bằng điện"}
+{"id": "bieu:84659990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8466#1", "text": "Bộ phận và phụ kiện chỉ dùng hoặc chủ yếu dùng với các máy thuộc các nhóm từ 84.56 đến 84.65, kể cả bộ phận kẹp sản phẩm hoặc kẹp dụng cụ, đầu cắt ren tự mở, đầu chia độ và những bộ phận phụ trợ chuyên dùng khác dùng cho các máy này; bộ phận kẹp dụng cụ dùng cho mọi loại dụng cụ cầm tay"}
+{"id": "bieu:846610#1", "text": "- Bộ phận kẹp dụng cụ và đầu cắt ren tự mở:"}
+{"id": "bieu:84661010#1", "text": "- - Dùng cho máy thuộc phân nhóm 8456.40.10, 8456.90.20, 8460.31.10, 8465.91.10, 8465.92.10, 8465.95.10 hoặc 8465.99.50"}
+{"id": "bieu:84661090#1", "text": "- - Loại khác"}
+{"id": "bieu:846620#1", "text": "- Bộ phận kẹp sản phẩm:"}
+{"id": "bieu:84662010#1", "text": "- - Dùng cho máy thuộc phân nhóm 8456.40.10, 8456.90.20, 8460.31.10, 8465.91.10, 8465.92.10, 8465.95.10 hoặc 8465.99.50"}
+{"id": "bieu:84662090#1", "text": "- - Loại khác"}
+{"id": "bieu:846630#1", "text": "- Đầu chia độ và những bộ phận phụ trợ chuyên dùng khác dùng cho máy"}
+{"id": "bieu:84663000#1", "text": "- Đầu chia độ và những bộ phận phụ trợ chuyên dùng khác dùng cho máy"}
+{"id": "bieu:84669#1", "text": "- Loại khác:"}
+{"id": "bieu:846691#1", "text": "- - Dùng cho máy thuộc nhóm 84.64"}
+{"id": "bieu:84669100#1", "text": "- - Dùng cho máy thuộc nhóm 84.64"}
+{"id": "bieu:846692#1", "text": "- - Dùng cho máy thuộc nhóm 84.65"}
+{"id": "bieu:84669200#1", "text": "- - Dùng cho máy thuộc nhóm 84.65"}
+{"id": "bieu:846693#1", "text": "- - Dùng cho máy thuộc các nhóm từ 84.56 đến 84.61:"}
+{"id": "bieu:84669330#1", "text": "- - - Dùng cho máy thuộc các phân nhóm 8456.11.10, 8456.12.10, 8456.20.00, hoặc 8456.30.00, loại chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất mạch in, mạch in đã lắp ráp, bộ phận của máy móc thuộc nhóm 85.17, hoặc bộ phận của máy xử lý dữ liệu tự động của nhóm 84.71; dùng cho máy thuộc các phân nhóm 8457.10, 8458.91.00, 8459.21.00, 8459.29.10, 8459.61.00, 8459.69.10, hoặc 8461.50.00, loại chỉ được sử dụng hoặc chủ yếu để sản xuất bộ phận của máy móc thuộc nhóm 85.17, hoặc bộ phận của máy xử lý dữ liệu tự động của nhóm 84.71"}
+{"id": "bieu:84669340#1", "text": "- - - Dùng cho máy thuộc phân nhóm 8456.50.00"}
+{"id": "bieu:84669390#1", "text": "- - - Loại khác"}
+{"id": "bieu:846694#1", "text": "- - Dùng cho máy thuộc nhóm 84.62 hoặc 84.63"}
+{"id": "bieu:84669400#1", "text": "- - Dùng cho máy thuộc nhóm 84.62 hoặc 84.63"}
+{"id": "bieu:8467#1", "text": "Dụng cụ cầm tay, hoạt động bằng khí nén, thủy lực hoặc có gắn động cơ dùng điện hoặc không dùng điện"}
+{"id": "bieu:84671#1", "text": "- Hoạt động bằng khí nén:"}
+{"id": "bieu:846711#1", "text": "- - Dạng quay (kể cả dạng kết hợp chuyển động quay và chuyển động va đập)"}
+{"id": "bieu:84671100#1", "text": "- - Dạng quay (kể cả dạng kết hợp chuyển động quay và chuyển động va đập)"}
+{"id": "bieu:846719#1", "text": "- - Loại khác"}
+{"id": "bieu:84671900#1", "text": "- - Loại khác"}
+{"id": "bieu:84672#1", "text": "- Có động cơ điện gắn liền:"}
+{"id": "bieu:846721#1", "text": "- - Khoan các loại"}
+{"id": "bieu:84672100#1", "text": "- - Khoan các loại"}
+{"id": "bieu:846722#1", "text": "- - Cưa"}
+{"id": "bieu:84672200#1", "text": "- - Cưa"}
+{"id": "bieu:846729#1", "text": "- - Loại khác"}
+{"id": "bieu:84672900#1", "text": "- - Loại khác"}
+{"id": "bieu:84678#1", "text": "- Dụng cụ khác:"}
+{"id": "bieu:846781#1", "text": "- - Cưa xích"}
+{"id": "bieu:84678100#1", "text": "- - Cưa xích"}
+{"id": "bieu:846789#1", "text": "- - Loại khác"}
+{"id": "bieu:84678900#1", "text": "- - Loại khác"}
+{"id": "bieu:84679#1", "text": "- Bộ phận:"}
+{"id": "bieu:846791#1", "text": "- - Của cưa xích:"}
+{"id": "bieu:84679110#1", "text": "- - - Của loại cơ điện"}
+{"id": "bieu:84679190#1", "text": "- - - Loại khác"}
+{"id": "bieu:846792#1", "text": "- - Của dụng cụ hoạt động bằng khí nén"}
+{"id": "bieu:84679200#1", "text": "- - Của dụng cụ hoạt động bằng khí nén"}
+{"id": "bieu:846799#1", "text": "- - Loại khác:"}
+{"id": "bieu:84679910#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8467.21.00, 8467.22.00 hoặc 8467.29.00"}
+{"id": "bieu:84679990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8468#1", "text": "Thiết bị và dụng cụ dùng để hàn thiếc, hàn đồng hoặc hàn khác, có hoặc không có khả năng cắt, trừ các loại thuộc nhóm 85.15; máy và thiết bị dùng để tôi bề mặt sử dụng khí ga"}
+{"id": "bieu:846810#1", "text": "- Ống xì cầm tay"}
+{"id": "bieu:84681000#1", "text": "- Ống xì cầm tay"}
+{"id": "bieu:846820#1", "text": "- Thiết bị và dụng cụ sử dụng khí ga khác:"}
+{"id": "bieu:84682010#1", "text": "- - Dụng cụ hàn hoặc cắt kim loại sử dụng khí ga, điều khiển bằng tay (loại không cầm tay)"}
+{"id": "bieu:84682090#1", "text": "- - Loại khác"}
+{"id": "bieu:846880#1", "text": "- Máy và thiết bị khác"}
+{"id": "bieu:84688000#1", "text": "- Máy và thiết bị khác"}
+{"id": "bieu:846890#1", "text": "- Bộ phận:"}
+{"id": "bieu:84689020#1", "text": "- - Của hàng hóa thuộc phân nhóm 8468.20.10"}
+{"id": "bieu:84689090#1", "text": "- - Loại khác"}
+{"id": "bieu:8470#1", "text": "Máy tính và các máy ghi, tái tạo và hiển thị dữ liệu loại bỏ túi có chức năng tính toán; máy kế toán, máy đóng dấu bưu phí, máy bán vé và các loại máy tương tự, có gắn bộ phận tính toán; máy tính tiền"}
+{"id": "bieu:847010#1", "text": "- Máy tính điện tử có thể hoạt động không cần nguồn điện ngoài và máy ghi, tái tạo và hiển thị dữ liệu, loại bỏ túi có chức năng tính toán"}
+{"id": "bieu:84701000#1", "text": "- Máy tính điện tử có thể hoạt động không cần nguồn điện ngoài và máy ghi, tái tạo và hiển thị dữ liệu, loại bỏ túi có chức năng tính toán"}
+{"id": "bieu:84702#1", "text": "- Máy tính điện tử khác:"}
+{"id": "bieu:847021#1", "text": "- - Có gắn bộ phận in"}
+{"id": "bieu:84702100#1", "text": "- - Có gắn bộ phận in"}
+{"id": "bieu:847029#1", "text": "- - Loại khác"}
+{"id": "bieu:84702900#1", "text": "- - Loại khác"}
+{"id": "bieu:847030#1", "text": "- Máy tính khác"}
+{"id": "bieu:84703000#1", "text": "- Máy tính khác"}
+{"id": "bieu:847050#1", "text": "- Máy tính tiền"}
+{"id": "bieu:84705000#1", "text": "- Máy tính tiền"}
+{"id": "bieu:847090#1", "text": "- Loại khác:"}
+{"id": "bieu:84709010#1", "text": "- - Máy đóng dấu bưu phí"}
+{"id": "bieu:84709090#1", "text": "- - Loại khác"}
+{"id": "bieu:8471#1", "text": "Máy xử lý dữ liệu tự động và các khối chức năng của chúng; đầu đọc từ tính hoặc đầu đọc quang học, máy truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và máy xử lý những dữ liệu này, chưa được chi tiết hoặc ghi ở nơi khác"}
+{"id": "bieu:847130#1", "text": "- Máy xử lý dữ liệu tự động loại xách tay, có khối lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu trung tâm, một bàn phím và một màn hình:"}
+{"id": "bieu:84713020#1", "text": "- - Máy tính xách tay kể cả notebook và subnotebook"}
+{"id": "bieu:84713090#1", "text": "- - Loại khác"}
+{"id": "bieu:84714#1", "text": "- Máy xử lý dữ liệu tự động khác:"}
+{"id": "bieu:847141#1", "text": "- - Chứa trong cùng một vỏ có ít nhất một đơn vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc không kết hợp với nhau:"}
+{"id": "bieu:84714110#1", "text": "- - - Máy tính cá nhân trừ máy tính loại xách tay của phân nhóm 8471.30"}
+{"id": "bieu:84714190#1", "text": "- - - Loại khác"}
+{"id": "bieu:847149#1", "text": "- - Loại khác, ở dạng hệ thống:"}
+{"id": "bieu:84714910#1", "text": "- - - Máy tính cá nhân trừ máy tính loại xách tay của phân nhóm 8471.30"}
+{"id": "bieu:84714990#1", "text": "- - - Loại khác"}
+{"id": "bieu:847150#1", "text": "- Bộ xử lý trừ loại của phân nhóm 8471.41 hoặc 8471.49, có hoặc không chứa trong cùng vỏ của một hoặc hai thiết bị sau: bộ lưu trữ, bộ nhập, bộ xuất:"}
+{"id": "bieu:84715010#1", "text": "- - Bộ xử lý dùng cho máy tính cá nhân (kể cả loại máy xách tay)"}
+{"id": "bieu:84715090#1", "text": "- - Loại khác"}
+{"id": "bieu:847160#1", "text": "- Bộ nhập hoặc bộ xuất, có hoặc không chứa bộ lưu trữ trong cùng một vỏ:"}
+{"id": "bieu:84716030#1", "text": "- - Bàn phím máy tính"}
+{"id": "bieu:84716040#1", "text": "- - Thiết bị nhập theo tọa độ X-Y, kể cả chuột, bút quang, cần điều khiển, bi xoay, và màn hình cảm ứng"}
+{"id": "bieu:84716090#1", "text": "- - Loại khác"}
+{"id": "bieu:847170#1", "text": "- Bộ lưu trữ:"}
+{"id": "bieu:84717020#1", "text": "- - Ổ đĩa cứng"}
+{"id": "bieu:84717030#1", "text": "- - Ổ băng"}
+{"id": "bieu:84717040#1", "text": "- - Ổ đĩa quang, kể cả ổ CD-ROM, ổ DVD và ổ CD có thể ghi được (CD-R)"}
+{"id": "bieu:84717090#1", "text": "- - Loại khác"}
+{"id": "bieu:847180#1", "text": "- Các bộ khác của máy xử lý dữ liệu tự động:"}
+{"id": "bieu:84718010#1", "text": "- - Bộ điều khiển và bộ thích ứng"}
+{"id": "bieu:84718070#1", "text": "- - Card âm thanh hoặc card hình ảnh"}
+{"id": "bieu:84718090#1", "text": "- - Loại khác"}
+{"id": "bieu:847190#1", "text": "- Loại khác:"}
+{"id": "bieu:84719010#1", "text": "- - Máy đọc mã vạch"}
+{"id": "bieu:84719030#1", "text": "- - Hệ thống nhận dạng vân tay điện tử"}
+{"id": "bieu:84719040#1", "text": "- - Máy đọc ký tự quang học khác"}
+{"id": "bieu:84719090#1", "text": "- - Loại khác"}
+{"id": "bieu:8472#1", "text": "Máy văn phòng khác (ví dụ, máy nhân bản in keo hoặc máy nhân bản sử dụng giấy sáp, máy ghi địa chỉ, máy rút tiền giấy tự động, máy phân loại tiền kim loại, máy đếm hoặc đóng gói tiền kim loại, máy gọt bút chì, máy đột lỗ hoặc máy dập ghim)"}
+{"id": "bieu:847210#1", "text": "- Máy nhân bản"}
+{"id": "bieu:84721000#1", "text": "- Máy nhân bản"}
+{"id": "bieu:847230#1", "text": "- Máy phân loại hoặc gấp thư hoặc cho thư vào phong bì hoặc băng giấy, máy mở, gấp hoặc gắn kín và máy đóng dán tem hoặc hủy tem bưu chính"}
+{"id": "bieu:84723000#1", "text": "- Máy phân loại hoặc gấp thư hoặc cho thư vào phong bì hoặc băng giấy, máy mở, gấp hoặc gắn kín và máy đóng dán tem hoặc hủy tem bưu chính"}
+{"id": "bieu:847290#1", "text": "- Loại khác:"}
+{"id": "bieu:84729010#1", "text": "- - Máy thanh toán tiền tự động"}
+{"id": "bieu:8472904#1", "text": "- - Máy chữ trừ các loại máy in thuộc nhóm 84.43:"}
+{"id": "bieu:84729041#1", "text": "- - - Tự động"}
+{"id": "bieu:84729049#1", "text": "- - - Loại khác"}
+{"id": "bieu:84729050#1", "text": "- - Máy xử lý văn bản"}
+{"id": "bieu:84729060#1", "text": "- - Loại khác, hoạt động bằng điện"}
+{"id": "bieu:84729090#1", "text": "- - Loại khác, không hoạt động bằng điện"}
+{"id": "bieu:8473#1", "text": "Bộ phận và phụ kiện (trừ vỏ, hộp đựng và các loại tương tự) chỉ dùng hoặc chủ yếu dùng với các máy thuộc các nhóm từ 84.70 đến 84.72"}
+{"id": "bieu:84732#1", "text": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.70:"}
+{"id": "bieu:847321#1", "text": "- - Của máy tính điện tử thuộc phân nhóm 8470.10.00, 8470.21.00 hoặc 8470.29.00"}
+{"id": "bieu:84732100#1", "text": "- - Của máy tính điện tử thuộc phân nhóm 8470.10.00, 8470.21.00 hoặc 8470.29.00"}
+{"id": "bieu:847329#1", "text": "- - Loại khác"}
+{"id": "bieu:84732900#1", "text": "- - Loại khác"}
+{"id": "bieu:847330#1", "text": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.71:"}
+{"id": "bieu:84733010#1", "text": "- - Tấm mạch in đã lắp ráp"}
+{"id": "bieu:84733090#1", "text": "- - Loại khác"}
+{"id": "bieu:847340#1", "text": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.72"}
+{"id": "bieu:84734000#1", "text": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.72"}
+{"id": "bieu:847350#1", "text": "- Bộ phận và phụ kiện thích hợp dùng cho máy thuộc hai hoặc nhiều nhóm của các nhóm từ 84.70 đến 84.72:"}
+{"id": "bieu:84735010#1", "text": "- - Thích hợp dùng cho máy thuộc nhóm 84.71"}
+{"id": "bieu:84735090#1", "text": "- - Loại khác"}
+{"id": "bieu:8474#1", "text": "Máy dùng để phân loại, sàng lọc, phân tách, rửa, nghiền, xay, trộn hoặc nhào đất, đá, quặng hoặc các khoáng vật khác, dạng rắn (kể cả dạng bột hoặc dạng nhão); máy dùng để đóng khối, tạo hình hoặc đúc khuôn các nhiên liệu khoáng rắn, bột gốm nhão, xi măng chưa đông cứng, thạch cao hoặc các sản phẩm khoáng khác ở dạng bột hoặc dạng nhão; máy để tạo khuôn đúc bằng cát"}
+{"id": "bieu:847410#1", "text": "- Máy phân loại, sàng lọc, phân tách hoặc rửa:"}
+{"id": "bieu:84741010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84741020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:847420#1", "text": "- Máy nghiền hoặc xay:"}
+{"id": "bieu:8474201#1", "text": "- - Hoạt động bằng điện:"}
+{"id": "bieu:84742011#1", "text": "- - - Dùng cho đá"}
+{"id": "bieu:84742019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8474202#1", "text": "- - Không hoạt động bằng điện:"}
+{"id": "bieu:84742021#1", "text": "- - - Dùng cho đá"}
+{"id": "bieu:84742029#1", "text": "- - - Loại khác"}
+{"id": "bieu:84743#1", "text": "- Máy trộn hoặc nhào:"}
+{"id": "bieu:847431#1", "text": "- - Máy trộn bê tông hoặc nhào vữa:"}
+{"id": "bieu:84743110#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84743120#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:847432#1", "text": "- - Máy trộn khoáng vật với bi-tum:"}
+{"id": "bieu:8474321#1", "text": "- - - Hoạt động bằng điện:"}
+{"id": "bieu:84743211#1", "text": "- - - - Có công suất không quá 80 tấn/giờ"}
+{"id": "bieu:84743219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8474322#1", "text": "- - - Không hoạt động bằng điện:"}
+{"id": "bieu:84743221#1", "text": "- - - - Có công suất không quá 80 tấn/giờ"}
+{"id": "bieu:84743229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:847439#1", "text": "- - Loại khác:"}
+{"id": "bieu:84743910#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84743920#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:847480#1", "text": "- Máy khác:"}
+{"id": "bieu:84748010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84748020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:847490#1", "text": "- Bộ phận"}
+{"id": "bieu:84749000#1", "text": "- Bộ phận"}
+{"id": "bieu:8475#1", "text": "Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh; máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh"}
+{"id": "bieu:847510#1", "text": "- Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh"}
+{"id": "bieu:84751000#1", "text": "- Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh"}
+{"id": "bieu:84752#1", "text": "- Máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh:"}
+{"id": "bieu:847521#1", "text": "- - Máy sản xuất sợi quang học và phôi tạo hình trước của chúng"}
+{"id": "bieu:84752100#1", "text": "- - Máy sản xuất sợi quang học và phôi tạo hình trước của chúng"}
+{"id": "bieu:847529#1", "text": "- - Loại khác"}
+{"id": "bieu:84752900#1", "text": "- - Loại khác"}
+{"id": "bieu:847590#1", "text": "- Bộ phận:"}
+{"id": "bieu:84759030#1", "text": "- - Của máy móc thuộc phân nhóm 8475.21.00"}
+{"id": "bieu:84759090#1", "text": "- - Loại khác"}
+{"id": "bieu:8476#1", "text": "Máy bán hàng hóa tự động (ví dụ, máy bán tem bưu điện, máy bán thuốc lá, máy bán thực phẩm hoặc đồ uống), kể cả máy đổi tiền"}
+{"id": "bieu:84762#1", "text": "- Máy bán đồ uống tự động:"}
+{"id": "bieu:847621#1", "text": "- - Có lắp thiết bị làm nóng hoặc làm lạnh"}
+{"id": "bieu:84762100#1", "text": "- - Có lắp thiết bị làm nóng hoặc làm lạnh"}
+{"id": "bieu:847629#1", "text": "- - Loại khác"}
+{"id": "bieu:84762900#1", "text": "- - Loại khác"}
+{"id": "bieu:84768#1", "text": "- Máy khác:"}
+{"id": "bieu:847681#1", "text": "- - Có lắp thiết bị làm nóng hoặc làm lạnh"}
+{"id": "bieu:84768100#1", "text": "- - Có lắp thiết bị làm nóng hoặc làm lạnh"}
+{"id": "bieu:847689#1", "text": "- - Loại khác:"}
+{"id": "bieu:84768910#1", "text": "- - - Máy đổi tiền"}
+{"id": "bieu:84768990#1", "text": "- - - Loại khác"}
+{"id": "bieu:847690#1", "text": "- Bộ phận:"}
+{"id": "bieu:84769010#1", "text": "- - Của máy đổi tiền"}
+{"id": "bieu:84769090#1", "text": "- - Loại khác"}
+{"id": "bieu:8477#1", "text": "Máy dùng để gia công cao su hoặc plastic hoặc dùng trong việc sản xuất các sản phẩm từ những vật liệu trên, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này"}
+{"id": "bieu:847710#1", "text": "- Máy đúc phun:"}
+{"id": "bieu:84771010#1", "text": "- - Để đúc cao su"}
+{"id": "bieu:8477103#1", "text": "- - Để đúc plastic:"}
+{"id": "bieu:84771031#1", "text": "- - - Máy đúc phun sản phẩm poly(vinyl chloride) (PVC)"}
+{"id": "bieu:84771039#1", "text": "- - - Loại khác"}
+{"id": "bieu:847720#1", "text": "- Máy đùn:"}
+{"id": "bieu:84772010#1", "text": "- - Để đùn cao su"}
+{"id": "bieu:84772020#1", "text": "- - Để đùn plastic"}
+{"id": "bieu:847730#1", "text": "- Máy đúc thổi"}
+{"id": "bieu:84773000#1", "text": "- Máy đúc thổi"}
+{"id": "bieu:847740#1", "text": "- Máy đúc chân không và các loại máy đúc nhiệt khác:"}
+{"id": "bieu:84774010#1", "text": "- - Để đúc hoặc tạo hình cao su"}
+{"id": "bieu:84774020#1", "text": "- - Để đúc hoặc tạo hình plastic"}
+{"id": "bieu:84775#1", "text": "- Máy đúc hoặc tạo hình khác:"}
+{"id": "bieu:847751#1", "text": "- - Để đúc hoặc đắp lại lốp hơi hoặc để đúc hoặc tạo hình loại săm khác"}
+{"id": "bieu:84775100#1", "text": "- - Để đúc hoặc đắp lại lốp hơi hoặc để đúc hoặc tạo hình loại săm khác"}
+{"id": "bieu:847759#1", "text": "- - Loại khác:"}
+{"id": "bieu:84775910#1", "text": "- - - Dùng cho cao su"}
+{"id": "bieu:84775920#1", "text": "- - - Dùng cho plastic"}
+{"id": "bieu:847780#1", "text": "- Máy khác:"}
+{"id": "bieu:84778010#1", "text": "- - Để gia công cao su hoặc sản xuất các sản phẩm từ cao su, hoạt động bằng điện"}
+{"id": "bieu:84778020#1", "text": "- - Để gia công cao su hoặc sản xuất các sản phẩm từ cao su, không hoạt động bằng điện"}
+{"id": "bieu:8477803#1", "text": "- - Để gia công plastic hoặc sản xuất các sản phẩm từ plastic, hoạt động bằng điện:"}
+{"id": "bieu:84778031#1", "text": "- - - Máy ép lớp mỏng dùng để sản xuất tấm mạch in hoặc tấm dây in"}
+{"id": "bieu:84778039#1", "text": "- - - Loại khác"}
+{"id": "bieu:84778040#1", "text": "- - Để gia công plastic hoặc sản xuất các sản phẩm từ plastic, không hoạt động bằng điện"}
+{"id": "bieu:847790#1", "text": "- Bộ phận:"}
+{"id": "bieu:84779010#1", "text": "- - Của máy gia công cao su hoặc sản xuất các sản phẩm từ cao su hoạt động bằng điện"}
+{"id": "bieu:84779020#1", "text": "- - Của máy để gia công cao su hoặc sản xuất các sản phẩm từ cao su không hoạt động bằng điện"}
+{"id": "bieu:8477903#1", "text": "- - Của máy gia công plastic hoặc sản xuất các sản phẩm từ plastic hoạt động bằng điện:"}
+{"id": "bieu:84779032#1", "text": "- - - Bộ phận của máy ép lớp mỏng dùng để sản xuất tấm mạch in hoặc tấm dây in"}
+{"id": "bieu:84779039#1", "text": "- - - Loại khác"}
+{"id": "bieu:84779040#1", "text": "- - Của máy để gia công plastic hoặc các sản phẩm từ plastic, không hoạt động bằng điện"}
+{"id": "bieu:8478#1", "text": "Máy chế biến hoặc đóng gói thuốc lá, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này"}
+{"id": "bieu:847810#1", "text": "- Máy:"}
+{"id": "bieu:84781010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84781020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:847890#1", "text": "- Bộ phận"}
+{"id": "bieu:84789000#1", "text": "- Bộ phận"}
+{"id": "bieu:8479#1", "text": "Máy và thiết bị cơ khí có chức năng riêng biệt, chưa được chi tiết hoặc ghi ở nơi khác thuộc Chương này"}
+{"id": "bieu:847910#1", "text": "- Máy dùng cho các công trình công cộng, công trình xây dựng hoặc các mục đích tương tự:"}
+{"id": "bieu:84791010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84791020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:847920#1", "text": "- Máy dùng để chiết xuất hoặc chế biến dầu hoặc mỡ động vật hoặc dầu hoặc chất béo không bay hơi của thực vật hoặc vi sinh vật:"}
+{"id": "bieu:84792010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84792020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:847930#1", "text": "- Máy ép dùng để sản xuất tấm, ván ép từ xơ sợi hoặc dăm gỗ hoặc từ các vật liệu bằng gỗ khác và các loại máy khác dùng để xử lý gỗ hoặc lie"}
+{"id": "bieu:84793000#1", "text": "- Máy ép dùng để sản xuất tấm, ván ép từ xơ sợi hoặc dăm gỗ hoặc từ các vật liệu bằng gỗ khác và các loại máy khác dùng để xử lý gỗ hoặc lie"}
+{"id": "bieu:847940#1", "text": "- Máy sản xuất dây cáp hoặc dây chão:"}
+{"id": "bieu:84794010#1", "text": "- - Hoạt động bằng điện"}
+{"id": "bieu:84794020#1", "text": "- - Không hoạt động bằng điện"}
+{"id": "bieu:847950#1", "text": "- Rô bốt công nghiệp, chưa được chi tiết hoặc ghi ở nơi khác"}
+{"id": "bieu:84795000#1", "text": "- Rô bốt công nghiệp, chưa được chi tiết hoặc ghi ở nơi khác"}
+{"id": "bieu:847960#1", "text": "- Máy làm mát không khí bằng bay hơi"}
+{"id": "bieu:84796000#1", "text": "- Máy làm mát không khí bằng bay hơi"}
+{"id": "bieu:84797#1", "text": "- Cầu vận chuyển hành khách:"}
+{"id": "bieu:847971#1", "text": "- - Loại sử dụng ở sân bay"}
+{"id": "bieu:84797100#1", "text": "- - Loại sử dụng ở sân bay"}
+{"id": "bieu:847979#1", "text": "- - Loại khác"}
+{"id": "bieu:84797900#1", "text": "- - Loại khác"}
+{"id": "bieu:84798#1", "text": "- Máy và thiết bị cơ khí khác:"}
+{"id": "bieu:847981#1", "text": "- - Để gia công kim loại, kể cả máy cuộn ống dây điện:"}
+{"id": "bieu:84798110#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84798120#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:847982#1", "text": "- - Máy trộn, máy nhào, máy xay, máy nghiền, máy sàng, máy rây, máy trộn đồng hóa, máy tạo nhũ tương hoặc máy khuấy:"}
+{"id": "bieu:84798210#1", "text": "- - - Hoạt động bằng điện"}
+{"id": "bieu:84798220#1", "text": "- - - Không hoạt động bằng điện"}
+{"id": "bieu:847983#1", "text": "- - Máy ép đẳng nhiệt lạnh"}
+{"id": "bieu:84798300#1", "text": "- - Máy ép đẳng nhiệt lạnh"}
+{"id": "bieu:847989#1", "text": "- - Loại khác:"}
+{"id": "bieu:84798910#1", "text": "- - - Thiết bị tự động sắp đặt hoặc loại bỏ các linh kiện hoặc phần tử tiếp xúc chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất mạch in đã lắp ráp"}
+{"id": "bieu:84798950#1", "text": "- - - Máy lắp ráp các bo mạch nhánh của bộ xử lý trung tâm (CPU) vào các vỏ hoặc hộp đựng bằng plastic; thiết bị tái sinh dung dịch hóa học dùng trong sản xuất tấm mạch in hoặc tấm dây in; thiết bị làm sạch cơ học bề mặt của tấm mạch in hoặc tấm dây in trong sản xuất; thiết bị đồng chỉnh tấm mạch in hoặc tấm dây in hoặc mạch in đã lắp ráp trong quá trình sản xuất"}
+{"id": "bieu:8479896#1", "text": "- - - Loại khác, hoạt động bằng điện:"}
+{"id": "bieu:84798961#1", "text": "- - - - Máy bán hàng dịch vụ tự động (Automatic service-vending machines)"}
+{"id": "bieu:84798969#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84798970#1", "text": "- - - Loại khác, không hoạt động bằng điện"}
+{"id": "bieu:847990#1", "text": "- Bộ phận:"}
+{"id": "bieu:84799010#1", "text": "- - Của hàng hóa thuộc phân nhóm 8479.89.10"}
+{"id": "bieu:84799050#1", "text": "- - Của hàng hóa thuộc phân nhóm 8479.89.50"}
+{"id": "bieu:84799090#1", "text": "- - Loại khác"}
+{"id": "bieu:8480#1", "text": "Hộp khuôn đúc kim loại; đế khuôn; mẫu làm khuôn; khuôn dùng cho kim loại (trừ khuôn đúc thỏi), carbua kim loại, thủy tinh, khoáng vật, cao su hoặc plastic"}
+{"id": "bieu:848010#1", "text": "- Hộp khuôn đúc kim loại"}
+{"id": "bieu:84801000#1", "text": "- Hộp khuôn đúc kim loại"}
+{"id": "bieu:848020#1", "text": "- Đế khuôn"}
+{"id": "bieu:84802000#1", "text": "- Đế khuôn"}
+{"id": "bieu:848030#1", "text": "- Mẫu làm khuôn:"}
+{"id": "bieu:84803010#1", "text": "- - Bằng đồng"}
+{"id": "bieu:84803090#1", "text": "- - Loại khác"}
+{"id": "bieu:84804#1", "text": "- Khuôn dùng để đúc kim loại hoặc carbua kim loại:"}
+{"id": "bieu:848041#1", "text": "- - Loại phun hoặc nén"}
+{"id": "bieu:84804100#1", "text": "- - Loại phun hoặc nén"}
+{"id": "bieu:848049#1", "text": "- - Loại khác"}
+{"id": "bieu:84804900#1", "text": "- - Loại khác"}
+{"id": "bieu:848050#1", "text": "- Khuôn đúc thủy tinh"}
+{"id": "bieu:84805000#1", "text": "- Khuôn đúc thủy tinh"}
+{"id": "bieu:848060#1", "text": "- Khuôn đúc khoáng vật"}
+{"id": "bieu:84806000#1", "text": "- Khuôn đúc khoáng vật"}
+{"id": "bieu:84807#1", "text": "- Khuôn đúc cao su hoặc plastic:"}
+{"id": "bieu:848071#1", "text": "- - Loại phun hoặc nén:"}
+{"id": "bieu:84807110#1", "text": "- - - Khuôn làm đế giày, dép"}
+{"id": "bieu:84807190#1", "text": "- - - Loại khác"}
+{"id": "bieu:848079#1", "text": "- - Loại khác:"}
+{"id": "bieu:84807910#1", "text": "- - - Khuôn làm đế giày, dép"}
+{"id": "bieu:84807990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8481#1", "text": "Vòi, van và các thiết bị tương tự dùng cho đường ống, thân nồi hơi, bể chứa hoặc các loại tương tự, kể cả van giảm áp và van điều chỉnh bằng nhiệt"}
+{"id": "bieu:848110#1", "text": "- Van giảm áp:"}
+{"id": "bieu:8481101#1", "text": "- - Bằng sắt hoặc thép:"}
+{"id": "bieu:84811011#1", "text": "- - - Van cổng điều khiển bằng tay có đường kính trong cửa nạp hoặc cửa thoát trên 5 cm nhưng không quá 40 cm"}
+{"id": "bieu:84811019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8481102#1", "text": "- - Bằng đồng hoặc hợp kim đồng:"}
+{"id": "bieu:84811021#1", "text": "- - - Có đường kính trong không quá 2,5 cm"}
+{"id": "bieu:84811022#1", "text": "- - - Có đường kính trong trên 2,5 cm"}
+{"id": "bieu:8481109#1", "text": "- - Loại khác:"}
+{"id": "bieu:84811091#1", "text": "- - - Bằng plastic, có đường kính trong từ 1cm đến 2,5 cm"}
+{"id": "bieu:84811099#1", "text": "- - - Loại khác"}
+{"id": "bieu:848120#1", "text": "- Van dùng trong truyền động dầu thủy lực hoặc khí nén:"}
+{"id": "bieu:8481201#1", "text": "- - Van cổng điều khiển bằng tay có đường kính trong cửa nạp hoặc cửa thoát trên 5 cm nhưng không quá 40 cm:"}
+{"id": "bieu:84812011#1", "text": "- - - Bằng sắt hoặc thép"}
+{"id": "bieu:84812019#1", "text": "- - - Loại khác"}
+{"id": "bieu:84812020#1", "text": "- - Bằng đồng hoặc hợp kim đồng, có đường kính trong không quá 2,5 cm, hoặc bằng plastic, có đường kính trong từ 1 cm đến 2,5 cm"}
+{"id": "bieu:84812090#1", "text": "- - Loại khác"}
+{"id": "bieu:848130#1", "text": "- Van kiểm tra (van một chiều):"}
+{"id": "bieu:84813010#1", "text": "- - Van cản, bằng gang đúc, có đường kính trong cửa nạp từ 4 cm đến 60 cm"}
+{"id": "bieu:84813020#1", "text": "- - Bằng đồng hoặc hợp kim đồng, có đường kính trong từ 2,5 cm trở xuống"}
+{"id": "bieu:84813040#1", "text": "- - Bằng plastic, có đường kính trong từ 1cm đến 2,5 cm"}
+{"id": "bieu:84813090#1", "text": "- - Loại khác"}
+{"id": "bieu:848140#1", "text": "- Van an toàn hoặc van xả:"}
+{"id": "bieu:84814010#1", "text": "- - Bằng đồng hoặc hợp kim đồng, có đường kính trong từ 2,5 cm trở xuống"}
+{"id": "bieu:84814030#1", "text": "- - Bằng plastic, có đường kính trong từ 1cm đến 2,5 cm"}
+{"id": "bieu:84814090#1", "text": "- - Loại khác"}
+{"id": "bieu:848180#1", "text": "- Thiết bị khác:"}
+{"id": "bieu:848180:td1#1", "text": "- - Van dùng cho săm:"}
+{"id": "bieu:84818011#1", "text": "- - - Bằng đồng hoặc hợp kim đồng"}
+{"id": "bieu:84818012#1", "text": "- - - Bằng vật liệu khác"}
+{"id": "bieu:848180:td2#1", "text": "- - Van dùng cho lốp không săm:"}
+{"id": "bieu:84818013#1", "text": "- - - Bằng đồng hoặc hợp kim đồng"}
+{"id": "bieu:84818014#1", "text": "- - - Bằng vật liệu khác"}
+{"id": "bieu:8481802#1", "text": "- - Van xi lanh khí dầu mỏ hóa lỏng (LPG) bằng đồng hoặc hợp kim đồng:"}
+{"id": "bieu:84818021#1", "text": "- - - Có đường kính cửa nạp hoặc cửa thoát không quá 2,5 cm"}
+{"id": "bieu:84818022#1", "text": "- - - Có đường kính cửa nạp hoặc cửa thoát trên 2,5 cm"}
+{"id": "bieu:84818030#1", "text": "- - Van, đã hoặc chưa lắp bộ phận đánh lửa điện từ, dùng cho các bếp nấu hoặc bếp có lò nướng bằng ga"}
+{"id": "bieu:8481804#1", "text": "- - Van cho chai chất lỏng có ga; van cho bộ phận rót bia hoạt động bằng ga:"}
+{"id": "bieu:84818041#1", "text": "- - - Bằng plastic, có đường kính trong từ 1cm đến 2,5 cm"}
+{"id": "bieu:84818049#1", "text": "- - - Loại khác"}
+{"id": "bieu:8481805#1", "text": "- - Van và vòi có khoang pha trộn lưu chất:"}
+{"id": "bieu:84818051#1", "text": "- - - Bằng plastic, có đường kính trong từ 1cm đến 2,5 cm"}
+{"id": "bieu:84818059#1", "text": "- - - Loại khác"}
+{"id": "bieu:848180:td3#1", "text": "- - Van đường ống nước:"}
+{"id": "bieu:848180:td3:td1#1", "text": "- - - Van cổng, bằng gang đúc, có đường kính trong từ 4 cm trở lên; van bướm, bằng gang đúc, có đường kính trong từ 8 cm trở lên:"}
+{"id": "bieu:84818061#1", "text": "- - - - Van cổng điều khiển bằng tay có đường kính trong trên 5 cm nhưng không quá 40 cm"}
+{"id": "bieu:84818062#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84818063#1", "text": "- - - Loại khác"}
+{"id": "bieu:848180:td4#1", "text": "- - Núm uống nước dùng cho lợn:"}
+{"id": "bieu:84818064#1", "text": "- - - Bằng plastic và có đường kính trong từ 1 cm đến 2,5 cm (SEN)"}
+{"id": "bieu:84818065#1", "text": "- - - Loại khác (SEN)"}
+{"id": "bieu:848180:td5#1", "text": "- - Van nối có núm:"}
+{"id": "bieu:84818066#1", "text": "- - - Bằng plastic và có đường kính trong từ 1 cm đến 2,5 cm"}
+{"id": "bieu:84818067#1", "text": "- - - Loại khác"}
+{"id": "bieu:848180:td6#1", "text": "- - Loại khác:"}
+{"id": "bieu:848180:td6:td1#1", "text": "- - - Van bi:"}
+{"id": "bieu:84818071#1", "text": "- - - - Bằng plastic và có đường kính trong từ 1 cm đến 2,5 cm"}
+{"id": "bieu:84818072#1", "text": "- - - - Loại khác"}
+{"id": "bieu:848180:td6:td2#1", "text": "- - - Van cổng, điều khiển bằng tay, bằng sắt hoặc thép:"}
+{"id": "bieu:84818073#1", "text": "- - - - Có đường kính trong cửa nạp và cửa thoát trên 5 cm nhưng không quá 40 cm"}
+{"id": "bieu:84818074#1", "text": "- - - - Có đường kính trong cửa nạp và cửa thoát trên 40 cm"}
+{"id": "bieu:84818077#1", "text": "- - - - Có đường kính trong cửa nạp và cửa thoát không quá 5 cm"}
+{"id": "bieu:848180:td6:td3#1", "text": "- - - Van nhiều cửa:"}
+{"id": "bieu:84818078#1", "text": "- - - - Bằng plastic và có đường kính trong từ 1 cm đến 2,5 cm"}
+{"id": "bieu:84818079#1", "text": "- - - - Loại khác"}
+{"id": "bieu:848180:td6:td4#1", "text": "- - - Van điều khiển bằng khí nén:"}
+{"id": "bieu:84818081#1", "text": "- - - - Bằng plastic và có đường kính trong từ 1 cm đến 2,5 cm"}
+{"id": "bieu:84818082#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84818083#1", "text": "- - - Van ngắt nhiên liệu bằng plastic dùng cho xe thuộc nhóm 87.02, 87.03 hoặc 87.04, với đường kính trong cửa nạp dưới 1cm"}
+{"id": "bieu:84818084#1", "text": "- - - Van ngắt nhiên liệu bằng plastic dùng cho xe thuộc nhóm 87.02, 87.03 hoặc 87.04, với đường kính trong cửa nạp từ 1cm đến 2,5 cm"}
+{"id": "bieu:84818093#1", "text": "- - - Van ngắt nhiên liệu bằng vật liệu khác dùng cho xe thuộc nhóm 87.02, 87.03 hoặc 87.04"}
+{"id": "bieu:848180:td6:td5#1", "text": "- - - Van plastic khác:"}
+{"id": "bieu:84818094#1", "text": "- - - - Có đường kính trong cửa nạp dưới 1 cm"}
+{"id": "bieu:84818095#1", "text": "- - - - Có đường kính trong cửa nạp từ 1 cm đến 2,5 cm"}
+{"id": "bieu:84818096#1", "text": "- - - - Có đường kính trong cửa nạp trên 2,5 cm"}
+{"id": "bieu:84818097#1", "text": "- - - Loại khác, điều khiển bằng tay, khối lượng dưới 3 kg, đã được xử lý bề mặt hoặc làm bằng thép không gỉ hoặc niken"}
+{"id": "bieu:848180:td6:td6#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84818098#1", "text": "- - - - Vòi nước bằng đồng hoặc hợp kim đồng, có đường kính trong từ 2,5 cm trở xuống"}
+{"id": "bieu:84818099#1", "text": "- - - - Loại khác"}
+{"id": "bieu:848190#1", "text": "- Bộ phận:"}
+{"id": "bieu:84819010#1", "text": "- - Vỏ của van cổng hoặc van cống có đường kính trong cửa nạp hoặc cửa thoát trên 50 mm nhưng không quá 400 mm"}
+{"id": "bieu:8481902#1", "text": "- - Dùng cho vòi, van các loại (trừ van dùng cho săm và lốp không săm) và các thiết bị tương tự có đường kính trong từ 25 mm trở xuống:"}
+{"id": "bieu:84819021#1", "text": "- - - Thân, dùng cho vòi nước"}
+{"id": "bieu:84819022#1", "text": "- - - Thân, dùng cho van xi lanh khí dầu mỏ hoá lỏng (LPG)"}
+{"id": "bieu:84819023#1", "text": "- - - Thân, loại khác"}
+{"id": "bieu:84819029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8481903#1", "text": "- - Thân hoặc đầu van của săm hoặc lốp không săm:"}
+{"id": "bieu:84819031#1", "text": "- - - Bằng đồng hoặc hợp kim đồng"}
+{"id": "bieu:84819039#1", "text": "- - - Loại khác"}
+{"id": "bieu:8481904#1", "text": "- - Lõi van của săm hoặc lốp không săm:"}
+{"id": "bieu:84819041#1", "text": "- - - Bằng đồng hoặc hợp kim đồng"}
+{"id": "bieu:84819049#1", "text": "- - - Loại khác"}
+{"id": "bieu:84819090#1", "text": "- - Loại khác"}
+{"id": "bieu:8482#1", "text": "Ổ bi hoặc ổ đũa"}
+{"id": "bieu:848210#1", "text": "- Ổ bi"}
+{"id": "bieu:84821000#1", "text": "- Ổ bi"}
+{"id": "bieu:848220#1", "text": "- Ổ đũa côn, kể cả cụm linh kiện vành côn và đũa côn"}
+{"id": "bieu:84822000#1", "text": "- Ổ đũa côn, kể cả cụm linh kiện vành côn và đũa côn"}
+{"id": "bieu:848230#1", "text": "- Ổ đũa cầu"}
+{"id": "bieu:84823000#1", "text": "- Ổ đũa cầu"}
+{"id": "bieu:848240#1", "text": "- Ổ đũa kim, kể cả lồng (cage) và đũa kim đã lắp ráp"}
+{"id": "bieu:84824000#1", "text": "- Ổ đũa kim, kể cả lồng (cage) và đũa kim đã lắp ráp"}
+{"id": "bieu:848250#1", "text": "- Các loại ổ đũa hình trụ khác, kể cả lồng (cage) và đũa đã lắp rắp"}
+{"id": "bieu:84825000#1", "text": "- Các loại ổ đũa hình trụ khác, kể cả lồng (cage) và đũa đã lắp rắp"}
+{"id": "bieu:848280#1", "text": "- Loại khác, kể cả ổ kết hợp bi cầu/bi đũa"}
+{"id": "bieu:84828000#1", "text": "- Loại khác, kể cả ổ kết hợp bi cầu/bi đũa"}
+{"id": "bieu:84829#1", "text": "- Bộ phận:"}
+{"id": "bieu:848291#1", "text": "- - Bi, kim và đũa"}
+{"id": "bieu:84829100#1", "text": "- - Bi, kim và đũa"}
+{"id": "bieu:848299#1", "text": "- - Loại khác"}
+{"id": "bieu:84829900#1", "text": "- - Loại khác"}
+{"id": "bieu:8483#1", "text": "Trục truyền động (kể cả trục cam và trục khuỷu) và tay biên; thân ổ và gối đỡ trục dùng ổ trượt; bánh răng và cụm bánh răng; vít bi hoặc vít đũa; hộp số và các cơ cấu điều tốc khác, kể cả bộ biến đổi mô men xoắn; bánh đà và ròng rọc, kể cả khối puli; ly hợp và khớp nối trục (kể cả khớp nối vạn năng)"}
+{"id": "bieu:848310#1", "text": "- Trục truyền động (kể cả trục cam và trục khuỷu) và tay biên:"}
+{"id": "bieu:84831010#1", "text": "- - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30"}
+{"id": "bieu:8483102#1", "text": "- - Trục cam và trục khuỷu dùng cho động cơ xe của Chương 87:"}
+{"id": "bieu:84831024#1", "text": "- - - Dùng cho xe thuộc nhóm 87.11"}
+{"id": "bieu:8483102:td1#1", "text": "- - - Loại khác:"}
+{"id": "bieu:84831025#1", "text": "- - - - Cho xe có dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:84831026#1", "text": "- - - - Cho xe có dung tích xi lanh trên 2.000 cc đến 3.000 cc"}
+{"id": "bieu:84831027#1", "text": "- - - - Cho xe có dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8483103#1", "text": "- - Dùng cho động cơ máy thủy:"}
+{"id": "bieu:84831031#1", "text": "- - - Công suất không quá 22,38 kW"}
+{"id": "bieu:84831039#1", "text": "- - - Loại khác"}
+{"id": "bieu:84831090#1", "text": "- - Loại khác"}
+{"id": "bieu:848320#1", "text": "- Thân ổ, lắp ổ bi hoặc ổ đũa:"}
+{"id": "bieu:84832020#1", "text": "- - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30"}
+{"id": "bieu:84832030#1", "text": "- - Dùng cho động cơ xe của Chương 87"}
+{"id": "bieu:84832090#1", "text": "- - Loại khác"}
+{"id": "bieu:848330#1", "text": "- Thân ổ, không lắp ổ bi hoặc ổ đũa; gối đỡ trục dùng ổ trượt:"}
+{"id": "bieu:84833030#1", "text": "- - Dùng cho động cơ xe của Chương 87"}
+{"id": "bieu:84833090#1", "text": "- - Loại khác"}
+{"id": "bieu:848340#1", "text": "- Bộ bánh răng và cụm bánh răng ăn khớp, trừ bánh xe có răng, đĩa xích và các bộ phận truyền chuyển động ở dạng riêng biệt; vít bi hoặc vít đũa; hộp số và các cơ cấu điều tốc khác, kể cả bộ biến đổi mô men xoắn:"}
+{"id": "bieu:84834020#1", "text": "- - Dùng cho tàu thuyền"}
+{"id": "bieu:84834030#1", "text": "- - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30"}
+{"id": "bieu:84834040#1", "text": "- - Dùng cho động cơ của xe của Chương 87"}
+{"id": "bieu:84834090#1", "text": "- - Loại khác"}
+{"id": "bieu:848350#1", "text": "- Bánh đà và ròng rọc, kể cả khối puli"}
+{"id": "bieu:84835000#1", "text": "- Bánh đà và ròng rọc, kể cả khối puli"}
+{"id": "bieu:848360#1", "text": "- Ly hợp và khớp nối trục (kể cả khớp nối vạn năng)"}
+{"id": "bieu:84836000#1", "text": "- Ly hợp và khớp nối trục (kể cả khớp nối vạn năng)"}
+{"id": "bieu:848390#1", "text": "- Bánh xe có răng, đĩa xích và các bộ phận truyền chuyển động riêng biệt; các bộ phận:"}
+{"id": "bieu:8483901#1", "text": "- - Bộ phận của hàng hóa thuộc phân nhóm 8483.10:"}
+{"id": "bieu:84839011#1", "text": "- - - Dùng cho xe kéo thuộc phân nhóm 8701.10 hoặc 8701.91 đến 8701.95"}
+{"id": "bieu:84839013#1", "text": "- - - Dùng cho xe kéo khác thuộc nhóm 87.01"}
+{"id": "bieu:84839014#1", "text": "- - - Dùng cho hàng hóa thuộc nhóm 87.11"}
+{"id": "bieu:84839015#1", "text": "- - - Dùng cho hàng hóa khác thuộc Chương 87"}
+{"id": "bieu:84839019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8483909#1", "text": "- - Loại khác:"}
+{"id": "bieu:84839091#1", "text": "- - - Dùng cho hàng hóa thuộc phân nhóm 8701.10 hoặc 8701.91 đến 8701.95"}
+{"id": "bieu:84839093#1", "text": "- - - Dùng cho xe kéo khác thuộc nhóm 87.01"}
+{"id": "bieu:84839094#1", "text": "- - - Dùng cho hàng hóa thuộc nhóm 87.11"}
+{"id": "bieu:84839095#1", "text": "- - - Dùng cho hàng hóa khác thuộc Chương 87"}
+{"id": "bieu:84839099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8484#1", "text": "Đệm và gioăng tương tự làm bằng tấm kim loại mỏng kết hợp với các vật liệu khác hoặc bằng hai hoặc nhiều lớp kim loại; bộ hoặc một số chủng loại đệm và gioăng tương tự, thành phần khác nhau, được đóng trong các túi, bao hoặc đóng gói tương tự; bộ làm kín kiểu cơ khí"}
+{"id": "bieu:848410#1", "text": "- Đệm và gioăng tương tự làm bằng tấm kim loại mỏng kết hợp với các vật liệu khác hoặc bằng hai hoặc nhiều lớp kim loại"}
+{"id": "bieu:84841000#1", "text": "- Đệm và gioăng tương tự làm bằng tấm kim loại mỏng kết hợp với các vật liệu khác hoặc bằng hai hoặc nhiều lớp kim loại"}
+{"id": "bieu:848420#1", "text": "- Bộ làm kín kiểu cơ khí"}
+{"id": "bieu:84842000#1", "text": "- Bộ làm kín kiểu cơ khí"}
+{"id": "bieu:848490#1", "text": "- Loại khác"}
+{"id": "bieu:84849000#1", "text": "- Loại khác"}
+{"id": "bieu:8485#1", "text": "Máy móc sử dụng công nghệ sản xuất bồi đắp"}
+{"id": "bieu:848510#1", "text": "- Bằng lắng đọng kim loại"}
+{"id": "bieu:84851000#1", "text": "- Bằng lắng đọng kim loại"}
+{"id": "bieu:848520#1", "text": "- Bằng lắng đọng plastic hoặc cao su"}
+{"id": "bieu:84852000#1", "text": "- Bằng lắng đọng plastic hoặc cao su"}
+{"id": "bieu:848530#1", "text": "- Bằng lắng đọng thạch cao, xi măng, gốm hoặc thủy tinh:"}
+{"id": "bieu:84853010#1", "text": "- - Bằng lắng đọng thủy tinh"}
+{"id": "bieu:84853090#1", "text": "- - Loại khác"}
+{"id": "bieu:848580#1", "text": "- Loại khác"}
+{"id": "bieu:84858000#1", "text": "- Loại khác"}
+{"id": "bieu:848590#1", "text": "- Bộ phận:"}
+{"id": "bieu:84859010#1", "text": "- - Của phân nhóm 8485.20.00"}
+{"id": "bieu:84859090#1", "text": "- - Loại khác"}
+{"id": "bieu:8486#1", "text": "Máy và thiết bị chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất các khối bán dẫn hoặc tấm bán dẫn mỏng, linh kiện bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt; máy và thiết bị nêu ở Chú giải 11 (C) của Chương này; bộ phận và phụ kiện"}
+{"id": "bieu:848610#1", "text": "- Máy và thiết bị để sản xuất khối hoặc tấm bán dẫn mỏng:"}
+{"id": "bieu:84861010#1", "text": "- - Thiết bị làm nóng nhanh tấm bán dẫn mỏng"}
+{"id": "bieu:84861020#1", "text": "- - Máy làm khô bằng phương pháp quay ly tâm để chế tạo tấm bán dẫn mỏng"}
+{"id": "bieu:84861030#1", "text": "- - Máy công cụ để gia công mọi vật liệu bằng cách bóc tách vật liệu, bằng quy trình sử dụng tia laser hoặc tia sáng khác hoặc chùm phô-tông trong sản xuất tấm bán dẫn mỏng"}
+{"id": "bieu:84861040#1", "text": "- - Máy và thiết bị để cắt khối bán dẫn đơn tinh thể thành các lớp, hoặc cưa miếng mỏng đơn tinh thể thành các chip"}
+{"id": "bieu:84861050#1", "text": "- - Máy mài, đánh bóng và phủ dùng trong chế tạo tấm bán dẫn mỏng"}
+{"id": "bieu:84861060#1", "text": "- - Thiết bị làm phát triển hoặc kéo khối bán dẫn đơn tinh thể"}
+{"id": "bieu:84861090#1", "text": "- - Loại khác"}
+{"id": "bieu:848620#1", "text": "- Máy và thiết bị để sản xuất linh kiện bán dẫn hoặc mạch điện tử tích hợp:"}
+{"id": "bieu:8486201#1", "text": "- - Thiết bị tạo lớp màng mỏng:"}
+{"id": "bieu:84862011#1", "text": "- - - Thiết bị kết tủa khí hóa dùng cho ngành sản xuất bán dẫn"}
+{"id": "bieu:84862012#1", "text": "- - - Máy kết tủa epitaxi dùng cho các tấm bán dẫn mỏng; thiết bị để tạo lớp phủ nhũ tương in ảnh lên các tấm bán dẫn mỏng bằng phương pháp quay"}
+{"id": "bieu:84862013#1", "text": "- - - Thiết bị tạo kết tủa vật lý bằng phương pháp phun phủ lên các tấm bán dẫn mỏng; thiết bị lắng đọng vật lý dùng cho sản xuất bán dẫn"}
+{"id": "bieu:84862019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8486202#1", "text": "- - Thiết bị tạo hợp kim hóa:"}
+{"id": "bieu:84862021#1", "text": "- - - Máy cấy ghép ion cho quá trình xử lý vật liệu bán dẫn"}
+{"id": "bieu:84862029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8486203#1", "text": "- - Thiết bị tẩy rửa và khắc axit:"}
+{"id": "bieu:84862031#1", "text": "- - - Máy dùng tia sáng để làm sạch và tẩy rửa chất bẩn bám trên các đầu chân dẫn điện kim loại của các cụm linh kiện bán dẫn trước khi tiến hành điện phân; dụng cụ phun dùng để khắc axit, tẩy rửa hoặc làm sạch các tấm bán dẫn mỏng"}
+{"id": "bieu:84862032#1", "text": "- - - Thiết bị sử dụng cho các bản mẫu khắc khô trên vật liệu bán dẫn"}
+{"id": "bieu:84862033#1", "text": "- - - Thiết bị để khắc axit ướt, hiện ảnh, tẩy rửa hoặc làm sạch các tấm bán dẫn mỏng"}
+{"id": "bieu:84862039#1", "text": "- - - Loại khác"}
+{"id": "bieu:8486204#1", "text": "- - Thiết bị in ly tô:"}
+{"id": "bieu:84862041#1", "text": "- - - Thiết bị in trực tiếp lên tấm bán dẫn mỏng"}
+{"id": "bieu:84862042#1", "text": "- - - Thiết bị hiệu chỉnh vị trí mẫu theo bước và lặp lại"}
+{"id": "bieu:84862049#1", "text": "- - - Loại khác"}
+{"id": "bieu:8486205#1", "text": "- - Thiết bị xử lý các tấm bán dẫn mỏng đã được phơi sáng hiện ảnh:"}
+{"id": "bieu:84862051#1", "text": "- - - Thiết bị khắc để đánh dấu hoặc khắc vạch lên các tấm bán dẫn mỏng"}
+{"id": "bieu:84862059#1", "text": "- - - Loại khác"}
+{"id": "bieu:8486209#1", "text": "- - Loại khác:"}
+{"id": "bieu:84862091#1", "text": "- - - Máy cắt laser để cắt các đường tiếp xúc bằng các chùm tia laser trong các sản phẩm bán dẫn"}
+{"id": "bieu:84862092#1", "text": "- - - Máy uốn, gấp và làm thẳng các đầu chân dẫn điện của bán dẫn"}
+{"id": "bieu:84862093#1", "text": "- - - Lò sấy và lò luyện dùng điện trở sử dụng trong sản xuất linh kiện bán dẫn trên các tấm bán dẫn mỏng"}
+{"id": "bieu:84862094#1", "text": "- - - Lò sấy và lò luyện hoạt động bằng hiệu ứng cảm ứng điện hoặc điện môi dùng cho sản xuất linh kiện bán dẫn trên các tấm bán dẫn mỏng"}
+{"id": "bieu:84862095#1", "text": "- - - Máy tự động dịch chuyển hoặc bóc tách các linh kiện hoặc phần tiếp xúc trên các nguyên liệu bán dẫn"}
+{"id": "bieu:84862099#1", "text": "- - - Loại khác"}
+{"id": "bieu:848630#1", "text": "- Máy và thiết bị dùng để sản xuất màn hình dẹt:"}
+{"id": "bieu:84863010#1", "text": "- - Thiết bị khắc axit bằng phương pháp khô lên tấm nền của màn hình dẹt"}
+{"id": "bieu:84863020#1", "text": "- - Thiết bị khắc axit bằng phương pháp ướt, hiện ảnh, tẩy rửa hoặc làm sạch màn hình dẹt"}
+{"id": "bieu:84863030#1", "text": "- - Thiết bị kết tủa và bay hơi dùng để sản xuất màn hình dẹt; thiết bị để tạo phủ lớp nhũ tương cảm quang lên các nền của màn hình dẹt bằng phương pháp quay; thiết bị tạo kết tủa vật lý lên các lớp nền của màn hình dẹt"}
+{"id": "bieu:84863090#1", "text": "- - Loại khác"}
+{"id": "bieu:848640#1", "text": "- Máy và thiết bị nêu tại Chú giải 11 (C) Chương này:"}
+{"id": "bieu:84864010#1", "text": "- - Máy phay bằng chùm tia ion hội tụ để sản xuất hoặc sửa chữa màn và lưới quang của các định dạng trên linh kiện bán dẫn"}
+{"id": "bieu:84864020#1", "text": "- - Thiết bị gắn khuôn, nối băng tự động, nối dây và bọc nhựa để lắp ráp các chất bán dẫn; máy tự động để dịch chuyển, xử lý và kẹp giữ các tấm bán dẫn mỏng, các khung miếng mỏng, hộp mỏng và vật liệu khác dùng cho thiết bị bán dẫn"}
+{"id": "bieu:84864030#1", "text": "- - Khuôn để sản xuất linh kiện bán dẫn"}
+{"id": "bieu:84864040#1", "text": "- - Kính hiển vi quang học soi nổi được lắp với thiết bị chuyên dùng để kẹp giữ và dịch chuyển tấm bán dẫn bản mỏng hoặc tấm lưới bán dẫn"}
+{"id": "bieu:84864050#1", "text": "- - Kính hiển vi chụp ảnh được lắp với thiết bị chuyên dùng để kẹp giữ và dịch chuyển tấm bán dẫn bản mỏng hoặc tấm lưới bán dẫn"}
+{"id": "bieu:84864060#1", "text": "- - Kính hiển vi điện tử được lắp với thiết bị chuyên dùng để kẹp giữ và dịch chuyển tấm bán dẫn bản mỏng hoặc tấm lưới bán dẫn"}
+{"id": "bieu:84864070#1", "text": "- - Thiết bị tạo mẫu dùng cho quá trình tạo màn (khuôn in) hoặc lưới quang trên các tấm nền phủ lớp cản quang trong quá trình khắc"}
+{"id": "bieu:84864090#1", "text": "- - Loại khác"}
+{"id": "bieu:848690#1", "text": "- Bộ phận và phụ kiện:"}
+{"id": "bieu:8486901#1", "text": "- - Của máy móc và thiết bị để sản xuất khối hoặc tấm bán dẫn mỏng:"}
+{"id": "bieu:84869011#1", "text": "- - - Của thiết bị nung nóng nhanh tấm bán dẫn mỏng"}
+{"id": "bieu:84869012#1", "text": "- - - Của thiết bị làm khô bằng phương pháp quay dùng cho quá trình gia công tấm bản mỏng"}
+{"id": "bieu:84869013#1", "text": "- - - Của máy công cụ để gia công mọi vật liệu bằng cách bóc tách vật liệu, bằng quy trình sử dụng tia laser hoặc tia sáng khác hoặc chùm phô-tông trong sản xuất tấm bán dẫn mỏng"}
+{"id": "bieu:8486901:td1#1", "text": "- - - Của máy dùng để cắt khối bán dẫn đơn tinh thể thành các lớp, hoặc cưa miếng mỏng đơn tinh thể thành các chip:"}
+{"id": "bieu:84869014#1", "text": "- - - - Bộ phận kẹp dụng cụ và đầu cắt ren tự mở; bộ phận kẹp sản phẩm; đầu chia độ và những bộ phận phụ trợ đặc biệt khác dùng cho máy công cụ"}
+{"id": "bieu:84869015#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84869016#1", "text": "- - - Của máy mài, đánh bóng và mài rà dùng cho quá trình sản xuất tấm bán dẫn mỏng"}
+{"id": "bieu:84869017#1", "text": "- - - Của thiết bị làm phát triển hoặc kéo dài khối bán dẫn đơn tinh thể"}
+{"id": "bieu:84869019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8486902#1", "text": "- - Của máy và thiết bị sản xuất linh kiện bán dẫn hoặc mạch điện tử tích hợp:"}
+{"id": "bieu:84869021#1", "text": "- - - Của thiết bị kết tủa và bay hơi dùng cho sản xuất bán dẫn"}
+{"id": "bieu:84869022#1", "text": "- - - Của máy kết tủa epitaxi dùng cho các tấm bán dẫn mỏng; của thiết bị để tạo lớp phủ nhũ tương cảm quang in ảnh lên các tấm bán dẫn mỏng bằng phương pháp quay"}
+{"id": "bieu:84869023#1", "text": "- - - Của máy cấy ghép ion cho quá trình xử lý vật liệu bán dẫn; của thiết bị tạo kết tủa vật lý bằng phương pháp phun phủ lên tấm bán dẫn mỏng; của thiết bị để lắng đọng vật lý cho sản xuất bán dẫn; của thiết bị ghi trực tiếp lên tấm bán dẫn mỏng, thiết bị hiệu chỉnh vị trí mẫu theo bước và lặp lại và thiết bị in ly tô khác"}
+{"id": "bieu:8486902:td1#1", "text": "- - - Của dụng cụ phun dùng để khắc axit, tẩy rửa hoặc làm sạch các tấm bán dẫn mỏng; của thiết bị để khắc axit ướt, hiện ảnh, tẩy rửa hoặc làm sạch các tấm bán dẫn mỏng; của các bản mẫu khắc khô trên vật liệu bán dẫn:"}
+{"id": "bieu:84869024#1", "text": "- - - - Bộ phận kẹp dụng cụ và đầu cắt ren tự mở; bộ phận kẹp sản phẩm; đầu chia độ và những bộ phận phụ trợ đặc biệt khác dùng cho máy công cụ"}
+{"id": "bieu:84869025#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8486902:td2#1", "text": "- - - Của máy khắc để đánh dấu hoặc khắc vạch lên các tấm bán dẫn mỏng; của máy cắt laser để cắt các đường tiếp xúc bằng các chùm tia laser trong các sản phẩm bán dẫn; của máy uốn, gấp và làm thẳng các đầu chân dẫn điện của bán dẫn:"}
+{"id": "bieu:84869026#1", "text": "- - - - Bộ phận kẹp dụng cụ và đầu cắt ren tự mở; bộ phận kẹp sản phẩm; đầu chia độ và những bộ phận phụ trợ đặc biệt khác dùng cho máy công cụ"}
+{"id": "bieu:84869027#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84869028#1", "text": "- - - Của lò sấy và lò luyện dùng điện trở sử dụng trong sản xuất linh kiện bán dẫn trên tấm bán dẫn mỏng; của lò sấy và lò luyện hoạt động bằng hiệu ứng cảm ứng điện hoặc điện môi dùng trong sản xuất linh kiện bán dẫn trên tấm bán dẫn mỏng"}
+{"id": "bieu:84869029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8486903#1", "text": "- - Của máy và thiết bị sản xuất màn hình dẹt:"}
+{"id": "bieu:84869031#1", "text": "- - - Của thiết bị để khắc axit bằng phương pháp khô lên các tấm nền của màn hình dẹt"}
+{"id": "bieu:8486903:td1#1", "text": "- - - Của thiết bị khắc axit bằng phương pháp ướt, máy điện ảnh, thiết bị tẩy rửa hoặc làm sạch màn hình dẹt:"}
+{"id": "bieu:84869032#1", "text": "- - - - Bộ phận kẹp dụng cụ và đầu cắt ren tự mở; bộ phận kẹp sản phẩm; đầu chia độ và những bộ phận phụ trợ đặc biệt khác dùng cho máy công cụ"}
+{"id": "bieu:84869033#1", "text": "- - - - Loại khác"}
+{"id": "bieu:84869034#1", "text": "- - - Của thiết bị kết tủa và bay hơi dùng để sản xuất màn hình dẹt"}
+{"id": "bieu:84869035#1", "text": "- - - Của thiết bị để tạo lớp phủ nhũ tương cảm quang lên tấm nền của màn hình dẹt"}
+{"id": "bieu:84869036#1", "text": "- - - Của thiết bị để tạo kết tủa vật lý lên các đế của màn hình dẹt"}
+{"id": "bieu:84869039#1", "text": "- - - Loại khác"}
+{"id": "bieu:8486904#1", "text": "- - Của máy hoặc thiết bị nêu tại Chú giải 11 (C) của Chương này:"}
+{"id": "bieu:84869041#1", "text": "- - - Của máy phay bằng chùm tia ion hội tụ để sản xuất hoặc sửa chữa màn và lưới quang của các định dạng trên linh kiện bán dẫn"}
+{"id": "bieu:84869042#1", "text": "- - - Của thiết bị gắn khuôn, nối băng tự động, nối dây và bọc nhựa để lắp ráp các chất bán dẫn"}
+{"id": "bieu:84869043#1", "text": "- - - Của máy tự động để dịch chuyển, xử lý và kẹp giữ các tấm bán dẫn mỏng, các khung miếng mỏng, hộp mỏng và vật liệu khác dùng cho thiết bị bán dẫn"}
+{"id": "bieu:84869044#1", "text": "- - - Của kính hiển vi quang học soi nổi và kính hiển vi chụp ảnh được lắp với thiết bị chuyên dùng để kẹp giữ và dịch chuyển tấm bán dẫn bản mỏng hoặc tấm lưới bán dẫn"}
+{"id": "bieu:84869045#1", "text": "- - - Của kính hiển vi điện tử được lắp với thiết bị chuyên dùng để kẹp giữ và dịch chuyển tấm bán dẫn bản mỏng hoặc tấm lưới bán dẫn"}
+{"id": "bieu:84869046#1", "text": "- - - Của thiết bị tạo mẫu dùng cho quá trình tạo màn (khuôn in) hoặc lưới quang trên các đế phủ lớp cản quang trong quá trình khắc, kể cả mạch in đã lắp ráp"}
+{"id": "bieu:84869049#1", "text": "- - - Loại khác"}
+{"id": "bieu:8487#1", "text": "Phụ tùng máy móc, không bao gồm đầu nối điện, màng ngăn, cuộn, công tắc điện hoặc các phụ tùng điện khác, không được ghi hoặc chi tiết ở nơi khác trong Chương này"}
+{"id": "bieu:848710#1", "text": "- Chân vịt của tàu hoặc thuyền và cánh của chân vịt"}
+{"id": "bieu:84871000#1", "text": "- Chân vịt của tàu hoặc thuyền và cánh của chân vịt"}
+{"id": "bieu:848790#1", "text": "- Loại khác"}
+{"id": "bieu:84879000#1", "text": "- Loại khác"}

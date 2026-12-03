@@ -1,0 +1,160 @@
+{"id": "chuong:84#1", "text": "Chương 84: Lò phản ứng hạt nhân, nồi hơi, máy và thiết bị cơ khí; các bộ phận của chúng"}
+{"id": "chuong:84:cg:1#1", "text": "1. Chương này không bao gồm:"}
+{"id": "chuong:84:cg:1:a#1", "text": "(a) Đá nghiền, đá mài hoặc các sản phẩm khác của Chương 68;"}
+{"id": "chuong:84:cg:1:b#1", "text": "(b) Máy móc hoặc thiết bị (ví dụ, bơm) bằng vật liệu gốm sứ và các bộ phận bằng gốm sứ của máy hoặc thiết bị bằng vật liệu bất kỳ (Chương 69);"}
+{"id": "chuong:84:cg:1:c#1", "text": "(c) Đồ thủy tinh dùng cho phòng thí nghiệm (nhóm 70.17); "}
+{"id": "chuong:84:cg:1:c#2", "text": "máy, thiết bị hoặc các sản phẩm khác dùng cho các mục đích kỹ thuật hoặc các bộ phận của chúng, bằng thủy tinh (nhóm 70.19 hoặc 70.20);"}
+{"id": "chuong:84:cg:1:d#1", "text": "(d) Các sản phẩm thuộc nhóm 73.21 hoặc 73.22 hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (từ Chương 74 đến Chương 76 hoặc từ Chương 78 đến Chương 81);"}
+{"id": "chuong:84:cg:1:e#1", "text": "(e) Máy hút bụi thuộc nhóm 85.08;"}
+{"id": "chuong:84:cg:1:f#1", "text": "(f) Thiết bị cơ điện gia dụng thuộc nhóm 85.09; "}
+{"id": "chuong:84:cg:1:f#2", "text": "camera kỹ thuật số thuộc nhóm 85.25;"}
+{"id": "chuong:84:cg:1:g#1", "text": "(g) Bộ tản nhiệt cho các hàng hóa của Phần XVII; "}
+{"id": "chuong:84:cg:1:g#2", "text": "hoặc"}
+{"id": "chuong:84:cg:1:h#1", "text": "(h) Máy quét sàn cơ khí thao tác bằng tay, không có động cơ (nhóm 96.03)."}
+{"id": "chuong:84:cg:2#1", "text": "2. Theo nội dung của Chú giải 3 Phần XVI và Chú giải 11 của Chương này, máy móc hoặc thiết bị thỏa mãn mô tả của một hoặc nhiều nhóm từ 84.01 đến 84.24, hoặc nhóm 84.86 và đồng thời thỏa mãn mô tả của một hoặc nhiều nhóm từ 84.25 đến 84.80 thì được phân loại vào một nhóm thích hợp trong số các nhóm từ 84.01 đến 84.24 hoặc 84.86, mà không được phân loại vào một trong các nhóm 84.25 đến 84.80."}
+{"id": "chuong:84:cg:2:A#1", "text": "(A) Tuy nhiên, nhóm 84.19 không bao gồm:"}
+{"id": "chuong:84:cg:2:A:i#1", "text": "(i) Máy ươm hạt giống, máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở (nhóm 84.36);"}
+{"id": "chuong:84:cg:2:A:ii#1", "text": "(ii) Máy làm ẩm hạt (nhóm 84.37);"}
+{"id": "chuong:84:cg:2:A:iii#1", "text": "(iii) Máy khuếch tán dùng để chiết xuất đường quả (nhóm 84.38);"}
+{"id": "chuong:84:cg:2:A:iv#1", "text": "(iv) Máy để xử lý nhiệt đối với sợi dệt, vải hoặc các sản phẩm dệt (nhóm 84.51); "}
+{"id": "chuong:84:cg:2:A:iv#2", "text": "hoặc"}
+{"id": "chuong:84:cg:2:A:v#1", "text": "(v) Thiết bị cho phòng thí nghiệm hoặc máy móc, thiết bị, được thiết kế để hoạt động bằng cơ khí, trong đó sự thay đổi nhiệt cho dù cần thiết chỉ là phần bổ sung."}
+{"id": "chuong:84:cg:2:B#1", "text": "(B) Nhóm 84.22 không bao gồm:"}
+{"id": "chuong:84:cg:2:B:i#1", "text": "(i) Máy khâu dùng để đóng túi hoặc các loại bao bì tương tự (nhóm 84.52); "}
+{"id": "chuong:84:cg:2:B:i#2", "text": "hoặc"}
+{"id": "chuong:84:cg:2:B:ii#1", "text": "(ii) Máy văn phòng thuộc nhóm 84.72."}
+{"id": "chuong:84:cg:2:C#1", "text": "(C) Nhóm 84.24 không bao gồm:"}
+{"id": "chuong:84:cg:2:C:i#1", "text": "(i) Máy in phun mực (nhóm 84.43); "}
+{"id": "chuong:84:cg:2:C:i#2", "text": "hoặc"}
+{"id": "chuong:84:cg:2:C:ii#1", "text": "(ii) Máy cắt bằng tia nước (nhóm 84.56)."}
+{"id": "chuong:84:cg:3#1", "text": "3. Máy công cụ để gia công loại vật liệu nào đó mà nó đáp ứng mô tả trong nhóm 84.56 và đồng thời đáp ứng mô tả trong nhóm 84.57, 84.58, 84.59, 84.60, 84.61, 84.64 hoặc 84.65 được phân loại trong nhóm 84.56."}
+{"id": "chuong:84:cg:4#1", "text": "4. Nhóm 84.57 chỉ áp dụng cho máy công cụ để gia công kim loại, trừ máy tiện (kể cả trung tâm gia công tiện), loại này có thể thực hiện được các kiểu thao tác gia công khác nhau:"}
+{"id": "chuong:84:cg:4:a#1", "text": "(a) bằng cách thay đổi công cụ công tác tự động từ hộp đựng hoặc tương tự theo đúng chương trình gia công (trung tâm gia công),"}
+{"id": "chuong:84:cg:4:b#1", "text": "(b) bằng việc sử dụng tự động, đồng thời hoặc tuần tự các đầu gia công tổ hợp khác nhau để tác động lên một vật gia công ở vị trí cố định (máy kết cấu nguyên khối (một vị trí gia công)), hoặc"}
+{"id": "chuong:84:cg:4:c#1", "text": "(c) bằng cách di chuyển tự động vật gia công đến các đầu gia công tổ hợp khác nhau (máy gia công chuyển dịch đa vị trí)."}
+{"id": "chuong:84:cg:5#1", "text": "5. Theo mục đích của nhóm 84.62, một \"dây chuyền xẻ cuộn\" dùng cho các sản phẩm dạng phẳng là một dây chuyền xử lý gồm một máy xả cuộn, một máy làm phẳng cuộn, một máy xẻ và máy quấn cuộn. "}
+{"id": "chuong:84:cg:5#2", "text": "Một “dây chuyền cắt xén thành đoạn” dùng cho các sản phẩm dạng phẳng là một dây chuyền xử lý bao gồm một máy xả cuộn, một máy làm phẳng cuộn và một máy cắt xén."}
+{"id": "chuong:84:cg:6#1", "text": "6."}
+{"id": "chuong:84:cg:6:A#1", "text": "(A) Theo mục đích của nhóm 84.71, khái niệm \"máy xử lý dữ liệu tự động\" là máy có khả năng:"}
+{"id": "chuong:84:cg:6:A:i#1", "text": "(i) Lưu trữ chương trình xử lý hoặc các chương trình và ít nhất lưu trữ các dữ liệu cần ngay cho việc thực hiện chương trình;"}
+{"id": "chuong:84:cg:6:A:ii#1", "text": "(ii) Lập chương trình tùy theo yêu cầu của người sử dụng;"}
+{"id": "chuong:84:cg:6:A:iii#1", "text": "(iii) Thực hiện các phép tính số học tùy theo yêu cầu của người sử dụng; "}
+{"id": "chuong:84:cg:6:A:iii#2", "text": "và"}
+{"id": "chuong:84:cg:6:A:iv#1", "text": "(iv) Thực hiện một chương trình xử lý đòi hỏi máy phải biến đổi quy trình thực hiện, bằng các quyết định lôgíc trong quá trình chạy chương trình, mà không có sự can thiệp của con người."}
+{"id": "chuong:84:cg:6:B#1", "text": "(B) Máy xử lý dữ liệu tự động có thể ở dạng hệ thống bao gồm một số lượng biến thiên các khối chức năng riêng biệt."}
+{"id": "chuong:84:cg:6:C#1", "text": "(C) Theo đoạn (D) và (E) dưới đây, khối chức năng được xem như là bộ phận của một hệ thống xử lý dữ liệu tự động nếu thỏa mãn tất cả các điều kiện sau:"}
+{"id": "chuong:84:cg:6:C:i#1", "text": "(i) Là loại chỉ sử dụng hoặc chủ yếu sử dụng trong hệ thống xử lý dữ liệu tự động;"}
+{"id": "chuong:84:cg:6:C:ii#1", "text": "(ii) Có khả năng kết nối với bộ xử lý trung tâm hoặc trực tiếp hoặc thông qua một hoặc nhiều khối chức năng khác; "}
+{"id": "chuong:84:cg:6:C:ii#2", "text": "và"}
+{"id": "chuong:84:cg:6:C:iii#1", "text": "(iii) Có khả năng tiếp nhận hoặc cung cấp dữ liệu theo định dạng (mã hoặc tín hiệu) mà hệ thống có thể sử dụng được."}
+{"id": "chuong:84:cg:6:C:ket#1", "text": "Những khối chức năng riêng biệt của máy xử lý dữ liệu tự động được phân loại vào nhóm 84.71.\n"}
+{"id": "chuong:84:cg:6:C:ket#2", "text": "Tuy nhiên, bàn phím, thiết bị nhập tọa độ X-Y và bộ (ổ) lưu trữ dạng đĩa đáp ứng các điều kiện của đoạn (C) (ii) và (C) (iii) ở trên, trong mọi trường hợp đều được phân loại như khối chức năng của nhóm 84.71."}
+{"id": "chuong:84:cg:6:D#1", "text": "(D) Nhóm 84.71 không bao gồm các hàng hóa sau đây khi nó được trình bày riêng rẽ, ngay cả khi nó đáp ứng tất cả các điều kiện trong Chú giải 6 (C) nêu trên:"}
+{"id": "chuong:84:cg:6:D:i#1", "text": "(i) Máy in, máy photocopy, máy fax, có hoặc không liên hợp;"}
+{"id": "chuong:84:cg:6:D:ii#1", "text": "(ii) Thiết bị truyền dẫn hoặc nhận âm thanh, hình ảnh hoặc dữ liệu khác, kể cả thiết bị để giao tiếp trong mạng có dây hoặc không dây (như mạng nội bộ hoặc diện rộng);"}
+{"id": "chuong:84:cg:6:D:iii#1", "text": "(iii) Loa và micro;"}
+{"id": "chuong:84:cg:6:D:iv#1", "text": "(iv) Camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh;"}
+{"id": "chuong:84:cg:6:D:v#1", "text": "(v) Màn hình và máy chiếu, không kết hợp thiết bị thu truyền hình."}
+{"id": "chuong:84:cg:6:E#1", "text": "(E) Các máy kết hợp hoặc làm việc kết hợp với một máy xử lý dữ liệu tự động và thực hiện một chức năng riêng biệt không phải là chức năng xử lý dữ liệu được phân loại vào nhóm thích hợp với chức năng tương ứng của chúng hoặc, nếu không, sẽ được phân loại vào các nhóm còn lại."}
+{"id": "chuong:84:cg:7#1", "text": "7. Không kể những đề cập khác, nhóm 84.82 áp dụng cho các bi thép đã đánh bóng, có dung sai lớn nhất và nhỏ nhất so với đường kính danh nghĩa không quá 1% hoặc không quá 0,05 mm, theo mức dung sai nhỏ hơn.\n"}
+{"id": "chuong:84:cg:7#2", "text": "Các loại bi thép khác được xếp vào nhóm 73.26."}
+{"id": "chuong:84:cg:8#1", "text": "8. Theo yêu cầu của phân loại, máy móc sử dụng cho hai mục đích trở lên được phân loại theo mục đích sử dụng chính và mục đích này được coi như mục đích sử dụng duy nhất.\n"}
+{"id": "chuong:84:cg:8#2", "text": "Theo Chú giải 2 của Chương này và Chú giải 3 của Phần XVI, loại máy mà công dụng chính của nó không được mô tả trong bất kỳ nhóm nào hoặc không có công dụng nào là chủ yếu, nếu nội dung nhóm không có yêu cầu khác, thì được phân loại vào nhóm 84.79. "}
+{"id": "chuong:84:cg:8#3", "text": "Nhóm 84.79 cũng bao gồm các máy để làm thừng hoặc cáp (ví dụ, máy bện, xoắn hoặc đánh cáp) bằng dây kim loại, sợi dệt hoặc bất kỳ vật liệu nào khác hoặc bằng các vật liệu kết hợp."}
+{"id": "chuong:84:cg:9#1", "text": "9. Theo nội dung của nhóm 84.70, khái niệm “loại bỏ túi” chỉ áp dụng cho máy móc có kích thước không quá 170 mm x 100 mm x 45 mm."}
+{"id": "chuong:84:cg:10#1", "text": "10. Theo mục đích của nhóm 84.85, khái niệm “công nghệ sản xuất bồi đắp” (còn được gọi là công nghệ in 3D) có nghĩa là sự hình thành các vật thể hữu hình, dựa trên mô hình kỹ thuật số, bằng cách đắp chồng và tạo lớp liên tiếp, và hợp nhất (consolidation) và đóng rắn (solidification), từ vật liệu (ví dụ, kim loại, nhựa hoặc gốm).\n"}
+{"id": "chuong:84:cg:10#2", "text": "Theo Chú giải 1 Phần XVI và Chú giải 1 Chương 84, các máy đáp ứng mô tả của nhóm 84.85 được phân loại trong nhóm này và không phân loại vào nhóm khác của Danh mục."}
+{"id": "chuong:84:cg:11#1", "text": "11."}
+{"id": "chuong:84:cg:11:A#1", "text": "(A) Chú giải 9 (a) và 9 (b) Chương 85 cũng áp dụng đối với khái niệm “thiết bị bán dẫn” và “mạch điện tử tích hợp”, như đã được sử dụng trong Chú giải này và trong nhóm 84.86. "}
+{"id": "chuong:84:cg:11:A#2", "text": "Tuy nhiên, theo mục đích của Chú giải này và của nhóm 84.86, khái niệm “thiết bị bán dẫn” cũng bao gồm các thiết bị bán dẫn nhạy sáng (cảm quang) và đi-ốt phát quang (LED)."}
+{"id": "chuong:84:cg:11:B#1", "text": "(B) Theo mục đích của Chú giải này và của nhóm 84.86, khái niệm “sản xuất màn hình dẹt” bao gồm chế tạo các lớp nền (các lớp cơ bản cấu thành) của tấm dẹt màn hình. "}
+{"id": "chuong:84:cg:11:B#2", "text": "Nó không bao gồm công đoạn gia công, sản xuất kính hoặc lắp ráp các tấm mạch in hoặc các bộ phận điện tử khác vào tấm dẹt màn hình. "}
+{"id": "chuong:84:cg:11:B#3", "text": "Khái niệm “màn hình dẹt” không áp dụng cho loại sử dụng công nghệ ống đèn hình ca-tốt."}
+{"id": "chuong:84:cg:11:C#1", "text": "(C) Nhóm 84.86 cũng bao gồm những máy móc và thiết bị chỉ sử dụng hoặc chủ yếu sử dụng để:"}
+{"id": "chuong:84:cg:11:C:i#1", "text": "(i) sản xuất hoặc sửa chữa màn (khuôn in) và lưới quang;"}
+{"id": "chuong:84:cg:11:C:ii#1", "text": "(ii) lắp ghép thiết bị bán dẫn hoặc các mạch điện tử tích hợp;"}
+{"id": "chuong:84:cg:11:C:iii#1", "text": "(iii) bộ phận nâng, giữ, xếp vào hoặc tháo dỡ khối bán dẫn, tấm bán dẫn mỏng, thiết bị bán dẫn, mạch điện tử tích hợp và màn hình dẹt."}
+{"id": "chuong:84:cg:11:D#1", "text": "(D) Theo Chú giải 1 Phần XVI và Chú giải 1 Chương 84, máy móc và thiết bị đáp ứng mô tả của nhóm 84.86 được phân loại trong nhóm này và không phân loại vào nhóm khác của Danh mục."}
+{"id": "chuong:84:cgpn:1#1", "text": "1. Theo mục đích của phân nhóm 8465.20, khái niệm \"trung tâm gia công\" chỉ áp dụng cho máy công cụ để gia công gỗ, lie, xương, cao su cứng, plastic cứng hoặc các vật liệu cứng tương tự, có thể thực hiện các kiểu hoạt động nguyên công khác nhau bằng việc thay đổi dao cụ tự động từ hộp/khay đựng hoặc loại tương tự theo đúng chương trình gia công."}
+{"id": "chuong:84:cgpn:2#1", "text": "2. Theo mục đích của phân nhóm 8471.49, khái niệm “hệ thống” nghĩa là các máy xử lý dữ liệu tự động mà các khối chức năng của nó đáp ứng các điều kiện nêu tại Chú giải 6 (C) Chương 84 và nó gồm ít nhất một bộ xử lý trung tâm, một bộ nhập (ví dụ, bàn phím hoặc bộ quét), và một bộ xuất (ví dụ, một bộ hiển thị hoặc máy in)."}
+{"id": "chuong:84:cgpn:3#1", "text": "3. Theo mục đích của phân nhóm 8481.20, khái niệm \"van dùng trong truyền động dầu thủy lực hoặc truyền động khí nén\" là van chuyên dụng truyền động \"thủy lực/khí nén\" (1) trong hệ thủy lực hoặc khí nén mà từ đó nguồn năng lượng được cung cấp dưới dạng chất lưu nén (chất lỏng hoặc khí). "}
+{"id": "chuong:84:cgpn:3#2", "text": "Các van này có thể là loại bất kỳ (ví dụ, van giảm áp, van kiểm tra). "}
+{"id": "chuong:84:cgpn:3#3", "text": "Phân nhóm 8481.20 được ưu tiên xem xét trước trong các phân nhóm thuộc nhóm 84.81."}
+{"id": "chuong:84:cgpn:4#1", "text": "4. Phân nhóm 8482.40 chỉ áp dụng cho ổ bi đũa có đường kính đồng nhất của các bi đũa không quá 5 mm và có chiều dài ít nhất gấp 3 lần đường kính. "}
+{"id": "chuong:84:cgpn:4#2", "text": "Hai đầu bi đũa có thể được tiện tròn."}
+{"id": "chuong:84:kq:1#1", "text": "KHÁI QUÁT CHUNG"}
+{"id": "chuong:84:kq:2#1", "text": "(A) NỘI DUNG KHÁI QUÁT CHUNG CỦA CHƯƠNG"}
+{"id": "chuong:84:kq:3#1", "text": "Theo các quy định của Chú giải tổng quát tại Phần XVI, Chương này bao gồm tất cả các máy và các thiết bị cơ khí, và các bộ phận của nó, không được chi tiết cụ thể hơn tại Chương 85, và không bao gồm:"}
+{"id": "chuong:84:kq:4#1", "text": "(a) Các sản phẩm bằng chất liệu dệt được dùng trong kĩ thuật (nhóm 59.11)."}
+{"id": "chuong:84:kq:5#1", "text": "(b) Các sản phẩm bằng đá,...thuộc Chương 68."}
+{"id": "chuong:84:kq:6#1", "text": "(c) Các sản phẩm bằng chất liệu gốm sứ thuộc Chương 69."}
+{"id": "chuong:84:kq:7#1", "text": "(d) Đồ thủy tinh dùng trong phòng thí nghiệm thuộc nhóm 70.17; "}
+{"id": "chuong:84:kq:7#2", "text": "máy và thiết bị và các bộ phận của chúng bằng thủy tinh (nhóm 70.19 hoặc 70.20)."}
+{"id": "chuong:84:kq:8#1", "text": "(e) Các loại bếp, lò sưởi của hệ thống nhiệt trung tâm và các mặt hàng khác thuộc nhóm 73.21 hoặc 73.22, cũng như các sản phẩm tương tự bằng các kim loại cơ bản khác."}
+{"id": "chuong:84:kq:9#1", "text": "(f) Thiết bị cơ điện gia dụng thuộc nhóm 85.09 và các camera kỹ thuật số thuộc nhóm 85.25."}
+{"id": "chuong:84:kq:10#1", "text": "(g) Bộ tản nhiệt cho các hàng hóa của Phần XVII."}
+{"id": "chuong:84:kq:11#1", "text": "(h) Dụng cụ cơ học vận hành bằng tay để quét sàn, không có động cơ (nhóm 96.03)."}
+{"id": "chuong:84:kq:12#1", "text": "Nhìn chung, chương 84 bao gồm các máy và các thiết bị cơ khí và các thiết bị điện thuộc chương 85. "}
+{"id": "chuong:84:kq:12#2", "text": "Tuy nhiên, một số máy cụ thể được chi tiết trong các nhóm của chương 85 (như là các dụng cụ cơ-điện dùng trong gia đình.v.v..) thì mặt khác cũng có một số loại máy móc và động cơ không phải là cơ khí (như nồi hơi đun sưởi và các thiết bị phụ trợ của chúng, và các thiết bị dùng để lọc) thuộc Chương 84."}
+{"id": "chuong:84:kq:13#1", "text": "Cần chú ý rằng các máy móc và thiết bị thuộc các loại trong Chương 84 vẫn thuộc chương này, cho dù là các thiết bị điện, ví dụ như:"}
+{"id": "chuong:84:kq:14#1", "text": "(1) Máy móc hoạt động bằng động cơ điện."}
+{"id": "chuong:84:kq:15#1", "text": "(2) Máy móc gia nhiệt bằng điện, như nồi hơi đun sưởi trung tâm loại dùng điện thuộc nhóm 84.03, các máy thuộc nhóm 84.19 và các loại máy khác (máy cán là, nồi hấp tẩy, rửa hoặc các loại tương tự được sử dụng trong ngành công nghiệp dệt hoặc các máy ép.v.v..), được trang bị các bộ phận đốt nóng hoạt động bằng điện."}
+{"id": "chuong:84:kq:16#1", "text": "(3) Máy móc vận hành bằng điện từ (ví dụ: van điện từ) hoặc các thiết bị điện từ kết hợp (ví dụ như máy dệt với cơ cấu tự dừng bằng điện, cần trục với đầu nâng hoạt động bằng điện từ và máy tiện với bàn cặp, giá kẹp (chuck) hoạt động bằng điện từ..."}
+{"id": "chuong:84:kq:17#1", "text": "(4) Máy móc điện tử (ví dụ: máy tính điện tử hoặc máy xử lý dữ liệu tự động) hoặc bao gồm thiết bị quang điện hoặc điện tử (ví dụ như máy cán kim loại được gắn bộ phận quang điện, các máy công cụ kết hợp với các thiết bị điều khiển điện tử."}
+{"id": "chuong:84:kq:18#1", "text": "Do các máy móc hoặc thiết bị (ví dụ: máy bơm) bằng gốm sứ và các bộ phận bằng gốm sứ của các loại máy móc hoặc thiết bị làm từ bất cứ vật liệu nào (Chương 69), các dụng cụ thủy tinh sử dụng trong phòng thí nghiệm (nhóm 70.17) và các máy, thiết bị và bộ phận của chúng, làm bằng thủy tinh (nhóm 70.19 và 70.20) bị loại trừ khỏi chương này, nên một chiếc máy, một dụng cụ hoặc một động cơ, ngay cả khi mô tả hoặc tính chất của nó đã được nhắc đến trong một nhóm của Chương này, cũng sẽ không được xếp trong chương này nếu nó mang tính chất của một sản phẩm bằng gốm sứ hoặc của một sản phẩm bằng thủy tinh."}
+{"id": "chuong:84:kq:19#1", "text": "Đây là trường hợp các loại sản phẩm bằng thủy tinh hoặc bằng gốm sứ được gắn các chi tiết ít quan trọng bằng các chất liệu khác, như nút, ống nối, vòi ...,các bộ phận dung để nẹp, giữ chặt, vòng gioăng, hoặc các sản phẩm dùng để xiết chặt hoặc các thiết bị để lắp đặt hoặc hỗ trợ khác (giá đỡ, kiềng đỡ ba chân.v.v..)."}
+{"id": "chuong:84:kq:20#1", "text": "Mặt khác, như một quy tắc, các sản phẩm được coi như không còn mang tính chất của các sản phẩm gốm sứ, dụng cụ thủy tinh sử dụng trong phòng thí nghiệm hoặc máy hoặc các thiết bị hoặc bộ phận của chúng, làm bằng vật liệu gốm sứ hoặc thủy tinh:"}
+{"id": "chuong:84:kq:21#1", "text": "(i) Sự kết hợp của các thành phần làm bằng gốm sứ hoặc thủy tinh với các thành phần làm từ chất liệu khác khác chiếm tỷ lệ nhiều hơn (ví dụ, kim loại); "}
+{"id": "chuong:84:kq:21#2", "text": "hoặc các sản phẩm bao gồm thành phần với tỷ lệ lớn làm từ gốm sứ hoặc thủy tinh, kết hợp hoặc được gắn cố định trên khung, vỏ hoặc các loại tương tự, làm từ vật liệu khác."}
+{"id": "chuong:84:kq:22#1", "text": "(ii) Sự kết hợp của các thành phần tĩnh, làm bằng gốm sứ hoặc thủy tinh với các thành phần cơ khí như mô tơ, bơm,..., làm bằng vật liệu khác (ví dụ, làm bằng kim loại)."}
+{"id": "chuong:84:kq:23#1", "text": "(B) CẤU TRÚC KHÁI QUÁT CHUNG CỦA CHƯƠNG"}
+{"id": "chuong:84:kq:24#1", "text": "(1) Nhóm 84.01 gồm các lò phản ứng hạt nhân, các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân và các loại máy móc và thiết bị để tách đồng vị."}
+{"id": "chuong:84:kq:25#1", "text": "(2) Các nhóm từ 84.02 đến 84.24 bao gồm các loại máy móc và thiết bị khác được phân loại chủ yếu theo chức năng của chúng và không cần xem xét đến lĩnh vực mà chúng được sử dụng."}
+{"id": "chuong:84:kq:26#1", "text": "(3) Các nhóm từ 84.25 đến 84.78 bao gồm các loại máy móc và thiết bị khác, trừ một số ngoại lệ, được phân loại theo lĩnh vực mà chúng được sử dụng và không cần xem xét đến từng chức năng cụ thể của chúng trong lĩnh vực đó."}
+{"id": "chuong:84:kq:27#1", "text": "(4) Nhóm 84.79 bao gồm các loại máy và thiết bị cơ khí không thuộc các nhóm trước của Chương."}
+{"id": "chuong:84:kq:28#1", "text": "(5) Nhóm 84.80 bao gồm, thêm vào các loại hộp khuôn đúc kim loại và mẫu làm khuôn (trừ khuôn đúc thôi) làm thủ công hoặc bằng máy, dùng để đúc một số loại vật liệu."}
+{"id": "chuong:84:kq:29#1", "text": "(6) Các nhóm từ 84.81 đến 84.84 gồm một số loại sản phẩm có công dụng dùng chung được dùng làm bộ phận của các loại máy nêu trong chương này, hoặc là các bộ phận của các hàng hóa trong các chương khác."}
+{"id": "chuong:84:kq:30#1", "text": "(7) Nhóm 84.86 bao gồm các máy và thiết bị loại chỉ dùng hoặc chủ yếu dùng cho việc chế tạo các khối bán dẫn hoặc tấm, các thiết bị bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt, và các máy và thiết bị được nêu chi tiết tại Chú giải 11 (C) của Chương này."}
+{"id": "chuong:84:kq:31#1", "text": "(8) Nhóm 84.87 gồm các bộ phận không dùng điện và không được phân loại ở nơi khác."}
+{"id": "chuong:84:kq:32#1", "text": "(C) CÁC BỘ PHẬN"}
+{"id": "chuong:84:kq:33#1", "text": "Theo các quy tắc chung về phân loại các bộ phận, xem phần Khái quát chung của Phần XVI."}
+{"id": "chuong:84:kq:34#1", "text": "Các bộ phận điện ở dạng riêng biệt của các máy móc và dụng cụ nói chung được xếp vào một hoặc bất kỳ nhóm nào thuộc Chương 85, ví dụ: các động cơ điện (nhóm 85.01), máy biến điện (nhóm 85.04), nam châm điện, nam châm vĩnh cửu, trục nâng và đầu nâng hoạt động bằng điện từ thuộc (nhóm 85.05), thiết bị khởi động bằng điện cho các loại động cơ piston đốt trong (nhóm 85.11), bộ phận chuyển mạch, bảng điều khiển phích cắm, hộp đầu nối,... (từ nhóm 85.35 đến 85.37), van điện tử (nhóm 85.40), điốt, tranzito và các thiết bị bán dẫn tương tự (nhóm 85.41); "}
+{"id": "chuong:84:kq:34#2", "text": "mạch điện tử tích (nhóm 85.42); "}
+{"id": "chuong:84:kq:34#3", "text": "điện cực than (nhóm 85.45); "}
+{"id": "chuong:84:kq:34#4", "text": "vật cách điện (nhóm 85.46); "}
+{"id": "chuong:84:kq:34#5", "text": "các phụ kiện vật liệu cách điện (nhóm 85.47). "}
+{"id": "chuong:84:kq:34#6", "text": "Trừ trường hợp được lắp ráp với các bộ phận khác của máy, những hàng hóa như trên vẫn được phân loại vào các nhóm của chúng, ngay cả khi chúng được thiết kế để chỉ dùng hoặc chủ yếu dùng cho một máy cụ thể thuộc Chương này."}
+{"id": "chuong:84:kq:35#1", "text": "Các bộ phận điện khác được xếp trong các nhóm sau:"}
+{"id": "chuong:84:kq:36#1", "text": "(1) Trong nhóm 84.09, 84.31, 84.48, 84.66 hoặc 84.73, nếu chúng đáp ứng mô tả trong các nhóm này."}
+{"id": "chuong:84:kq:37#1", "text": "(2) Nếu không, chúng được xếp theo máy trong các nhóm của Chương này khi chúng được thiết kế để chỉ dùng hoặc chủ yếu dùng với chính máy đó; "}
+{"id": "chuong:84:kq:37#2", "text": "trường hợp nếu chúng không được thiết kế để dùng với chính máy của chúng thì xếp vào nhóm 85.48."}
+{"id": "chuong:84:kq:38#1", "text": "(D) MÁY MÓC VÀ DỤNG CỤ CÓ THỂ THUỘC HAI HOẶC NHIỀU NHÓM"}
+{"id": "chuong:84:kq:39#1", "text": "(Chú giải 2, 8 và 11 (D))"}
+{"id": "chuong:84:kq:40#1", "text": "Theo Chú giải 1 Phần XVI và chú giải 1 Chương 84, máy và thiết bị đáp ứng mô tả nhóm 84.86 thì được phân loại vào nhóm đó và không phân loại vào nhóm khác của Danh mục."}
+{"id": "chuong:84:kq:41#1", "text": "Các nhóm 84.01 đến 84.24 bao gồm các loại máy móc và thiết bị, (thường được mô tả (để phân loại) tùy theo tính năng của chúng), có thể được sử dụng trong nhiều ngành công nghiệp, trong khi các loại máy móc hoặc thiết bị trong các nhóm khác thuộc chương này được mô tả hoặc được nêu theo cách riêng tùy theo việc chúng được sử dụng trong ngành công nghiệp hoặc lĩnh vực hoạt động nào. "}
+{"id": "chuong:84:kq:41#2", "text": "Theo Chú giải 2 của chương này, các máy hoặc thiết bị thuộc 2 nhóm hoặc nhiều hơn, mà một trong số nhóm đó nằm trong phần đầu (ví dụ các nhóm từ 84.01 đến 84.24) thì được phân loại theo nhóm thuộc phần đầu. "}
+{"id": "chuong:84:kq:41#3", "text": "Chính vì vậy, các loại động cơ luôn luôn được xếp trong các nhóm từ 84.06 đến 84.08 và từ nhóm 84.10 đến 84.12 mà không phụ thuộc vào mục đích sử dụng của chúng. "}
+{"id": "chuong:84:kq:41#4", "text": "Quy tắc phân loại tương tự cũng được áp dụng cho các loại bơm, ngay cả khi chúng được xác định cho mục đích cụ thể (ví dụ bơm dùng trong công nghiệp se sợi hoặc bơm dùng trong nông nghiệp) các máy ly tâm, máy cán là, máy nén, máy ép, thiết bị lọc, lò và máy sản sinh hơi nước,.v.v..."}
+{"id": "chuong:84:kq:42#1", "text": "Có loại trừ đối (chi tiết tại Chú giải 2 của Chương) với quy tắc tổng quát như đề cập đến nhóm 84.19, 84.22 và 84.24."}
+{"id": "chuong:84:kq:43#1", "text": "Do đó các mặt hàng bên dưới, mặc dù có khả năng nằm trong nhóm 84.19, tuy nhiên thực tế lại được phân loại vào các nhóm sau của Chương:"}
+{"id": "chuong:84:kq:44#1", "text": "(1) Máy ươm giống trong nông nghiệp, máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở (nhóm 84.36)."}
+{"id": "chuong:84:kq:45#1", "text": "(2) Máy làm ẩm hạt (nhóm 84.37)."}
+{"id": "chuong:84:kq:46#1", "text": "(3) Các thiết bị khuyếch tán để chiết xuất đường quả (nhóm 84.38)."}
+{"id": "chuong:84:kq:47#1", "text": "(4) Máy để xử lý nhiệt đối với sợi dệt, vải hoặc các sản phẩm dệt (nhóm 84.51)."}
+{"id": "chuong:84:kq:48#1", "text": "(5) Thiết bị cho phòng thí nghiệm hoặc máy móc, thiết bị, được thiết kế để hoạt động bằng cơ khí, trong đó sự thay đổi nhiệt cho dù cần thiết chỉ là phần bổ sung."}
+{"id": "chuong:84:kq:49#1", "text": "Tương tự các mặt hàng bên dưới, mặc dù có khả năng nằm trong nhóm 84.22, trên thực tế được sắp xếp ở các nhóm sau của chương:"}
+{"id": "chuong:84:kq:50#1", "text": "(1) Máy khâu (ví dụ, để đóng túi hoặc bao bì khác) (nhóm 84.52)."}
+{"id": "chuong:84:kq:51#1", "text": "(2) Máy dùng trong văn phòng để sắp xếp, đóng gói tài liệu, gấp thư cho vào phong bì hoặc máy đếm hoặc đóng gói tiền kim loại (nhóm 84.72)."}
+{"id": "chuong:84:kq:52#1", "text": "Các mặt hàng bên dưới, mặc dù có khả năng thuộc nhóm 84.24, trên thực tế được phân loại vào các nhóm sau của Chương:"}
+{"id": "chuong:84:kq:53#1", "text": "(1) Máy in phun mực (nhóm 84.43)."}
+{"id": "chuong:84:kq:54#1", "text": "(2) Máy cát bằng tia nước (nhóm 84.56)."}
+{"id": "chuong:84:kq:55#1", "text": "Hơn nữa quy tắc về ưu thế vị trí cho các nhóm từ 84.01 đến 84.24 chỉ áp dụng đối với các máy được xem xét như một tổng thể. "}
+{"id": "chuong:84:kq:55#2", "text": "Các máy tổ hợp hoặc các máy đa chức năng được phân loại phù hợp với Chú giải 3 của phần XVI và các đơn vị chức năng được phân loại theo Chú giải 4 của phần này (xem Phần (VI) và (VII) của phần Chú giải Tổng quát của Phần XVI)."}
+{"id": "chuong:84:kq:56#1", "text": "Các loại máy được xếp trong hai nhóm hoặc nhiều hơn, trong đó không có nhóm nào nằm trong các nhóm từ 84.01 đến 84.24, sẽ được phân loại trong nhóm có mô tả cụ thể nhất, hoặc theo chức năng sử dụng chính của máy. "}
+{"id": "chuong:84:kq:56#2", "text": "Các máy đa chức năng mà các chức năng được sử dụng đồng đều cho một vài mục đích hoặc trong một vài ngành công nghiệp khác nhau (ví dụ như máy dập khoen, có thể được sử dụng trong công nghiệp dệt cũng như trong công nghiệp sản xuất giấy, da hoặc vật liệu nhựa...), thì được phân loại trong nhóm 84.79."}
+{"id": "chuong:84:kq:57#1", "text": "(E) CÁC MÁY MÓC KẾT HỢP HOẶC HOẠT ĐỘNG KẾT HỢP VỚI MỘT MÁY XỬ LÝ DỮ LIỆU TỰ ĐỘNG VÀ THỰC HIỆN MỘT CHỨC NĂNG CỤ THỂ"}
+{"id": "chuong:84:kq:58#1", "text": "(Chú giải 6 (E) của Chương)"}
+{"id": "chuong:84:kq:59#1", "text": "Theo những quy định trong Chú giải 6 (E) Chương 84, các nguyên tắc phân loại sau đây nên được áp dụng trong trường hợp máy kết hợp hoặc hoạt động kết hợp với một máy xử lý dữ liệu tự động và thực hiện một chức năng cụ thể:"}
+{"id": "chuong:84:kq:60#1", "text": "(1) Một máy kết hợp một máy xử lý dữ liệu tự động và thực hiện chức năng cụ thể không phải là xử lý dữ liệu có thể phân loại được vào nhóm tương ứng với chức năng của máy đó hoặc, trong trường hợp không nằm trong một nhóm cụ thể, sẽ được phân loại trong nhóm còn lại, và không thuộc nhóm 84.71."}
+{"id": "chuong:84:kq:61#1", "text": "(2) Các loại máy gồm có một máy xử lý dữ liệu tự động và được sử dụng bằng cách kết nối với chiếc máy đó để thực hiện một chức năng cụ thể không phải là xử lý dữ liệu được phân loại như sau:"}
+{"id": "chuong:84:kq:62#1", "text": "Máy xử lý dữ liệu tự động phải được phân loại riêng biệt trong nhóm 84.71 và các loại máy còn lại được phân loại trong các nhóm tương ứng với chức năng mà chúng thực hiện trừ khi, theo Chú giải 4 Phần XVI hoặc Chú giải 3 Chương 90, toàn bộ máy được phân loại tại một nhóm khác của Chương 84, Chương 85 hoặc của Chương 90."}
