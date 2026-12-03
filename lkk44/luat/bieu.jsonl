@@ -1,0 +1,423 @@
+{"id": "bieu:44#1", "text": "Gỗ và các mặt hàng bằng gỗ; than từ gỗ"}
+{"id": "bieu:4401#1", "text": "Gỗ nhiên liệu, dạng khúc, thanh nhỏ, cành, bó hoặc các dạng tương tự; vỏ bào hoặc dăm gỗ; mùn cưa, phế liệu và mảnh vụn gỗ, đã hoặc chưa đóng thành khối, bánh (briquettes), viên hoặc các dạng tương tự"}
+{"id": "bieu:44011#1", "text": "- Gỗ nhiên liệu, dạng khúc, thanh nhỏ, cành, bó hoặc các dạng tương tự:"}
+{"id": "bieu:440111#1", "text": "- - Từ cây lá kim"}
+{"id": "bieu:44011100#1", "text": "- - Từ cây lá kim"}
+{"id": "bieu:440112#1", "text": "- - Từ cây không thuộc loài lá kim"}
+{"id": "bieu:44011200#1", "text": "- - Từ cây không thuộc loài lá kim"}
+{"id": "bieu:44012#1", "text": "- Vỏ bào hoặc dăm gỗ:"}
+{"id": "bieu:440121#1", "text": "- - Từ cây lá kim"}
+{"id": "bieu:44012100#1", "text": "- - Từ cây lá kim"}
+{"id": "bieu:440122#1", "text": "- - Từ cây không thuộc loài lá kim"}
+{"id": "bieu:44012200#1", "text": "- - Từ cây không thuộc loài lá kim"}
+{"id": "bieu:44013#1", "text": "- Mùn cưa, phế liệu và mảnh vụn gỗ, đã đóng thành dạng khúc, bánh (briquettes), viên hoặc các dạng tương tự:"}
+{"id": "bieu:440131#1", "text": "- - Viên gỗ"}
+{"id": "bieu:44013100#1", "text": "- - Viên gỗ"}
+{"id": "bieu:440132#1", "text": "- - Đóng thành bánh (briquettes)"}
+{"id": "bieu:44013200#1", "text": "- - Đóng thành bánh (briquettes)"}
+{"id": "bieu:440139#1", "text": "- - Loại khác"}
+{"id": "bieu:44013900#1", "text": "- - Loại khác"}
+{"id": "bieu:44014#1", "text": "- Mùn cưa, phế liệu và mảnh vụn gỗ, chưa đóng thành khối:"}
+{"id": "bieu:440141#1", "text": "- - Mùn cưa"}
+{"id": "bieu:44014100#1", "text": "- - Mùn cưa"}
+{"id": "bieu:440149#1", "text": "- - Loại khác"}
+{"id": "bieu:44014900#1", "text": "- - Loại khác"}
+{"id": "bieu:4402#1", "text": "Than củi (kể cả than đốt từ vỏ quả hoặc hạt), đã hoặc chưa đóng thành khối"}
+{"id": "bieu:440210#1", "text": "- Của tre"}
+{"id": "bieu:44021000#1", "text": "- Của tre"}
+{"id": "bieu:440220#1", "text": "- Của vỏ quả hoặc hạt:"}
+{"id": "bieu:44022010#1", "text": "- - Than gáo dừa"}
+{"id": "bieu:44022090#1", "text": "- - Loại khác"}
+{"id": "bieu:440290#1", "text": "- Loại khác"}
+{"id": "bieu:44029000#1", "text": "- Loại khác"}
+{"id": "bieu:4403#1", "text": "Gỗ cây dạng thô, đã hoặc chưa bóc vỏ hoặc dác gỗ hoặc đẽo vuông thô"}
+{"id": "bieu:44031#1", "text": "- Đã xử lý bằng sơn, chất màu, chất creozot hoặc các chất bảo quản khác:"}
+{"id": "bieu:440311#1", "text": "- - Từ cây lá kim:"}
+{"id": "bieu:44031110#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44031190#1", "text": "- - - Loại khác"}
+{"id": "bieu:440312#1", "text": "- - Từ cây không thuộc loài lá kim:"}
+{"id": "bieu:44031210#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44031290#1", "text": "- - - Loại khác"}
+{"id": "bieu:44032#1", "text": "- Loại khác, từ cây lá kim:"}
+{"id": "bieu:440321#1", "text": "- - Từ cây thông (Pinus spp.), có kích thước mặt cắt ngang nhỏ nhất từ 15 cm trở lên:"}
+{"id": "bieu:44032110#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44032190#1", "text": "- - - Loại khác"}
+{"id": "bieu:440322#1", "text": "- - Từ cây thông (Pinus spp.), loại khác:"}
+{"id": "bieu:44032210#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44032290#1", "text": "- - - Loại khác"}
+{"id": "bieu:440323#1", "text": "- - Từ cây linh sam (Abies spp.) và vân sam (Picea spp.), có kích thước mặt cắt ngang nhỏ nhất từ 15 cm trở lên:"}
+{"id": "bieu:44032310#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44032390#1", "text": "- - - Loại khác"}
+{"id": "bieu:440324#1", "text": "- - Từ cây linh sam (Abies spp.) và cây vân sam (Picea spp.), loại khác:"}
+{"id": "bieu:44032410#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44032490#1", "text": "- - - Loại khác"}
+{"id": "bieu:440325#1", "text": "- - Loại khác, có kích thước mặt cắt ngang nhỏ nhất từ 15 cm trở lên:"}
+{"id": "bieu:44032510#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44032590#1", "text": "- - - Loại khác"}
+{"id": "bieu:440326#1", "text": "- - Loại khác:"}
+{"id": "bieu:44032610#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44032690#1", "text": "- - - Loại khác"}
+{"id": "bieu:44034#1", "text": "- Loại khác, từ gỗ nhiệt đới:"}
+{"id": "bieu:440341#1", "text": "- - Gỗ Meranti đỏ sẫm, gỗ Meranti đỏ nhạt và gỗ Meranti Bakau:"}
+{"id": "bieu:44034110#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44034190#1", "text": "- - - Loại khác"}
+{"id": "bieu:440342#1", "text": "- - Gỗ Tếch (Teak):"}
+{"id": "bieu:44034210#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44034290#1", "text": "- - - Loại khác"}
+{"id": "bieu:440349#1", "text": "- - Loại khác:"}
+{"id": "bieu:44034910#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44034990#1", "text": "- - - Loại khác"}
+{"id": "bieu:44039#1", "text": "- Loại khác:"}
+{"id": "bieu:440391#1", "text": "- - Gỗ sồi (Quercus spp.):"}
+{"id": "bieu:44039110#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44039190#1", "text": "- - - Loại khác"}
+{"id": "bieu:440393#1", "text": "- - Từ cây dẻ gai (Fagus spp.), có kích thước mặt cắt ngang nhỏ nhất từ 15 cm trở lên:"}
+{"id": "bieu:44039310#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44039390#1", "text": "- - - Loại khác"}
+{"id": "bieu:440394#1", "text": "- - Từ cây dẻ gai (Fagus spp.), loại khác:"}
+{"id": "bieu:44039410#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44039490#1", "text": "- - - Loại khác"}
+{"id": "bieu:440395#1", "text": "- - Từ cây Bạch dương (Betula spp.), có kích thước mặt cắt ngang nhỏ nhất từ 15 cm trở lên:"}
+{"id": "bieu:44039510#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44039590#1", "text": "- - - Loại khác"}
+{"id": "bieu:440396#1", "text": "- - Từ cây bạch dương (Betula spp.), loại khác:"}
+{"id": "bieu:44039610#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44039690#1", "text": "- - - Loại khác"}
+{"id": "bieu:440397#1", "text": "- - Từ cây dương (poplar and aspen) (Populus spp.):"}
+{"id": "bieu:44039710#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44039790#1", "text": "- - - Loại khác"}
+{"id": "bieu:440398#1", "text": "- - Từ bạch đàn (Eucalyptus spp.):"}
+{"id": "bieu:44039810#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44039890#1", "text": "- - - Loại khác"}
+{"id": "bieu:440399#1", "text": "- - Loại khác:"}
+{"id": "bieu:44039910#1", "text": "- - - Cột sào, khúc gỗ xẻ và gỗ lạng"}
+{"id": "bieu:44039990#1", "text": "- - - Loại khác"}
+{"id": "bieu:4404#1", "text": "Gỗ đai thùng; cọc chẻ; sào, cột và cọc bằng gỗ, vót nhọn nhưng không xẻ dọc; gậy gỗ, đã cắt thô nhưng chưa tiện, uốn cong hoặc gia công cách khác, phù hợp cho sản xuất ba toong, cán ô, chuôi, tay cầm dụng cụ hoặc tương tự; nan gỗ (chipwood) và các dạng tương tự"}
+{"id": "bieu:440410#1", "text": "- Từ cây lá kim"}
+{"id": "bieu:44041000#1", "text": "- Từ cây lá kim"}
+{"id": "bieu:440420#1", "text": "- Từ cây không thuộc loài lá kim:"}
+{"id": "bieu:44042010#1", "text": "- - Nan gỗ (Chipwood)"}
+{"id": "bieu:44042090#1", "text": "- - Loại khác"}
+{"id": "bieu:4405#1", "text": "Sợi gỗ; bột gỗ"}
+{"id": "bieu:440500#1", "text": "Sợi gỗ; bột gỗ"}
+{"id": "bieu:44050010#1", "text": "- Sợi gỗ"}
+{"id": "bieu:44050020#1", "text": "- Bột gỗ"}
+{"id": "bieu:4406#1", "text": "Tà vẹt đường sắt hoặc đường xe điện (thanh ngang) bằng gỗ"}
+{"id": "bieu:44061#1", "text": "- Loại chưa được ngâm tẩm:"}
+{"id": "bieu:440611#1", "text": "- - Từ cây lá kim"}
+{"id": "bieu:44061100#1", "text": "- - Từ cây lá kim"}
+{"id": "bieu:440612#1", "text": "- - Từ cây không thuộc loài lá kim"}
+{"id": "bieu:44061200#1", "text": "- - Từ cây không thuộc loài lá kim"}
+{"id": "bieu:44069#1", "text": "- Loại khác:"}
+{"id": "bieu:440691#1", "text": "- - Từ cây lá kim"}
+{"id": "bieu:44069100#1", "text": "- - Từ cây lá kim"}
+{"id": "bieu:440692#1", "text": "- - Từ cây không thuộc loài lá kim"}
+{"id": "bieu:44069200#1", "text": "- - Từ cây không thuộc loài lá kim"}
+{"id": "bieu:4407#1", "text": "Gỗ đã cưa hoặc xẻ theo chiều dọc, lạng hoặc bóc, đã hoặc chưa bào, chà nhám hoặc ghép nối đầu, có độ dày trên 6 mm"}
+{"id": "bieu:44071#1", "text": "- Từ cây lá kim:"}
+{"id": "bieu:440711#1", "text": "- - Từ cây thông (Pinus spp.):"}
+{"id": "bieu:44071110#1", "text": "- - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44071190#1", "text": "- - - Loại khác"}
+{"id": "bieu:440712#1", "text": "- - Từ cây linh sam (Abies spp.) và cây vân sam (Picea spp.)"}
+{"id": "bieu:44071200#1", "text": "- - Từ cây linh sam (Abies spp.) và cây vân sam (Picea spp.)"}
+{"id": "bieu:440713#1", "text": "- - Từ cây thuộc nhóm S-P-F (cây vân sam (Picea spp.), cây thông (Pinus spp.) và cây linh sam (Abies spp.))"}
+{"id": "bieu:44071300#1", "text": "- - Từ cây thuộc nhóm S-P-F (cây vân sam (Picea spp.), cây thông (Pinus spp.) và cây linh sam (Abies spp.))"}
+{"id": "bieu:440714#1", "text": "- - Từ cây Độc cần (Western hemlock (Tsuga heterophylla) và linh sam (Abies spp.))"}
+{"id": "bieu:44071400#1", "text": "- - Từ cây Độc cần (Western hemlock (Tsuga heterophylla) và linh sam (Abies spp.))"}
+{"id": "bieu:440719#1", "text": "- - Loại khác:"}
+{"id": "bieu:44071910#1", "text": "- - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44071990#1", "text": "- - - Loại khác"}
+{"id": "bieu:44072#1", "text": "- Từ gỗ nhiệt đới:"}
+{"id": "bieu:440721#1", "text": "- - Gỗ Mahogany (Swietenia spp.):"}
+{"id": "bieu:44072110#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072190#1", "text": "- - - Loại khác"}
+{"id": "bieu:440722#1", "text": "- - Gỗ Virola, Imbuia và Balsa:"}
+{"id": "bieu:44072210#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072290#1", "text": "- - - Loại khác"}
+{"id": "bieu:440723#1", "text": "- - Gỗ Tếch (Teak):"}
+{"id": "bieu:44072310#1", "text": "- - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072320#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072390#1", "text": "- - - Loại khác"}
+{"id": "bieu:440725#1", "text": "- - Gỗ Meranti đỏ sẫm, gỗ Meranti đỏ nhạt và gỗ Meranti Bakau:"}
+{"id": "bieu:4407251#1", "text": "- - - Gỗ Meranti đỏ sẫm hoặc gỗ Meranti đỏ nhạt:"}
+{"id": "bieu:44072512#1", "text": "- - - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072513#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072519#1", "text": "- - - - Loại khác"}
+{"id": "bieu:4407252#1", "text": "- - - Gỗ Meranti Bakau:"}
+{"id": "bieu:44072521#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072529#1", "text": "- - - - Loại khác"}
+{"id": "bieu:440726#1", "text": "- - Gỗ Lauan trắng, gỗ Meranti trắng, gỗ Seraya trắng, gỗ Meranti vàng và gỗ Alan:"}
+{"id": "bieu:44072620#1", "text": "- - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072630#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072690#1", "text": "- - - Loại khác"}
+{"id": "bieu:440727#1", "text": "- - Gỗ Sapelli:"}
+{"id": "bieu:44072720#1", "text": "- - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072730#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072790#1", "text": "- - - Loại khác"}
+{"id": "bieu:440728#1", "text": "- - Gỗ Iroko:"}
+{"id": "bieu:44072810#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072890#1", "text": "- - - Loại khác"}
+{"id": "bieu:440729#1", "text": "- - Loại khác:"}
+{"id": "bieu:4407291#1", "text": "- - - Gỗ Jelutong (Dyera spp.):"}
+{"id": "bieu:44072912#1", "text": "- - - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072913#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:4407292#1", "text": "- - - Gỗ Kapur (Dryobalanops spp.):"}
+{"id": "bieu:44072922#1", "text": "- - - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072923#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:4407293#1", "text": "- - - Gỗ Kempas (Koompassia spp.):"}
+{"id": "bieu:44072932#1", "text": "- - - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072933#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:4407294#1", "text": "- - - Gỗ Keruing (Dipterocarpus spp.):"}
+{"id": "bieu:44072942#1", "text": "- - - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072943#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072949#1", "text": "- - - - Loại khác"}
+{"id": "bieu:4407295#1", "text": "- - - Gỗ Ramin (Gonystylus spp.):"}
+{"id": "bieu:44072951#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072959#1", "text": "- - - - Loại khác"}
+{"id": "bieu:4407297#1", "text": "- - - Gỗ Balau (Shorea spp.):"}
+{"id": "bieu:44072972#1", "text": "- - - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072973#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072979#1", "text": "- - - - Loại khác"}
+{"id": "bieu:4407298#1", "text": "- - - Gỗ Mengkulang (Heritiera spp.):"}
+{"id": "bieu:44072982#1", "text": "- - - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44072983#1", "text": "- - - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072989#1", "text": "- - - - Loại khác"}
+{"id": "bieu:4407299#1", "text": "- - - Loại khác:"}
+{"id": "bieu:44072991#1", "text": "- - - - Gỗ Jongkong (Dactylocladus spp.) và gỗ Merbau (Intsia spp.), đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072992#1", "text": "- - - - Gỗ Jongkong (Dactylocladus spp.) và gỗ Merbau (Intsia spp.), loại khác"}
+{"id": "bieu:44072994#1", "text": "- - - - Gỗ Albizia (Paraserianthes falcataria), đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072995#1", "text": "- - - - Gỗ Albizia (Paraserianthes falcataria), loại khác"}
+{"id": "bieu:44072996#1", "text": "- - - - Gỗ cao su (Hevea Brasiliensis), đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072997#1", "text": "- - - - Gỗ cao su (Hevea Brasiliensis), loại khác"}
+{"id": "bieu:44072998#1", "text": "- - - - Loại khác, đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44072999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:44079#1", "text": "- Loại khác:"}
+{"id": "bieu:440791#1", "text": "- - Gỗ sồi (Quercus spp.):"}
+{"id": "bieu:44079120#1", "text": "- - - Đã xẻ dọc, chưa gia công thêm"}
+{"id": "bieu:44079130#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44079190#1", "text": "- - - Loại khác"}
+{"id": "bieu:440792#1", "text": "- - Gỗ dẻ gai (Fagus spp.):"}
+{"id": "bieu:44079210#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44079290#1", "text": "- - - Loại khác"}
+{"id": "bieu:440793#1", "text": "- - Gỗ thích (Acer spp.):"}
+{"id": "bieu:44079310#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44079390#1", "text": "- - - Loại khác"}
+{"id": "bieu:440794#1", "text": "- - Gỗ anh đào (Prunus spp.):"}
+{"id": "bieu:44079410#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44079490#1", "text": "- - - Loại khác"}
+{"id": "bieu:440795#1", "text": "- - Gỗ tần bì (Fraxinus spp.):"}
+{"id": "bieu:44079510#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44079590#1", "text": "- - - Loại khác"}
+{"id": "bieu:440796#1", "text": "- - Gỗ bạch dương (Betula spp.):"}
+{"id": "bieu:44079610#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44079690#1", "text": "- - - Loại khác"}
+{"id": "bieu:440797#1", "text": "- - Gỗ cây dương (poplar and aspen) (Populus spp.):"}
+{"id": "bieu:44079710#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44079790#1", "text": "- - - Loại khác"}
+{"id": "bieu:440799#1", "text": "- - Loại khác:"}
+{"id": "bieu:44079910#1", "text": "- - - Đã bào, đã chà nhám hoặc nối đầu"}
+{"id": "bieu:44079990#1", "text": "- - - Loại khác"}
+{"id": "bieu:4408#1", "text": "Tấm gỗ để làm lớp mặt (kể cả những tấm thu được bằng cách lạng gỗ ghép), để làm gỗ dán hoặc để làm gỗ ghép tương tự khác và gỗ khác, đã được xẻ dọc, lạng hoặc bóc tách, đã hoặc chưa bào, chà nhám, ghép hoặc nối đầu, có độ dày không quá 6 mm"}
+{"id": "bieu:440810#1", "text": "- Từ cây lá kim:"}
+{"id": "bieu:44081010#1", "text": "- - Thanh mỏng bằng gỗ tuyết tùng loại sử dụng để sản xuất bút chì (SEN); gỗ thông Radiata loại sử dụng để sản xuất ván ghép (blockboard)(SEN)"}
+{"id": "bieu:44081030#1", "text": "- - Làm lớp mặt (face veneer sheets)"}
+{"id": "bieu:44081090#1", "text": "- - Loại khác"}
+{"id": "bieu:44083#1", "text": "- Từ gỗ nhiệt đới:"}
+{"id": "bieu:440831#1", "text": "- - Gỗ Meranti đỏ sẫm, gỗ Meranti đỏ nhạt và gỗ Meranti Bakau"}
+{"id": "bieu:44083100#1", "text": "- - Gỗ Meranti đỏ sẫm, gỗ Meranti đỏ nhạt và gỗ Meranti Bakau"}
+{"id": "bieu:440839#1", "text": "- - Loại khác:"}
+{"id": "bieu:44083910#1", "text": "- - - Thanh mỏng bằng gỗ Jelutong loại sử dụng để sản xuất bút chì (SEN)"}
+{"id": "bieu:44083920#1", "text": "- - - Làm lớp mặt (face veneer sheets)"}
+{"id": "bieu:44083990#1", "text": "- - - Loại khác"}
+{"id": "bieu:440890#1", "text": "- Loại khác:"}
+{"id": "bieu:44089010#1", "text": "- - Làm lớp mặt (face veneer sheets)"}
+{"id": "bieu:44089090#1", "text": "- - Loại khác"}
+{"id": "bieu:4409#1", "text": "Gỗ (kể cả gỗ thanh và viền dải gỗ trang trí (friezes) để làm sàn packê (parquet flooring), chưa lắp ghép) được tạo dáng liên tục (làm mộng, soi rãnh, bào rãnh, vát cạnh, ghép chữ V, tạo gân, gờ dạng chuỗi hạt, tạo khuôn hình, tiện tròn hoặc gia công tương tự) dọc theo các cạnh, đầu hoặc bề mặt, đã hoặc chưa bào, chà nhám hoặc nối đầu"}
+{"id": "bieu:440910#1", "text": "- Từ cây lá kim"}
+{"id": "bieu:44091000#1", "text": "- Từ cây lá kim"}
+{"id": "bieu:44092#1", "text": "- Từ cây không thuộc loài lá kim:"}
+{"id": "bieu:440921#1", "text": "- - Của tre"}
+{"id": "bieu:44092100#1", "text": "- - Của tre"}
+{"id": "bieu:440922#1", "text": "- - Từ gỗ nhiệt đới"}
+{"id": "bieu:44092200#1", "text": "- - Từ gỗ nhiệt đới"}
+{"id": "bieu:440929#1", "text": "- - Loại khác"}
+{"id": "bieu:44092900#1", "text": "- - Loại khác"}
+{"id": "bieu:4410#1", "text": "Ván dăm, ván dăm định hướng (OSB) và các loại ván tương tự (ví dụ, ván xốp) bằng gỗ hoặc bằng các loại vật liệu có chất gỗ khác, đã hoặc chưa liên kết bằng keo hoặc bằng các chất kết dính hữu cơ khác"}
+{"id": "bieu:44101#1", "text": "- Bằng gỗ:"}
+{"id": "bieu:441011#1", "text": "- - Ván dăm"}
+{"id": "bieu:44101100#1", "text": "- - Ván dăm"}
+{"id": "bieu:441012#1", "text": "- - Ván dăm định hướng (OSB)"}
+{"id": "bieu:44101200#1", "text": "- - Ván dăm định hướng (OSB)"}
+{"id": "bieu:441019#1", "text": "- - Loại khác"}
+{"id": "bieu:44101900#1", "text": "- - Loại khác"}
+{"id": "bieu:441090#1", "text": "- Loại khác"}
+{"id": "bieu:44109000#1", "text": "- Loại khác"}
+{"id": "bieu:4411#1", "text": "Ván sợi bằng gỗ hoặc bằng các loại vật liệu có chất gỗ khác, đã hoặc chưa ghép lại bằng keo hoặc bằng các chất kết dính hữu cơ khác"}
+{"id": "bieu:44111#1", "text": "- Ván sợi có tỷ trọng trung bình (MDF):"}
+{"id": "bieu:441112#1", "text": "- - Loại có chiều dày không quá 5 mm"}
+{"id": "bieu:44111200#1", "text": "- - Loại có chiều dày không quá 5 mm"}
+{"id": "bieu:441113#1", "text": "- - Loại có chiều dày trên 5 mm nhưng không quá 9 mm"}
+{"id": "bieu:44111300#1", "text": "- - Loại có chiều dày trên 5 mm nhưng không quá 9 mm"}
+{"id": "bieu:441114#1", "text": "- - Loại có chiều dày trên 9 mm"}
+{"id": "bieu:44111400#1", "text": "- - Loại có chiều dày trên 9 mm"}
+{"id": "bieu:44119#1", "text": "- Loại khác:"}
+{"id": "bieu:441192#1", "text": "- - Có tỷ trọng trên 0,8 g/cm³"}
+{"id": "bieu:44119200#1", "text": "- - Có tỷ trọng trên 0,8 g/cm³"}
+{"id": "bieu:441193#1", "text": "- - Có tỷ trọng trên 0,5 g/cm³ nhưng không quá 0,8 g/cm³"}
+{"id": "bieu:44119300#1", "text": "- - Có tỷ trọng trên 0,5 g/cm³ nhưng không quá 0,8 g/cm³"}
+{"id": "bieu:441194#1", "text": "- - Có tỷ trọng không quá 0,5 g/cm³"}
+{"id": "bieu:44119400#1", "text": "- - Có tỷ trọng không quá 0,5 g/cm³"}
+{"id": "bieu:4412#1", "text": "Gỗ dán, tấm gỗ dán veneer và các loại gỗ ghép tương tự"}
+{"id": "bieu:441210#1", "text": "- Của tre"}
+{"id": "bieu:44121000#1", "text": "- Của tre"}
+{"id": "bieu:44123#1", "text": "- Gỗ dán khác, chỉ bao gồm những lớp gỗ (trừ tre), mỗi lớp có chiều dày không quá 6 mm:"}
+{"id": "bieu:441231#1", "text": "- - Với ít nhất một lớp ngoài(1) bằng gỗ nhiệt đới"}
+{"id": "bieu:44123100#1", "text": "- - Với ít nhất một lớp ngoài(1) bằng gỗ nhiệt đới"}
+{"id": "bieu:441233#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài bằng gỗ không thuộc loài cây lá kim thuộc các loài cây trăn (Alnus spp.), cây tần bì (Fraxinus spp.), cây dẻ gai (Fagus spp.), cây bạch dương (Betula spp.), cây anh đào (Prunus spp.), cây hạt dẻ (Castanea spp.), cây du (Ulmus spp.), cây bạch đàn (Eucalyptus spp.), cây mại châu (Carya spp.), cây hạt dẻ ngựa (Aesculus spp.), cây đoạn (Tilia spp.), cây thích (Acer spp.), cây sồi (Quercus spp.), cây tiêu huyền (Platanus spp.), cây dương (poplar và aspen) (Populus spp.), cây dương hòe (Robinia spp.), cây hoàng dương (Liriodendron spp.) hoặc cây óc chó (Juglans spp.)"}
+{"id": "bieu:44123300#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài bằng gỗ không thuộc loài cây lá kim thuộc các loài cây trăn (Alnus spp.), cây tần bì (Fraxinus spp.), cây dẻ gai (Fagus spp.), cây bạch dương (Betula spp.), cây anh đào (Prunus spp.), cây hạt dẻ (Castanea spp.), cây du (Ulmus spp.), cây bạch đàn (Eucalyptus spp.), cây mại châu (Carya spp.), cây hạt dẻ ngựa (Aesculus spp.), cây đoạn (Tilia spp.), cây thích (Acer spp.), cây sồi (Quercus spp.), cây tiêu huyền (Platanus spp.), cây dương (poplar và aspen) (Populus spp.), cây dương hòe (Robinia spp.), cây hoàng dương (Liriodendron spp.) hoặc cây óc chó (Juglans spp.)"}
+{"id": "bieu:441234#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài từ gỗ không thuộc loài cây lá kim chưa được chi tiết tại phân nhóm 4412.33"}
+{"id": "bieu:44123400#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài từ gỗ không thuộc loài cây lá kim chưa được chi tiết tại phân nhóm 4412.33"}
+{"id": "bieu:441239#1", "text": "- - Loại khác, với cả hai lớp mặt ngoài từ gỗ thuộc loài cây lá kim"}
+{"id": "bieu:44123900#1", "text": "- - Loại khác, với cả hai lớp mặt ngoài từ gỗ thuộc loài cây lá kim"}
+{"id": "bieu:44124#1", "text": "- Gỗ veneer nhiều lớp (LVL):"}
+{"id": "bieu:441241#1", "text": "- - Với ít nhất một lớp ngoài(1) bằng gỗ nhiệt đới:"}
+{"id": "bieu:44124110#1", "text": "- - - Với ít nhất một lớp ngoài bằng gỗ tếch"}
+{"id": "bieu:44124190#1", "text": "- - - Loại khác"}
+{"id": "bieu:441242#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài từ gỗ không thuộc loài cây lá kim"}
+{"id": "bieu:44124200#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài từ gỗ không thuộc loài cây lá kim"}
+{"id": "bieu:441249#1", "text": "- - Loại khác, với cả hai lớp mặt ngoài từ gỗ thuộc loài cây lá kim"}
+{"id": "bieu:44124900#1", "text": "- - Loại khác, với cả hai lớp mặt ngoài từ gỗ thuộc loài cây lá kim"}
+{"id": "bieu:44125#1", "text": "- Tấm khối, tấm mỏng và tấm lót:"}
+{"id": "bieu:441251#1", "text": "- - Với ít nhất một lớp ngoài(1) bằng gỗ nhiệt đới"}
+{"id": "bieu:44125100#1", "text": "- - Với ít nhất một lớp ngoài(1) bằng gỗ nhiệt đới"}
+{"id": "bieu:441252#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài từ gỗ không thuộc loài cây lá kim"}
+{"id": "bieu:44125200#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài từ gỗ không thuộc loài cây lá kim"}
+{"id": "bieu:441259#1", "text": "- - Loại khác, với cả hai lớp mặt ngoài từ gỗ thuộc loài cây lá kim"}
+{"id": "bieu:44125900#1", "text": "- - Loại khác, với cả hai lớp mặt ngoài từ gỗ thuộc loài cây lá kim"}
+{"id": "bieu:44129#1", "text": "- Loại khác:"}
+{"id": "bieu:441291#1", "text": "- - Với ít nhất một lớp ngoài(1) bằng gỗ nhiệt đới:"}
+{"id": "bieu:44129110#1", "text": "- - - Với ít nhất một lớp ngoài bằng gỗ tếch"}
+{"id": "bieu:44129190#1", "text": "- - - Loại khác"}
+{"id": "bieu:441292#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài từ gỗ không thuộc loài cây lá kim"}
+{"id": "bieu:44129200#1", "text": "- - Loại khác, với ít nhất một lớp mặt ngoài từ gỗ không thuộc loài cây lá kim"}
+{"id": "bieu:441299#1", "text": "- - Loại khác, với cả hai lớp mặt ngoài từ gỗ thuộc loài cây lá kim"}
+{"id": "bieu:44129900#1", "text": "- - Loại khác, với cả hai lớp mặt ngoài từ gỗ thuộc loài cây lá kim"}
+{"id": "bieu:4413#1", "text": "Gỗ đã được làm tăng độ rắn, ở dạng khối, tấm, thanh hoặc các dạng hình"}
+{"id": "bieu:441300#1", "text": "Gỗ đã được làm tăng độ rắn, ở dạng khối, tấm, thanh hoặc các dạng hình"}
+{"id": "bieu:44130000#1", "text": "Gỗ đã được làm tăng độ rắn, ở dạng khối, tấm, thanh hoặc các dạng hình"}
+{"id": "bieu:4414#1", "text": "Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩm bằng gỗ tương tự"}
+{"id": "bieu:441410#1", "text": "- Từ gỗ nhiệt đới"}
+{"id": "bieu:44141000#1", "text": "- Từ gỗ nhiệt đới"}
+{"id": "bieu:441490#1", "text": "- Loại khác"}
+{"id": "bieu:44149000#1", "text": "- Loại khác"}
+{"id": "bieu:4415#1", "text": "Hòm, hộp, thùng thưa, thùng hình trống và các loại bao bì tương tự, bằng gỗ; tang cuốn cáp bằng gỗ; giá kệ để kê hàng, giá để hàng kiểu thùng và các loại giá để hàng khác, bằng gỗ; kệ có thể tháo lắp linh hoạt (pallet collars) bằng gỗ"}
+{"id": "bieu:441510#1", "text": "- Hòm, hộp, thùng thưa, thùng hình trống và các loại bao bì tương tự; tang cuốn cáp"}
+{"id": "bieu:44151000#1", "text": "- Hòm, hộp, thùng thưa, thùng hình trống và các loại bao bì tương tự; tang cuốn cáp"}
+{"id": "bieu:441520#1", "text": "- Giá kệ để kê hàng, giá kệ để hàng kiểu thùng và các loại giá để hàng khác; kệ có thể tháo lắp linh hoạt (pallet collars)"}
+{"id": "bieu:44152000#1", "text": "- Giá kệ để kê hàng, giá kệ để hàng kiểu thùng và các loại giá để hàng khác; kệ có thể tháo lắp linh hoạt (pallet collars)"}
+{"id": "bieu:4416#1", "text": "Thùng tô nô, thùng tròn, thùng hình trống, hình trụ, có đai, các loại thùng có đai khác và các bộ phận của chúng, bằng gỗ, kể cả các loại tấm ván cong"}
+{"id": "bieu:441600#1", "text": "Thùng tô nô, thùng tròn, thùng hình trống, hình trụ, có đai, các loại thùng có đai khác và các bộ phận của chúng, bằng gỗ, kể cả các loại tấm ván cong"}
+{"id": "bieu:44160010#1", "text": "- Tấm ván cong"}
+{"id": "bieu:44160090#1", "text": "- Loại khác"}
+{"id": "bieu:4417#1", "text": "Dụng cụ các loại, thân dụng cụ, tay cầm dụng cụ, thân và cán chổi hoặc bàn chải, bằng gỗ; cốt và khuôn giày hoặc ủng, bằng gỗ"}
+{"id": "bieu:441700#1", "text": "Dụng cụ các loại, thân dụng cụ, tay cầm dụng cụ, thân và cán chổi hoặc bàn chải, bằng gỗ; cốt và khuôn giày hoặc ủng, bằng gỗ"}
+{"id": "bieu:44170010#1", "text": "- Khuôn (phom) của giày hoặc ủng"}
+{"id": "bieu:44170090#1", "text": "- Loại khác"}
+{"id": "bieu:4418#1", "text": "Đồ mộc dùng trong xây dựng, kể cả tấm gỗ có lõi xốp, tấm lát sàn đã lắp ghép và ván lợp (shingles and shakes)"}
+{"id": "bieu:44181#1", "text": "- Cửa sổ, cửa sổ kiểu Pháp và khung cửa sổ:"}
+{"id": "bieu:441811#1", "text": "- - Từ gỗ nhiệt đới"}
+{"id": "bieu:44181100#1", "text": "- - Từ gỗ nhiệt đới"}
+{"id": "bieu:441819#1", "text": "- - Loại khác"}
+{"id": "bieu:44181900#1", "text": "- - Loại khác"}
+{"id": "bieu:44182#1", "text": "- Cửa ra vào và khung cửa ra vào và ngưỡng cửa của chúng:"}
+{"id": "bieu:441821#1", "text": "- - Từ gỗ nhiệt đới"}
+{"id": "bieu:44182100#1", "text": "- - Từ gỗ nhiệt đới"}
+{"id": "bieu:441829#1", "text": "- - Loại khác"}
+{"id": "bieu:44182900#1", "text": "- - Loại khác"}
+{"id": "bieu:441830#1", "text": "- Trụ và dầm ngoài các sản phẩm thuộc phân nhóm 4418.81 đến 4418.89"}
+{"id": "bieu:44183000#1", "text": "- Trụ và dầm ngoài các sản phẩm thuộc phân nhóm 4418.81 đến 4418.89"}
+{"id": "bieu:441840#1", "text": "- Ván cốp pha xây dựng"}
+{"id": "bieu:44184000#1", "text": "- Ván cốp pha xây dựng"}
+{"id": "bieu:441850#1", "text": "- Ván lợp (shingles and shakes)"}
+{"id": "bieu:44185000#1", "text": "- Ván lợp (shingles and shakes)"}
+{"id": "bieu:44187#1", "text": "- Tấm lát sàn đã lắp ghép:"}
+{"id": "bieu:441873#1", "text": "- - Từ tre hoặc có ít nhất lớp trên cùng (lớp phủ) từ tre:"}
+{"id": "bieu:44187310#1", "text": "- - - Cho sàn khảm (mosaic floors)"}
+{"id": "bieu:44187320#1", "text": "- - - Loại khác, nhiều lớp từ tre"}
+{"id": "bieu:44187390#1", "text": "- - - Loại khác"}
+{"id": "bieu:441874#1", "text": "- - Loại khác, cho sàn khảm (mosaic floors)"}
+{"id": "bieu:44187400#1", "text": "- - Loại khác, cho sàn khảm (mosaic floors)"}
+{"id": "bieu:441875#1", "text": "- - Loại khác, nhiều lớp"}
+{"id": "bieu:44187500#1", "text": "- - Loại khác, nhiều lớp"}
+{"id": "bieu:441879#1", "text": "- - Loại khác"}
+{"id": "bieu:44187900#1", "text": "- - Loại khác"}
+{"id": "bieu:44188#1", "text": "- Sản phẩm gỗ kết cấu kỹ thuật:"}
+{"id": "bieu:441881#1", "text": "- - Gỗ ghép nhiều lớp bằng keo (glulam):"}
+{"id": "bieu:44188110#1", "text": "- - - Hình khối (SEN)"}
+{"id": "bieu:44188190#1", "text": "- - - Loại khác"}
+{"id": "bieu:441882#1", "text": "- - Gỗ ghép nhiều lớp xếp vuông góc (CLT hoặc X-lam)"}
+{"id": "bieu:44188200#1", "text": "- - Gỗ ghép nhiều lớp xếp vuông góc (CLT hoặc X-lam)"}
+{"id": "bieu:441883#1", "text": "- - Dầm chữ I"}
+{"id": "bieu:44188300#1", "text": "- - Dầm chữ I"}
+{"id": "bieu:441889#1", "text": "- - Loại khác"}
+{"id": "bieu:44188900#1", "text": "- - Loại khác"}
+{"id": "bieu:44189#1", "text": "- Loại khác:"}
+{"id": "bieu:441891#1", "text": "- - Của tre"}
+{"id": "bieu:44189100#1", "text": "- - Của tre"}
+{"id": "bieu:441892#1", "text": "- - Tấm gỗ có lõi xốp"}
+{"id": "bieu:44189200#1", "text": "- - Tấm gỗ có lõi xốp"}
+{"id": "bieu:441899#1", "text": "- - Loại khác"}
+{"id": "bieu:44189900#1", "text": "- - Loại khác"}
+{"id": "bieu:4419#1", "text": "Bộ đồ ăn và bộ đồ làm bếp, bằng gỗ"}
+{"id": "bieu:44191#1", "text": "- Từ tre:"}
+{"id": "bieu:441911#1", "text": "- - Thớt cắt bánh mì, thớt chặt và các loại thớt tương tự"}
+{"id": "bieu:44191100#1", "text": "- - Thớt cắt bánh mì, thớt chặt và các loại thớt tương tự"}
+{"id": "bieu:441912#1", "text": "- - Đũa"}
+{"id": "bieu:44191200#1", "text": "- - Đũa"}
+{"id": "bieu:441919#1", "text": "- - Loại khác"}
+{"id": "bieu:44191900#1", "text": "- - Loại khác"}
+{"id": "bieu:441920#1", "text": "- Từ gỗ nhiệt đới"}
+{"id": "bieu:44192000#1", "text": "- Từ gỗ nhiệt đới"}
+{"id": "bieu:441990#1", "text": "- Loại khác"}
+{"id": "bieu:44199000#1", "text": "- Loại khác"}
+{"id": "bieu:4420#1", "text": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94"}
+{"id": "bieu:44201#1", "text": "- Tượng nhỏ và đồ trang trí khác:"}
+{"id": "bieu:442011#1", "text": "- - Từ gỗ nhiệt đới"}
+{"id": "bieu:44201100#1", "text": "- - Từ gỗ nhiệt đới"}
+{"id": "bieu:442019#1", "text": "- - Loại khác"}
+{"id": "bieu:44201900#1", "text": "- - Loại khác"}
+{"id": "bieu:442090#1", "text": "- Loại khác:"}
+{"id": "bieu:44209010#1", "text": "- - Các đồ nội thất bằng gỗ không thuộc Chương 94"}
+{"id": "bieu:44209020#1", "text": "- - Hộp và các vật chứa nhỏ khác dùng và thích hợp để mang trong túi (pocket), trong túi xách hoặc bên người"}
+{"id": "bieu:44209090#1", "text": "- - Loại khác"}
+{"id": "bieu:4421#1", "text": "Các sản phẩm bằng gỗ khác"}
+{"id": "bieu:442110#1", "text": "- Mắc treo quần áo"}
+{"id": "bieu:44211000#1", "text": "- Mắc treo quần áo"}
+{"id": "bieu:442120#1", "text": "- Quan tài"}
+{"id": "bieu:44212000#1", "text": "- Quan tài"}
+{"id": "bieu:44219#1", "text": "- Loại khác:"}
+{"id": "bieu:442191#1", "text": "- - Từ tre:"}
+{"id": "bieu:44219110#1", "text": "- - - Lõi cuộn chỉ, ống sợi và suốt sợi, guồng cuốn chỉ may và các sản phẩm tương tự"}
+{"id": "bieu:44219120#1", "text": "- - - Thanh gỗ để làm diêm"}
+{"id": "bieu:44219130#1", "text": "- - - Que kẹo, que kem và thìa xúc kem"}
+{"id": "bieu:44219140#1", "text": "- - - Quạt và màn che kéo bằng tay, khung và tay cầm, quai kèm theo, và các bộ phận của chúng"}
+{"id": "bieu:44219150#1", "text": "- - - Chuỗi hạt cầu nguyện"}
+{"id": "bieu:44219160#1", "text": "- - - Tăm"}
+{"id": "bieu:44219170#1", "text": "- - - Các loại que dùng để làm nhang (nén hương)(SEN)"}
+{"id": "bieu:44219190#1", "text": "- - - Loại khác"}
+{"id": "bieu:442199#1", "text": "- - Loại khác:"}
+{"id": "bieu:44219910#1", "text": "- - - Lõi cuộn chỉ, ống sợi và suốt sợi, guồng cuốn chỉ may và các sản phẩm tương tự"}
+{"id": "bieu:44219920#1", "text": "- - - Thanh gỗ để làm diêm"}
+{"id": "bieu:44219930#1", "text": "- - - Móc gỗ hoặc ghim gỗ dùng cho giày, dép"}
+{"id": "bieu:44219940#1", "text": "- - - Que kẹo, que kem và thìa xúc kem"}
+{"id": "bieu:44219970#1", "text": "- - - Quạt và màn che kéo bằng tay, khung và tay cầm, quai kèm theo, và các bộ phận của chúng"}
+{"id": "bieu:44219980#1", "text": "- - - Tăm"}
+{"id": "bieu:4421999#1", "text": "- - - Loại khác:"}
+{"id": "bieu:44219993#1", "text": "- - - - Chuỗi hạt cầu nguyện"}
+{"id": "bieu:44219994#1", "text": "- - - - Chuỗi hạt khác"}
+{"id": "bieu:44219995#1", "text": "- - - - Các loại que dùng để làm nhang (nén hương) (SEN)"}
+{"id": "bieu:44219996#1", "text": "- - - - Lõi gỗ ghép (barecore) (SEN)"}
+{"id": "bieu:44219999#1", "text": "- - - - Loại khác"}
