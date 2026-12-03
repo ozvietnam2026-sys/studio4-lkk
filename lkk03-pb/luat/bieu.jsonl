@@ -1,0 +1,714 @@
+{"id": "bieu:03#1", "text": "Cá và động vật giáp xác, động vật thân mềm và động vật thủy sinh không xương sống khác"}
+{"id": "bieu:0301#1", "text": "Cá sống"}
+{"id": "bieu:03011#1", "text": "- Cá cảnh:"}
+{"id": "bieu:030111#1", "text": "- - Cá nước ngọt:"}
+{"id": "bieu:03011110#1", "text": "- - - Cá bột"}
+{"id": "bieu:0301119#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03011191#1", "text": "- - - - Cá chép Koi (Cyprinus carpio)"}
+{"id": "bieu:03011192#1", "text": "- - - - Cá vàng (Carassius auratus)"}
+{"id": "bieu:03011193#1", "text": "- - - - Cá chọi Thái Lan (Beta splendens)"}
+{"id": "bieu:03011195#1", "text": "- - - - Cá rồng (Scleropages formosus)"}
+{"id": "bieu:03011199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030119#1", "text": "- - Loại khác:"}
+{"id": "bieu:03011910#1", "text": "- - - Cá bột"}
+{"id": "bieu:03011990#1", "text": "- - - Loại khác"}
+{"id": "bieu:03019#1", "text": "- Cá sống khác:"}
+{"id": "bieu:030191#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:03019100#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:030192#1", "text": "- - Cá chình (Anguilla spp.)"}
+{"id": "bieu:03019200#1", "text": "- - Cá chình (Anguilla spp.)"}
+{"id": "bieu:030193#1", "text": "- - Cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.):"}
+{"id": "bieu:0301932#1", "text": "- - - Cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus):"}
+{"id": "bieu:03019321#1", "text": "- - - - Để nhân giống, trừ cá bột (SEN)"}
+{"id": "bieu:03019322#1", "text": "- - - - Cá bột"}
+{"id": "bieu:03019329#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0301933#1", "text": "- - - Cá chép (Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.):"}
+{"id": "bieu:03019331#1", "text": "- - - - Để nhân giống, trừ cá bột (SEN)"}
+{"id": "bieu:03019332#1", "text": "- - - - Cá bột"}
+{"id": "bieu:03019339#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030194#1", "text": "- - Cá ngừ vây xanh Đại Tây Dương và Thái Bình Dương (Thunnus thynnus, Thunnus orientalis)"}
+{"id": "bieu:03019400#1", "text": "- - Cá ngừ vây xanh Đại Tây Dương và Thái Bình Dương (Thunnus thynnus, Thunnus orientalis)"}
+{"id": "bieu:030195#1", "text": "- - Cá ngừ vây xanh phương Nam (Thunnus maccoyii)"}
+{"id": "bieu:03019500#1", "text": "- - Cá ngừ vây xanh phương Nam (Thunnus maccoyii)"}
+{"id": "bieu:030199#1", "text": "- - Loại khác:"}
+{"id": "bieu:0301991#1", "text": "- - - Cá bột của cá măng biển và của cá mú:"}
+{"id": "bieu:03019911#1", "text": "- - - - Để nhân giống (SEN)"}
+{"id": "bieu:03019919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0301992#1", "text": "- - - Cá bột loại khác:"}
+{"id": "bieu:03019922#1", "text": "- - - - Cá chép khác, để nhân giống (SEN)"}
+{"id": "bieu:03019923#1", "text": "- - - - Cá chép loại khác (SEN)"}
+{"id": "bieu:03019924#1", "text": "- - - - Loại khác, để nhân giống"}
+{"id": "bieu:03019929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0301993#1", "text": "- - - Cá măng biển và cá mú, trừ cá bột:"}
+{"id": "bieu:03019931#1", "text": "- - - - Cá măng biển để nhân giống (SEN)"}
+{"id": "bieu:03019932#1", "text": "- - - - Cá măng biển, loại khác (SEN)"}
+{"id": "bieu:03019933#1", "text": "- - - - Cá mú chấm nhỏ (Plectropomus leopardus)(SEN)"}
+{"id": "bieu:03019934#1", "text": "- - - - Cá mú hoa nâu/cá mú cọp (Epinephelus fuscoguttatus) (SEN)"}
+{"id": "bieu:03019935#1", "text": "- - - - Cá mú dẹt (Cromileptes altivelis) (SEN)"}
+{"id": "bieu:03019936#1", "text": "- - - - Cá mú loại khác"}
+{"id": "bieu:0301994#1", "text": "- - - Cá nước ngọt khác:"}
+{"id": "bieu:03019941#1", "text": "- - - - Cá rô phi (Oreochromis spp.)(SEN)"}
+{"id": "bieu:03019942#1", "text": "- - - - Cá chép khác, để nhân giống (SEN)"}
+{"id": "bieu:03019949#1", "text": "- - - - Loại khác"}
+{"id": "bieu:03019950#1", "text": "- - - Cá biển khác"}
+{"id": "bieu:03019990#1", "text": "- - - Loại khác"}
+{"id": "bieu:0302#1", "text": "Cá, tươi hoặc ướp lạnh, trừ phi-lê cá (fillets) và các loại thịt cá khác thuộc nhóm 03.04"}
+{"id": "bieu:03021#1", "text": "- Cá hồi, trừ phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0302.91 đến 0302.99:"}
+{"id": "bieu:030211#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:03021100#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:030213#1", "text": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus)"}
+{"id": "bieu:03021300#1", "text": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus)"}
+{"id": "bieu:030214#1", "text": "- - Cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:03021400#1", "text": "- - Cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:030219#1", "text": "- - Loại khác"}
+{"id": "bieu:03021900#1", "text": "- - Loại khác"}
+{"id": "bieu:03022#1", "text": "- Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae), trừ phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0302.91 đến 0302.99:"}
+{"id": "bieu:030221#1", "text": "- - Cá bơn lưỡi ngựa(Halibut) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)"}
+{"id": "bieu:03022100#1", "text": "- - Cá bơn lưỡi ngựa(Halibut) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)"}
+{"id": "bieu:030222#1", "text": "- - Cá bơn sao (Pleuronectes platessa)"}
+{"id": "bieu:03022200#1", "text": "- - Cá bơn sao (Pleuronectes platessa)"}
+{"id": "bieu:030223#1", "text": "- - Cá bơn sole (Solea spp.)"}
+{"id": "bieu:03022300#1", "text": "- - Cá bơn sole (Solea spp.)"}
+{"id": "bieu:030224#1", "text": "- - Cá bơn turbots (Psetta maxima)"}
+{"id": "bieu:03022400#1", "text": "- - Cá bơn turbots (Psetta maxima)"}
+{"id": "bieu:030229#1", "text": "- - Loại khác"}
+{"id": "bieu:03022900#1", "text": "- - Loại khác"}
+{"id": "bieu:03023#1", "text": "- Cá ngừ đại dương (thuộc giống Thunnus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0302.91 đến 0302.99:"}
+{"id": "bieu:030231#1", "text": "- - Cá ngừ vây dài (Thunnus alalunga)"}
+{"id": "bieu:03023100#1", "text": "- - Cá ngừ vây dài (Thunnus alalunga)"}
+{"id": "bieu:030232#1", "text": "- - Cá ngừ vây vàng (Thunnus albacares)"}
+{"id": "bieu:03023200#1", "text": "- - Cá ngừ vây vàng (Thunnus albacares)"}
+{"id": "bieu:030233#1", "text": "- - Cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"}
+{"id": "bieu:03023300#1", "text": "- - Cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"}
+{"id": "bieu:030234#1", "text": "- - Cá ngừ mắt to (Thunnus obesus)"}
+{"id": "bieu:03023400#1", "text": "- - Cá ngừ mắt to (Thunnus obesus)"}
+{"id": "bieu:030235#1", "text": "- - Cá ngừ vây xanh Đại Tây Dương và Thái Bình Dương (Thunnus thynnus, Thunnus orientalis)"}
+{"id": "bieu:03023500#1", "text": "- - Cá ngừ vây xanh Đại Tây Dương và Thái Bình Dương (Thunnus thynnus, Thunnus orientalis)"}
+{"id": "bieu:030236#1", "text": "- - Cá ngừ vây xanh phương Nam (Thunnus maccoyii)"}
+{"id": "bieu:03023600#1", "text": "- - Cá ngừ vây xanh phương Nam (Thunnus maccoyii)"}
+{"id": "bieu:030239#1", "text": "- - Loại khác"}
+{"id": "bieu:03023900#1", "text": "- - Loại khác"}
+{"id": "bieu:03024#1", "text": "- Cá trích nước lạnh (Clupea harengus, Clupea pallasii), cá cơm (cá trỏng) (Engraulis spp.), cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus), cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus), cá bạc má (Rastrelliger spp.), cá thu (Scomberomorus spp.), cá nục gai và cá sòng (Trachurus spp.), cá khế jacks, cá khế crevalles (Caranx spp.), cá giò (Rachycentron canadum), cá chim trắng (Pampus spp.), cá thu đao (Cololabis saira), cá nục (Decapterus spp.), cá trứng (Mallotus villosus), cá kiếm (Xiphias gladius), cá ngừ chấm (Euthynnus affinis), cá ngừ ba chấm (Sarda spp.), cá cờ marlin, cá cờ lá (sailfish), cá cờ spearfish (Istiophoridae), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0302.91 đến 0302.99:"}
+{"id": "bieu:030241#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:03024100#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:030242#1", "text": "- - Cá cơm (cá trỏng) (Engraulis spp.)"}
+{"id": "bieu:03024200#1", "text": "- - Cá cơm (cá trỏng) (Engraulis spp.)"}
+{"id": "bieu:030243#1", "text": "- - Cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus)"}
+{"id": "bieu:03024300#1", "text": "- - Cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus)"}
+{"id": "bieu:030244#1", "text": "- - Cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus)"}
+{"id": "bieu:03024400#1", "text": "- - Cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus)"}
+{"id": "bieu:030245#1", "text": "- - Cá nục gai và cá sòng (Trachurus spp.)"}
+{"id": "bieu:03024500#1", "text": "- - Cá nục gai và cá sòng (Trachurus spp.)"}
+{"id": "bieu:030246#1", "text": "- - Cá giò (Rachycentron canadum)"}
+{"id": "bieu:03024600#1", "text": "- - Cá giò (Rachycentron canadum)"}
+{"id": "bieu:030247#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:03024700#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:030249#1", "text": "- - Loại khác"}
+{"id": "bieu:03024900#1", "text": "- - Loại khác"}
+{"id": "bieu:03025#1", "text": "- Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0302.91 đến 0302.99:"}
+{"id": "bieu:030251#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:03025100#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:030252#1", "text": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"}
+{"id": "bieu:03025200#1", "text": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"}
+{"id": "bieu:030253#1", "text": "- - Cá tuyết đen (Pollachius virens)"}
+{"id": "bieu:03025300#1", "text": "- - Cá tuyết đen (Pollachius virens)"}
+{"id": "bieu:030254#1", "text": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"}
+{"id": "bieu:03025400#1", "text": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"}
+{"id": "bieu:030255#1", "text": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:03025500#1", "text": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:030256#1", "text": "- - Cá tuyết lam (Micromesistius poutassou, Micromesistius australis)"}
+{"id": "bieu:03025600#1", "text": "- - Cá tuyết lam (Micromesistius poutassou, Micromesistius australis)"}
+{"id": "bieu:030259#1", "text": "- - Loại khác"}
+{"id": "bieu:03025900#1", "text": "- - Loại khác"}
+{"id": "bieu:03027#1", "text": "- Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile(Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0302.91 đến 0302.99:"}
+{"id": "bieu:030271#1", "text": "- - Cá rô phi (Oreochromis spp.)"}
+{"id": "bieu:03027100#1", "text": "- - Cá rô phi (Oreochromis spp.)"}
+{"id": "bieu:030272#1", "text": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.):"}
+{"id": "bieu:03027210#1", "text": "- - - Cá tra đuôi vàng (Pangasius pangasius)"}
+{"id": "bieu:03027290#1", "text": "- - - Loại khác"}
+{"id": "bieu:030273#1", "text": "- - Cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.)"}
+{"id": "bieu:03027300#1", "text": "- - Cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.)"}
+{"id": "bieu:030274#1", "text": "- - Cá chình (Anguilla spp.)"}
+{"id": "bieu:03027400#1", "text": "- - Cá chình (Anguilla spp.)"}
+{"id": "bieu:030279#1", "text": "- - Loại khác"}
+{"id": "bieu:03027900#1", "text": "- - Loại khác"}
+{"id": "bieu:03028#1", "text": "- Cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0302.91 đến 0302.99:"}
+{"id": "bieu:030281#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:03028100#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:030282#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:03028200#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:030283#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:03028300#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:030284#1", "text": "- - Cá vược (hoặc cá vược Châu Âu) (Dicentrarchus spp.)"}
+{"id": "bieu:03028400#1", "text": "- - Cá vược (hoặc cá vược Châu Âu) (Dicentrarchus spp.)"}
+{"id": "bieu:030285#1", "text": "- - Cá tráp biển (Sparidae)"}
+{"id": "bieu:03028500#1", "text": "- - Cá tráp biển (Sparidae)"}
+{"id": "bieu:030289#1", "text": "- - Loại khác:"}
+{"id": "bieu:0302891#1", "text": "- - - Cá biển:"}
+{"id": "bieu:03028911#1", "text": "- - - - Cá mú"}
+{"id": "bieu:03028912#1", "text": "- - - - Cá bạc (Pentaprion longimanus)"}
+{"id": "bieu:03028913#1", "text": "- - - - Cá mối hoa (Trachinocephalus myops)"}
+{"id": "bieu:03028914#1", "text": "- - - - Cá hố savalai (Lepturacanthus savala), cá đù Belanger (Johnius belangerii), cá đù Reeve (Chrysochir aureus) và cá đù mắt to (Pennahia anea)"}
+{"id": "bieu:03028915#1", "text": "- - - - Cá nhụ Ấn Độ (Polynemus indicus)"}
+{"id": "bieu:03028916#1", "text": "- - - - Cá sòng gió (Megalaspis cordyla), cá hiên chấm (Drepane punctata) và cá nhồng lớn (Sphyraena barracuda)"}
+{"id": "bieu:03028917#1", "text": "- - - - Cá chim đen (Parastromatus niger)"}
+{"id": "bieu:03028918#1", "text": "- - - - Cá hồng bạc (Lutjanus argentimaculatus)"}
+{"id": "bieu:03028919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0302892#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03028922#1", "text": "- - - - Cá đòng đong đầm lầy (Puntius chola)"}
+{"id": "bieu:03028923#1", "text": "- - - - Cá sạo bạc (Pomadasys argenteus)"}
+{"id": "bieu:03028927#1", "text": "- - - - Cá mòi Hilsa (Tenualosa ilisha)"}
+{"id": "bieu:03028928#1", "text": "- - - - Cá leo (Wallago attu) và cá tra dầu (Sperata seenghala)"}
+{"id": "bieu:03028929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:03029#1", "text": "- Gan, sẹ và bọc trứng cá, vây, đầu, đuôi, bong bóng và các phụ phẩm ăn được sau giết mổ khác của cá:"}
+{"id": "bieu:030291#1", "text": "- - Gan, sẹ và bọc trứng cá"}
+{"id": "bieu:03029100#1", "text": "- - Gan, sẹ và bọc trứng cá"}
+{"id": "bieu:030292#1", "text": "- - Vây cá mập"}
+{"id": "bieu:03029200#1", "text": "- - Vây cá mập"}
+{"id": "bieu:030299#1", "text": "- - Loại khác"}
+{"id": "bieu:03029900#1", "text": "- - Loại khác"}
+{"id": "bieu:0303#1", "text": "Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá khác thuộc nhóm 03.04"}
+{"id": "bieu:03031#1", "text": "- Cá hồi, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"}
+{"id": "bieu:030311#1", "text": "- - Cá hồi đỏ (Oncorhynchus nerka)"}
+{"id": "bieu:03031100#1", "text": "- - Cá hồi đỏ (Oncorhynchus nerka)"}
+{"id": "bieu:030312#1", "text": "- - Cá hồi Thái Bình Dương khác (Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus)"}
+{"id": "bieu:03031200#1", "text": "- - Cá hồi Thái Bình Dương khác (Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus)"}
+{"id": "bieu:030313#1", "text": "- - Cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:03031300#1", "text": "- - Cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:030314#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:03031400#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:030319#1", "text": "- - Loại khác"}
+{"id": "bieu:03031900#1", "text": "- - Loại khác"}
+{"id": "bieu:03032#1", "text": "- Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá lóc hoặc cá chuối) (Channa spp.), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"}
+{"id": "bieu:030323#1", "text": "- - Cá rô phi (Oreochromis spp.) (SEN)"}
+{"id": "bieu:03032300#1", "text": "- - Cá rô phi (Oreochromis spp.) (SEN)"}
+{"id": "bieu:030324#1", "text": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"}
+{"id": "bieu:03032400#1", "text": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"}
+{"id": "bieu:030325#1", "text": "- - Cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.)"}
+{"id": "bieu:03032500#1", "text": "- - Cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.)"}
+{"id": "bieu:030326#1", "text": "- - Cá chình (Anguilla spp.)"}
+{"id": "bieu:03032600#1", "text": "- - Cá chình (Anguilla spp.)"}
+{"id": "bieu:030329#1", "text": "- - Loại khác"}
+{"id": "bieu:03032900#1", "text": "- - Loại khác"}
+{"id": "bieu:03033#1", "text": "- Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"}
+{"id": "bieu:030331#1", "text": "- - Cá bơn lưỡi ngựa (Halibut) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)"}
+{"id": "bieu:03033100#1", "text": "- - Cá bơn lưỡi ngựa (Halibut) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)"}
+{"id": "bieu:030332#1", "text": "- - Cá bơn sao (Pleuronectes platessa)"}
+{"id": "bieu:03033200#1", "text": "- - Cá bơn sao (Pleuronectes platessa)"}
+{"id": "bieu:030333#1", "text": "- - Cá bơn sole (Solea spp.)"}
+{"id": "bieu:03033300#1", "text": "- - Cá bơn sole (Solea spp.)"}
+{"id": "bieu:030334#1", "text": "- - Cá bơn turbot (Psetta maxima)"}
+{"id": "bieu:03033400#1", "text": "- - Cá bơn turbot (Psetta maxima)"}
+{"id": "bieu:030339#1", "text": "- - Loại khác"}
+{"id": "bieu:03033900#1", "text": "- - Loại khác"}
+{"id": "bieu:03034#1", "text": "- Cá ngừ đại dương (thuộc giống Thunus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"}
+{"id": "bieu:030341#1", "text": "- - Cá ngừ vây dài (Thunnus alalunga)"}
+{"id": "bieu:03034100#1", "text": "- - Cá ngừ vây dài (Thunnus alalunga)"}
+{"id": "bieu:030342#1", "text": "- - Cá ngừ vây vàng (Thunnus albacares)"}
+{"id": "bieu:03034200#1", "text": "- - Cá ngừ vây vàng (Thunnus albacares)"}
+{"id": "bieu:030343#1", "text": "- - Cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"}
+{"id": "bieu:03034300#1", "text": "- - Cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"}
+{"id": "bieu:030344#1", "text": "- - Cá ngừ mắt to (Thunnus obesus)"}
+{"id": "bieu:03034400#1", "text": "- - Cá ngừ mắt to (Thunnus obesus)"}
+{"id": "bieu:030345#1", "text": "- - Cá ngừ vây xanh Đại Tây Dương và Thái Bình Dương (Thunnus thynnus, Thunnus orientalis):"}
+{"id": "bieu:03034510#1", "text": "- - - Cá ngừ vây xanh Đại Tây Dương (Thunnus thynnus)"}
+{"id": "bieu:03034590#1", "text": "- - - Cá ngừ vây xanh Thái Bình Dương (Thunnus orientalis)"}
+{"id": "bieu:030346#1", "text": "- - Cá ngừ vây xanh phương Nam (Thunnus maccoyii)"}
+{"id": "bieu:03034600#1", "text": "- - Cá ngừ vây xanh phương Nam (Thunnus maccoyii)"}
+{"id": "bieu:030349#1", "text": "- - Loại khác:"}
+{"id": "bieu:03034910#1", "text": "- - - Cá ngừ bò (Thunnus tonggol) (SEN)"}
+{"id": "bieu:03034990#1", "text": "- - - Loại khác"}
+{"id": "bieu:03035#1", "text": "- Cá trích nước lạnh (Clupea harengus, Clupea pallasii), cá cơm (cá trỏng) (Engraulis spp.), cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus), cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus), cá bạc má (Rastrelliger spp.), cá thu (Scomberomorus spp.), cá nục gai và cá sòng (Trachurus spp.), cá khế jacks, cá khế crevalles (Caranx spp.), cá giò (Rachycentron canadum), cá chim trắng (Pampus spp.), cá thu đao (Cololabis saira), cá nục (Decapterus spp.), cá trứng (Mallotus villosus), cá kiếm (Xiphias gladius), cá ngừ chấm (Euthynnus affinis), cá ngừ ba chấm (Sarda spp.), cá cờ marlin, cá cờ lá (sailfishes), cá cờ spearfish (Istiophoridae), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"}
+{"id": "bieu:030351#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:03035100#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:030353#1", "text": "- - Cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus)"}
+{"id": "bieu:03035300#1", "text": "- - Cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus)"}
+{"id": "bieu:030354#1", "text": "- - Cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus):"}
+{"id": "bieu:03035410#1", "text": "- - - Cá nục hoa (Scomber scombrus, Scomber australasicus) (SEN)"}
+{"id": "bieu:03035420#1", "text": "- - - Cá thu ngừ Thái Bình Dương (sa ba) (Scomber japonicus) (SEN)"}
+{"id": "bieu:030355#1", "text": "- - Cá nục gai và cá sòng (Trachurus spp.)"}
+{"id": "bieu:03035500#1", "text": "- - Cá nục gai và cá sòng (Trachurus spp.)"}
+{"id": "bieu:030356#1", "text": "- - Cá giò (Rachycentron canadum)"}
+{"id": "bieu:03035600#1", "text": "- - Cá giò (Rachycentron canadum)"}
+{"id": "bieu:030357#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:03035700#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:030359#1", "text": "- - Loại khác:"}
+{"id": "bieu:03035910#1", "text": "- - - Cá bạc má (Rastrelliger kanagurta); cá bạc má đảo (Rastrelliger faughni)"}
+{"id": "bieu:03035920#1", "text": "- - - Cá chim trắng (Pampus spp.)"}
+{"id": "bieu:03035990#1", "text": "- - - Loại khác"}
+{"id": "bieu:03036#1", "text": "- Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"}
+{"id": "bieu:030363#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:03036300#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:030364#1", "text": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"}
+{"id": "bieu:03036400#1", "text": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"}
+{"id": "bieu:030365#1", "text": "- - Cá tuyết đen (Pollachius virens)"}
+{"id": "bieu:03036500#1", "text": "- - Cá tuyết đen (Pollachius virens)"}
+{"id": "bieu:030366#1", "text": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"}
+{"id": "bieu:03036600#1", "text": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"}
+{"id": "bieu:030367#1", "text": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:03036700#1", "text": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:030368#1", "text": "- - Cá tuyết lam (Micromesistius poutassou, Micromesistius australis)"}
+{"id": "bieu:03036800#1", "text": "- - Cá tuyết lam (Micromesistius poutassou, Micromesistius australis)"}
+{"id": "bieu:030369#1", "text": "- - Loại khác"}
+{"id": "bieu:03036900#1", "text": "- - Loại khác"}
+{"id": "bieu:03038#1", "text": "- Loại cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"}
+{"id": "bieu:030381#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:03038100#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:030382#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:03038200#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:030383#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:03038300#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:030384#1", "text": "- - Cá vược (hoặc cá vược Châu Âu) (Dicentrarchus spp.)"}
+{"id": "bieu:03038400#1", "text": "- - Cá vược (hoặc cá vược Châu Âu) (Dicentrarchus spp.)"}
+{"id": "bieu:030389#1", "text": "- - Loại khác:"}
+{"id": "bieu:0303891#1", "text": "- - - Cá biển:"}
+{"id": "bieu:03038911#1", "text": "- - - - Cá mú"}
+{"id": "bieu:03038913#1", "text": "- - - - Cá mối hoa (Trachinocephalus myops)"}
+{"id": "bieu:03038914#1", "text": "- - - - Cá hố savalai (Lepturacanthus savala), cá đù Belanger (Johnius belangerii), cá đù Reeve (Chrysochir aureus) và cá đù mắt to (Pennahia anea)"}
+{"id": "bieu:03038915#1", "text": "- - - - Cá nhụ Ấn Độ (Polynemus indicus)"}
+{"id": "bieu:03038916#1", "text": "- - - - Cá sòng gió (Megalaspis cordyla), cá hiên chấm (Drepane punctata) và cá nhồng lớn (Sphyraena barracuda)"}
+{"id": "bieu:03038917#1", "text": "- - - - Cá chim đen (Parastromatus niger)"}
+{"id": "bieu:03038918#1", "text": "- - - - Cá hồng bạc (Lutjanus argentimaculatus)"}
+{"id": "bieu:03038919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0303892#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03038922#1", "text": "- - - - Cá đòng đong đầm lầy (Puntius chola)"}
+{"id": "bieu:03038923#1", "text": "- - - - Cá măng biển (Chanos chanos) (SEN)"}
+{"id": "bieu:03038924#1", "text": "- - - - Cá sạo bạc (Pomadasys argenteus)"}
+{"id": "bieu:03038927#1", "text": "- - - - Cá mòi Hilsa (Tenualosa ilisha)"}
+{"id": "bieu:03038928#1", "text": "- - - - Cá leo (Wallago attu) và cá tra dầu (Sperata seenghala)"}
+{"id": "bieu:03038929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:03039#1", "text": "- Gan, sẹ và bọc trứng cá, vây, đầu, đuôi, bong bóng và các phụ phẩm ăn được sau giết mổ khác của cá:"}
+{"id": "bieu:030391#1", "text": "- - Gan, sẹ và bọc trứng cá"}
+{"id": "bieu:03039100#1", "text": "- - Gan, sẹ và bọc trứng cá"}
+{"id": "bieu:030392#1", "text": "- - Vây cá mập"}
+{"id": "bieu:03039200#1", "text": "- - Vây cá mập"}
+{"id": "bieu:030399#1", "text": "- - Loại khác"}
+{"id": "bieu:03039900#1", "text": "- - Loại khác"}
+{"id": "bieu:0304#1", "text": "Phi-lê cá và các loại thịt cá khác (đã hoặc chưa xay, nghiền, băm), tươi, ướp lạnh hoặc đông lạnh"}
+{"id": "bieu:03043#1", "text": "- Phi-lê cá tươi hoặc ướp lạnh của cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.):"}
+{"id": "bieu:030431#1", "text": "- - Cá rô phi (Oreochromis spp.) (SEN)"}
+{"id": "bieu:03043100#1", "text": "- - Cá rô phi (Oreochromis spp.) (SEN)"}
+{"id": "bieu:030432#1", "text": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"}
+{"id": "bieu:03043200#1", "text": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"}
+{"id": "bieu:030433#1", "text": "- - Cá rô sông Nile (Lates niloticus)"}
+{"id": "bieu:03043300#1", "text": "- - Cá rô sông Nile (Lates niloticus)"}
+{"id": "bieu:030439#1", "text": "- - Loại khác"}
+{"id": "bieu:03043900#1", "text": "- - Loại khác"}
+{"id": "bieu:03044#1", "text": "- Phi-lê cá tươi hoặc ướp lạnh của các loại cá khác:"}
+{"id": "bieu:030441#1", "text": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:03044100#1", "text": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:030442#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:03044200#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:030443#1", "text": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"}
+{"id": "bieu:03044300#1", "text": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"}
+{"id": "bieu:030444#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"}
+{"id": "bieu:03044400#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"}
+{"id": "bieu:030445#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:03044500#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:030446#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:03044600#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:030447#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:03044700#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:030448#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:03044800#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:030449#1", "text": "- - Loại khác"}
+{"id": "bieu:03044900#1", "text": "- - Loại khác"}
+{"id": "bieu:03045#1", "text": "- Loại khác, tươi hoặc ướp lạnh:"}
+{"id": "bieu:030451#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:03045100#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:030452#1", "text": "- - Cá hồi"}
+{"id": "bieu:03045200#1", "text": "- - Cá hồi"}
+{"id": "bieu:030453#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"}
+{"id": "bieu:03045300#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"}
+{"id": "bieu:030454#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:03045400#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:030455#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:03045500#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:030456#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:03045600#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:030457#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:03045700#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:030459#1", "text": "- - Loại khác"}
+{"id": "bieu:03045900#1", "text": "- - Loại khác"}
+{"id": "bieu:03046#1", "text": "- Phi-lê đông lạnh của cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.):"}
+{"id": "bieu:030461#1", "text": "- - Cá rô phi (Oreochromis spp.) (SEN)"}
+{"id": "bieu:03046100#1", "text": "- - Cá rô phi (Oreochromis spp.) (SEN)"}
+{"id": "bieu:030462#1", "text": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"}
+{"id": "bieu:03046200#1", "text": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"}
+{"id": "bieu:030463#1", "text": "- - Cá rô sông Nile (Lates niloticus)"}
+{"id": "bieu:03046300#1", "text": "- - Cá rô sông Nile (Lates niloticus)"}
+{"id": "bieu:030469#1", "text": "- - Loại khác"}
+{"id": "bieu:03046900#1", "text": "- - Loại khác"}
+{"id": "bieu:03047#1", "text": "- Phi-lê đông lạnh của cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae:"}
+{"id": "bieu:030471#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:03047100#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:030472#1", "text": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"}
+{"id": "bieu:03047200#1", "text": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"}
+{"id": "bieu:030473#1", "text": "- - Cá tuyết đen (Pollachius virens)"}
+{"id": "bieu:03047300#1", "text": "- - Cá tuyết đen (Pollachius virens)"}
+{"id": "bieu:030474#1", "text": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"}
+{"id": "bieu:03047400#1", "text": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"}
+{"id": "bieu:030475#1", "text": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:03047500#1", "text": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:030479#1", "text": "- - Loại khác"}
+{"id": "bieu:03047900#1", "text": "- - Loại khác"}
+{"id": "bieu:03048#1", "text": "- Phi-lê đông lạnh của các loại cá khác:"}
+{"id": "bieu:030481#1", "text": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:03048100#1", "text": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:030482#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:03048200#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:030483#1", "text": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"}
+{"id": "bieu:03048300#1", "text": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"}
+{"id": "bieu:030484#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:03048400#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:030485#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:03048500#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:030486#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:03048600#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:030487#1", "text": "- - Cá ngừ đại dương (thuộc giống Thunus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"}
+{"id": "bieu:03048700#1", "text": "- - Cá ngừ đại dương (thuộc giống Thunus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"}
+{"id": "bieu:030488#1", "text": "- - Cá nhám góc, cá mập khác, cá đuối (Rajidae)"}
+{"id": "bieu:03048800#1", "text": "- - Cá nhám góc, cá mập khác, cá đuối (Rajidae)"}
+{"id": "bieu:030489#1", "text": "- - Loại khác:"}
+{"id": "bieu:03048910#1", "text": "- - - Cá nục heo cờ (Coryphaena hippurus) (SEN)"}
+{"id": "bieu:03048990#1", "text": "- - - Loại khác"}
+{"id": "bieu:03049#1", "text": "- Loại khác, đông lạnh:"}
+{"id": "bieu:030491#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:03049100#1", "text": "- - Cá kiếm (Xiphias gladius)"}
+{"id": "bieu:030492#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:03049200#1", "text": "- - Cá răng cưa (Dissostichus spp.)"}
+{"id": "bieu:030493#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:03049300#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:030494#1", "text": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:03049400#1", "text": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:030495#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:03049500#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"}
+{"id": "bieu:030496#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:03049600#1", "text": "- - Cá nhám góc và cá mập khác"}
+{"id": "bieu:030497#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:03049700#1", "text": "- - Cá đuối (Rajidae)"}
+{"id": "bieu:030499#1", "text": "- - Loại khác:"}
+{"id": "bieu:03049910#1", "text": "- - - Surimi (thịt cá xay) (SEN)"}
+{"id": "bieu:03049990#1", "text": "- - - Loại khác"}
+{"id": "bieu:0305#1", "text": "Cá, làm khô, muối hoặc ngâm nước muối; cá hun khói, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói"}
+{"id": "bieu:030520#1", "text": "- Gan, sẹ và bọc trứng cá, làm khô, hun khói, muối hoặc ngâm nước muối:"}
+{"id": "bieu:03052010#1", "text": "- - Của cá nước ngọt, làm khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03052090#1", "text": "- - Loại khác"}
+{"id": "bieu:03053#1", "text": "- Phi-lê cá, làm khô, muối hoặc ngâm nước muối, nhưng không hun khói:"}
+{"id": "bieu:030531#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:03053100#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:030532#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"}
+{"id": "bieu:03053200#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"}
+{"id": "bieu:030539#1", "text": "- - Loại khác:"}
+{"id": "bieu:03053910#1", "text": "- - - Cá nhói nước ngọt (Xenentodon cancila), cá phèn dải vàng (Upeneus vittatus) và cá khế lược mang dài (Ulua mentalis)"}
+{"id": "bieu:03053920#1", "text": "- - - Cá hố savalai (Lepturacanthus savala), cá đù Belanger (Johnius belangerii), cá đù Reeve (Chrysochir aureus) và cá đù mắt to (Pennahia anea)"}
+{"id": "bieu:0305399#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03053991#1", "text": "- - - - Của cá nước ngọt"}
+{"id": "bieu:03053992#1", "text": "- - - - Của cá biển"}
+{"id": "bieu:03053999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:03054#1", "text": "- Cá hun khói, kể cả phi-lê cá, trừ phụ phẩm ăn được sau giết mổ:"}
+{"id": "bieu:030541#1", "text": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:03054100#1", "text": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"}
+{"id": "bieu:030542#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:03054200#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:030543#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:03054300#1", "text": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"}
+{"id": "bieu:030544#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:03054400#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:030549#1", "text": "- - Loại khác:"}
+{"id": "bieu:03054910#1", "text": "- - - Cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"}
+{"id": "bieu:03054990#1", "text": "- - - Loại khác"}
+{"id": "bieu:03055#1", "text": "- Cá khô, trừ phụ phẩm ăn được sau giết mổ, có hoặc không muối nhưng không hun khói:"}
+{"id": "bieu:030551#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:03055100#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:030552#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:03055200#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:030553#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:03055300#1", "text": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:030554#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii), cá cơm (cá trỏng) (Engraulis spp.), cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus), cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus), cá bạc má (Rastrelliger spp.), cá thu (Scomberomorus spp.), cá nục gai và cá sòng (Trachurus spp.), cá khế jacks, cá khế crevalles (Caranx spp.), cá giò (Rachycentron canadum), cá chim trắng (Pampus spp.), cá thu đao (Cololabis saira), cá nục (Decapterus spp.), cá trứng (Mallotus villosus), cá kiếm (Xiphias gladius), cá ngừ chấm (Euthynnus affinis), cá ngừ ba chấm (Sarda spp.), cá cờ gòn, cá cờ lá (sailfishes), cá cờ spearfish (Istiophoridae)"}
+{"id": "bieu:03055400#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii), cá cơm (cá trỏng) (Engraulis spp.), cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus), cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus), cá bạc má (Rastrelliger spp.), cá thu (Scomberomorus spp.), cá nục gai và cá sòng (Trachurus spp.), cá khế jacks, cá khế crevalles (Caranx spp.), cá giò (Rachycentron canadum), cá chim trắng (Pampus spp.), cá thu đao (Cololabis saira), cá nục (Decapterus spp.), cá trứng (Mallotus villosus), cá kiếm (Xiphias gladius), cá ngừ chấm (Euthynnus affinis), cá ngừ ba chấm (Sarda spp.), cá cờ gòn, cá cờ lá (sailfishes), cá cờ spearfish (Istiophoridae)"}
+{"id": "bieu:030559#1", "text": "- - Loại khác:"}
+{"id": "bieu:0305592#1", "text": "- - - Cá biển:"}
+{"id": "bieu:03055921#1", "text": "- - - - Cá cơm (cá trỏng) (Stolephorus spp., Coilia spp., Setipinna spp., Lycothrissa spp., Thryssa spp. và Encrasicholina spp.) (SEN)"}
+{"id": "bieu:03055929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:03055990#1", "text": "- - - Loại khác"}
+{"id": "bieu:03056#1", "text": "- Cá, muối nhưng không làm khô hoặc không hun khói và cá ngâm nước muối, trừ phụ phẩm ăn được sau giết mổ:"}
+{"id": "bieu:030561#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:03056100#1", "text": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"}
+{"id": "bieu:030562#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:03056200#1", "text": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"}
+{"id": "bieu:030563#1", "text": "- - Cá cơm (cá trỏng) (Engraulis spp.)"}
+{"id": "bieu:03056300#1", "text": "- - Cá cơm (cá trỏng) (Engraulis spp.)"}
+{"id": "bieu:030564#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:03056400#1", "text": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"}
+{"id": "bieu:030569#1", "text": "- - Loại khác:"}
+{"id": "bieu:03056910#1", "text": "- - - Cá biển"}
+{"id": "bieu:03056990#1", "text": "- - - Loại khác"}
+{"id": "bieu:03057#1", "text": "- Vây cá, đầu, đuôi, bong bóng và phụ phẩm khác ăn được sau giết mổ của cá:"}
+{"id": "bieu:030571#1", "text": "- - Vây cá mập:"}
+{"id": "bieu:03057110#1", "text": "- - - Khô hoặc hun khói"}
+{"id": "bieu:03057190#1", "text": "- - - Loại khác"}
+{"id": "bieu:030572#1", "text": "- - Đầu cá, đuôi và bong bóng:"}
+{"id": "bieu:0305721#1", "text": "- - - Bong bóng cá:"}
+{"id": "bieu:03057211#1", "text": "- - - - Của cá tuyết (SEN)"}
+{"id": "bieu:03057219#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:0305729#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03057291#1", "text": "- - - - Của cá tuyết"}
+{"id": "bieu:03057299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030579#1", "text": "- - Loại khác:"}
+{"id": "bieu:03057910#1", "text": "- - - Của cá tuyết"}
+{"id": "bieu:03057990#1", "text": "- - - Loại khác"}
+{"id": "bieu:0306#1", "text": "Động vật giáp xác, đã hoặc chưa bóc mai, vỏ, sống, tươi, ướp lạnh, đông lạnh, khô, muối hoặc ngâm nước muối; động vật giáp xác hun khói, đã hoặc chưa bóc mai, vỏ, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói; động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước, đã hoặc chưa ướp lạnh, đông lạnh, khô, muối, hoặc ngâm nước muối"}
+{"id": "bieu:03061#1", "text": "- Đông lạnh:"}
+{"id": "bieu:030611#1", "text": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"}
+{"id": "bieu:03061110#1", "text": "- - - Hun khói"}
+{"id": "bieu:03061190#1", "text": "- - - Loại khác"}
+{"id": "bieu:030612#1", "text": "- - Tôm hùm (Homarus spp.):"}
+{"id": "bieu:03061210#1", "text": "- - - Hun khói"}
+{"id": "bieu:03061290#1", "text": "- - - Loại khác"}
+{"id": "bieu:030614#1", "text": "- - Cua, ghẹ:"}
+{"id": "bieu:0306141#1", "text": "- - - Hun khói:"}
+{"id": "bieu:03061411#1", "text": "- - - - Cua, ghẹ vỏ mềm"}
+{"id": "bieu:03061419#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0306149#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03061491#1", "text": "- - - - Ghẹ (thuộc họ Portunidae)"}
+{"id": "bieu:03061492#1", "text": "- - - - Cua hoàng đế/cua vua Alaska (thuộc họ Lithodidae)"}
+{"id": "bieu:03061493#1", "text": "- - - - Cua tuyết (thuộc họ Origoniidae)"}
+{"id": "bieu:03061499#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030615#1", "text": "- - Tôm hùm Na Uy (Nephrops norvegicus)"}
+{"id": "bieu:03061500#1", "text": "- - Tôm hùm Na Uy (Nephrops norvegicus)"}
+{"id": "bieu:030616#1", "text": "- - Tôm shrimps và tôm prawn nước lạnh (Pandalus spp., Crangon crangon)"}
+{"id": "bieu:03061600#1", "text": "- - Tôm shrimps và tôm prawn nước lạnh (Pandalus spp., Crangon crangon)"}
+{"id": "bieu:030617#1", "text": "- - Tôm shrimps và tôm prawn khác:"}
+{"id": "bieu:0306171#1", "text": "- - - Tôm sú (Penaeus monodon):"}
+{"id": "bieu:03061711#1", "text": "- - - - Đã bỏ đầu"}
+{"id": "bieu:03061719#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0306172#1", "text": "- - - Tôm thẻ chân trắng (Litopenaeus vannamei):"}
+{"id": "bieu:03061721#1", "text": "- - - - Đã bỏ đầu, còn đuôi"}
+{"id": "bieu:03061722#1", "text": "- - - - Đã bỏ đầu, bỏ đuôi"}
+{"id": "bieu:03061729#1", "text": "- - - - Loại khác"}
+{"id": "bieu:03061730#1", "text": "- - - Tôm càng xanh (Macrobrachium rosenbergii)"}
+{"id": "bieu:03061790#1", "text": "- - - Loại khác"}
+{"id": "bieu:030619#1", "text": "- - Loại khác"}
+{"id": "bieu:03061900#1", "text": "- - Loại khác"}
+{"id": "bieu:03063#1", "text": "- Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:030631#1", "text": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"}
+{"id": "bieu:03063110#1", "text": "- - - Để nhân giống"}
+{"id": "bieu:03063120#1", "text": "- - - Loại khác, sống"}
+{"id": "bieu:03063130#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030632#1", "text": "- - Tôm hùm (Homarus spp.):"}
+{"id": "bieu:03063210#1", "text": "- - - Để nhân giống"}
+{"id": "bieu:03063220#1", "text": "- - - Loại khác, sống"}
+{"id": "bieu:03063230#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030633#1", "text": "- - Cua, ghẹ:"}
+{"id": "bieu:0306331#1", "text": "- - - Ghẹ xanh/ghẹ xanh Đại Tây Dương (Callinectes spp.) và cua tuyết (thuộc họ Oregoniidae):"}
+{"id": "bieu:03063311#1", "text": "- - - - Sống"}
+{"id": "bieu:03063312#1", "text": "- - - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:0306339#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03063391#1", "text": "- - - - Sống"}
+{"id": "bieu:03063392#1", "text": "- - - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030634#1", "text": "- - Tôm hùm Na Uy (Nephrops norvegicus)"}
+{"id": "bieu:03063400#1", "text": "- - Tôm hùm Na Uy (Nephrops norvegicus)"}
+{"id": "bieu:030635#1", "text": "- - Tôm shrimps và tôm prawn nước lạnh (Pandalus spp., Crangon crangon):"}
+{"id": "bieu:03063510#1", "text": "- - - Để nhân giống (SEN)"}
+{"id": "bieu:03063520#1", "text": "- - - Loại khác, sống"}
+{"id": "bieu:03063530#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030636#1", "text": "- - Tôm shrimps và tôm prawn khác:"}
+{"id": "bieu:0306361#1", "text": "- - - Để nhân giống:"}
+{"id": "bieu:03063611#1", "text": "- - - - Tôm sú (Penaeus monodon) (SEN)"}
+{"id": "bieu:03063612#1", "text": "- - - - Tôm thẻ chân trắng (Litopenaeus vannamei) (SEN)"}
+{"id": "bieu:03063613#1", "text": "- - - - Tôm càng xanh (Macrobrachium rosenbergii) (SEN)"}
+{"id": "bieu:03063619#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:0306362#1", "text": "- - - Loại khác, sống:"}
+{"id": "bieu:03063621#1", "text": "- - - - Tôm sú (Penaeus monodon)"}
+{"id": "bieu:03063622#1", "text": "- - - - Tôm thẻ chân trắng (Litopenaeus vannamei)"}
+{"id": "bieu:03063623#1", "text": "- - - - Tôm càng xanh (Macrobrachium rosenbergii)"}
+{"id": "bieu:03063629#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0306363#1", "text": "- - - Tươi hoặc ướp lạnh:"}
+{"id": "bieu:03063631#1", "text": "- - - - Tôm sú (Penaeus monodon)"}
+{"id": "bieu:03063632#1", "text": "- - - - Tôm thẻ chân trắng (Litopenaeus vannamei)"}
+{"id": "bieu:03063633#1", "text": "- - - - Tôm càng xanh (Macrobrachium rosenbergii)"}
+{"id": "bieu:03063639#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030639#1", "text": "- - Loại khác:"}
+{"id": "bieu:03063910#1", "text": "- - - Sống"}
+{"id": "bieu:03063920#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:03069#1", "text": "- Loại khác:"}
+{"id": "bieu:030691#1", "text": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"}
+{"id": "bieu:0306912#1", "text": "- - - Đóng bao bì kín khí để bán lẻ:"}
+{"id": "bieu:03069121#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0306913#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03069131#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069139#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030692#1", "text": "- - Tôm hùm (Homarus spp.):"}
+{"id": "bieu:0306922#1", "text": "- - - Đóng bao bì kín khí để bán lẻ:"}
+{"id": "bieu:03069221#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0306923#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03069231#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069239#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030693#1", "text": "- - Cua, ghẹ:"}
+{"id": "bieu:0306932#1", "text": "- - - Đóng bao bì kín khí để bán lẻ:"}
+{"id": "bieu:03069321#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069329#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0306933#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03069331#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069339#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030694#1", "text": "- - Tôm hùm Na Uy (Nephrops norvegicus):"}
+{"id": "bieu:0306942#1", "text": "- - - Đóng bao bì kín khí để bán lẻ:"}
+{"id": "bieu:03069421#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069429#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0306943#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03069431#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069439#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030695#1", "text": "- - Tôm shrimps và tôm prawn:"}
+{"id": "bieu:0306952#1", "text": "- - - Đóng bao bì kín khí để bán lẻ:"}
+{"id": "bieu:03069521#1", "text": "- - - - Còn vỏ, đã hấp chín hoặc luộc chín trong nước"}
+{"id": "bieu:03069529#1", "text": "- - - - Loại khác"}
+{"id": "bieu:03069530#1", "text": "- - - Loại khác"}
+{"id": "bieu:030699#1", "text": "- - Loại khác:"}
+{"id": "bieu:0306992#1", "text": "- - - Đóng bao bì kín khí để bán lẻ:"}
+{"id": "bieu:03069921#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0306993#1", "text": "- - - Loại khác:"}
+{"id": "bieu:03069931#1", "text": "- - - - Hun khói"}
+{"id": "bieu:03069939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0307#1", "text": "Động vật thân mềm, đã hoặc chưa bóc mai, vỏ, sống, tươi, ướp lạnh, đông lạnh, khô, muối hoặc ngâm nước muối; động vật thân mềm hun khói, đã hoặc chưa bóc mai, vỏ, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói"}
+{"id": "bieu:03071#1", "text": "- Hàu:"}
+{"id": "bieu:030711#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03071110#1", "text": "- - - Sống"}
+{"id": "bieu:03071120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030712#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03071200#1", "text": "- - Đông lạnh"}
+{"id": "bieu:030719#1", "text": "- - Loại khác:"}
+{"id": "bieu:03071920#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03071930#1", "text": "- - - Hun khói"}
+{"id": "bieu:03072#1", "text": "- Điệp và các loài động vật thân mềm khác thuộc họ Pectinidae:"}
+{"id": "bieu:030721#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03072110#1", "text": "- - - Sống"}
+{"id": "bieu:03072120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030722#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03072200#1", "text": "- - Đông lạnh"}
+{"id": "bieu:030729#1", "text": "- - Loại khác:"}
+{"id": "bieu:03072930#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03072940#1", "text": "- - - Hun khói"}
+{"id": "bieu:03073#1", "text": "- Vẹm (Mytilus spp., Perna spp.):"}
+{"id": "bieu:030731#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03073110#1", "text": "- - - Sống"}
+{"id": "bieu:03073120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030732#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03073200#1", "text": "- - Đông lạnh"}
+{"id": "bieu:030739#1", "text": "- - Loại khác:"}
+{"id": "bieu:03073930#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03073940#1", "text": "- - - Hun khói"}
+{"id": "bieu:03074#1", "text": "- Mực nang và mực ống:"}
+{"id": "bieu:030742#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:0307421#1", "text": "- - - Sống:"}
+{"id": "bieu:03074211#1", "text": "- - - - Mực nang (Sepia officinalis, Rossia macrosoma, Sepiola spp.) và mực ống (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"}
+{"id": "bieu:03074219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0307422#1", "text": "- - - Tươi hoặc ướp lạnh:"}
+{"id": "bieu:03074221#1", "text": "- - - - Mực nang (Sepia officinalis, Rossia macrosoma, Sepiola spp.) và mực ống (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"}
+{"id": "bieu:03074229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:030743#1", "text": "- - Đông lạnh:"}
+{"id": "bieu:03074310#1", "text": "- - - Mực nang (Sepia officinalis, Rossia macrosoma, Sepiola spp.) và mực ống (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"}
+{"id": "bieu:03074390#1", "text": "- - - Loại khác"}
+{"id": "bieu:030749#1", "text": "- - Loại khác:"}
+{"id": "bieu:0307492#1", "text": "- - - Khô, muối hoặc ngâm nước muối:"}
+{"id": "bieu:03074921#1", "text": "- - - - Mực nang (Sepia officinalis, Rossia macrosoma, Sepiola spp.) và mực ống (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"}
+{"id": "bieu:03074929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0307493#1", "text": "- - - Hun khói:"}
+{"id": "bieu:03074931#1", "text": "- - - - Mực nang (Sepia officinalis, Rossia macrosoma, Sepiola spp.) và mực ống (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"}
+{"id": "bieu:03074939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:03075#1", "text": "- Bạch tuộc (Octopus spp.):"}
+{"id": "bieu:030751#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03075110#1", "text": "- - - Sống"}
+{"id": "bieu:03075120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030752#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03075200#1", "text": "- - Đông lạnh"}
+{"id": "bieu:030759#1", "text": "- - Loại khác:"}
+{"id": "bieu:03075920#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03075930#1", "text": "- - - Hun khói"}
+{"id": "bieu:030760#1", "text": "- Ốc, trừ ốc biển:"}
+{"id": "bieu:03076010#1", "text": "- - Sống"}
+{"id": "bieu:03076020#1", "text": "- - Tươi, ướp lạnh hoặc đông lạnh"}
+{"id": "bieu:03076040#1", "text": "- - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03076050#1", "text": "- - Hun khói"}
+{"id": "bieu:03077#1", "text": "- Nghêu (ngao), sò (thuộc các họ Arcidae, Arcticidae, Cardiidae, Donacidae, Hiatellidae, Mactridae, Mesodesmatidae, Myidae, Semelidae, Solecurtidae, Solenidae, Tridacnidae và Veneridae):"}
+{"id": "bieu:030771#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03077110#1", "text": "- - - Sống"}
+{"id": "bieu:03077120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030772#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03077200#1", "text": "- - Đông lạnh"}
+{"id": "bieu:030779#1", "text": "- - Loại khác:"}
+{"id": "bieu:03077930#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03077940#1", "text": "- - - Hun khói"}
+{"id": "bieu:03078#1", "text": "- Bào ngư (Haliotis spp.) và ốc nhảy (Strombus spp.):"}
+{"id": "bieu:030781#1", "text": "- - Bào ngư (Haliotis spp.) sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03078110#1", "text": "- - - Sống"}
+{"id": "bieu:03078120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030782#1", "text": "- - Ốc nhảy (Strombus spp.) sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03078210#1", "text": "- - - Sống"}
+{"id": "bieu:03078220#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030783#1", "text": "- - Bào ngư (Haliotis spp.) đông lạnh"}
+{"id": "bieu:03078300#1", "text": "- - Bào ngư (Haliotis spp.) đông lạnh"}
+{"id": "bieu:030784#1", "text": "- - Ốc nhảy (Strombus spp.) đông lạnh"}
+{"id": "bieu:03078400#1", "text": "- - Ốc nhảy (Strombus spp.) đông lạnh"}
+{"id": "bieu:030787#1", "text": "- - Bào ngư (Haliotis spp.) ở dạng khác:"}
+{"id": "bieu:03078710#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03078720#1", "text": "- - - Hun khói"}
+{"id": "bieu:030788#1", "text": "- - Ốc nhảy (Strombus spp.) ở dạng khác:"}
+{"id": "bieu:03078810#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03078820#1", "text": "- - - Hun khói"}
+{"id": "bieu:03079#1", "text": "- Loại khác:"}
+{"id": "bieu:030791#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03079110#1", "text": "- - - Sống"}
+{"id": "bieu:03079120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030792#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03079200#1", "text": "- - Đông lạnh"}
+{"id": "bieu:030799#1", "text": "- - Loại khác:"}
+{"id": "bieu:03079930#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03079940#1", "text": "- - - Hun khói"}
+{"id": "bieu:0308#1", "text": "Động vật thủy sinh không xương sống trừ động vật giáp xác và động vật thân mềm, sống, tươi, ướp lạnh, đông lạnh, khô, muối hoặc ngâm nước muối; động vật thủy sinh không xương sống hun khói trừ động vật giáp xác và động vật thân mềm, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói"}
+{"id": "bieu:03081#1", "text": "- Hải sâm (Stichopus japonicus, Holothurioidea):"}
+{"id": "bieu:030811#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03081110#1", "text": "- - - Sống"}
+{"id": "bieu:03081120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030812#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03081200#1", "text": "- - Đông lạnh"}
+{"id": "bieu:030819#1", "text": "- - Loại khác:"}
+{"id": "bieu:03081920#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03081930#1", "text": "- - - Hun khói"}
+{"id": "bieu:03082#1", "text": "- Cầu gai (Strongylocentrotus spp., Paracentrotus lividus, Loxechinus albus, Echinus esculentus):"}
+{"id": "bieu:030821#1", "text": "- - Sống, tươi hoặc ướp lạnh:"}
+{"id": "bieu:03082110#1", "text": "- - - Sống"}
+{"id": "bieu:03082120#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:030822#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03082200#1", "text": "- - Đông lạnh"}
+{"id": "bieu:030829#1", "text": "- - Loại khác:"}
+{"id": "bieu:03082920#1", "text": "- - - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03082930#1", "text": "- - - Hun khói"}
+{"id": "bieu:030830#1", "text": "- Sứa (Rhopilema spp.):"}
+{"id": "bieu:03083010#1", "text": "- - Sống"}
+{"id": "bieu:03083020#1", "text": "- - Tươi hoặc ướp lạnh"}
+{"id": "bieu:03083030#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03083040#1", "text": "- - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03083050#1", "text": "- - Hun khói"}
+{"id": "bieu:030890#1", "text": "- Loại khác:"}
+{"id": "bieu:03089010#1", "text": "- - Sống"}
+{"id": "bieu:03089020#1", "text": "- - Tươi hoặc ướp lạnh"}
+{"id": "bieu:03089030#1", "text": "- - Đông lạnh"}
+{"id": "bieu:03089040#1", "text": "- - Khô, muối hoặc ngâm nước muối"}
+{"id": "bieu:03089050#1", "text": "- - Hun khói"}
+{"id": "bieu:0309#1", "text": "Bột mịn, bột thô và viên của cá, động vật giáp xác, động vật thân mềm và động vật thủy sinh không xương sống khác, thích hợp dùng làm thức ăn cho người"}
+{"id": "bieu:030910#1", "text": "- Của cá"}
+{"id": "bieu:03091000#1", "text": "- Của cá"}
+{"id": "bieu:030990#1", "text": "- Loại khác:"}
+{"id": "bieu:0309901#1", "text": "- - Của động vật giáp xác:"}
+{"id": "bieu:03099011#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:03099012#1", "text": "- - - Đông lạnh"}
+{"id": "bieu:03099019#1", "text": "- - - Loại khác"}
+{"id": "bieu:0309902#1", "text": "- - Của động vật thân mềm:"}
+{"id": "bieu:03099021#1", "text": "- - - Tươi hoặc ướp lạnh"}
+{"id": "bieu:03099022#1", "text": "- - - Đông lạnh"}
+{"id": "bieu:03099029#1", "text": "- - - Loại khác"}
+{"id": "bieu:03099090#1", "text": "- - Của động vật thủy sinh không xương sống khác"}
