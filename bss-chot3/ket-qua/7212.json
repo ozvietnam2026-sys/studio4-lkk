@@ -1,0 +1,190 @@
+{
+  "nhom": "7212",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Sản phẩm sắt hoặc thép không hợp kim cán phẳng, đã được mạ hoặc tráng phủ, có chiều rộng dưới 600 mm không?",
+      "neuCo": "7212",
+      "neuKhong": "7210",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom7212.nhom: trich khớp nguyên văn câu phân định chiều rộng dưới 600 mm giữa 72.12 và 72.10, chưa có trong daCo.phanBiet (lưu ý thêm Chú giải 1(k) Chương 72 trong ch72.chuong quy định tấm cán phẳng không phải hình chữ nhật/vuông được xếp như rộng >= 600 mm)."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "721210",
+      "fact": "duocMaHoacTrangPhuThiec",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721210",
+      "trich": "721210 Iron or non-alloy steel; flat-rolled, width less than 600mm, plated or coated with tin",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.721210: trich khớp nguyên văn mô tả phân nhóm 721210 (mạ hoặc tráng phủ thiếc), đúng hs6 trong dong8 và số hóa trực tiếp lớp phủ thiếc mà loHong nêu thiếu."
+      }
+    },
+    {
+      "hs6": "721210",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom7212.nhom: trich khớp nguyên văn điều kiện chiều rộng dưới 600 mm, số hóa đúng toán tử < 600 mm cho phân nhóm 721210."
+      }
+    },
+    {
+      "hs6": "721220",
+      "fact": "duocMaHoacTrangPhuKemBangPhuongPhapDienPhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721220",
+      "trich": "721220 Iron or non-alloy steel; flat-rolled, of a width less than 600mm, electrolytically plated or coated with zinc",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.721220: trich khớp nguyên văn mô tả phân nhóm 721220 (mạ/tráng phủ kẽm bằng phương pháp điện phân), đúng hs6 trong dong8 và đúng loHong."
+      }
+    },
+    {
+      "hs6": "721220",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom7212.nhom: trich khớp nguyên văn ngưỡng chiều rộng < 600 mm gắn với hs6 721220 trong dong8, chưa có trong daCo.tieuChi6."
+      }
+    },
+    {
+      "hs6": "721230",
+      "fact": "duocMaHoacTrangPhuKemTheoCachKhacKhongPhaiDienPhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721230",
+      "trich": "721230 Iron or non-alloy steel; flat-rolled, width less than 600mm, plated or coated with zinc (not electrolytically)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.721230: trich khớp nguyên văn mô tả phân nhóm 721230 (mạ/tráng phủ kẽm không bằng điện phân), đúng hs6 trong dong8 và đúng loHong."
+      }
+    },
+    {
+      "hs6": "721230",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom7212.nhom: trich khớp nguyên văn ngưỡng chiều rộng dưới 600 mm (op <, value 600 mm) cho phân nhóm 721230."
+      }
+    },
+    {
+      "hs6": "721240",
+      "fact": "duocQuetSonQuetVecniHoacPhuPlastic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721240",
+      "trich": "721240 Iron or non-alloy steel; flat-rolled, width less than 600mm, painted, varnished or coated with plastics",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.721240: trich khớp nguyên văn mô tả phân nhóm 721240 (quét sơn, quét véc ni hoặc phủ plastic), đúng hs6 trong dong8 và vá đúng loHong."
+      }
+    },
+    {
+      "hs6": "721240",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom7212.nhom: trich khớp nguyên văn ngưỡng chiều rộng dưới 600 mm cho phân nhóm 721240 (daCo.tieuChi6 trước đó rỗng)."
+      }
+    },
+    {
+      "hs6": "721250",
+      "fact": "duocMaHoacTrangPhuBangChatKhacNgoaiThiecKemHoacPlastic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721250",
+      "trich": "721250 Iron or non-alloy steel; flat-rolled, width less than 600mm, plated or coated, (excluding tin, zinc or plastic)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.721250: trich khớp nguyên văn mô tả phân nhóm 721250 (mạ hoặc tráng phủ bằng chất khác ngoài thiếc, kẽm hoặc plastic), đúng hs6 trong dong8 và đúng loHong."
+      }
+    },
+    {
+      "hs6": "721250",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom7212.nhom: trich khớp nguyên văn điều kiện chiều rộng < 600 mm cho phân nhóm 721250 trong dong8."
+      }
+    },
+    {
+      "hs6": "721260",
+      "fact": "duocDatPhuKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721260",
+      "trich": "721260 Iron or non-alloy steel; flat-rolled, width less than 600mm, clad",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.721260: trich khớp nguyên văn mô tả phân nhóm 721260 (dát phủ - clad), hoàn tất đủ 6 phân nhóm của 72.12 trong dong8."
+      }
+    },
+    {
+      "hs6": "721260",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom7212.nhom: trich khớp nguyên văn điều kiện chiều rộng dưới 600 mm cho phân nhóm 721260 trong dong8."
+      }
+    }
+  ],
+  "khongTimThay": []
+}

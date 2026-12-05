@@ -1,0 +1,118 @@
+{
+  "nhom": "8517",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91 (như đồng hồ đeo tay thuộc nhóm 91.02)",
+      "sangNhom": "9102",
+      "nguon": "phan85.phan",
+      "trich": "(n) Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91;",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đã đối chiếu nguon phan85.phan: trich khớp nguyên văn Chú giải 1(n) Phần XVI loại trừ sản phẩm Chương 91; không trùng daCo.loaiTru (vốn chỉ có 9106) và vá đúng lỗ hổng 85.17 <-> 91.02 với mã 4 số 9102 theo doiChieu."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Sản phẩm có phải là đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91 (như đồng hồ đeo tay nhóm 91.02) không?",
+      "neuCo": "9102",
+      "neuKhong": "8517",
+      "nguon": "phan85.phan",
+      "trich": "(n) Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91;",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đã kiểm tra phan85.phan: trich khớp nguyên văn Chú giải 1(n) Phần XVI, không trùng daCo.phanBiet và tách trực tiếp đồng hồ thuộc nhóm đối chiếu 9102 ra khỏi nhóm 8517 theo đúng loHong."
+      }
+    },
+    {
+      "hoi": "Đối với thiết bị đeo tay đa chức năng (vòng đeo tay thông minh / đồng hồ thông minh có chức năng liên lạc), chức năng chính của thiết bị có phải là truyền hoặc nhận lời nói, âm thanh, hình ảnh hoặc dữ liệu khác qua mạng không dây thay vì chức năng đồng hồ Chương 91 không?",
+      "neuCo": "8517",
+      "neuKhong": "9102",
+      "nguon": "phan85.phan",
+      "trich": "3. Trừ khi có yêu cầu cụ thể khác, các loại máy liên hợp gồm hai hoặc nhiều máy lắp ghép với nhau thành một thiết bị đồng bộ và các loại máy khác được thiết kế để thực hiện hai hay nhiều chức năng khác nhau hay bổ trợ lẫn nhau được phân loại theo bộ phận chính hoặc máy thực hiện chức năng chính.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "BO",
+        "lyDo": "Mặc dù trich khớp nguyên văn Chú giải 3 Phần XVI, chú giải này chỉ điều chỉnh máy đa chức năng trong nội bộ Phần XVI (theo mục (VI) Khái quát chung Phần XVI), không áp dụng để phân định ranh giới với Chương 91 (đã loại trừ tại Chú giải 1(n) Phần XVI và thuộc phạm vi Quy tắc 3(b) không có trong gói nguồn); câu trích cũng không hề nhắc vòng đeo tay thông minh hay 9102."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: đối chiếu lại phan85.phan, Chú giải 3 Phần XVI chỉ điều chỉnh việc phân loại máy liên hợp hoặc máy đa chức năng trong nội bộ Phần XVI, không có câu luật nguyên văn đề cập đến Chương 91 hay nhóm 91.02 để trực tiếp phân định ranh giới 85.17 ↔ 91.02."
+      }
+    },
+    {
+      "hoi": "Thiết bị có thực hiện chức năng truyền hoặc nhận lời nói hoặc các âm thanh khác, hình ảnh hoặc các dữ liệu khác giữa hai điểm bởi sự biến đổi của dòng điện, sóng quang hoặc các sóng điện từ trong mạng không dây không?",
+      "neuCo": "8517",
+      "neuKhong": "9102",
+      "nguon": "nhom8517.nhom",
+      "trich": "Nhóm này bao gồm các thiết bị truyền hoặc nhận lời nói hoặc các âm thanh khác, hình ảnh hoặc các dữ liệu khác giữa hai điểm bởi sự biến đổi của một dòng điện hoặc sóng quang lan truyền trong mạng hữu tuyến hay là các sóng điện từ trong mạng không dây.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "BO",
+        "lyDo": "Trich chỉ là câu mở đầu mô tả phạm vi nhóm 85.17 trong nhom8517.nhom, hoàn toàn không đề cập đồng hồ Chương 91 hay nhóm 91.02; việc gắn neuKhong = 9102 là suy diễn sai (thiết bị không truyền nhận tin mạng có thể thuộc nhiều nhóm khác, không đương nhiên là đồng hồ đeo tay 9102)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích trong nhom8517.nhom chỉ mô tả phạm vi chung của nhóm 85.17 mà không có nội dung luật nguyên văn đề cập đến đồng hồ Chương 91 hay nhóm 91.02, nên không đủ căn cứ pháp lý nguyên văn để dẫn vế neuKhong sang 9102."
+      }
+    },
+    {
+      "hoi": "Sản phẩm có phải là máy đếm thời gian (ghi thời gian) thuộc nhóm 91.06 không?",
+      "neuCo": "9106",
+      "neuKhong": "8517",
+      "nguon": "nhom8517.nhom",
+      "trich": "(n) Máy đếm thời gian (ghi thời gian) (nhóm 91.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Trich khớp nguyên văn mục loại trừ (n) trong nhom8517.nhom; daCo.loaiTru đã có 9106 nhưng daCo.phanBiet chưa có câu hỏi phân biệt 9106 <-> 8517 nên giữ mục phanBiet này để đối chiếu loại máy ghi thời gian."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "851713",
+      "fact": "trangBiHeDieuHanhDiDongChayNhieuUngDung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "ch85.chuong",
+      "trich": "5. Theo mục đích của nhóm 85.17, thuật ngữ \"điện thoại thông minh\" có nghĩa là điện thoại dùng cho mạng di động tế bào, được trang bị hệ điều hành di động được thiết kế để thực hiện các chức năng của máy xử lý dữ liệu tự động như tải xuống và chạy nhiều ứng dụng đồng thời, kể cả ứng dụng của bên thứ ba, và có hoặc không tích hợp các tính năng khác như camera kỹ thuật số và hệ thống hỗ trợ điều hướng.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch85.chuong: trich khớp nguyên văn toàn bộ Chú giải 5 Chương 85, bổ sung đầy đủ phần tải/chạy nhiều ứng dụng đồng thời và tính năng tích hợp chưa trích trọn trong daCo.tieuChi6 của phân nhóm 851713."
+      }
+    },
+    {
+      "hs6": "851762",
+      "fact": "thietBiCamTayKhongDayHoacThietBiGocTrinhBayRiengRe",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8517.nhom",
+      "trich": "Phân nhóm 8517.62 Phân nhóm này bao gồm các thiết bị cầm tay không dây hoặc bộ thiết bị gốc khi mà được trình bày riêng rẽ",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom8517.nhom: trich khớp nguyên văn Chú giải chi tiết phân nhóm 8517.62, đúng mã hs6 851762 trong dong8 và chưa có trong daCo.tieuChi6."
+      }
+    }
+  ],
+  "khongTimThay": [
+    {
+      "loHong": "Ranh giới 85.17 ↔ 91.02: câu luật nêu trực tiếp cụm từ 'vòng đeo tay thông minh / đồng hồ đeo tay có chức năng liên lạc' hoặc dẫn chiếu trực tiếp mã nhóm '91.02' trong văn bản nguồn của nhóm 85.17 (ngoài Chú giải 1(n) Phần XVI loại trừ đồng hồ Chương 91 và Chú giải 3 Phần XVI về phân loại theo chức năng chính)",
+      "daTimO": "nhom8517.nhom, ch85.chuong, phan85.phan",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đã rà toàn bộ nguon của 8517 (kể cả wco.* và tax.* ngoài ba tệp nêu ở daTimO): đúng là không có câu luật nhắc trực tiếp vòng đeo tay thông minh, đồng hồ đeo tay có chức năng liên lạc, mã 91.02 hay Quy tắc 3(b) để xử lý ca 91021200; đồng thời lưu ý Chú giải 3 Phần XVI chỉ điều chỉnh máy đa chức năng trong Phần XVI chứ không áp dụng với Chương 91."
+      }
+    }
+  ]
+}

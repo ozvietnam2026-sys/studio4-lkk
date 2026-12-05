@@ -1,0 +1,106 @@
+{
+  "nhom": "1212",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê)",
+      "sangNhom": "2101",
+      "nguon": "nhom1212.nhom",
+      "trich": "Nhóm này không bao gồm các loại hạt quả hoặc các loại hạt dùng trong nghệ thuật trạm khắc (ví dụ, hạt chà là) (nhóm 14.04) và các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê - nhóm 21.01)."
+    },
+    {
+      "dieuKien": "Các loại rễ của rau diếp xoăn thuộc loài khác (không phải loài Cichorium intybus satirum) chưa rang",
+      "sangNhom": "0601",
+      "nguon": "nhom1212.nhom",
+      "trich": "Các loại rễ của rau diếp xoăn thuộc loài khác chưa rang được phân loại vào nhóm 06.01."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hạt và quả chỉ qua xử lý nhiệt chủ yếu để bảo quản tốt hơn, khử vị đắng hoặc khử yếu tố kháng dinh dưỡng mà không làm thay đổi tính đặc trưng tự nhiên của hạt, quả và không chế biến theo mục đích riêng (chưa trở thành chế phẩm quả/hạt thuộc nhóm 20.08) phải không?",
+      "neuCo": "1212",
+      "neuKhong": "2008",
+      "nguon": "ch12.chuong",
+      "trich": "Các loại hạt và quả nhóm này có thể bị xử lý nhiệt chủ yếu để bảo quản tốt hơn (ví dụ, bằng cách khử hoạt tính enzyme lipolytic và loại bỏ một phần độ ẩm), để khử vị đắng, để khử các yếu tố kháng dinh dưỡng hoặc để dễ dàng sử dụng chúng. Tuy nhiên, quá trình xử lý chỉ được áp dụng với điều kiện việc xử lý này không làm thay đổi tính đặc trưng tự nhiên của hạt và quả và không chế biến chúng theo mục đích riêng thay vì mục đích chung."
+    },
+    {
+      "hoi": "Hàng hóa có phải là quả minh quyết (carob), bao gồm phôi nhũ, mầm, hạt quả cây minh quyết hoặc bột mầm đã hoặc chưa trộn với bột vỏ thuộc phạm vi nhóm 12.12 (chưa chế biến hoặc bảo quản theo cách khác thuộc nhóm 20.08) không?",
+      "neuCo": "1212",
+      "neuKhong": "2008",
+      "nguon": "nhom1212.nhom",
+      "trich": "Nhóm này bao gồm phôi nhũ, mầm, hạt quả cây minh quyết và cả bột mầm đã hoặc chưa trộn với bột vỏ."
+    },
+    {
+      "hoi": "Quả minh quyết (carob) dùng làm thức ăn cho người có ở dạng tươi, ướp lạnh, đông lạnh hoặc làm khô, đã hoặc chưa nghiền (fresh, chilled, frozen or dried, whether or not ground) thuộc nhóm 12.12 thay vì đã chế biến theo cách khác thuộc nhóm 20.08 không?",
+      "neuCo": "1212",
+      "neuKhong": "2008",
+      "nguon": "wco.121292",
+      "trich": "121292 Locust beans (carob); fit for human consumption, fresh, chilled, frozen or dried, whether or not ground"
+    },
+    {
+      "hoi": "Hàng hóa có phải là hạt quả, nhân quả (như nhân hạt đào, xuân đào, mơ, mận) và các sản phẩm rau khác chủ yếu dùng làm thức ăn cho người, ở dạng tươi, ướp lạnh, đông lạnh, làm khô hoặc nghiền, chưa được chi tiết hoặc ghi ở nơi khác (như nhóm 20.08) không?",
+      "neuCo": "1212",
+      "neuKhong": "2008",
+      "nguon": "nhom1212.nhom",
+      "trich": "Nhóm này bao gồm hạt quả và nhân quả và các sản phẩm rau khác, chủ yếu dùng làm thức ăn cho người một cách trực tiếp hay gián tiếp, chưa được chi tiết hoặc ghi ở nơi khác trong Danh mục."
+    },
+    {
+      "hoi": "Hàng hóa có phải là bột của phôi nhũ cây minh quyết dùng như chất nhầy hoặc chất làm đông thuộc nhóm 13.02 không?",
+      "neuCo": "1302",
+      "neuKhong": "1212",
+      "nguon": "nhom1212.nhom",
+      "trich": "Nhóm này không bao gồm bột của phôi nhũ cây minh quyết, loại được phân loại vào nhóm 13.02 như chất nhầy hoặc chất làm đông."
+    },
+    {
+      "hoi": "Các nhân quả hoặc rễ rau diếp xoăn đã được rang (thường dùng làm chất thay thế cà phê thuộc nhóm 21.01) phải không?",
+      "neuCo": "2101",
+      "neuKhong": "1212",
+      "nguon": "nhom1212.nhom",
+      "trich": "Nhóm này không bao gồm các loại hạt quả hoặc các loại hạt dùng trong nghệ thuật trạm khắc (ví dụ, hạt chà là) (nhóm 14.04) và các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê - nhóm 21.01)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "121291",
+      "fact": "laCuCaiDuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.12129100",
+      "trich": "12129100 - - Củ cải đường"
+    },
+    {
+      "hs6": "121292",
+      "fact": "laQuaMinhQuyetCarob",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.12129200",
+      "trich": "12129200 - - Quả minh quyết (carob) (1)"
+    },
+    {
+      "hs6": "121294",
+      "fact": "laReRauDiepXoanChuaRang",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.12129400",
+      "trich": "12129400 - - Rễ rau diếp xoăn"
+    },
+    {
+      "hs6": "121299",
+      "fact": "laHatVaNhanHatCuaQuaMoDaoHoacMan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.12129910",
+      "trich": "12129910 - - - Hạt và nhân hạt của quả mơ, đào (kể cả xuân đào) hoặc mận (SEN)"
+    }
+  ],
+  "khongTimThay": [
+    {
+      "loHong": "Ranh giới 12.12 ↔ 20.08: câu luật dẫn chiếu trực tiếp mã nhóm '20.08' đối với quả/hạt (như bột quả minh quyết) đã rang hoặc chế biến/bảo quản theo cách khác nằm ở docThem['2008'] (cấm trích), trong khi nguon của 1212 chỉ quy định phạm vi tươi, ướp lạnh, đông lạnh, làm khô, nghiền và giới hạn xử lý nhiệt tại ch12.chuong cùng loại trừ nhân quả đã rang sang nhóm 21.01 tại nhom1212.nhom",
+      "daTimO": "nhom1212.nhom, ch12.chuong, phan12.phan, wco.121292, wco.121299"
+    }
+  ]
+}

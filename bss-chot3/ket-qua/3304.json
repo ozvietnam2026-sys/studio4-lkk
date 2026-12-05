@@ -1,0 +1,133 @@
+{
+  "nhom": "3304",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Chế phẩm dạng Gel được thiết kế dùng cho người hoặc thuốc thú y như một chất bôi trơn dùng cho các bộ phận của cơ thể khi phẫu thuật hoặc xét nghiệm thể chất hoặc như một tác nhân liên kết giữa cơ thể và các thiết bị y khoa",
+      "sangNhom": "3006",
+      "nguon": "ch33.chuong",
+      "trich": "(c) Chế phẩm dạng Gel được thiết kế dùng cho người hoặc thuốc thú y như một chất bôi trơn dùng cho các bộ phận của cơ thể khi phẫu thuật hoặc xét nghiệm thể chất hoặc như một tác nhân liên kết giữa cơ thể và các thiết bị y khoa (nhóm 30.06)."
+    },
+    {
+      "dieuKien": "Xà phòng và giấy, mền xơ, phớt và các sản phẩm không dệt, được thấm tẩm, tráng hoặc phủ với xà phòng hoặc chất tẩy",
+      "sangNhom": "3401",
+      "nguon": "ch33.chuong",
+      "trich": "(d) Xà phòng và giấy, mền xơ, phớt và các sản phẩm không dệt, được thấm tẩm, tráng hoặc phủ với xà phòng hoặc chất tẩy (nhóm 34.01)."
+    },
+    {
+      "dieuKien": "Mỡ (petroleum jelly), trừ loại dùng để chăm sóc da được đóng gói để bán lẻ cho mục đích này",
+      "sangNhom": "2712",
+      "nguon": "ch33.chuong",
+      "trich": "(a) Mỡ, trừ loại dùng để chăm sóc da được đóng gói để bán lẻ cho mục đích này (nhóm 27.12)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Chế phẩm ngăn ngừa mụn trứng cá có phải là loại xà phòng thuộc nhóm 34.01 không?",
+      "neuCo": "3401",
+      "neuKhong": "3304",
+      "nguon": "nhom3304.nhom",
+      "trich": "các chế phẩm ngăn ngừa mụn trứng cá (trừ các loại xà phòng thuộc nhóm 34.01) mà công dụng chủ yếu là để làm sạch da và không chứa nhiều các thành phần hoạt tính cao như có tác dụng để phòng hoặc chữa mụn trứng cá;"
+    },
+    {
+      "hoi": "Mỡ (petroleum jelly) có được đóng gói để bán lẻ dùng cho mục đích chăm sóc da không?",
+      "neuCo": "3304",
+      "neuKhong": "2712",
+      "nguon": "ch33.chuong",
+      "trich": "(a) Mỡ, trừ loại dùng để chăm sóc da được đóng gói để bán lẻ cho mục đích này (nhóm 27.12)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "330410",
+      "fact": "laSonMoiHoacChePhamTrangDiemMoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "(1) Các loại son môi và các chế phẩm khác dùng để trang điểm môi."
+    },
+    {
+      "hs6": "330410",
+      "fact": "congDungTrangDiemMoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330410",
+      "trich": "330410 Cosmetic and toilet preparations; lip make-up"
+    },
+    {
+      "hs6": "330420",
+      "fact": "laNhuMiMatMascaraChiKeMayHoacChePhamTrangDiemMat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "(2) Nhũ để bôi mí mắt, mascara, các loại bút chì để tô lông mày và các loại chế phẩm khác dùng để trang điểm mắt."
+    },
+    {
+      "hs6": "330420",
+      "fact": "congDungTrangDiemMat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330420",
+      "trich": "330420 Cosmetic and toilet preparations; eye make-up"
+    },
+    {
+      "hs6": "330430",
+      "fact": "laChePhamDanhBongSonTayRuaHoacChamSocMongTayMongChan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "Phần này bao gồm nước đánh bóng móng, sơn bóng móng, các loại thuốc tẩy rửa sơn bóng móng, các loại thuốc tẩy rửa biểu bì và các chế phẩm khác dùng để chăm sóc móng tay hoặc móng chân."
+    },
+    {
+      "hs6": "330430",
+      "fact": "congDungChoMongTayHoacMongChan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330430",
+      "trich": "330430 Cosmetic and toilet preparations; manicure or pedicure preparations"
+    },
+    {
+      "hs6": "330491",
+      "fact": "laPhanDaHoacChuaNen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330491",
+      "trich": "330491 Cosmetic and toilet preparations; powders, whether or not compressed (excluding lip, eye, manicure or pedicure preparations)"
+    },
+    {
+      "hs6": "330499",
+      "fact": "laChePhamChamSocDuongDaChongNangHoacLamDepKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330499",
+      "trich": "330499 Cosmetic and toilet preparations; n.e.c. in heading no. 3304, for the care of the skin (excluding medicaments, including sunscreen or sun tan preparations)"
+    },
+    {
+      "hs6": "330499",
+      "fact": "laKemLamDepChatDuongDaPetroleumJellyBanLeGelLamDayMoiHoacChePhamNganNguaMun",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "kem làm đẹp, kem lạnh, kem trang điểm, kem làm sạch, chất dưỡng da (kể cả các loại kem có chứa sữa ong chúa) và nước dưỡng da hoặc sữa dưỡng thể; petroleum jelly, được đóng gói để bán lẻ dùng cho chăm sóc da; kem ngăn ngừa và bảo vệ chống mẩn ngứa da; các loại gel tiêm dưới da để loại bỏ lớp da nhăn và làm đầy môi (kể cả loại có chứa axit hyaluronic); các chế phẩm ngăn ngừa mụn trứng cá (trừ các loại xà phòng thuộc nhóm 34.01) mà công dụng chủ yếu là để làm sạch da và không chứa nhiều các thành phần hoạt tính cao như có tác dụng để phòng hoặc chữa mụn trứng cá; các loại giấm thơm là các hỗn hợp của giấm hoặc của axít axetic và cồn thơm."
+    },
+    {
+      "hs6": "330499",
+      "fact": "laChePhamChongNangHoacRamNang",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "Nhóm này cũng gồm các chế phẩm chống nắng hoặc rám nắng."
+    }
+  ],
+  "khongTimThay": []
+}

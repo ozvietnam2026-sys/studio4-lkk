@@ -1,0 +1,120 @@
+{
+  "nhom": "3402",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Dung dịch của xà phòng trong nước (có thể thêm lượng nhỏ rượu hoặc glycerol thường không quá 5%) là xà phòng dạng lỏng",
+      "sangNhom": "3401",
+      "nguon": "nhom3402.nhom",
+      "trich": "(Dung dịch của xà phòng trong nước, có thể có một lượng nhỏ thêm vào là rượu hoặc glycerol (thường không quá 5%), là xà phòng dạng lỏng thuộc nhóm 34.01)."
+    },
+    {
+      "dieuKien": "Dầu gội đầu chứa xà phòng hay chất hữu cơ hoạt động bề mặt khác",
+      "sangNhom": "3305",
+      "nguon": "ch34.chuong",
+      "trich": "(c) Dầu gội đầu, sản phẩm đánh răng, kem cạo và bọt cạo, hoặc các chế phẩm dùng để tắm, chứa xà phòng hay chất hữu cơ hoạt động bề mặt khác (nhóm 33.05, 33.06 hoặc 33.07)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng là dung dịch của xà phòng trong nước (có thể có một lượng nhỏ rượu hoặc glycerol thường không quá 5%) thay vì xà phòng hòa tan/phân tán trong dung môi hữu cơ?",
+      "neuCo": "3401",
+      "neuKhong": "3402",
+      "nguon": "nhom3402.nhom",
+      "trich": "(Dung dịch của xà phòng trong nước, có thể có một lượng nhỏ thêm vào là rượu hoặc glycerol (thường không quá 5%), là xà phòng dạng lỏng thuộc nhóm 34.01)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "340231",
+      "fact": "laAxitAlkylbenzenSulphonicMachThangVaMuoiCuaChungDangAnion",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340231",
+      "trich": "340231 Anionic organic surface-active agents (other than soap); linear alkylbenzene sulphonic acids and their salts, whether or not put up for retail sale"
+    },
+    {
+      "hs6": "340239",
+      "fact": "laChatHuuCoHoatDongBeMatDangAnionKhacNgoaiLAS",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340239",
+      "trich": "340239 Anionic organic surface-active agents (other than soap); other than linear alkylbenzene sulphonic acids and their salts, whether or not put up for retail sale"
+    },
+    {
+      "hs6": "340241",
+      "fact": "laChatHuuCoHoatDongBeMatDangCation",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340241",
+      "trich": "340241 Organic surface-active agents; cationic (other than soap), whether or not put up for retail sale"
+    },
+    {
+      "hs6": "340242",
+      "fact": "laChatHuuCoHoatDongBeMatDangNonIon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340242",
+      "trich": "340242 Organic surface-active agents; non-ionic (other than soap), whether or not put up for retail sale"
+    },
+    {
+      "hs6": "340249",
+      "fact": "laChatHuuCoHoatDongBeMatDangLuongTinhHoacKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340249",
+      "trich": "340249 Organic surface-active agents; whether or not put up for retail sale, n.e.c. in item no. 3402"
+    },
+    {
+      "hs6": "340250",
+      "fact": "laChePhamHoatDongBeMatGiatRuaLamSachDaDongGoiDeBanLe",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340250",
+      "trich": "340250 Washing and cleaning preparations; powders, flakes and granules, surface-active, whether or not containing soap (excluding those of heading no. 3401), put up for retail sale"
+    },
+    {
+      "hs6": "340290",
+      "fact": "laChePhamHoatDongBeMatGiatRuaLamSachChuaDongGoiDeBanLe",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340290",
+      "trich": "340290 Washing and cleaning preparations; surface-active, whether or not containing soap (excluding those of heading no. 3401), including auxiliary washing preparations, not for retail sale"
+    },
+    {
+      "hs6": "340290",
+      "fact": "ionHoaTrongDungDichNuocTaoIonHuuCoTichDienAmAnion",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3402.nhom",
+      "trich": "(1) Anion, trong trường hợp chúng ion hóa trong dung dịch nước để tạo ra ion hữu cơ tích điện âm hoạt động bề mặt."
+    },
+    {
+      "hs6": "340290",
+      "fact": "laChePhamGiatRuaHoacLamSachDangAnion",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.34029012",
+      "trich": "34029012 - - - Chế phẩm giặt, rửa hoặc chế phẩm làm sạch dạng anion, kể cả các chế phẩm tẩy trắng, làm sạch hoặc tẩy nhờn"
+    },
+    {
+      "hs6": "340290",
+      "fact": "laChePhamGiatRuaHoacLamSachKhongPhaiDangAnion",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.34029013",
+      "trich": "34029013 - - - Chế phẩm giặt, rửa hoặc chế phẩm làm sạch khác, kể cả các chế phẩm tẩy trắng, làm sạch hoặc tẩy nhờn"
+    }
+  ],
+  "khongTimThay": []
+}

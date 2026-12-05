@@ -1,0 +1,92 @@
+{
+  "nhom": "2106",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các chiết xuất từ các chất thay thế cà phê rang",
+      "sangNhom": "2101",
+      "nguon": "ch21.chuong",
+      "trich": "2. Các chiết xuất từ các chất thay thế ghi trong Chú giải 1(b) trên đây được xếp vào nhóm 21.01."
+    },
+    {
+      "dieuKien": "Các sản phẩm thuộc nhóm 24.04",
+      "sangNhom": "2404",
+      "nguon": "ch21.chuong",
+      "trich": "(f) Các sản phẩm của nhóm 24.04;"
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Chế phẩm được đóng gói như thực phẩm bảo vệ sức khỏe thích hợp dùng cho người có chứa ca cao không?",
+      "neuCo": "1806",
+      "neuKhong": "2106",
+      "nguon": "nhom2106.nhom",
+      "trich": "(c) Các chế phẩm có chứa ca cao, được đóng gói như thực phẩm bảo vệ sức khỏe thích hợp để sử dụng cho người (nhóm 18.06)."
+    },
+    {
+      "hoi": "Thực phẩm bảo vệ sức khỏe (food supplements) dùng cho người có phải là vi sinh vật thuộc nhóm 21.02 không?",
+      "neuCo": "2102",
+      "neuKhong": "2106",
+      "nguon": "nhom2106.nhom",
+      "trich": "(b) Vi sinh vật thuộc nhóm 21.02 được đóng gói như thực phẩm bảo vệ sức khỏe (food supplements) dùng cho người (nhóm 21.02)."
+    },
+    {
+      "hoi": "Chế phẩm được chế biến từ quả, quả hạch (nut) hoặc các phần ăn được của cây có mang đặc tính cơ bản được tạo bởi quả, quả hạch hoặc các phần ăn được của cây đó không?",
+      "neuCo": "2008",
+      "neuKhong": "2106",
+      "nguon": "nhom2106.nhom",
+      "trich": "(a) Các chế phẩm được chế biến từ quả, quả hạch (nut) hoặc các phần ăn được của cây thuộc nhóm 20.08, với điều kiện là đặc tính cơ bản của các chế phẩm được tạo bởi quả, quả hạch (nut) hoặc các phần ăn được của cây khác (nhóm 20.08)."
+    },
+    {
+      "hoi": "Chế phẩm có phải là enzyme có chứa thực phẩm (ví dụ sản phẩm làm mềm thịt có chứa enzyme phân giải protein có dextrose bổ sung) không?",
+      "neuCo": "3507",
+      "neuKhong": "2106",
+      "nguon": "nhom2106.nhom",
+      "trich": "Tuy nhiên, nhóm này không bao gồm các chế phẩm enzyme có chứa thực phẩm (ví dụ: các sản phẩm dùng làm mềm thịt có chứa một enzyme phân giải protein có dextrose bổ sung hoặc một số thực phẩm khác). Các chế phẩm này thuộc nhóm 35.07 với điều kiện chúng chưa thuộc các nhóm khác trong Danh mục."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "210610",
+      "fact": "laProteinCoDacHoacChatProteinDuocTaoKetCau",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.210610",
+      "trich": "210610 Protein; concentrates and textured protein substances"
+    },
+    {
+      "hs6": "210610",
+      "fact": "proteinCoDacThuDuocTuBotDauTuongKhuChatBeoHoacChatProteinDaTaoKetCau",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom2106.nhom",
+      "trich": "protein cô đặc thu được từ bột đậu tương đã được khử chất béo bằng cách loại bỏ bớt một số thành phần của bột, được dùng làm giầu protein cho các chế phẩm thực phẩm; bột đậu tương và một số chất protein khác, đã được tạo kết cấu."
+    },
+    {
+      "hs6": "210690",
+      "fact": "laProteinCoDacHoacChatProteinDuocTaoKetCau",
+      "op": "=",
+      "value": false,
+      "donVi": null,
+      "nguon": "wco.210690",
+      "trich": "210690 Food preparations; n.e.c. in item no. 2106.10"
+    },
+    {
+      "hs6": "210690",
+      "fact": "laThucPhamBaoVeSucKhoeBoSungChoCheDoAnUongBinhThuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom2106.nhom",
+      "trich": "(16) Các chế phẩm có tên gọi là: thực phẩm bảo vệ sức khỏe (food supplements hoặc dietary supplements), bao gồm, hoặc, một hoặc nhiều vitamin, khoáng chất, axit amin, chất cô đặc, chất chiết xuất, chất phân lập hoặc các chất tương tự có trong thực phẩm hoặc loại tổng hợp của các chất đó, được đóng gói như thực phẩm bổ sung cho chế độ ăn uống bình thường."
+    }
+  ],
+  "khongTimThay": [
+    {
+      "loHong": "Thiếu loaiTru 21.06 → 15.04 (dầu, mỡ cá và các phần phân đoạn): không có câu luật nào trong gói nguồn của nhóm 21.06 đề cập đến nhóm 15.04 hoặc dầu, mỡ cá và các phần phân đoạn",
+      "daTimO": "nhom2106.nhom, ch21.chuong, phan21.phan, sen.21069073, sen.21069093, sen.21069095, sen.21069096, sen.21069097, sen.21069098, wco.210610, wco.210690"
+    }
+  ]
+}
