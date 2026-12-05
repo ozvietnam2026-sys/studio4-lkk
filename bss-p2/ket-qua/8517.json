@@ -1,0 +1,68 @@
+{
+  "nhom": "8517",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91 (như đồng hồ đeo tay thuộc nhóm 91.02)",
+      "sangNhom": "9102",
+      "nguon": "phan85.phan",
+      "trich": "(n) Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91;"
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Sản phẩm có phải là đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91 (như đồng hồ đeo tay nhóm 91.02) không?",
+      "neuCo": "9102",
+      "neuKhong": "8517",
+      "nguon": "phan85.phan",
+      "trich": "(n) Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91;"
+    },
+    {
+      "hoi": "Đối với thiết bị đeo tay đa chức năng (vòng đeo tay thông minh / đồng hồ thông minh có chức năng liên lạc), chức năng chính của thiết bị có phải là truyền hoặc nhận lời nói, âm thanh, hình ảnh hoặc dữ liệu khác qua mạng không dây thay vì chức năng đồng hồ Chương 91 không?",
+      "neuCo": "8517",
+      "neuKhong": "9102",
+      "nguon": "phan85.phan",
+      "trich": "3. Trừ khi có yêu cầu cụ thể khác, các loại máy liên hợp gồm hai hoặc nhiều máy lắp ghép với nhau thành một thiết bị đồng bộ và các loại máy khác được thiết kế để thực hiện hai hay nhiều chức năng khác nhau hay bổ trợ lẫn nhau được phân loại theo bộ phận chính hoặc máy thực hiện chức năng chính."
+    },
+    {
+      "hoi": "Thiết bị có thực hiện chức năng truyền hoặc nhận lời nói hoặc các âm thanh khác, hình ảnh hoặc các dữ liệu khác giữa hai điểm bởi sự biến đổi của dòng điện, sóng quang hoặc các sóng điện từ trong mạng không dây không?",
+      "neuCo": "8517",
+      "neuKhong": "9102",
+      "nguon": "nhom8517.nhom",
+      "trich": "Nhóm này bao gồm các thiết bị truyền hoặc nhận lời nói hoặc các âm thanh khác, hình ảnh hoặc các dữ liệu khác giữa hai điểm bởi sự biến đổi của một dòng điện hoặc sóng quang lan truyền trong mạng hữu tuyến hay là các sóng điện từ trong mạng không dây."
+    },
+    {
+      "hoi": "Sản phẩm có phải là máy đếm thời gian (ghi thời gian) thuộc nhóm 91.06 không?",
+      "neuCo": "9106",
+      "neuKhong": "8517",
+      "nguon": "nhom8517.nhom",
+      "trich": "(n) Máy đếm thời gian (ghi thời gian) (nhóm 91.06)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "851713",
+      "fact": "trangBiHeDieuHanhDiDongChayNhieuUngDung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "ch85.chuong",
+      "trich": "5. Theo mục đích của nhóm 85.17, thuật ngữ \"điện thoại thông minh\" có nghĩa là điện thoại dùng cho mạng di động tế bào, được trang bị hệ điều hành di động được thiết kế để thực hiện các chức năng của máy xử lý dữ liệu tự động như tải xuống và chạy nhiều ứng dụng đồng thời, kể cả ứng dụng của bên thứ ba, và có hoặc không tích hợp các tính năng khác như camera kỹ thuật số và hệ thống hỗ trợ điều hướng."
+    },
+    {
+      "hs6": "851762",
+      "fact": "thietBiCamTayKhongDayHoacThietBiGocTrinhBayRiengRe",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8517.nhom",
+      "trich": "Phân nhóm 8517.62 Phân nhóm này bao gồm các thiết bị cầm tay không dây hoặc bộ thiết bị gốc khi mà được trình bày riêng rẽ"
+    }
+  ],
+  "khongTimThay": [
+    {
+      "loHong": "Ranh giới 85.17 ↔ 91.02: câu luật nêu trực tiếp cụm từ 'vòng đeo tay thông minh / đồng hồ đeo tay có chức năng liên lạc' hoặc dẫn chiếu trực tiếp mã nhóm '91.02' trong văn bản nguồn của nhóm 85.17 (ngoài Chú giải 1(n) Phần XVI loại trừ đồng hồ Chương 91 và Chú giải 3 Phần XVI về phân loại theo chức năng chính)",
+      "daTimO": "nhom8517.nhom, ch85.chuong, phan85.phan"
+    }
+  ]
+}

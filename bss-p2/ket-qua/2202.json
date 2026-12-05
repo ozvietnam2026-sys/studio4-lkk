@@ -1,0 +1,109 @@
+{
+  "nhom": "2202",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Nước, kể cả nước khoáng và nước có ga, chưa pha thêm đường hoặc chất làm ngọt khác và chưa pha hương liệu",
+      "sangNhom": "2201",
+      "nguon": "nhom2202.nhom",
+      "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01."
+    },
+    {
+      "dieuKien": "Các sản phẩm của Chương 22 (trừ nhóm 22.09) được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống",
+      "sangNhom": "2103",
+      "nguon": "ch22.chuong",
+      "trich": "(a) Các sản phẩm của Chương này (trừ các sản phẩm của nhóm 22.09) được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống (thường ở nhóm 21.03);"
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Nước (kể cả nước khoáng và nước có ga) đã được pha thêm đường hoặc chất làm ngọt khác hoặc pha hương liệu (thay vì nước chưa pha ngọt/hương liệu thuộc nhóm 22.01)?",
+      "neuCo": "2202",
+      "neuKhong": "2201",
+      "nguon": "nhom2202.nhom",
+      "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01."
+    },
+    {
+      "hoi": "Sản phẩm đã được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống?",
+      "neuCo": "2103",
+      "neuKhong": "2202",
+      "nguon": "ch22.chuong",
+      "trich": "(a) Các sản phẩm của Chương này (trừ các sản phẩm của nhóm 22.09) được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống (thường ở nhóm 21.03);"
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "220210",
+      "fact": "laNuocKhoangHoacNuocCoGaPhaDuongHoacHuongLieu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.220210",
+      "trich": "220210 Waters; including mineral and aerated, containing added sugar or other sweetening matter or flavoured"
+    },
+    {
+      "hs6": "220210",
+      "fact": "laNuocDaPhaThemDuongChatLamNgotHoacHuongLieu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom2202.nhom",
+      "trich": "(A) Nước, kể cả nước khoáng và nước có ga, đã pha thêm đường hoặc chất làm ngọt khác hoặc đã pha hương liệu."
+    },
+    {
+      "hs6": "220210",
+      "fact": "laNuocTangLucCoChuaHonHopChatKichThich",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "sen.22021020",
+      "trich": "Nước tăng lực là đồ uống có chứa một hỗn hợp chất kích thích và các chất phụ gia khác như chất bảo quản, chất ổn định,…"
+    },
+    {
+      "hs6": "220210",
+      "fact": "laNuocTangLucCoHoacKhongCoGa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.22021020",
+      "trich": "22021020 - - Nước tăng lực có hoặc không có ga(SEN)"
+    },
+    {
+      "hs6": "220291",
+      "fact": "laBiaKhongCon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.220291",
+      "trich": "220291 Non-alcoholic beverages; non-alcoholic beer"
+    },
+    {
+      "hs6": "220291",
+      "fact": "nongDoConTinhTheoTheTichCuaBia",
+      "op": "<=",
+      "value": 0.5,
+      "donVi": "% vol",
+      "nguon": "nhom2202.nhom",
+      "trich": "(1) Bia làm từ mạch nha, nồng độ cồn tính theo thể tích giảm xuống còn 0,5% hoặc ít hơn."
+    },
+    {
+      "hs6": "220299",
+      "fact": "laDoUongKhongConKhacNgoaiNuoc220210VaBiaKhongCon220291",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.220299",
+      "trich": "220299 Non-alcoholic beverages; other than non-alcoholic beer, n.e.c. in item no. 2202.10, not including fruit, nut or vegetable juices of heading no. 2009"
+    },
+    {
+      "hs6": "220299",
+      "fact": "laDoUongKhongCoConKhacCoThanhPhanSuaCaCaoHoacNectar",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom2202.nhom",
+      "trich": "(C) Các loại đồ uống không có cồn khác, trừ nước quả ép và nước rau ép thuộc nhóm 20.09."
+    }
+  ],
+  "khongTimThay": []
+}

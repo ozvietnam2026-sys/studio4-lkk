@@ -1,0 +1,70 @@
+{
+  "nhom": "5407",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Chỉ tơ nha khoa dùng làm vệ sinh kẽ chân răng, ở dạng từng cuộn riêng để bán lẻ",
+      "sangNhom": "3306",
+      "nguon": "ch54.chuong",
+      "trich": "(a) Sợi được sử dụng để làm vệ sinh kẽ chân răng (chỉ tơ nha khoa), ở dạng từng cuộn riêng để bán lẻ của nhóm 33.06."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng là vải dệt thoi phục vụ cho mục đích kỹ thuật (như vải dùng để rây sàng, vải lọc, vải kỹ thuật thuộc nhóm 59.11)?",
+      "neuCo": "5911",
+      "neuKhong": "5407",
+      "nguon": "nhom5407.nhom",
+      "trich": "(e) Vải dệt thoi phục vụ cho kỹ thuật thuộc nhóm 59.11."
+    },
+    {
+      "hoi": "Hàng là vải mành dùng làm lốp thuộc nhóm 59.02 (thay vì vải dệt thoi làm lốp xe hoặc băng tải thuộc phân nhóm 5407.10)?",
+      "neuCo": "5902",
+      "neuKhong": "5407",
+      "nguon": "nhom5407.nhom",
+      "trich": "(d) Vải mành dùng làm lốp thuộc nhóm 59.02."
+    },
+    {
+      "hoi": "Hàng là vải dệt thoi bằng sợi staple tổng hợp (thay vì bằng sợi filament tổng hợp)?",
+      "neuCo": "5512",
+      "neuKhong": "5407",
+      "nguon": "nhom5407.nhom",
+      "trich": "(c) Vải dệt thoi bằng sợi staple tổng hợp (nhóm 55.12 đến 55.15)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "540730",
+      "fact": "laVaiDetThoiTuSoiFilamentTongHopLienKetBangKeoHoacNhietTheoChuGiai9PhanXI",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.540730",
+      "trich": "540730 Fabrics, woven; from synthetic filament yarn, adhesive or thermal bonded"
+    },
+    {
+      "hs6": "540761",
+      "fact": "hamLuongSoiFilamentPolyesteKhongDun",
+      "op": ">=",
+      "value": 85,
+      "donVi": "%",
+      "nguon": "wco.540761",
+      "trich": "540761 Fabrics, woven; containing 85% or more by weight of non-textured polyester filaments"
+    },
+    {
+      "hs6": "540769",
+      "fact": "hamLuongSoiFilamentPolyesteKhongDun",
+      "op": "<",
+      "value": 85,
+      "donVi": "%",
+      "nguon": "wco.540769",
+      "trich": "540769 Fabrics, woven; containing less than 85% by weight of non-textured polyester filaments"
+    }
+  ],
+  "khongTimThay": [
+    {
+      "loHong": "Chi tiết định nghĩa vải dùng để rây sàng (bolting cloth) theo Chú giải 8(a)(ii) Chương 59 không có văn bản nguyên văn trong gói nguồn của nhóm 54.07 (nguon chỉ có câu dẫn chiếu chung \"(e) Vải dệt thoi phục vụ cho kỹ thuật thuộc nhóm 59.11.\" tại nhom5407.nhom, còn nội dung Chú giải 8(a)(ii) Chương 59 nằm ở docThem.5911 nên không được trích).",
+      "daTimO": "nhom5407.nhom, ch54.chuong, sen.54071020, wco.540710..wco.540794, tax.54071020..tax.54079400"
+    }
+  ]
+}

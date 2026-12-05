@@ -1,0 +1,99 @@
+{
+  "nhom": "1806",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt có lượng ca cao dưới 40% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, và các chế phẩm thực phẩm của hàng hóa thuộc các nhóm từ 04.01 đến 04.04 có chứa lượng ca cao dưới 5% tính theo trọng lượng sau khi đã khử toàn bộ chất béo",
+      "sangNhom": "1901",
+      "nguon": "ch18.chuong",
+      "trich": "c) Các chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt, có lượng cacao dưới 40% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, và các chế phẩm thực phẩm của hàng hóa thuộc các nhóm từ 04.01 đến 04.04 có chứa lượng cacao dưới 5% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, thuộc nhóm 19.01."
+    },
+    {
+      "dieuKien": "Ngũ cốc rang hoặc nổ (swelled) có chứa lượng ca cao không quá 6% tính theo trọng lượng sau khi đã khử toàn bộ chất béo",
+      "sangNhom": "1904",
+      "nguon": "ch18.chuong",
+      "trich": "(d) Ngũ cốc rang hoặc nổ (swelled) có chứa lượng ca cao không quá 6% tính theo trọng lượng sau khi đã khử toàn bộ chất béo (nhóm 19.04)."
+    },
+    {
+      "dieuKien": "Kem lạnh và sản phẩm ăn được tương tự khác có chứa một tỷ lệ ca cao bất kỳ",
+      "sangNhom": "2105",
+      "nguon": "ch18.chuong",
+      "trich": "(f) Kem lạnh và sản phẩm ăn được tương tự khác, có chứa một tỷ lệ ca cao bất kỳ (nhóm 21.05)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt có lượng ca cao dưới 40% (hoặc từ hàng hóa nhóm 04.01 đến 04.04 có lượng ca cao dưới 5%) tính theo trọng lượng sau khi đã khử toàn bộ chất béo không?",
+      "neuCo": "1901",
+      "neuKhong": "1806",
+      "nguon": "ch18.chuong",
+      "trich": "c) Các chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt, có lượng cacao dưới 40% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, và các chế phẩm thực phẩm của hàng hóa thuộc các nhóm từ 04.01 đến 04.04 có chứa lượng cacao dưới 5% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, thuộc nhóm 19.01."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "180610",
+      "fact": "laBotCaCaoDaPhaThemDuongHoacChatTaoNgotKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.18061000",
+      "trich": "18061000 - Bột ca cao, đã pha thêm đường hoặc chất tạo ngọt khác"
+    },
+    {
+      "hs6": "180620",
+      "fact": "dangKhoiMiengThanhTren2kgHoacDangLongNhaoBotHatTrongBaoBiTren2kg",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.180620",
+      "trich": "180620 Chocolate & other food preparations containing cocoa; in blocks, slabs or bars weighing more than 2kg or in liquid, paste, powder, granular or other bulk form in containers or immediate packings, content exceeding 2kg"
+    },
+    {
+      "hs6": "180631",
+      "fact": "dangKhoiMiengHoacThanhCoNhanKhoiLuongKhongQua2kg",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.180631",
+      "trich": "180631 Chocolate and other food preparations containing cocoa; in blocks, slabs or bars, filled, weighing 2kg or less"
+    },
+    {
+      "hs6": "180631",
+      "fact": "sanPhamDangKhoiMiengHoacThanhCoNhanOPhanGiua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom1806.nhom",
+      "trich": "Phân nhóm 1806.31 Với mục đích của phân nhóm này, thuật ngữ “có nhân” chỉ những sản phẩm dạng khối, miếng hoặc thanh mà ở phần giữa có chứa, ví dụ kem, đường bọc, dừa sấy khô, quả sấy khô, bột nhão của quả, rượu, bột hạnh nhân, các loại hạt, kẹo nougat, kem caramen hoặc hỗn hợp các sản phẩm này, tất cả được trang trí với sôcôla."
+    },
+    {
+      "hs6": "180632",
+      "fact": "dangKhoiMiengHoacThanhKhongCoNhanKhoiLuongKhongQua2kg",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.180632",
+      "trich": "180632 Chocolate and other food preparations containing cocoa; in blocks, slabs or bars, (not filled), weighing 2kg or less"
+    },
+    {
+      "hs6": "180632",
+      "fact": "khongCoNhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.18063200",
+      "trich": "18063200 - - Không có nhân"
+    },
+    {
+      "hs6": "180690",
+      "fact": "khongThuocDangKhoiMiengThanhPhanNhom180620Hoac180631Va180632",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.18069010",
+      "trich": "18069010 - - Kẹo sô cô la ở dạng viên (tablets) hoặc viên ngậm (pastilles)"
+    }
+  ],
+  "khongTimThay": []
+}

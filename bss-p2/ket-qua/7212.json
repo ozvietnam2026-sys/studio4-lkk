@@ -1,0 +1,125 @@
+{
+  "nhom": "7212",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Sản phẩm sắt hoặc thép không hợp kim cán phẳng, đã được mạ hoặc tráng phủ, có chiều rộng dưới 600 mm không?",
+      "neuCo": "7212",
+      "neuKhong": "7210",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "721210",
+      "fact": "duocMaHoacTrangPhuThiec",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721210",
+      "trich": "721210 Iron or non-alloy steel; flat-rolled, width less than 600mm, plated or coated with tin"
+    },
+    {
+      "hs6": "721210",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm."
+    },
+    {
+      "hs6": "721220",
+      "fact": "duocMaHoacTrangPhuKemBangPhuongPhapDienPhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721220",
+      "trich": "721220 Iron or non-alloy steel; flat-rolled, of a width less than 600mm, electrolytically plated or coated with zinc"
+    },
+    {
+      "hs6": "721220",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm."
+    },
+    {
+      "hs6": "721230",
+      "fact": "duocMaHoacTrangPhuKemTheoCachKhacKhongPhaiDienPhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721230",
+      "trich": "721230 Iron or non-alloy steel; flat-rolled, width less than 600mm, plated or coated with zinc (not electrolytically)"
+    },
+    {
+      "hs6": "721230",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm."
+    },
+    {
+      "hs6": "721240",
+      "fact": "duocQuetSonQuetVecniHoacPhuPlastic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721240",
+      "trich": "721240 Iron or non-alloy steel; flat-rolled, width less than 600mm, painted, varnished or coated with plastics"
+    },
+    {
+      "hs6": "721240",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm."
+    },
+    {
+      "hs6": "721250",
+      "fact": "duocMaHoacTrangPhuBangChatKhacNgoaiThiecKemHoacPlastic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721250",
+      "trich": "721250 Iron or non-alloy steel; flat-rolled, width less than 600mm, plated or coated, (excluding tin, zinc or plastic)"
+    },
+    {
+      "hs6": "721250",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm."
+    },
+    {
+      "hs6": "721260",
+      "fact": "duocDatPhuKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721260",
+      "trich": "721260 Iron or non-alloy steel; flat-rolled, width less than 600mm, clad"
+    },
+    {
+      "hs6": "721260",
+      "fact": "chieuRong",
+      "op": "<",
+      "value": 600,
+      "donVi": "mm",
+      "nguon": "nhom7212.nhom",
+      "trich": "Nhóm này bao gồm cùng loại sản phẩm như được mô tả trong nhóm 72.10 nhưng để thuộc nhóm này, chúng phải có chiều rộng dưới 600 mm."
+    }
+  ],
+  "khongTimThay": []
+}
