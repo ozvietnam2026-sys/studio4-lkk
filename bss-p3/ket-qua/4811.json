@@ -1,0 +1,82 @@
+{
+  "nhom": "4811",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Giấy và bìa thuộc nhóm 48.11 nếu bị cắt thành bất kỳ hình dạng nào khác với dạng dải, dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông)",
+      "sangNhom": "4823",
+      "nguon": "nhom4811.nhom",
+      "trich": "Nếu chúng bị cắt thành bất kỳ hình dạng nào khác, chúng sẽ thuộc những nhóm sau của Chương này (ví dụ, nhóm\n\n48.23)."
+    },
+    {
+      "dieuKien": "Các sản phẩm bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo (như nhãn các loại bằng giấy hoặc bìa thuộc nhóm 48.21, không phải giấy và bìa dạng cuộn hoặc tờ hình chữ nhật thuộc nhóm 48.11)",
+      "sangNhom": "4821",
+      "nguon": "ch48.chuong",
+      "trich": "(III) Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo, (nhưng không phải các loại thuộc các nhóm 48.02, 48.10 và 48.11, hoặc ở đoạn (II) trên đây), ở dạng cuộn hoặc dạng tờ cắt theo kích thuớc nhỏ hơn kích thước đã nêu ở đoạn (I) ở trên hoặc cắt theo hình dạng khác với hình chữ nhật (kể cả hình vuông) và các sản phẩm bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo. Các sản phẩm này được phân loại vào một nhóm hoặc nhóm khác trong các nhóm 48.16 đến 48.23."
+    },
+    {
+      "dieuKien": "Giấy, bìa, tấm xơ sợi xenlulo và các sản phẩm của chúng đã in các motip, các ký tự hoặc biểu tượng tranh ảnh mà không chỉ đơn thuần phục vụ cho công dụng chính của sản phẩm đó (trừ các hàng hoá thuộc nhóm 48.14 hoặc 48.21)",
+      "sangNhom": "4901",
+      "nguon": "ch48.chuong",
+      "trich": "12. Trừ các hàng hoá thuộc nhóm 48.14 hoặc 48.21, giấy, bìa, tấm xơ sợi xenlulo và các sản phẩm của chúng, đã in các motip, các ký tự hoặc biểu tượng tranh ảnh, mà không chỉ đơn thuần phục vụ cho công dụng chính của sản phẩm đó, được xếp vào Chương 49."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là giấy và bìa (như giấy tự dính) ở dạng dải, dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông) với bất kỳ kích thước nào chưa cắt thành hình dạng khác hoặc thành sản phẩm nhãn hoàn chỉnh không?",
+      "neuCo": "4811",
+      "neuKhong": "4821",
+      "nguon": "nhom4811.nhom",
+      "trich": "Giấy và bìa chỉ được phân loại trong nhóm này nếu chúng ở dạng dải hoặc dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông) với bất kỳ kích thước nào."
+    },
+    {
+      "hoi": "Hàng hóa có phải là sản phẩm bằng giấy hoặc bìa (như nhãn các loại trong dải nhóm 48.16 đến 48.23) hoặc giấy, bìa cắt theo hình dạng khác với hình chữ nhật (kể cả hình vuông), thay vì giấy và bìa dạng cuộn hoặc tờ hình chữ nhật thuộc nhóm 48.11 không?",
+      "neuCo": "4821",
+      "neuKhong": "4811",
+      "nguon": "ch48.chuong",
+      "trich": "(III) Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo, (nhưng không phải các loại thuộc các nhóm 48.02, 48.10 và 48.11, hoặc ở đoạn (II) trên đây), ở dạng cuộn hoặc dạng tờ cắt theo kích thuớc nhỏ hơn kích thước đã nêu ở đoạn (I) ở trên hoặc cắt theo hình dạng khác với hình chữ nhật (kể cả hình vuông) và các sản phẩm bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo. Các sản phẩm này được phân loại vào một nhóm hoặc nhóm khác trong các nhóm 48.16 đến 48.23."
+    },
+    {
+      "hoi": "Hàng hóa có phải là giấy và bìa ở dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông) với kích thước bất kỳ thuộc phạm vi nhóm 48.11 không?",
+      "neuCo": "4811",
+      "neuKhong": "4821",
+      "nguon": "ch48.chuong",
+      "trich": "Mặt khác, các nhóm 48.02, 48.10 và 48.11 gồm giấy và bìa, ở dạng cuộn, hoặc dạng tờ hình chữ nhật (kể cả hình vuông), với kích thước bất kỳ."
+    },
+    {
+      "hoi": "Hàng hóa có phải là giấy và bìa tự dính ở dạng cuộn hoặc dạng tờ (self-adhesive, in rolls or sheets) thuộc phân nhóm 4811.41, chưa phải là sản phẩm nhãn thuộc nhóm 48.21 không?",
+      "neuCo": "4811",
+      "neuKhong": "4821",
+      "nguon": "wco.481141",
+      "trich": "481141 Paper and paperboard; self-adhesive, in rolls or sheets, other than goods of heading no. 4803, 4809, or 4810"
+    },
+    {
+      "hoi": "Đối với giấy hoặc sản phẩm giấy đã in các motip, ký tự hoặc biểu tượng tranh ảnh không chỉ đơn thuần là phần phụ phục vụ công dụng chính của giấy, hàng hóa có phải là nhãn thuộc nhóm 48.21 (được giữ lại ở Chương 48 theo Chú giải 12) thay vì giấy thuộc nhóm 48.11 không?",
+      "neuCo": "4821",
+      "neuKhong": "4811",
+      "nguon": "ch48.chuong",
+      "trich": "12. Trừ các hàng hoá thuộc nhóm 48.14 hoặc 48.21, giấy, bìa, tấm xơ sợi xenlulo và các sản phẩm của chúng, đã in các motip, các ký tự hoặc biểu tượng tranh ảnh, mà không chỉ đơn thuần phục vụ cho công dụng chính của sản phẩm đó, được xếp vào Chương 49."
+    },
+    {
+      "hoi": "Giấy và bìa đã bị cắt thành hình dạng khác với dạng dải, dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông) phải không?",
+      "neuCo": "4823",
+      "neuKhong": "4811",
+      "nguon": "nhom4811.nhom",
+      "trich": "Nếu chúng bị cắt thành bất kỳ hình dạng nào khác, chúng sẽ thuộc những nhóm sau của Chương này (ví dụ, nhóm\n\n48.23)."
+    },
+    {
+      "hoi": "Giấy và bìa ở dạng cuộn hoặc dạng tờ có được tráng phủ bằng cao-lanh (đất sét Trung Quốc) hoặc các chất vô cơ khác (có hoặc không có chất kết dính) không?",
+      "neuCo": "4810",
+      "neuKhong": "4811",
+      "nguon": "ch48.chuong",
+      "trich": "Giấy và bìa, được tráng phủ bằng cao-lanh (đất sét Trung Quốc) hoặc các chất vô cơ khác, có hoặc không có chất kết dính, ở dạng cuộn hoặc dạng tờ, thuộc nhóm 48.10."
+    }
+  ],
+  "tieuChi6": [],
+  "khongTimThay": [
+    {
+      "loHong": "Ranh giới 48.11 ↔ 48.21: định nghĩa chi tiết về 'nhãn các loại' của nhóm 48.21 nằm ở docThem['4821'] (cấm trích), trong khi nguon của 4811 chỉ đề cập nhóm 48.21 tại Chú giải 12 Chương 48 và dải nhóm 48.16 đến 48.23 tại Chú giải tổng quát (III) Chương 48 mà không có câu luật định nghĩa riêng về việc cắt giấy tự dính thành nhãn trong nhom4811.nhom",
+      "daTimO": "nhom4811.nhom, ch48.chuong, wco.481141"
+    }
+  ]
+}
