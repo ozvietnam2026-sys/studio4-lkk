@@ -1,0 +1,68 @@
+{"id": "bieu:88#1", "text": "Phương tiện bay, tàu vũ trụ, và các bộ phận của chúng"}
+{"id": "bieu:8801#1", "text": "Khí cầu và khinh khí cầu điều khiển được; tàu lượn, tàu lượn treo và các phương tiện bay khác không dùng động cơ"}
+{"id": "bieu:880100#1", "text": "Khí cầu và khinh khí cầu điều khiển được; tàu lượn, tàu lượn treo và các phương tiện bay khác không dùng động cơ"}
+{"id": "bieu:88010000#1", "text": "Khí cầu và khinh khí cầu điều khiển được; tàu lượn, tàu lượn treo và các phương tiện bay khác không dùng động cơ"}
+{"id": "bieu:8802#1", "text": "Phương tiện bay khác (ví dụ, trực thăng, máy bay); trừ phương tiện bay không người lái thuộc nhóm 88.06; tàu vũ trụ (kể cả vệ tinh) và tàu bay trong quĩ đạo và phương tiện đẩy để phóng tàu vũ trụ"}
+{"id": "bieu:88021#1", "text": "- Trực thăng:"}
+{"id": "bieu:880211#1", "text": "- - Trọng lượng không tải không quá 2.000 kg"}
+{"id": "bieu:88021100#1", "text": "- - Trọng lượng không tải không quá 2.000 kg"}
+{"id": "bieu:880212#1", "text": "- - Trọng lượng không tải trên 2.000 kg"}
+{"id": "bieu:88021200#1", "text": "- - Trọng lượng không tải trên 2.000 kg"}
+{"id": "bieu:880220#1", "text": "- Máy bay và phương tiện bay khác, có trọng lượng không tải không quá 2.000 kg:"}
+{"id": "bieu:88022010#1", "text": "- - Máy bay"}
+{"id": "bieu:88022090#1", "text": "- - Loại khác"}
+{"id": "bieu:880230#1", "text": "- Máy bay và phương tiện bay khác, có trọng lượng không tải trên 2.000 kg nhưng không quá 15.000 kg:"}
+{"id": "bieu:88023010#1", "text": "- - Máy bay"}
+{"id": "bieu:88023090#1", "text": "- - Loại khác"}
+{"id": "bieu:880240#1", "text": "- Máy bay và phương tiện bay khác, có trọng lượng không tải trên 15.000kg:"}
+{"id": "bieu:88024010#1", "text": "- - Máy bay"}
+{"id": "bieu:88024090#1", "text": "- - Loại khác"}
+{"id": "bieu:880260#1", "text": "- Tàu vũ trụ (kể cả vệ tinh) và tàu bay trong quỹ đạo và phương tiện đẩy để phóng tàu vũ trụ"}
+{"id": "bieu:88026000#1", "text": "- Tàu vũ trụ (kể cả vệ tinh) và tàu bay trong quỹ đạo và phương tiện đẩy để phóng tàu vũ trụ"}
+{"id": "bieu:8804#1", "text": "Dù (kể cả dù điều khiển được và dù lượn) và dù xoay; các bộ phận và phụ kiện của chúng"}
+{"id": "bieu:880400#1", "text": "Dù (kể cả dù điều khiển được và dù lượn) và dù xoay; các bộ phận và phụ kiện của chúng"}
+{"id": "bieu:88040010#1", "text": "- Dù xoay và bộ phận của chúng"}
+{"id": "bieu:88040090#1", "text": "- Loại khác"}
+{"id": "bieu:8805#1", "text": "Thiết bị phóng dùng cho phương tiện bay; dàn hãm tốc độ dùng cho tàu sân bay hoặc thiết bị tương tự; thiết bị huấn luyện bay mặt đất; các bộ phận của các thiết bị trên"}
+{"id": "bieu:880510#1", "text": "- Thiết bị phóng dùng cho phương tiện bay và các bộ phận của chúng; dàn hãm tốc độ dùng cho tàu sân bay hoặc thiết bị tương tự và các bộ phận của chúng"}
+{"id": "bieu:88051000#1", "text": "- Thiết bị phóng dùng cho phương tiện bay và các bộ phận của chúng; dàn hãm tốc độ dùng cho tàu sân bay hoặc thiết bị tương tự và các bộ phận của chúng"}
+{"id": "bieu:88052#1", "text": "- Thiết bị huấn luyện bay mặt đất và các bộ phận của chúng:"}
+{"id": "bieu:880521#1", "text": "- - Thiết bị mô phỏng tập trận trên không và các bộ phận của chúng"}
+{"id": "bieu:88052100#1", "text": "- - Thiết bị mô phỏng tập trận trên không và các bộ phận của chúng"}
+{"id": "bieu:880529#1", "text": "- - Loại khác:"}
+{"id": "bieu:88052910#1", "text": "- - - Thiết bị huấn luyện bay mặt đất"}
+{"id": "bieu:88052990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8806#1", "text": "Phương tiện bay không người lái"}
+{"id": "bieu:880610#1", "text": "- Được thiết kế để vận chuyển hành khách"}
+{"id": "bieu:88061000#1", "text": "- Được thiết kế để vận chuyển hành khách"}
+{"id": "bieu:88062#1", "text": "- Loại khác, chỉ sử dụng cho chuyến bay được điều khiển từ xa:"}
+{"id": "bieu:880621#1", "text": "- - Trọng lượng cất cánh tối đa không quá 250 g"}
+{"id": "bieu:88062100#1", "text": "- - Trọng lượng cất cánh tối đa không quá 250 g"}
+{"id": "bieu:880622#1", "text": "- - Trọng lượng cất cánh tối đa trên 250 g nhưng không quá 7 kg"}
+{"id": "bieu:88062200#1", "text": "- - Trọng lượng cất cánh tối đa trên 250 g nhưng không quá 7 kg"}
+{"id": "bieu:880623#1", "text": "- - Trọng lượng cất cánh tối đa trên 7 kg nhưng không quá 25 kg"}
+{"id": "bieu:88062300#1", "text": "- - Trọng lượng cất cánh tối đa trên 7 kg nhưng không quá 25 kg"}
+{"id": "bieu:880624#1", "text": "- - Trọng lượng cất cánh tối đa trên 25 kg nhưng không quá 150 kg"}
+{"id": "bieu:88062400#1", "text": "- - Trọng lượng cất cánh tối đa trên 25 kg nhưng không quá 150 kg"}
+{"id": "bieu:880629#1", "text": "- - Loại khác"}
+{"id": "bieu:88062900#1", "text": "- - Loại khác"}
+{"id": "bieu:88069#1", "text": "- Loại khác:"}
+{"id": "bieu:880691#1", "text": "- - Trọng lượng cất cánh tối đa không quá 250 g"}
+{"id": "bieu:88069100#1", "text": "- - Trọng lượng cất cánh tối đa không quá 250 g"}
+{"id": "bieu:880692#1", "text": "- - Trọng lượng cất cánh tối đa trên 250 g nhưng không quá 7 kg"}
+{"id": "bieu:88069200#1", "text": "- - Trọng lượng cất cánh tối đa trên 250 g nhưng không quá 7 kg"}
+{"id": "bieu:880693#1", "text": "- - Trọng lượng cất cánh tối đa trên 7 kg nhưng không quá 25 kg"}
+{"id": "bieu:88069300#1", "text": "- - Trọng lượng cất cánh tối đa trên 7 kg nhưng không quá 25 kg"}
+{"id": "bieu:880694#1", "text": "- - Trọng lượng cất cánh tối đa trên 25 kg nhưng không quá 150 kg"}
+{"id": "bieu:88069400#1", "text": "- - Trọng lượng cất cánh tối đa trên 25 kg nhưng không quá 150 kg"}
+{"id": "bieu:880699#1", "text": "- - Loại khác"}
+{"id": "bieu:88069900#1", "text": "- - Loại khác"}
+{"id": "bieu:8807#1", "text": "Các bộ phận của các mặt hàng thuộc nhóm 88.01, 88.02 hoặc 88.06"}
+{"id": "bieu:880710#1", "text": "- Cánh quạt và rôto và các bộ phận của chúng"}
+{"id": "bieu:88071000#1", "text": "- Cánh quạt và rôto và các bộ phận của chúng"}
+{"id": "bieu:880720#1", "text": "- Bộ càng- bánh và các bộ phận của chúng"}
+{"id": "bieu:88072000#1", "text": "- Bộ càng- bánh và các bộ phận của chúng"}
+{"id": "bieu:880730#1", "text": "- Các bộ phận khác của máy bay, trực thăng hoặc phương tiện bay không người lái"}
+{"id": "bieu:88073000#1", "text": "- Các bộ phận khác của máy bay, trực thăng hoặc phương tiện bay không người lái"}
+{"id": "bieu:880790#1", "text": "- Loại khác"}
+{"id": "bieu:88079000#1", "text": "- Loại khác"}
