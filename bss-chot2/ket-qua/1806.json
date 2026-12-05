@@ -1,0 +1,168 @@
+{
+  "nhom": "1806",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt có lượng ca cao dưới 40% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, và các chế phẩm thực phẩm của hàng hóa thuộc các nhóm từ 04.01 đến 04.04 có chứa lượng ca cao dưới 5% tính theo trọng lượng sau khi đã khử toàn bộ chất béo",
+      "sangNhom": "1901",
+      "nguon": "ch18.chuong",
+      "trich": "c) Các chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt, có lượng cacao dưới 40% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, và các chế phẩm thực phẩm của hàng hóa thuộc các nhóm từ 04.01 đến 04.04 có chứa lượng cacao dưới 5% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, thuộc nhóm 19.01.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch18.chuong: trich khớp nguyên văn mục c) phần Tổng quát Chương 18 về ngưỡng ca cao dưới 40% (từ bột/malt) và dưới 5% (từ 04.01–04.04) sang nhóm 19.01; chưa có trong daCo.loaiTru và không có dấu hiệu bịa đặt."
+      }
+    },
+    {
+      "dieuKien": "Ngũ cốc rang hoặc nổ (swelled) có chứa lượng ca cao không quá 6% tính theo trọng lượng sau khi đã khử toàn bộ chất béo",
+      "sangNhom": "1904",
+      "nguon": "ch18.chuong",
+      "trich": "(d) Ngũ cốc rang hoặc nổ (swelled) có chứa lượng ca cao không quá 6% tính theo trọng lượng sau khi đã khử toàn bộ chất béo (nhóm 19.04).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch18.chuong: trich khớp nguyên văn mục (d) phần Tổng quát Chương 18 loại trừ ngũ cốc rang/nổ chứa không quá 6% ca cao sang nhóm 19.04; không trùng daCo.loaiTru và đúng mã 4 số 1904."
+      }
+    },
+    {
+      "dieuKien": "Kem lạnh và sản phẩm ăn được tương tự khác có chứa một tỷ lệ ca cao bất kỳ",
+      "sangNhom": "2105",
+      "nguon": "ch18.chuong",
+      "trich": "(f) Kem lạnh và sản phẩm ăn được tương tự khác, có chứa một tỷ lệ ca cao bất kỳ (nhóm 21.05).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch18.chuong: trich khớp nguyên văn mục (f) phần Tổng quát Chương 18 loại trừ kem lạnh chứa ca cao sang nhóm 21.05; không trùng daCo.loaiTru. Lưu ý thêm ch18.chuong còn một số loại trừ chưa đưa vào loaiTru như Chú giải 1(a) (>20% thịt/cá sang Chương 16) và 04.03, 19.02, 22.02, 22.08, 30.03|30.04, 29.39."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt có lượng ca cao dưới 40% (hoặc từ hàng hóa nhóm 04.01 đến 04.04 có lượng ca cao dưới 5%) tính theo trọng lượng sau khi đã khử toàn bộ chất béo không?",
+      "neuCo": "1901",
+      "neuKhong": "1806",
+      "nguon": "ch18.chuong",
+      "trich": "c) Các chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt, có lượng cacao dưới 40% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, và các chế phẩm thực phẩm của hàng hóa thuộc các nhóm từ 04.01 đến 04.04 có chứa lượng cacao dưới 5% tính theo trọng lượng sau khi đã khử toàn bộ chất béo, thuộc nhóm 19.01.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch18.chuong: trich nguyên văn mục c) phần Tổng quát Chương 18, chưa có trong daCo.phanBiet; câu hỏi nhị phân tách đúng chế phẩm từ bột/04.01–04.04 dưới ngưỡng 40%/5% sang 1901 và từ ngưỡng trở lên ở lại 1806 (tương ứng tax.18069030/18069040)."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "180610",
+      "fact": "laBotCaCaoDaPhaThemDuongHoacChatTaoNgotKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.18061000",
+      "trich": "18061000 - Bột ca cao, đã pha thêm đường hoặc chất tạo ngọt khác",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu tax.18061000: trich khớp nguyên văn dòng thuế 18061000 trong gói nguồn của 1806, đúng phân nhóm 180610 trong dong8 và không trùng trich wco.180610 của daCo.tieuChi6."
+      }
+    },
+    {
+      "hs6": "180620",
+      "fact": "dangKhoiMiengThanhTren2kgHoacDangLongNhaoBotHatTrongBaoBiTren2kg",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.180620",
+      "trich": "180620 Chocolate & other food preparations containing cocoa; in blocks, slabs or bars weighing more than 2kg or in liquid, paste, powder, granular or other bulk form in containers or immediate packings, content exceeding 2kg",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.180620: trich khớp nguyên văn toàn bộ mô tả 180620, bổ sung chính xác ngưỡng khối lượng trên 2 kg vốn bị thiếu trong daCo.tieuChi6 để phân định 1806.20 với 1806.31/1806.32 theo loHong."
+      }
+    },
+    {
+      "hs6": "180631",
+      "fact": "dangKhoiMiengHoacThanhCoNhanKhoiLuongKhongQua2kg",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.180631",
+      "trich": "180631 Chocolate and other food preparations containing cocoa; in blocks, slabs or bars, filled, weighing 2kg or less",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.180631: trich khớp nguyên văn, đúng mã hs6 180631 trong dong8 và vá trực tiếp lỗ hổng luat2:35 (18063100) về dạng khối/miếng/thanh có nhân và khối lượng không quá 2 kg mà daCo.tieuChi6 chưa số hóa ngưỡng <= 2 kg."
+      }
+    },
+    {
+      "hs6": "180631",
+      "fact": "sanPhamDangKhoiMiengHoacThanhCoNhanOPhanGiua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom1806.nhom",
+      "trich": "Phân nhóm 1806.31 Với mục đích của phân nhóm này, thuật ngữ “có nhân” chỉ những sản phẩm dạng khối, miếng hoặc thanh mà ở phần giữa có chứa, ví dụ kem, đường bọc, dừa sấy khô, quả sấy khô, bột nhão của quả, rượu, bột hạnh nhân, các loại hạt, kẹo nougat, kem caramen hoặc hỗn hợp các sản phẩm này, tất cả được trang trí với sôcôla.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom1806.nhom: trich khớp nguyên văn định nghĩa 'có nhân' trong Chú giải phân nhóm 1806.31 (kèm tiêu đề phân nhóm nên không trùng nguyên văn trich trong daCo.tieuChi6), giúp chuẩn hóa fact boolean thay cho loai_hang."
+      }
+    },
+    {
+      "hs6": "180632",
+      "fact": "dangKhoiMiengHoacThanhKhongCoNhanKhoiLuongKhongQua2kg",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.180632",
+      "trich": "180632 Chocolate and other food preparations containing cocoa; in blocks, slabs or bars, (not filled), weighing 2kg or less",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.180632: trich khớp nguyên văn mô tả không có nhân và khối lượng <= 2 kg, đối xứng với 1806.31 và 1806.20 để vá trực tiếp ranh giới trong loHong của nhóm 1806."
+      }
+    },
+    {
+      "hs6": "180632",
+      "fact": "khongCoNhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.18063200",
+      "trich": "18063200 - - Không có nhân",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu tax.18063200: trich khớp nguyên văn tên dòng 18063200, đúng hs6 180632 trong dong8 và không trùng trich trong daCo.tieuChi6."
+      }
+    },
+    {
+      "hs6": "180690",
+      "fact": "khongThuocDangKhoiMiengThanhPhanNhom180620Hoac180631Va180632",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.18069010",
+      "trich": "18069010 - - Kẹo sô cô la ở dạng viên (tablets) hoặc viên ngậm (pastilles)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Trich khớp nguyên văn tax.18069010 nhưng tên fact bị gán lệch thành quy tắc loại trừ phần dư ('khongThuocDangKhoiMiengThanhPhanNhom180620Hoac180631Va180632' vốn là nội dung của wco.180690 đã có trong daCo.tieuChi6), trong khi tax.18069010 chỉ mô tả kẹo sô cô la dạng viên hoặc viên ngậm. Cần sửa tên fact cho khớp đúng nội dung câu trích; đồng thời lưu ý tax.18069030/18069040 về ngưỡng ca cao còn thiếu cũng chưa được trích.",
+        "sua": {
+          "hs6": "180690",
+          "fact": "laKeoSoCoLaODangVienHoacVienNgam",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "tax.18069010",
+          "trich": "18069010 - - Kẹo sô cô la ở dạng viên (tablets) hoặc viên ngậm (pastilles)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: đối chiếu lại tax.18069010 trong gói nguồn của 1806, câu trích nguyên văn chỉ quy định 'Kẹo sô cô la ở dạng viên (tablets) hoặc viên ngậm (pastilles)' nên việc đổi tên fact thành 'laKeoSoCoLaODangVienHoacVienNgam' là hoàn toàn chính xác theo đúng nội dung câu trích."
+      }
+    }
+  ],
+  "khongTimThay": []
+}

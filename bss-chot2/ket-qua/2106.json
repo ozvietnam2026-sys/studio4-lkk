@@ -1,0 +1,147 @@
+{
+  "nhom": "2106",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các chiết xuất từ các chất thay thế cà phê rang",
+      "sangNhom": "2101",
+      "nguon": "ch21.chuong",
+      "trich": "2. Các chiết xuất từ các chất thay thế ghi trong Chú giải 1(b) trên đây được xếp vào nhóm 21.01.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch21.chuong: trich khớp nguyên văn Chú giải 2 Chương 21 (liên kết Chú giải 1(b) về chất thay thế cà phê rang sang 21.01); không trùng daCo.loaiTru và đúng mã sangNhom 2101."
+      }
+    },
+    {
+      "dieuKien": "Các sản phẩm thuộc nhóm 24.04",
+      "sangNhom": "2404",
+      "nguon": "ch21.chuong",
+      "trich": "(f) Các sản phẩm của nhóm 24.04;",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch21.chuong: trich khớp nguyên văn Chú giải 1(f) Chương 21 loại trừ toàn bộ sản phẩm nhóm 24.04 (rộng hơn mục daCo.loaiTru vốn chỉ nêu kẹo cao su chứa nicotin từ nhom2106.nhom)."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Chế phẩm được đóng gói như thực phẩm bảo vệ sức khỏe thích hợp dùng cho người có chứa ca cao không?",
+      "neuCo": "1806",
+      "neuKhong": "2106",
+      "nguon": "nhom2106.nhom",
+      "trich": "(c) Các chế phẩm có chứa ca cao, được đóng gói như thực phẩm bảo vệ sức khỏe thích hợp để sử dụng cho người (nhóm 18.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom2106.nhom: trich khớp nguyên văn mục loại trừ (c), chưa có trong daCo.phanBiet; câu hỏi tách chính xác thực phẩm bảo vệ sức khỏe chứa ca cao sang 1806 so với 2106."
+      }
+    },
+    {
+      "hoi": "Thực phẩm bảo vệ sức khỏe (food supplements) dùng cho người có phải là vi sinh vật thuộc nhóm 21.02 không?",
+      "neuCo": "2102",
+      "neuKhong": "2106",
+      "nguon": "nhom2106.nhom",
+      "trich": "(b) Vi sinh vật thuộc nhóm 21.02 được đóng gói như thực phẩm bảo vệ sức khỏe (food supplements) dùng cho người (nhóm 21.02).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom2106.nhom: trich khớp nguyên văn mục (b) về vi sinh vật đóng gói dạng thực phẩm bảo vệ sức khỏe thuộc 21.02; chưa có trong daCo.phanBiet và phản ánh đúng bản chất loại trừ."
+      }
+    },
+    {
+      "hoi": "Chế phẩm được chế biến từ quả, quả hạch (nut) hoặc các phần ăn được của cây có mang đặc tính cơ bản được tạo bởi quả, quả hạch hoặc các phần ăn được của cây đó không?",
+      "neuCo": "2008",
+      "neuKhong": "2106",
+      "nguon": "nhom2106.nhom",
+      "trich": "(a) Các chế phẩm được chế biến từ quả, quả hạch (nut) hoặc các phần ăn được của cây thuộc nhóm 20.08, với điều kiện là đặc tính cơ bản của các chế phẩm được tạo bởi quả, quả hạch (nut) hoặc các phần ăn được của cây khác (nhóm 20.08).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom2106.nhom: trich khớp nguyên văn mục (a) phân định chế phẩm quả/hạch mang đặc tính cơ bản của nguyên liệu sang 20.08; chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Chế phẩm có phải là enzyme có chứa thực phẩm (ví dụ sản phẩm làm mềm thịt có chứa enzyme phân giải protein có dextrose bổ sung) không?",
+      "neuCo": "3507",
+      "neuKhong": "2106",
+      "nguon": "nhom2106.nhom",
+      "trich": "Tuy nhiên, nhóm này không bao gồm các chế phẩm enzyme có chứa thực phẩm (ví dụ: các sản phẩm dùng làm mềm thịt có chứa một enzyme phân giải protein có dextrose bổ sung hoặc một số thực phẩm khác). Các chế phẩm này thuộc nhóm 35.07 với điều kiện chúng chưa thuộc các nhóm khác trong Danh mục.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom2106.nhom: trich khớp nguyên văn toàn đoạn về chế phẩm enzyme chứa thực phẩm thuộc 35.07; chưa có trong daCo.phanBiet nên bổ sung có giá trị."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "210610",
+      "fact": "laProteinCoDacHoacChatProteinDuocTaoKetCau",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.210610",
+      "trich": "210610 Protein; concentrates and textured protein substances",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.210610: trich khớp nguyên văn, đúng mã hs6 210610 trong dong8 và khắc phục trực tiếp tình trạng tieuChi6 rỗng trong loHong."
+      }
+    },
+    {
+      "hs6": "210610",
+      "fact": "proteinCoDacThuDuocTuBotDauTuongKhuChatBeoHoacChatProteinDaTaoKetCau",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom2106.nhom",
+      "trich": "protein cô đặc thu được từ bột đậu tương đã được khử chất béo bằng cách loại bỏ bớt một số thành phần của bột, được dùng làm giầu protein cho các chế phẩm thực phẩm; bột đậu tương và một số chất protein khác, đã được tạo kết cấu.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom2106.nhom: trich khớp nguyên văn mục (6) giải thích protein cô đặc từ bột đậu tương khử béo và chất protein tạo kết cấu của phân nhóm 210610, không trùng daCo.tieuChi6."
+      }
+    },
+    {
+      "hs6": "210690",
+      "fact": "laProteinCoDacHoacChatProteinDuocTaoKetCau",
+      "op": "=",
+      "value": false,
+      "donVi": null,
+      "nguon": "wco.210690",
+      "trich": "210690 Food preparations; n.e.c. in item no. 2106.10",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.210690: trich khớp nguyên văn phân nhóm phần dư 210690 (ngoài 2106.10), mã hóa đúng phép phủ định fact của 210610 cho toàn bộ hàng còn lại."
+      }
+    },
+    {
+      "hs6": "210690",
+      "fact": "laThucPhamBaoVeSucKhoeBoSungChoCheDoAnUongBinhThuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom2106.nhom",
+      "trich": "(16) Các chế phẩm có tên gọi là: thực phẩm bảo vệ sức khỏe (food supplements hoặc dietary supplements), bao gồm, hoặc, một hoặc nhiều vitamin, khoáng chất, axit amin, chất cô đặc, chất chiết xuất, chất phân lập hoặc các chất tương tự có trong thực phẩm hoặc loại tổng hợp của các chất đó, được đóng gói như thực phẩm bổ sung cho chế độ ăn uống bình thường.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom2106.nhom: trich khớp nguyên văn câu đầu mục (16) về thực phẩm bảo vệ sức khỏe thuộc 210690 (tương ứng các dòng 21069071/21069072 trong dong8), đúng hs6 và không trùng daCo."
+      }
+    }
+  ],
+  "khongTimThay": [
+    {
+      "loHong": "Thiếu loaiTru 21.06 → 15.04 (dầu, mỡ cá và các phần phân đoạn): không có câu luật nào trong gói nguồn của nhóm 21.06 đề cập đến nhóm 15.04 hoặc dầu, mỡ cá và các phần phân đoạn",
+      "daTimO": "nhom2106.nhom, ch21.chuong, phan21.phan, sen.21069073, sen.21069093, sen.21069095, sen.21069096, sen.21069097, sen.21069098, wco.210610, wco.210690",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đã kiểm tra toàn bộ dau-vao/2106.json (kể cả toàn bộ mục tax.*): xác nhận hoàn toàn không có câu luật nào đề cập nhóm 15.04 hay dầu/mỡ cá nên ghi nhận khongTimThay là trung thực, không bịa. Tuy nhiên lưu ý bổ sung: trong ch21.chuong vẫn còn Chú giải 1(d) loại trừ gia vị 09.04–09.10 và Chú giải 1(e) loại trừ chế phẩm chứa trên 20% thịt/cá/thủy sinh sang Chương 16 chưa được đưa vào loaiTru/khongTimThay, và các mục 2106.90 chi tiết (sen.21069073..98, tax.21069011..99) mới số hóa đại diện ở mức 210610/210690."
+      }
+    }
+  ]
+}

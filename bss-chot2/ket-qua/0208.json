@@ -1,0 +1,62 @@
+{
+  "nhom": "0208",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Thịt và phụ phẩm dạng thịt ăn được sau giết mổ của động vật nhóm 01.06 đã được muối, ngâm nước muối, làm khô hoặc hun khói (không còn ở dạng tươi, ướp lạnh hoặc đông lạnh)",
+      "sangNhom": "0210",
+      "nguon": "ch02.chuong",
+      "trich": "(4) Được muối, ngâm nước muối, làm khô hoặc hun khói."
+    },
+    {
+      "dieuKien": "Thịt và phụ phẩm dạng thịt thích hợp dùng làm thức ăn cho người ở dạng bột mịn hoặc bột thô (dù đã được nấu chín hay chưa chín)",
+      "sangNhom": "0210",
+      "nguon": "ch02.chuong",
+      "trich": "Chương này cũng bao gồm thịt và phụ phẩm dạng thịt thích hợp dùng làm thức ăn cho người, dù được nấu chín hoặc chưa chín, ở dạng bột mịn hoặc bột thô."
+    },
+    {
+      "dieuKien": "Thịt và phụ phẩm dạng thịt ăn được sau giết mổ không phải của động vật thuộc nhóm 01.06 mà là của gia cầm thuộc nhóm 01.05",
+      "sangNhom": "0207",
+      "nguon": "nhom0208.nhom",
+      "trich": "Nhóm này bao gồm thịt và phụ phẩm dạng thịt sau giết mổ của động vật thuộc nhóm 01.06, miễn là chúng thích hợp dùng làm thức ăn cho người (ví dụ, thỏ, thỏ rừng, ếch, tuần lộc, hải ly, cá voi, rùa)."
+    },
+    {
+      "dieuKien": "Thịt và phụ phẩm dạng thịt ăn được sau giết mổ của gia cầm",
+      "sangNhom": "0207",
+      "nguon": "ch02.chuong",
+      "trich": "Thêm vào đó, sự pha trộn hoặc kết hợp các sản phẩm thuộc các nhóm khác nhau của Chương này (ví dụ thịt gia cầm thuộc nhóm 02.07 được bọc mỡ lợn thuộc nhóm 02.09) cũng thuộc Chương này."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Thịt hoặc phụ phẩm dạng thịt ăn được sau giết mổ đã được muối, ngâm nước muối, làm khô hoặc hun khói (thay vì ở dạng tươi, ướp lạnh hoặc đông lạnh)?",
+      "neuCo": "0210",
+      "neuKhong": "0208",
+      "nguon": "ch02.chuong",
+      "trich": "(4) Được muối, ngâm nước muối, làm khô hoặc hun khói."
+    },
+    {
+      "hoi": "Thịt hoặc phụ phẩm dạng thịt thích hợp dùng làm thức ăn cho người ở dạng bột mịn hoặc bột thô (dù đã nấu chín hay chưa chín)?",
+      "neuCo": "0210",
+      "neuKhong": "0208",
+      "nguon": "ch02.chuong",
+      "trich": "Chương này cũng bao gồm thịt và phụ phẩm dạng thịt thích hợp dùng làm thức ăn cho người, dù được nấu chín hoặc chưa chín, ở dạng bột mịn hoặc bột thô."
+    },
+    {
+      "hoi": "Thịt hoặc phụ phẩm dạng thịt ăn được sau giết mổ là của động vật thuộc nhóm 01.06 (ví dụ thỏ, thỏ rừng, ếch, tuần lộc, hải ly, cá voi, rùa) chứ không phải của gia cầm?",
+      "neuCo": "0208",
+      "neuKhong": "0207",
+      "nguon": "nhom0208.nhom",
+      "trich": "Nhóm này bao gồm thịt và phụ phẩm dạng thịt sau giết mổ của động vật thuộc nhóm 01.06, miễn là chúng thích hợp dùng làm thức ăn cho người (ví dụ, thỏ, thỏ rừng, ếch, tuần lộc, hải ly, cá voi, rùa)."
+    },
+    {
+      "hoi": "Hàng là thịt hoặc phụ phẩm dạng thịt ăn được sau giết mổ của gia cầm?",
+      "neuCo": "0207",
+      "neuKhong": "0208",
+      "nguon": "ch02.chuong",
+      "trich": "Thêm vào đó, sự pha trộn hoặc kết hợp các sản phẩm thuộc các nhóm khác nhau của Chương này (ví dụ thịt gia cầm thuộc nhóm 02.07 được bọc mỡ lợn thuộc nhóm 02.09) cũng thuộc Chương này."
+    }
+  ],
+  "tieuChi6": [],
+  "khongTimThay": []
+}
