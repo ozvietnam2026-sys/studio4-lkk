@@ -1,0 +1,106 @@
+{"id": "bieu:01#1", "text": "Động vật sống"}
+{"id": "bieu:0101#1", "text": "Ngựa, lừa, la sống"}
+{"id": "bieu:01012#1", "text": "- Ngựa:"}
+{"id": "bieu:010121#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:01012100#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:010129#1", "text": "- - Loại khác"}
+{"id": "bieu:01012900#1", "text": "- - Loại khác"}
+{"id": "bieu:010130#1", "text": "- Lừa:"}
+{"id": "bieu:01013010#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:01013090#1", "text": "- - Loại khác"}
+{"id": "bieu:010190#1", "text": "- Loại khác"}
+{"id": "bieu:01019000#1", "text": "- Loại khác"}
+{"id": "bieu:0102#1", "text": "Động vật sống họ trâu bò"}
+{"id": "bieu:01022#1", "text": "- Gia súc:"}
+{"id": "bieu:010221#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:01022100#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:010229#1", "text": "- - Loại khác:"}
+{"id": "bieu:0102291#1", "text": "- - - Gia súc đực:"}
+{"id": "bieu:01022911#1", "text": "- - - - Bò thiến (SEN)"}
+{"id": "bieu:01022919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:01022990#1", "text": "- - - Loại khác"}
+{"id": "bieu:01023#1", "text": "- Trâu:"}
+{"id": "bieu:010231#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:01023100#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:010239#1", "text": "- - Loại khác"}
+{"id": "bieu:01023900#1", "text": "- - Loại khác"}
+{"id": "bieu:010290#1", "text": "- Loại khác:"}
+{"id": "bieu:01029010#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:01029090#1", "text": "- - Loại khác"}
+{"id": "bieu:0103#1", "text": "Lợn sống"}
+{"id": "bieu:010310#1", "text": "- Loại thuần chủng để nhân giống"}
+{"id": "bieu:01031000#1", "text": "- Loại thuần chủng để nhân giống"}
+{"id": "bieu:01039#1", "text": "- Loại khác:"}
+{"id": "bieu:010391#1", "text": "- - Khối lượng dưới 50 kg"}
+{"id": "bieu:01039100#1", "text": "- - Khối lượng dưới 50 kg"}
+{"id": "bieu:010392#1", "text": "- - Khối lượng từ 50 kg trở lên"}
+{"id": "bieu:01039200#1", "text": "- - Khối lượng từ 50 kg trở lên"}
+{"id": "bieu:0104#1", "text": "Cừu, dê sống"}
+{"id": "bieu:010410#1", "text": "- Cừu:"}
+{"id": "bieu:01041010#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:01041090#1", "text": "- - Loại khác"}
+{"id": "bieu:010420#1", "text": "- Dê:"}
+{"id": "bieu:01042010#1", "text": "- - Loại thuần chủng để nhân giống"}
+{"id": "bieu:01042090#1", "text": "- - Loại khác"}
+{"id": "bieu:0105#1", "text": "Gia cầm sống, gồm các loại gà thuộc loài Gallus domesticus, vịt, ngan, ngỗng, gà tây và gà lôi"}
+{"id": "bieu:01051#1", "text": "- Loại khối lượng không quá 185 g:"}
+{"id": "bieu:010511#1", "text": "- - Gà thuộc loài Gallus domesticus:"}
+{"id": "bieu:01051110#1", "text": "- - - Để nhân giống (SEN)"}
+{"id": "bieu:01051190#1", "text": "- - - Loại khác"}
+{"id": "bieu:010512#1", "text": "- - Gà tây:"}
+{"id": "bieu:01051210#1", "text": "- - - Để nhân giống (SEN)"}
+{"id": "bieu:01051290#1", "text": "- - - Loại khác"}
+{"id": "bieu:010513#1", "text": "- - Vịt, ngan:"}
+{"id": "bieu:01051310#1", "text": "- - - Để nhân giống (SEN)"}
+{"id": "bieu:01051390#1", "text": "- - - Loại khác"}
+{"id": "bieu:010514#1", "text": "- - Ngỗng:"}
+{"id": "bieu:01051410#1", "text": "- - - Để nhân giống (SEN)"}
+{"id": "bieu:01051490#1", "text": "- - - Loại khác"}
+{"id": "bieu:010515#1", "text": "- - Gà lôi:"}
+{"id": "bieu:01051510#1", "text": "- - - Để nhân giống (SEN)"}
+{"id": "bieu:01051590#1", "text": "- - - Loại khác"}
+{"id": "bieu:01059#1", "text": "- Loại khác:"}
+{"id": "bieu:010594#1", "text": "- - Gà thuộc loài Gallus domesticus:"}
+{"id": "bieu:01059410#1", "text": "- - - Để nhân giống (SEN), trừ gà chọi"}
+{"id": "bieu:0105944#1", "text": "- - - Gà chọi:"}
+{"id": "bieu:01059441#1", "text": "- - - - Khối lượng không quá 2 kg"}
+{"id": "bieu:01059449#1", "text": "- - - - Loại khác"}
+{"id": "bieu:0105949#1", "text": "- - - Loại khác:"}
+{"id": "bieu:01059491#1", "text": "- - - - Khối lượng không quá 2 kg"}
+{"id": "bieu:01059499#1", "text": "- - - - Loại khác"}
+{"id": "bieu:010599#1", "text": "- - Loại khác:"}
+{"id": "bieu:01059910#1", "text": "- - - Vịt, ngan để nhân giống (SEN)"}
+{"id": "bieu:01059920#1", "text": "- - - Vịt, ngan loại khác"}
+{"id": "bieu:01059930#1", "text": "- - - Ngỗng, gà tây và gà lôi để nhân giống (SEN)"}
+{"id": "bieu:01059940#1", "text": "- - - Ngỗng, gà tây và gà lôi loại khác"}
+{"id": "bieu:0106#1", "text": "Động vật sống khác"}
+{"id": "bieu:01061#1", "text": "- Động vật có vú:"}
+{"id": "bieu:010611#1", "text": "- - Bộ động vật linh trưởng"}
+{"id": "bieu:01061100#1", "text": "- - Bộ động vật linh trưởng"}
+{"id": "bieu:010612#1", "text": "- - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia):"}
+{"id": "bieu:01061210#1", "text": "- - - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia)"}
+{"id": "bieu:01061220#1", "text": "- - - Hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)"}
+{"id": "bieu:010613#1", "text": "- - Lạc đà và họ lạc đà (Camelidae)"}
+{"id": "bieu:01061300#1", "text": "- - Lạc đà và họ lạc đà (Camelidae)"}
+{"id": "bieu:010614#1", "text": "- - Thỏ (Rabbits và hares)"}
+{"id": "bieu:01061400#1", "text": "- - Thỏ (Rabbits và hares)"}
+{"id": "bieu:010619#1", "text": "- - Loại khác"}
+{"id": "bieu:01061900#1", "text": "- - Loại khác"}
+{"id": "bieu:010620#1", "text": "- Loài bò sát (kể cả rắn và rùa)"}
+{"id": "bieu:01062000#1", "text": "- Loài bò sát (kể cả rắn và rùa)"}
+{"id": "bieu:01063#1", "text": "- Các loại chim:"}
+{"id": "bieu:010631#1", "text": "- - Chim săn mồi"}
+{"id": "bieu:01063100#1", "text": "- - Chim săn mồi"}
+{"id": "bieu:010632#1", "text": "- - Vẹt (kể cả vẹt lớn châu Mỹ (parrots), vẹt nhỏ đuôi dài (parakeets), vẹt đuôi dài và vẹt có mào)"}
+{"id": "bieu:01063200#1", "text": "- - Vẹt (kể cả vẹt lớn châu Mỹ (parrots), vẹt nhỏ đuôi dài (parakeets), vẹt đuôi dài và vẹt có mào)"}
+{"id": "bieu:010633#1", "text": "- - Đà điểu; đà điểu châu Úc (Dromaius novaehollandiae)"}
+{"id": "bieu:01063300#1", "text": "- - Đà điểu; đà điểu châu Úc (Dromaius novaehollandiae)"}
+{"id": "bieu:010639#1", "text": "- - Loại khác"}
+{"id": "bieu:01063900#1", "text": "- - Loại khác"}
+{"id": "bieu:01064#1", "text": "- Côn trùng:"}
+{"id": "bieu:010641#1", "text": "- - Các loại ong"}
+{"id": "bieu:01064100#1", "text": "- - Các loại ong"}
+{"id": "bieu:010649#1", "text": "- - Loại khác"}
+{"id": "bieu:01064900#1", "text": "- - Loại khác"}
+{"id": "bieu:010690#1", "text": "- Loại khác"}
+{"id": "bieu:01069000#1", "text": "- Loại khác"}
