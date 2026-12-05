@@ -1,0 +1,447 @@
+{"id": "phan:XI#1", "text": "PHẦN XI: HÀNG DỆT VÀ CÁC SẢN PHẨM DỆT"}
+{"id": "phan:XI:cg:1#1", "text": "1. Phần này không bao gồm:"}
+{"id": "phan:XI:cg:1:a#1", "text": "(a) Lông cứng hoặc lông động vật dùng làm bàn chải (nhóm 05.02); "}
+{"id": "phan:XI:cg:1:a#2", "text": "lông đuôi hoặc bờm ngựa hoặc phế liệu lông đuôi hoặc bờm ngựa (nhóm 05.11);"}
+{"id": "phan:XI:cg:1:b#1", "text": "(b) Tóc người hoặc các sản phẩm bằng tóc người (nhóm 05.01, 67.03 hoặc 67.04), trừ vải lọc dùng trong công nghệ ép dầu hoặc tương tự (nhóm 59.11);"}
+{"id": "phan:XI:cg:1:c#1", "text": "(c) Xơ của cây bông hoặc các vật liệu thực vật khác thuộc Chương 14;"}
+{"id": "phan:XI:cg:1:d#1", "text": "(d) Amiăng (asbestos) thuộc nhóm 25.24 hoặc các sản phẩm từ amiăng hoặc các sản phẩm khác thuộc nhóm 68.12 hoặc 68.13;"}
+{"id": "phan:XI:cg:1:e#1", "text": "(e) Các sản phẩm thuộc nhóm 30.05 hoặc 30.06; "}
+{"id": "phan:XI:cg:1:e#2", "text": "chỉ sử dụng để làm sạch các kẽ răng (chỉ tơ nha khoa), đóng gói để bán lẻ, thuộc nhóm 33.06;"}
+{"id": "phan:XI:cg:1:f#1", "text": "(f) Các loại vải dệt có phủ lớp chất nhạy thuộc các nhóm từ 37.01 đến 37.04;"}
+{"id": "phan:XI:cg:1:g#1", "text": "(g) Sợi monofilament có kích thước mặt cắt ngang bất kỳ trên 1 mm hoặc dải hoặc dạng tương tự (ví dụ, sợi rơm nhân tạo) có chiều rộng biểu kiến trên 5 mm, bằng plastic (Chương 39), hoặc các loại dây tết bện hoặc vải hoặc sản phẩm dạng song mây tre đan khác hoặc liễu gai làm bằng sợi monofilament hoặc dải đó (Chương 46);"}
+{"id": "phan:XI:cg:1:h#1", "text": "(h) Các loại vải dệt thoi, dệt kim hoặc móc, phớt hoặc sản phẩm không dệt, đã ngâm tẩm, tráng, phủ hoặc ép với plastic, hoặc các sản phẩm làm từ các vật liệu đó, thuộc Chương 39;"}
+{"id": "phan:XI:cg:1:ij#1", "text": "(ij) Các loại vải dệt thoi, dệt kim hoặc móc, phớt hoặc sản phẩm không dệt, đã ngâm tẩm, tráng, phủ hoặc ép với cao su, hoặc các sản phẩm làm từ các vật liệu đó, thuộc Chương 40;"}
+{"id": "phan:XI:cg:1:k#1", "text": "(k) Da sống còn lông (Chương 41 hoặc 43) hoặc sản phẩm da lông, da lông nhân tạo hoặc các sản phẩm làm bằng các vật liệu đó, thuộc nhóm 43.03 hoặc 43.04;"}
+{"id": "phan:XI:cg:1:l#1", "text": "(l) Các loại hàng hóa làm bằng vật liệu dệt thuộc nhóm 42.01 hoặc 42.02;"}
+{"id": "phan:XI:cg:1:m#1", "text": "(m) Các sản phẩm hoặc hàng hóa thuộc Chương 48 (ví dụ, mền xơ xenlulo)"}
+{"id": "phan:XI:cg:1:n#1", "text": "(n) Giày, dép hoặc các bộ phận của giày dép, ghệt hoặc ống ôm sát chân (leggings) hoặc các mặt hàng tương tự thuộc Chương 64;"}
+{"id": "phan:XI:cg:1:o#1", "text": "(o) Lưới bao tóc hoặc các vật đội đầu khác hoặc các bộ phận của chúng thuộc Chương 65;"}
+{"id": "phan:XI:cg:1:p#1", "text": "(p) Hàng hóa thuộc Chương 67;"}
+{"id": "phan:XI:cg:1:q#1", "text": "(q) Vật liệu dệt đã phủ bột mài (nhóm 68.05) và xơ carbon hoặc các sản phẩm bằng xơ carbon thuộc nhóm 68.15;"}
+{"id": "phan:XI:cg:1:r#1", "text": "(r) Sợi thủy tinh hoặc các sản phẩm bằng sợi thủy tinh, trừ hàng thêu bằng chỉ thủy tinh trên vải lộ nền (Chương 70);"}
+{"id": "phan:XI:cg:1:s#1", "text": "(s) Hàng hóa thuộc Chương 94 (ví dụ, đồ nội thất, bộ đồ giường, đèn (luminaires) và bộ đèn);"}
+{"id": "phan:XI:cg:1:t#1", "text": "(t) Hàng hóa thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao và lưới);"}
+{"id": "phan:XI:cg:1:u#1", "text": "(u) Hàng hóa thuộc Chương 96 (ví dụ, bàn chải, bộ đồ khâu du lịch, khoá kéo và ruy băng máy chữ, băng vệ sinh (miếng) và băng vệ sinh dạng ống (tampon), khăn (bỉm) và tã lót; "}
+{"id": "phan:XI:cg:1:u#2", "text": "hoặc"}
+{"id": "phan:XI:cg:1:v#1", "text": "(v) Hàng hóa thuộc Chương 97."}
+{"id": "phan:XI:cg:2#1", "text": "2."}
+{"id": "phan:XI:cg:2:A#1", "text": "(A) Hàng hóa có thể phân loại vào các Chương từ 50 đến 55 hoặc nhóm 58.09 hoặc 59.02 và được làm từ hỗn hợp của hai hoặc nhiều loại vật liệu dệt được phân loại như sản phẩm đó làm từ vật liệu dệt nào chiếm khối lượng trội hơn. "}
+{"id": "phan:XI:cg:2:A#2", "text": "Khi không có một vật liệu dệt nào chiếm khối lượng trội hơn, hàng hóa sẽ được phân loại xem như nó được làm toàn bộ từ một vật liệu dệt của nhóm có thứ tự cuối cùng trong số các nhóm tương đương cùng đưa ra xem xét."}
+{"id": "phan:XI:cg:2:B#1", "text": "(B) Quy tắc trên được hiểu là:"}
+{"id": "phan:XI:cg:2:B:a#1", "text": "(a) Sợi quấn từ lông đuôi và bờm ngựa (nhóm 51.10) với sợi trộn kim loại (nhóm 56.05) được phân loại như một loại vật liệu dệt đơn có khối lượng bằng tổng khối lượng của các thành phần của nó; "}
+{"id": "phan:XI:cg:2:B:a#2", "text": "để phân loại vải dệt thoi, sợi kim loại được coi như là một vật liệu dệt;"}
+{"id": "phan:XI:cg:2:B:b#1", "text": "(b) Để chọn nhóm thích hợp trước tiên phải lựa chọn Chương phù hợp và sau đó lựa chọn nhóm thích hợp trong Chương đó, kể cả trong thành phần hàng hóa có loại vật liệu không thuộc Chương đó;"}
+{"id": "phan:XI:cg:2:B:c#1", "text": "(c) Khi cả hai Chương 54 và 55 đều liên quan đến một Chương khác, thì Chương 54 và 55 được xem như một Chương;"}
+{"id": "phan:XI:cg:2:B:d#1", "text": "(d) Trường hợp một Chương hoặc một nhóm có các hàng hóa làm bằng vật liệu dệt khác nhau, các vật liệu dệt này được xem như một loại vật liệu đơn."}
+{"id": "phan:XI:cg:2:C#1", "text": "(C) Các nguyên tắc của phần (A) và (B) trên đây cũng áp dụng cho các loại sợi nêu trong Chú giải 3, 4, 5 hoặc 6 dưới đây."}
+{"id": "phan:XI:cg:3#1", "text": "3."}
+{"id": "phan:XI:cg:3:A#1", "text": "(A) Theo mục đích của Phần này, và những nội dung loại trừ trong phần (B) tiếp theo, các loại sợi (đơn, xe (folded) hoặc cáp) của mô tả dưới đây sẽ được xem như \"sợi xe, chão bện (cordage), thừng và cáp\":"}
+{"id": "phan:XI:cg:3:A:a#1", "text": "(a) Từ tơ tằm hoặc phế liệu tơ tằm, độ mảnh trên 20.000 decitex;"}
+{"id": "phan:XI:cg:3:A:b#1", "text": "(b) Từ các xơ nhân tạo (kể cả sợi từ 2 hoặc nhiều sợi monofilament thuộc Chương 54), độ mảnh trên 10.000 decitex;"}
+{"id": "phan:XI:cg:3:A:c#1", "text": "(c) Từ gai dầu hoặc lanh:"}
+{"id": "phan:XI:cg:3:A:c:i#1", "text": "(i) Đã chuốt hoặc làm bóng, độ mảnh từ 1.429 decitex trở lên; "}
+{"id": "phan:XI:cg:3:A:c:i#2", "text": "hoặc"}
+{"id": "phan:XI:cg:3:A:c:ii#1", "text": "(ii) Chưa chuốt hoặc chưa làm bóng, độ mảnh trên 20.000 decitex;"}
+{"id": "phan:XI:cg:3:A:d#1", "text": "(d) Từ xơ dừa, gồm từ 3 sợi trở lên;"}
+{"id": "phan:XI:cg:3:A:e#1", "text": "(e) Từ xơ thực vật khác, độ mảnh trên 20.000 decitex; "}
+{"id": "phan:XI:cg:3:A:e#2", "text": "hoặc"}
+{"id": "phan:XI:cg:3:A:f#1", "text": "(f) Được tăng cường bằng sợi kim loại."}
+{"id": "phan:XI:cg:3:B#1", "text": "(B) Loại trừ:"}
+{"id": "phan:XI:cg:3:B:a#1", "text": "(a) Sợi bằng lông cừu hoặc lông động vật khác và bằng sợi giấy, trừ sợi được tăng cường bằng sợi kim loại;"}
+{"id": "phan:XI:cg:3:B:b#1", "text": "(b) Tô (tow) filament nhân tạo thuộc Chương 55 và sợi multifilament không xoắn hoặc xoắn dưới 5 vòng xoắn trên mét thuộc Chương 54;"}
+{"id": "phan:XI:cg:3:B:c#1", "text": "(c) Ruột con tằm thuộc nhóm 50.06, và các sợi monofilament thuộc Chương 54;"}
+{"id": "phan:XI:cg:3:B:d#1", "text": "(d) Sợi trộn kim loại thuộc nhóm 56.05; "}
+{"id": "phan:XI:cg:3:B:d#2", "text": "sợi được tăng cường bằng sợi kim loại đã nêu trong Phần (A) (f) trên; "}
+{"id": "phan:XI:cg:3:B:d#3", "text": "và"}
+{"id": "phan:XI:cg:3:B:e#1", "text": "(e) Sợi sơnin (chenille), sợi quấn và sợi sùi vòng thuộc nhóm 56.06."}
+{"id": "phan:XI:cg:4#1", "text": "4."}
+{"id": "phan:XI:cg:4:A#1", "text": "(A) Theo mục đích của các Chương 50, 51, 52, 54 và 55, khái niệm sợi \"đóng gói để bán lẻ\" có nghĩa là, lưu ý xem xét cả những loại trừ trong Phần (B) dưới đây, sợi (đơn, xe (folded) hoặc cáp) đóng gói ở các dạng:"}
+{"id": "phan:XI:cg:4:A:a#1", "text": "(a) Trên bìa, guồng gờ, ống tuýp hoặc cuộn có lõi tương tự, với khối lượng (kể cả lõi) không quá:"}
+{"id": "phan:XI:cg:4:A:a:i#1", "text": "(i) 85 g đối với tơ tằm, phế liệu tơ tằm hoặc sợi filament nhân tạo; "}
+{"id": "phan:XI:cg:4:A:a:i#2", "text": "hoặc"}
+{"id": "phan:XI:cg:4:A:a:ii#1", "text": "(ii) 125 g đối với các loại sợi khác;"}
+{"id": "phan:XI:cg:4:A:b#1", "text": "(b) Dạng hình cầu, con sợi hoặc cuộn sợi với khối lượng không quá:"}
+{"id": "phan:XI:cg:4:A:b:i#1", "text": "(i) 85 g đối với sợi filament nhân tạo độ mảnh dưới 3.000 decitex, tơ tằm hoặc phế liệu tơ tằm;"}
+{"id": "phan:XI:cg:4:A:b:ii#1", "text": "(ii) 125 g đối với các loại sợi khác có độ mảnh dưới 2.000 decitex; "}
+{"id": "phan:XI:cg:4:A:b:ii#2", "text": "hoặc"}
+{"id": "phan:XI:cg:4:A:b:iii#1", "text": "(iii) 500 g đối với các loại sợi khác."}
+{"id": "phan:XI:cg:4:A:c#1", "text": "(c) Dạng con sợi hoặc cuộn sợi gồm các con sợi hoặc cuộn sợi nhỏ hơn được phân cách nhau bởi các đường chỉ làm cho chúng độc lập với nhau, mỗi con sợi hoặc cuộn sợi nhỏ có khối lượng đồng nhất không quá:"}
+{"id": "phan:XI:cg:4:A:c:i#1", "text": "(i) 85 g đối với tơ tằm, phế liệu tơ tằm hoặc sợi filament nhân tạo; "}
+{"id": "phan:XI:cg:4:A:c:i#2", "text": "hoặc"}
+{"id": "phan:XI:cg:4:A:c:ii#1", "text": "(ii) 125 g đối với các loại sợi khác."}
+{"id": "phan:XI:cg:4:B#1", "text": "(B) Loại trừ:"}
+{"id": "phan:XI:cg:4:B:a#1", "text": "(a) Sợi đơn bằng nguyên liệu dệt bất kỳ, trừ:"}
+{"id": "phan:XI:cg:4:B:a:i#1", "text": "(i) Sợi đơn bằng lông cừu hoặc lông động vật loại mịn, chưa tẩy trắng; "}
+{"id": "phan:XI:cg:4:B:a:i#2", "text": "và"}
+{"id": "phan:XI:cg:4:B:a:ii#1", "text": "(ii) Sợi đơn bằng lông cừu hoặc lông động vật loại mịn, đã tẩy trắng, nhuộm hoặc đã in, độ mảnh trên 5.000 decitex;"}
+{"id": "phan:XI:cg:4:B:b#1", "text": "(b) Sợi xe (folded) hoặc sợi cáp, chưa tẩy trắng:"}
+{"id": "phan:XI:cg:4:B:b:i#1", "text": "(i) Bằng tơ tằm hoặc phế liệu tơ tằm, đã đóng gói; "}
+{"id": "phan:XI:cg:4:B:b:i#2", "text": "hoặc"}
+{"id": "phan:XI:cg:4:B:b:ii#1", "text": "(ii) Bằng nguyên liệu dệt khác trừ lông cừu hoặc lông động vật loại mịn, ở dạng con sợi hoặc cuộn sợi;"}
+{"id": "phan:XI:cg:4:B:c#1", "text": "(c) Sợi xe (folded) hoặc sợi cáp bằng tơ tằm hoặc phế liệu tơ tằm, đã tẩy trắng, nhuộm hoặc in, độ mảnh từ 133 decitex trở xuống; "}
+{"id": "phan:XI:cg:4:B:c#2", "text": "và"}
+{"id": "phan:XI:cg:4:B:d#1", "text": "(d) Sợi đơn, sợi xe (folded) hoặc sợi cáp bằng nguyên liệu dệt bất kỳ:"}
+{"id": "phan:XI:cg:4:B:d:i#1", "text": "(i) Ở dạng con sợi hoặc cuộn sợi được guồng chéo; "}
+{"id": "phan:XI:cg:4:B:d:i#2", "text": "hoặc"}
+{"id": "phan:XI:cg:4:B:d:ii#1", "text": "(ii) Cuộn trên lõi hoặc cuộn cách khác để sử dụng trong công nghiệp dệt (ví dụ, cuộn trên ống sợi con, ống sợi xe, suốt ngang, bobin côn hoặc cọc sợi, hoặc cuốn theo dạng kén tằm dùng cho các máy thêu)."}
+{"id": "phan:XI:cg:5#1", "text": "5. Theo mục đích của các nhóm 52.04, 54.01 và 55.08, khái niệm \"chỉ khâu\" có nghĩa là loại sợi xe (folded) hoặc sợi cáp:"}
+{"id": "phan:XI:cg:5:a#1", "text": "(a) Cuộn trên lõi (ví dụ, guồng gờ, ống tuýp) khối lượng không quá 1.000 g (kể cả lõi);"}
+{"id": "phan:XI:cg:5:b#1", "text": "(b) Đã hoàn tất để sử dụng làm chỉ khâu; "}
+{"id": "phan:XI:cg:5:b#2", "text": "và"}
+{"id": "phan:XI:cg:5:c#1", "text": "(c) Có xoắn \"Z\" cuối cùng."}
+{"id": "phan:XI:cg:6#1", "text": "6. Theo mục đích của Phần này, khái niệm \"sợi có độ bền cao\" có nghĩa là loại sợi có độ bền tương đối đo bằng cN/tex (xen ti newton một tex), lớn hơn các tiêu chuẩn sau đây: Sợi đơn bằng ni lông hoặc các polyamit khác, hoặc bằng polyeste………60cN/tex Sợi xe (folded) hoặc sợi cáp bằng ni lông hoặc các polyamit khác, hoặc bằng polyeste……..53 cN/tex Sợi đơn, sợi xe (folded) hoặc sợi cáp bằng viscose rayon……27 cN/tex."}
+{"id": "phan:XI:cg:7#1", "text": "7. Theo mục đích của Phần này, khái niệm \"hoàn thiện\" nghĩa là:"}
+{"id": "phan:XI:cg:7:a#1", "text": "(a) Đã cắt thành hình trừ hình vuông hoặc hình chữ nhật;"}
+{"id": "phan:XI:cg:7:b#1", "text": "(b) Được tạo ra trong công đoạn hoàn thiện, sẵn sàng để sử dụng (hoặc chỉ cần tách ra bằng cách cắt các đường chỉ phân chia) mà không cần phải khâu, may hoặc gia công khác (ví dụ, khăn chuyên lau bụi, khăn lau, khăn trải bàn, khăn vuông, mền chăn);"}
+{"id": "phan:XI:cg:7:c#1", "text": "(c) Cắt theo cỡ và có ít nhất một cạnh được làm kín bằng nhiệt mà đường viền được nén hoặc vuốt thon nhận ra dễ dàng và các cạnh khác được xử lý như đã mô tả trong phần khác bất kỳ của Chú giải này, nhưng trừ các vải có các mép đã được làm cho khỏi sổ bằng cách cắt nóng hoặc bằng các phương pháp đơn giản khác;"}
+{"id": "phan:XI:cg:7:d#1", "text": "(d) Đã viền lại hoặc cuộn mép, hoặc thắt nút tại bất kỳ mép nào nhưng trừ các loại vải có các mép cắt được làm cho khỏi sổ bằng cách khâu vắt hoặc các cách đơn giản khác;"}
+{"id": "phan:XI:cg:7:e#1", "text": "(e) Cắt theo cỡ và đã trải qua công đoạn gia công rút chỉ;"}
+{"id": "phan:XI:cg:7:f#1", "text": "(f) Đã ghép bằng cách khâu, may, dán dính hoặc cách khác (trừ loại hàng dệt tấm gồm hai hoặc nhiều tấm trở lên có cùng chất liệu dệt được ghép nối đuôi nhau và những tấm làm từ hai hoặc nhiều loại vật liệu dệt trở lên được ghép thành lớp, có hoặc không có đệm);"}
+{"id": "phan:XI:cg:7:g#1", "text": "(g) Dệt kim hoặc móc thành các hình dạng, hoặc trình bày ở dạng các chi tiết riêng biệt hoặc ở dạng một số các chi tiết gắn thành một dải."}
+{"id": "phan:XI:cg:8#1", "text": "8. Theo mục đích của các Chương từ 50 đến 60:"}
+{"id": "phan:XI:cg:8:a#1", "text": "(a) Các Chương từ 50 đến 55 và Chương 60 và, trừ khi có yêu cầu khác, các Chương từ 56 đến 59, không áp dụng cho hàng hóa hoàn thiện đã nêu tại Chú giải 7 trên đây; "}
+{"id": "phan:XI:cg:8:a#2", "text": "và"}
+{"id": "phan:XI:cg:8:b#1", "text": "(b) Các Chương từ 50 đến 55 và Chương 60 không áp dụng cho các hàng hóa của các Chương từ 56 đến 59."}
+{"id": "phan:XI:cg:9#1", "text": "9. Vải dệt thoi thuộc các Chương từ 50 đến 55 kể cả các loại vải có các lớp sợi dệt song song được đan đặt lên nhau theo góc nhọn hoặc góc vuông. "}
+{"id": "phan:XI:cg:9#2", "text": "Những lớp này được gắn tại các giao điểm của sợi bằng các chất kết dính hoặc liên kết bằng nhiệt."}
+{"id": "phan:XI:cg:10#1", "text": "10. Sản phẩm có tính đàn hồi bằng những vật liệu dệt kết hợp với sợi cao su cũng được phân loại trong Phần này."}
+{"id": "phan:XI:cg:11#1", "text": "11. Theo mục đích của Phần này, khái niệm \"đã ngâm tẩm\" kể cả \"đã nhúng\"."}
+{"id": "phan:XI:cg:12#1", "text": "12. Theo mục đích của Phần này, khái niệm \"polyamit\" kể cả \"aramit\"."}
+{"id": "phan:XI:cg:13#1", "text": "13. Theo mục đích của Phần này và, cũng như một số trường hợp thuộc Danh mục này, khái niệm “sợi đàn hồi” có nghĩa là sợi filament, kể cả monofilament, bằng chất liệu dệt tổng hợp, trừ sợi dún, không bị đứt khi bị kéo dãn ra gấp ba lần độ dài ban đầu và khi kéo dãn ra gấp hai lần độ dài ban đầu trong thời gian năm phút sẽ co lại còn độ dài không lớn hơn 1,5 lần độ dài ban đầu."}
+{"id": "phan:XI:cg:14#1", "text": "14. Trừ khi có quy định khác, hàng dệt may sẵn thuộc các nhóm khác nhau phải được phân loại theo các nhóm phù hợp của từng loại ngay cả khi sắp xếp theo bộ để bán lẻ. "}
+{"id": "phan:XI:cg:14#2", "text": "Theo mục đích của Chú giải này, khái niệm \"hàng dệt may sẵn\" nghĩa là các hàng hóa của các nhóm từ 61.01 đến 61.14 và từ 62.01 đến 62.11."}
+{"id": "phan:XI:cg:15#1", "text": "15. Theo Chú giải 1 của Phần XI, hàng dệt, may và các mặt hàng dệt khác, kết hợp các thành phần hóa học, cơ khí hoặc điện tử để tạo thêm chức năng, cho dù được kết hợp dưới dạng các thành phần tích hợp hoặc bên trong sợi hoặc vải, được phân loại theo các nhóm tương ứng trong Phần XI với điều kiện là chúng vẫn giữ được đặc tính cơ bản của hàng hóa thuộc Phần này."}
+{"id": "phan:XI:cgpn:1#1", "text": "1. Trong Phần này cũng như những Phần khác của Danh mục, các khái niệm dưới đây có ý nghĩa là:"}
+{"id": "phan:XI:cgpn:1:a#1", "text": "(a) Sợi chưa tẩy trắng Là loại sợi:"}
+{"id": "phan:XI:cgpn:1:a:i#1", "text": "(i) có màu tự nhiên của các loại xơ gốc và chưa tẩy trắng, nhuộm (cả khối hoặc không) hoặc in; "}
+{"id": "phan:XI:cgpn:1:a:i#2", "text": "hoặc"}
+{"id": "phan:XI:cgpn:1:a:ii#1", "text": "(ii) có màu không xác định được (\"sợi mộc (grey yarn)\"), được sản xuất từ nguyên liệu tái sinh. "}
+{"id": "phan:XI:cgpn:1:a:ii#2", "text": "Loại sợi này có thể được xử lý bằng cách hồ không màu hoặc nhuộm không bền màu (mất màu sau khi giặt bình thường bằng xà phòng) và, nếu là xơ nhân tạo thì có thể được xử lý cả khối với tác nhân khử bóng (ví dụ, titan đioxit)."}
+{"id": "phan:XI:cgpn:1:b#1", "text": "(b) Sợi đã tẩy trắng Là loại sợi:"}
+{"id": "phan:XI:cgpn:1:b:i#1", "text": "(i) đã qua quá trình tẩy trắng, được làm từ các xơ đã tẩy trắng hoặc, trừ khi có yêu cầu khác, đã được nhuộm tăng trắng (cả khối hoặc không) hoặc đã xử lý bằng hồ trắng;"}
+{"id": "phan:XI:cgpn:1:b:ii#1", "text": "(ii) gồm hỗn hợp của xơ đã tẩy trắng và chưa tẩy trắng; "}
+{"id": "phan:XI:cgpn:1:b:ii#2", "text": "hoặc"}
+{"id": "phan:XI:cgpn:1:b:iii#1", "text": "(iii) sợi xe (folded) hoặc sợi cáp được làm từ sợi đã tẩy trắng và chưa tẩy trắng."}
+{"id": "phan:XI:cgpn:1:c#1", "text": "(c) Sợi màu (đã nhuộm hoặc đã in) Là loại sợi:"}
+{"id": "phan:XI:cgpn:1:c:i#1", "text": "(i) đã nhuộm (cả khối hoặc không) trừ màu trắng hoặc màu không bền, hoặc đã in, hoặc làm từ các loại xơ đã nhuộm hoặc đã in;"}
+{"id": "phan:XI:cgpn:1:c:ii#1", "text": "(ii) gồm hỗn hợp của các xơ đã nhuộm từ màu khác nhau hoặc hỗn hợp của xơ chưa tẩy trắng hoặc đã tẩy trắng với các xơ màu (sợi macnơ hoặc sợi hỗn hợp), hoặc được in một hoặc nhiều màu cách khoảng tạo thành các chấm đốm;"}
+{"id": "phan:XI:cgpn:1:c:iii#1", "text": "(iii) làm từ cúi hoặc sợi thô đã in; "}
+{"id": "phan:XI:cgpn:1:c:iii#2", "text": "hoặc"}
+{"id": "phan:XI:cgpn:1:c:iv#1", "text": "(iv) là sợi xe (folded) hoặc sợi cáp và gồm cả sợi đã tẩy trắng hoặc chưa tẩy trắng và sợi màu Những định nghĩa trên đây cũng áp dụng, một cách tương tự, cho sợi monofilament và dải hoặc dạng tương tự của Chương 54."}
+{"id": "phan:XI:cgpn:1:d#1", "text": "(d) Vải dệt thoi chưa tẩy trắng Vải dệt thoi được làm từ sợi chưa tẩy trắng và vải đó chưa được tẩy trắng, nhuộm hoặc in. "}
+{"id": "phan:XI:cgpn:1:d#2", "text": "Loại vải này có thể được xử lý bằng cách hồ không màu hoặc nhuộm không bền màu."}
+{"id": "phan:XI:cgpn:1:e#1", "text": "(e) Vải dệt thoi đã tẩy trắng Loại vải dệt thoi:"}
+{"id": "phan:XI:cgpn:1:e:i#1", "text": "(i) đã được tẩy trắng hoặc, trừ khi có yêu cầu khác, nhuộm tăng trắng, hoặc xử lý bằng loại hồ tăng trắng, ở dạng mảnh;"}
+{"id": "phan:XI:cgpn:1:e:ii#1", "text": "(ii) dệt từ sợi đã tẩy trắng; "}
+{"id": "phan:XI:cgpn:1:e:ii#2", "text": "hoặc"}
+{"id": "phan:XI:cgpn:1:e:iii#1", "text": "(iii) dệt từ sợi đã tẩy trắng và sợi chưa tẩy trắng."}
+{"id": "phan:XI:cgpn:1:f#1", "text": "(f) Vải dệt thoi đã nhuộm Loại vải dệt thoi:"}
+{"id": "phan:XI:cgpn:1:f:i#1", "text": "(i) đã được nhuộm đồng đều một màu trừ màu trắng (trừ một số trường hợp có yêu cầu khác) hoặc được xử lý bằng sự hoàn thiện màu trừ màu trắng (trừ một số trường hợp có yêu cầu khác), ở dạng mảnh; "}
+{"id": "phan:XI:cgpn:1:f:i#2", "text": "hoặc"}
+{"id": "phan:XI:cgpn:1:f:ii#1", "text": "(ii) dệt từ sợi được nhuộm đồng đều một màu."}
+{"id": "phan:XI:cgpn:1:g#1", "text": "(g) Vải dệt thoi bằng các loại sợi màu khác nhau Là vải dệt thoi (trừ vải dệt thoi đã in):"}
+{"id": "phan:XI:cgpn:1:g:i#1", "text": "(i) bằng các loại sợi có màu khác nhau hoặc các loại sợi cùng màu có độ đậm nhạt (shades) khác nhau (trừ màu tự nhiên của các loại xơ hợp thành);"}
+{"id": "phan:XI:cgpn:1:g:ii#1", "text": "(ii) bằng các loại sợi chưa tẩy trắng hoặc đã tẩy trắng và sợi màu; "}
+{"id": "phan:XI:cgpn:1:g:ii#2", "text": "hoặc"}
+{"id": "phan:XI:cgpn:1:g:iii#1", "text": "(iii) dệt bằng sợi macnơ hoặc sợi hỗn hợp"}
+{"id": "phan:XI:cgpn:1:g:ket#1", "text": "(Trong mọi trường hợp, các loại sợi dùng làm sợi biên hoặc sợi đầu tấm không được xem xét)."}
+{"id": "phan:XI:cgpn:1:h#1", "text": "(h) Vải dệt thoi đã in Là loại vải dệt thoi đã được in ở dạng mảnh, được dệt hoặc không dệt từ các sợi có màu khác nhau. (Các loại sau đây cũng được xem như vải dệt thoi đã in: vải dệt thoi có các hình được tạo ra bằng cách, ví dụ, dùng bàn chải hoặc súng phun, dùng giấy chuyển màu, bằng cấy nhung hoặc bằng quá trình batik.) "}
+{"id": "phan:XI:cgpn:1:h#2", "text": "Quá trình kiềm bóng không ảnh hưởng đến việc phân loại của các loại sợi hoặc các loại vải kể trên.. "}
+{"id": "phan:XI:cgpn:1:h#3", "text": "Các định nghĩa tại các phần từ (d) đến (h) nêu trên cũng được áp dụng tương tự với các loại vải dệt kim hoặc móc."}
+{"id": "phan:XI:cgpn:1:ij#1", "text": "(ij) Vải dệt vân điểm Là loại vải có cấu trúc trong đó mỗi sợi ngang tuần tự đan xen ở trên và ở dưới sợi dọc kế tiếp và mỗi sợi dọc tuần tự đan xen ở trên và ở dưới sợi ngang kế tiếp."}
+{"id": "phan:XI:cgpn:2#1", "text": "2."}
+{"id": "phan:XI:cgpn:2:A#1", "text": "(A) Các sản phẩm thuộc các Chương 56 đến 63 làm từ hai hoặc nhiều vật liệu dệt được xem như làm từ toàn bộ một loại vật liệu dệt mà loại vật liệu dệt đó được lựa chọn theo Chú giải 2 Phần này để phân loại một sản phẩm thuộc các Chương từ 50 đến 55 hoặc thuộc nhóm 58.09 làm từ các vật liệu dệt giống nhau."}
+{"id": "phan:XI:cgpn:2:B#1", "text": "(B) Để áp dụng quy tắc này:"}
+{"id": "phan:XI:cgpn:2:B:a#1", "text": "(a) trong trường hợp thích hợp, chỉ có phần quyết định việc phân loại theo Quy tắc tổng quát 3 mới được đưa ra xem xét;"}
+{"id": "phan:XI:cgpn:2:B:b#1", "text": "(b) trường hợp sản phẩm dệt làm từ một lớp vải nền và lớp bề mặt có tuyết hoặc vòng thì không cần xem xét đến vải nền;"}
+{"id": "phan:XI:cgpn:2:B:c#1", "text": "(c) trường hợp hàng thêu thuộc nhóm 58.10 và sản phẩm của nó, chỉ cần phân loại theo vải nền. "}
+{"id": "phan:XI:cgpn:2:B:c#2", "text": "Tuy nhiên, đồ thêu không lộ nền, và cả sản phẩm của nó, được phân loại theo chỉ thêu."}
+{"id": "phan:XI:kq:1#1", "text": "Nói chung, Phần XI bao gồm những loại nguyên liệu thô của công nghiệp dệt (tơ, lông cừu, bông, sợi nhân tạo, v.v.), các bán thành phẩm (Ví dụ như sợi và vải dệt thoi) và các mặt hàng hoàn chỉnh làm từ các bán thành phẩm này. "}
+{"id": "phan:XI:kq:1#2", "text": "Mặc dù vậy, phần XI loại trừ một số nguyên liệu và sản phẩm như đã đề cập trong Chú giải 1 Phần XI, Chú giải (của) các Chương nhất định hay theo các Chú giải chi tiết sau ở các nhóm trong phần này."}
+{"id": "phan:XI:kq:2#1", "text": "Đặc biệt, những nhóm sau không được phân loại trong Phần XI:"}
+{"id": "phan:XI:kq:3#1", "text": "(a) Tóc người và các mặt hàng làm từ nó (thông thường thuộc nhóm 05.01, 67.03 hoặc 67.04), loại trừ loại vải lọc được sử dụng trong ép dầu hay loại tương tự (nhóm 59.11)."}
+{"id": "phan:XI:kq:4#1", "text": "(b) Sợi amiăng và các mặt hàng (sợi, vải , quần áo, v.v...) từ sợi amiăng (nhóm 25.24, 68.12 hay 68.13)."}
+{"id": "phan:XI:kq:5#1", "text": "(c) Sợi, xơ carbon và các loại sợi khoáng phi kim (Ví dụ: cacbua silicon, bông len đá) và các sản phẩm từ các loại sợi này (Chương 68)."}
+{"id": "phan:XI:kq:6#1", "text": "(d) Sợi thủy tinh, sợi, vải và các mặt hàng làm từ chúng, và các loại sản phẩm hỗn hợp làm từ sợi thủy tinh và sợi dệt có đặc tính như sản phẩm dệt từ sợi thủy tinh (Chương 70), trừ hàng thêu bằng chỉ thủy tinh trên vải lộ nền."}
+{"id": "phan:XI:kq:7#1", "text": "Phần XI được chia làm 14 Chương và có thể phân ra làm 2 phần nhỏ. "}
+{"id": "phan:XI:kq:7#2", "text": "Phần thứ nhất (các Chương từ 50 đến 55) được chia theo bản chất của vật liệu dệt và phần thứ hai (các Chương từ 56 đến 63), trừ các nhóm từ 58.09 và 59.02, bao gồm các sản phẩm không có sự phân biệt, ở cấp độ nhóm, theo bản chất của vật liệu dệt."}
+{"id": "phan:XI:kq:8#1", "text": "(I) CÁC CHƯƠNG 50 ĐẾN 55"}
+{"id": "phan:XI:kq:9#1", "text": "Các Chương từ 50 đến 55, mỗi chương đề cập đến một hay nhiều loại vật liệu dệt, những vật liệu này ở dạng đơn hoặc hỗn hợp, ở các giai đoạn sản xuất khác nhau bao gồm cả giai đoạn chuyển hoá thành vải dệt thoi như đã mô tả trong Phần (I)(C) dưới đây. "}
+{"id": "phan:XI:kq:9#2", "text": "Trong đa số các trường hợp, các chương này bao gồm nguyên liệu thô, phế phẩm thu lại (kể cả nguyên liệu tái chế nhưng không bao gồm vải vụn không rách), xơ đã được chải thô hay chải kỹ ở dạng cúi chải, sợi thô, v.v...sợi và vải dệt thoi"}
+{"id": "phan:XI:kq:10#1", "text": "(A) Phân loại các sản phẩm được tạo thành từ các nguyên liệu dệt hỗn hợp"}
+{"id": "phan:XI:kq:11#1", "text": "(xem Chú giải 2 Phần XI)"}
+{"id": "phan:XI:kq:12#1", "text": "Một sản phẩm dệt có thể phân loại vào một nhóm bất kỳ trong các Chương từ 50 đến 55 (phế liệu, sợi, vải dệt thoi, ..v.v.) hoặc vào nhóm 58.09 hoặc nhóm 59.02 và từ hỗn hợp của hai hoặc nhiều nguyên liệu dệt khác nhau thì được phân loại theo hàng hóa được làm hoàn toàn từ nguyên liệu dệt chiếm tỷ trọng trội hơn so với bất kỳ từng nguyên liệu dệt khác."}
+{"id": "phan:XI:kq:13#1", "text": "Khi không có một loại nguyên liệu dệt nào chiếm tỷ trọng trội hơn thì hàng hóa trong trường hợp đó sẽ được phân loại theo hàng hóa được làm hoàn toàn từ một nguyên liệu dệt thuộc nhóm có số thứ tự sau cùng trong số những nhóm được xem xét ngang nhau:"}
+{"id": "phan:XI:kq:14#1", "text": "Nguyên liệu dệt có thể được pha trộn:"}
+{"id": "phan:XI:kq:15#1", "text": "- trước hoặc trong quá trình kéo sợi;"}
+{"id": "phan:XI:kq:16#1", "text": "- trong quá trình xe sợi;"}
+{"id": "phan:XI:kq:17#1", "text": "- trong quá trình dệt."}
+{"id": "phan:XI:kq:18#1", "text": "Trong trường hợp có những sản phẩm (trừ loại ở nhóm 58.11) làm từ hai hay nhiều hơn các vải dệt có thành phần khác nhau kết hợp thành các lớp bằng cách khâu, dán vào nhau, v.v...thì việc phân loại để xác định phải phù hợp với Quy tắc 3. "}
+{"id": "phan:XI:kq:18#2", "text": "Theo đó, Chú giải 2 Phần XI chỉ áp dụng khi cần thiết cho việc xác định vật liệu dệt chiếm ưu thế về tỷ trọng vải được xem xét để phân loại sản phẩm nói chung."}
+{"id": "phan:XI:kq:19#1", "text": "Tương tự như vậy, các điều khoản của Chú giải 2 Phần XI áp dụng cho những sản phẩm đã được pha trộn (cấu thành) từ các nguyên liệu dệt và nguyên liệu không dệt chỉ khi, bởi vì các Quy tắc tổng quát giải thích Danh mục, chúng được phân loại như các sản phẩm dệt."}
+{"id": "phan:XI:kq:20#1", "text": "Để áp dụng Chú giải 2 của Phần này, cần chú ý rằng:"}
+{"id": "phan:XI:kq:21#1", "text": "(1) Khi một Chương hay một nhóm đề cập đến các sản phẩm được làm từ các loại nguyên liệu dệt khác nhau, những nguyên liệu này được kết hợp lại với nhau vì mục đích phân loại các sản phẩm tương tự chứa hỗn hợp của nguyên liệu đó với nguyên liệu khác; "}
+{"id": "phan:XI:kq:21#2", "text": "việc lựa chọn nhóm phù hợp trước tiên là xác định Chương, sau đó mới tới nhóm có thể phân loại trong Chương đó, mà không phụ thuộc vào bất kỳ nguyên liệu nào không được phân loại trong Chương đó."}
+{"id": "phan:XI:kq:22#1", "text": "Ví dụ:"}
+{"id": "phan:XI:kq:23#1", "text": "(a) Vải dệt thoi gồm:"}
+{"id": "phan:XI:kq:24#1", "text": "Tỷ trọng xơ staple tổng hợp 40%"}
+{"id": "phan:XI:kq:25#1", "text": "Tỷ trọng lông cừu chải kỹ 35%, và"}
+{"id": "phan:XI:kq:26#1", "text": "Tỷ trọng lông động vật mịn chải kỹ 25%"}
+{"id": "phan:XI:kq:27#1", "text": "thì không được phân loại trong nhóm 55.15 (những mặt hàng dệt thoi khác từ xơ staple tổng hợp) mà được phân loại trong nhóm 51.12 (vải dệt thoi từ sợi len lông cừu chải kỹ hoặc từ sợi lông động vật loại mịn chải kỹ) vì trong trường hợp này, tỷ lệ của lông cừu và lông động vật dạng mịn phải được cộng gộp lại."}
+{"id": "phan:XI:kq:28#1", "text": "(b) Vải dệt thoi có trọng lượng 210g/m2 gồm:"}
+{"id": "phan:XI:kq:29#1", "text": "Tỷ trọng bông 40%,"}
+{"id": "phan:XI:kq:30#1", "text": "Tỷ trọng xơ staple tái tạo 30%, và"}
+{"id": "phan:XI:kq:31#1", "text": "Tỷ trọng xơ staple tổng hợp 30%"}
+{"id": "phan:XI:kq:32#1", "text": "thì không được phân loại trong nhóm 52.11 (vải dệt thoi từ sợi bông, có tỷ trọng bông dưới 85%, pha chủ yếu hay duy nhất với xơ sợi nhân tạo, có trọng lượng lớn hơn 200g/m2) hay trong nhóm 55.14 (vải dệt thoi từ xơ staple tổng hợp, có tỷ trọng loại xơ này dưới 85% pha chủ yếu hay pha duy nhất với bông có trọng lượng lớn hơn 170g/m2) mà lại đưa vào nhóm 55.16 (vải dệt thoi từ xơ staple tái tạo). "}
+{"id": "phan:XI:kq:32#2", "text": "Sự phân loại này đạt được bởi việc xác định trước nhất là Chương thích hợp (trong trường hợp này là Chương 55, vì tỷ lệ về xơ staple tổng hợp và xơ staple tái tạo được cộng lại), và sau đó là nhóm có thể phân loại trong Chương đó mà trong ví dụ này là nhóm 55.16, nhóm có số thứ tự sau cùng trong số những nhóm được xem xét (có giá trị) ngang nhau."}
+{"id": "phan:XI:kq:33#1", "text": "(c) Vải dệt thoi bao gồm"}
+{"id": "phan:XI:kq:34#1", "text": "Tỷ trọng lanh 35%"}
+{"id": "phan:XI:kq:35#1", "text": "Tỷ trọng đay 25%"}
+{"id": "phan:XI:kq:36#1", "text": "Tỷ trọng bông 40%"}
+{"id": "phan:XI:kq:37#1", "text": "Hàng dệt này không được phân loại trong nhóm 52.12 (vải dệt thoi khác từ bông) nhưng lại được phân loại trong nhóm 53.09 (vải dệt thoi từ sợi lanh). "}
+{"id": "phan:XI:kq:37#2", "text": "Sự phân loại này đạt được bởi việc xác định trước nhất là Chương thích hợp (trong trường hợp này là Chương 53 vì tỷ lệ về sợi lanh và sợi đay được cộng lại) và sau đó là nhóm có thể phân loại trong Chương đó, ở ví dụ này là nhóm 53.09 vì tỷ lệ lanh trội hơn đay, tỷ lệ bông không được để ý đến theo Chú giải 2 (B) (b) của Phần này."}
+{"id": "phan:XI:kq:38#1", "text": "(2) Sợi quấn từ lông đuôi và lông bờm ngựa và sợi trộn kim loại hoá được coi như những nguyên liệu dệt đơn và trọng lượng của chúng được tính gộp vào trọng lượng các thành phần cấu thành."}
+{"id": "phan:XI:kq:39#1", "text": "(3) Trong quá trình phân loại vải dệt thoi, sợi kim loại được xem như là nguyên liệu dệt."}
+{"id": "phan:XI:kq:40#1", "text": "(4) Khi cả hai Chương 54 và 55 đều có liên quan đến một Chương khác, thì Chương 54 và 55 được xem như một Chương."}
+{"id": "phan:XI:kq:41#1", "text": "Ví dụ:"}
+{"id": "phan:XI:kq:42#1", "text": "Vải dệt thoi bao gồm:"}
+{"id": "phan:XI:kq:43#1", "text": "Tỷ trọng sợi filament tổng hợp 35%,"}
+{"id": "phan:XI:kq:44#1", "text": "Tỷ trọng xơ staple tổng hợp 25%, và"}
+{"id": "phan:XI:kq:45#1", "text": "Tỷ trọng lông cừu chải kỹ 40%"}
+{"id": "phan:XI:kq:46#1", "text": "thì không được phân loại trong nhóm 51.12 (vải dệt thoi từ lông cừu chải kỹ hoặc từ lông động vật loại mịn chải kỹ) nhưng lại được phân loại trong nhóm 54.07 (vải dệt thoi từ sợi filament tổng hợp), vì các tỷ lệ sợi filament tổng hợp và sợi staple tổng hợp, trong trường hợp này, phải được cộng lại."}
+{"id": "phan:XI:kq:47#1", "text": "(5) Việc định kích cỡ vải hay hồ vải (ví dụ tăng trọng lượng (làm cho nặng thêm) trong trường hợp đối với tơ tằm) cũng như các chất dùng để ngâm tẩm, tráng, phủ hay bao bọc, được kết hợp với các sợi dệt đều không được coi là vật liệu không dệt. "}
+{"id": "phan:XI:kq:47#2", "text": "Nói một cách khác, trọng lượng của sợi dệt được tính toán dựa trên cơ sở trọng lượng của chúng ở trạng thái mà chúng hiện hữu."}
+{"id": "phan:XI:kq:48#1", "text": "Khi quyết định nếu việc pha trộn chủ yếu là từ một vật liệu dệt cụ thể, cần xem xét tới vật liệu dệt nào (đưa vào) chiếm ưu thế về tỷ trọng so với các vật liệu khác trong sự pha trộn đó."}
+{"id": "phan:XI:kq:49#1", "text": "Ví dụ:"}
+{"id": "phan:XI:kq:50#1", "text": "Vải dệt thoi có trọng lượng không hơn 200g/m2 bao gồm:"}
+{"id": "phan:XI:kq:51#1", "text": "Tỷ trọng bông 55%,"}
+{"id": "phan:XI:kq:52#1", "text": "Tỷ trọng xơ sợi nhân tạo 22%,"}
+{"id": "phan:XI:kq:53#1", "text": "Tỷ trọng lông cừu 21%, và"}
+{"id": "phan:XI:kq:54#1", "text": "Tỷ trọng tơ tằm 2%"}
+{"id": "phan:XI:kq:55#1", "text": "thì không thuộc nhóm 52.12 (vải dệt thoi khác từ sợi bông) mà ở trong nhóm 52.10 (các loại vải dệt thoi từ sợi bông, có tỷ trong bông dưới 85%, pha chủ yếu hay pha duy nhất với xơ sợi nhân tạo, trọng lượng không vượt quá 200g/m2)."}
+{"id": "phan:XI:kq:56#1", "text": "(B) Sợi"}
+{"id": "phan:XI:kq:57#1", "text": "(1) Khái quát chung."}
+{"id": "phan:XI:kq:58#1", "text": "Sợi dệt có thể là sợi đơn, sợi xe hay sợi cáp."}
+{"id": "phan:XI:kq:59#1", "text": "Tùy theo mục đích của danh mục thì:"}
+{"id": "phan:XI:kq:60#1", "text": "(i) Sợi đơn là sợi được tạo thành bằng một trong 2 cách sau:"}
+{"id": "phan:XI:kq:61#1", "text": "(a) Những xơ ngắn thường được liên kết với nhau bằng quá trình xoắn (Sợi từ các xơ cắt ngắn); "}
+{"id": "phan:XI:kq:61#2", "text": "hay bằng"}
+{"id": "phan:XI:kq:62#1", "text": "(b) Một filament (mono filament) của các nhóm 54.02 đến 54.05 hoặc từ 2 hay nhiều filament của nhóm 54.02 hay 54.03 được liên kết với nhau, có hoặc không có xoắn (sợi liên tục)."}
+{"id": "phan:XI:kq:63#1", "text": "(ii) Sợi xe nghĩa là sợi có từ hai hay nhiều sợi đơn, kể cả loại được tạo thành từ những sợi mono filament của nhóm 54.04 hay 54.05 (sợi xe hai, xe ba, xe bốn, v.v...) được xoắn lại với nhau trong cùng một công đoạn xoắn. "}
+{"id": "phan:XI:kq:63#2", "text": "Tuy nhiên, những sợi được hình thành chủ yếu từ các sợi mono filament trong nhóm 54.02 hay 54.03, được liên kết với nhau bằng cách xoắn, thì không được xem là sợi xe."}
+{"id": "phan:XI:kq:64#1", "text": "Tao sợ của sợi xe là mỗi sợi đơn trong sợi xe tạo thành."}
+{"id": "phan:XI:kq:65#1", "text": "(iii) Sợi cáp là sợi được hình thành từ hai hay nhiều sợi nhưng tối thiểu phải có ít nhất là một sợi xe, chúng được xoắn với nhau qua một hay nhiều công đoạn xoắn."}
+{"id": "phan:XI:kq:66#1", "text": "Tao sợi của sợi cáp có nghĩa là mỗi sợi đơn hay sợi xe trong sợi cáp tạo thành."}
+{"id": "phan:XI:kq:67#1", "text": "Sợi được đề cập ở trên có khi còn được gọi là sợi xoắn phức được tạo thành bởi việc ghép hai hay nhiều sợi đơn, sợi xe hay sợi cáp. "}
+{"id": "phan:XI:kq:67#2", "text": "Những sợi này được thừa nhận như là sợi đơn, sợi phức hay sợi cáp tùy theo loại sợi mà chúng bao hàm."}
+{"id": "phan:XI:kq:68#1", "text": "Sợi đơn, sợi phức hay sợi cáp có thể có những vòng nổi hay những mẩu sợi xe giữa các điểm cách khoảng. "}
+{"id": "phan:XI:kq:68#2", "text": "Chúng có thể bao gồm 2 hay nhiều sợi mà một sợi trong nó bị xoắn ngược với nhau tại giữa các điểm cách khoảng để mang lại hiệu ứng các vòng nổi hay phồng lên."}
+{"id": "phan:XI:kq:69#1", "text": "Sợi đã đánh bóng hay đã làm bóng là sợi đã được xử lý bằng các chất tự nhiên (sáp, parafin...) hay bằng các chất tổng hợp (nhựa acryic). "}
+{"id": "phan:XI:kq:69#2", "text": "Những sợi này được làm bóng bằng cách dùng trục lăn làm bóng."}
+{"id": "phan:XI:kq:70#1", "text": "Sợi được ký hiệu tùy theo độ mảnh của nó. "}
+{"id": "phan:XI:kq:70#2", "text": "Có nhiều hệ thống khác nhau để tính toán hoặc đo độ mảnh vẫn còn được sử dụng. "}
+{"id": "phan:XI:kq:70#3", "text": "Tuy nhiên, Danh mục vẫn sử dụng hệ đo phổ thông “Tex”, nó là một đơn vị diễn tả mật độ thẳng, tương đương với trọng lượng tính bằng gram trên một kilomet sợi, filament, sợi cơ bản hay các tao sợi dệt khác. "}
+{"id": "phan:XI:kq:70#4", "text": "Một decitex thì bằng 0,1 Tex. "}
+{"id": "phan:XI:kq:70#5", "text": "Công thức sau đây được áp dụng cho việc chuyển hoá chỉ số mét thành chỉ số decitex:"}
+{"id": "phan:XI:kq:71#1", "text": "Sợi có thể ở dạng chưa được tẩy trắng, đã được tẩy, tẩy trắng, đã nhuộm màu, đã in, bôi macnơ v.v… Chúng cũng có thể đã được hơ trên đèn khí (tức là: Làm cháy xém để loại bỏ những xơ nhô ra bên ngoài bề mặt sợi), ngâm kiềm (tức là: xử lý dưới sức căng với hydroxit natri), ngâm dầu, v.v..."}
+{"id": "phan:XI:kq:72#1", "text": "Mặc dầu vậy các Chương từ 50 đến 55 không bao gồm:"}
+{"id": "phan:XI:kq:73#1", "text": "(a) Chỉ cao su, vải đã được bọc và sợi dệt đã ngâm tẩm (kể cả nhúng), phủ, bao, hay bọc bằng cao su hay plastic của nhóm 56.04."}
+{"id": "phan:XI:kq:74#1", "text": "(b) Sợi trộn kim loại (nhóm 56.05)."}
+{"id": "phan:XI:kq:75#1", "text": "(c) Sợi cuốn bọc, sợi sơnin và sợi sùi vòng (nhóm 56.06)."}
+{"id": "phan:XI:kq:76#1", "text": "(d) Sợi dệt bện (nhóm 56.07 hay nhóm 58.08 tùy trường hợp)."}
+{"id": "phan:XI:kq:77#1", "text": "(e) Sợi dệt được gia cố bằng chỉ kim loại (nhóm 56.07)."}
+{"id": "phan:XI:kq:78#1", "text": "(f) Sợi, monofilament hay xơ dệt được ghép song song và liên kết bằng chất kết dính (nhóm 58.06)."}
+{"id": "phan:XI:kq:79#1", "text": "(g) Sợi được ghép song song và được liên kết bằng cao su, nhóm 59.06"}
+{"id": "phan:XI:kq:80#1", "text": "(2) Sự khác biệt giữa các loại sơi đơn, sợi xe hay sợi cáp của các Chương từ 50 đến 55, dây xe, chão bện, thừng hoặc cáp của nhóm 56.07 và dải bện của nhóm 58.08"}
+{"id": "phan:XI:kq:81#1", "text": "(Xem Chú giải 3 Phần XI)"}
+{"id": "phan:XI:kq:82#1", "text": "Các Chương từ 50 đến 55 không bao gồm tất cả các loại sợi. "}
+{"id": "phan:XI:kq:82#2", "text": "Những sợi mà đã được phân loại theo đặc tính của nó (độ mảnh, đã hay chưa đánh bóng hoặc làm bóng, số tao) trong các nhóm của Chương từ 50 đến 55 có liên quan tới các loại sợi, dây xe, chão bện, thừng hoặc cáp ở nhóm 56.07 hay như các dải bện ở nhóm 58.08. "}
+{"id": "phan:XI:kq:82#3", "text": "Bảng I dưới đây sẽ chỉ ra sự phân loại chính xác trong từng trường hợp riêng:"}
+{"id": "phan:XI:kq:83#1", "text": "BẢNG I:"}
+{"id": "phan:XI:kq:84#1", "text": "Sự phân loại sợi, dây xe, chão bện, thừng và cáp của vật liệu dệt"}
+{"id": "phan:XI:kq:85#1", "text": "Những đặc điểm riêng cho Nhóm phân\nDạng sợi\nviệc xác định để phân loại loại\nĐược tăng cường với sợi kim loại Trong tất cả các trường hợp Nhóm 56.07\nSợi đã được trộn kim loại Trong tất cả các trường hợp Nhóm 56.05\nSợi đã được quấn, khác với sợi thuộc các\nnhóm 51.10 và 56.05, sợi sonin và sợi sùi Trong tất cả các trường hợp Nhóm 56.06\nvòng\n"}
+{"id": "phan:XI:kq:85#2", "text": "(1) Đã được bện chặt với kết\nSợi dệt bện Nhóm 56.07\ncấu chặt\nSợi dệt bện (2) Loại khác Nhóm 58.08\n"}
+{"id": "phan:XI:kq:85#3", "text": "(1) Số đo 20.000 decitex hay\nLoại khác: Làm từ tơ hay phế liệu tơ (**) Chương 50\ndưới\n"}
+{"id": "phan:XI:kq:85#4", "text": "(2) Số đo trên 20.000\nLoại khác: Làm từ tơ hay phế liệu tơ (**) Nhóm 56.07\ndecitex\n"}
+{"id": "phan:XI:kq:85#5", "text": "- Từ lông cừu hay lông động vật khác Trong tất cả các trường hợp Chương 51\n"}
+{"id": "phan:XI:kq:85#6", "text": "(1) Đã được đánh bóng hay\n"}
+{"id": "phan:XI:kq:85#7", "text": "- Từ xơ lanh hay xơ gai dầu thực sự\nlàm bóng\n"}
+{"id": "phan:XI:kq:85#8", "text": "(a) số đo từ 1.429 decitex trở\n"}
+{"id": "phan:XI:kq:85#9", "text": "- Từ xơ lanh hay xơ gai dầu thực sự Nhóm 56.07\nlên\n"}
+{"id": "phan:XI:kq:85#10", "text": "- Từ xơ lanh hay xơ gai dầu thực sự (b) số đo dưới 1.429 decitex\n"}
+{"id": "phan:XI:kq:85#11", "text": "(2) Chưa được đánh bóng\n"}
+{"id": "phan:XI:kq:85#12", "text": "- Từ xơ lanh hay xơ gai dầu thực sự Chương 53\nhay làm bóng:\nNhững đặc điểm riêng cho Nhóm phân\nDạng sợi\nviệc xác định để phân loại loại\n"}
+{"id": "phan:XI:kq:85#13", "text": "(a) Số đo 20.000 decitex,\n"}
+{"id": "phan:XI:kq:85#14", "text": "- Từ xơ lanh hay xơ gai dầu thực sự\nhay dưới\n"}
+{"id": "phan:XI:kq:85#15", "text": "(b) Số đo trên 20.000 Chương 53\n"}
+{"id": "phan:XI:kq:85#16", "text": "- Từ xơ lanh hay xơ gai dầu thực sự\ndecitex Nhóm 56.07\nNhóm 53.08\n"}
+{"id": "phan:XI:kq:85#17", "text": "- Từ xơ dừa (1) Làm từ 1 hay 2 tao\nNhóm 53.07\n"}
+{"id": "phan:XI:kq:85#18", "text": "- Từ xơ dừa (2) Làm từ 3 tao trở lên\n"}
+{"id": "phan:XI:kq:85#19", "text": "- Từ giấy Trong tất cả các trường hợp Nhóm 53.08\n"}
+{"id": "phan:XI:kq:85#20", "text": "(1) Số đo từ 20.000 decitex Chương 52\n"}
+{"id": "phan:XI:kq:85#21", "text": "- Từ bông hay các xơ thực vật khác\ntrở xuống hoặc 53\n"}
+{"id": "phan:XI:kq:85#22", "text": "(2) Số đo trên 20.000\n"}
+{"id": "phan:XI:kq:85#23", "text": "- Từ bông hay các xơ thực vật khác Nhóm 56.07\ndecitex\n"}
+{"id": "phan:XI:kq:85#24", "text": "- Từ xơ nhân tạo (bao gồm cả sợi xe từ 2 hay (1) Số đo từ 10.000 decitex Chương 54\nnhiều monofilament của CHƯƠNG 54 (**) trở xuống hoặc 55\n"}
+{"id": "phan:XI:kq:85#25", "text": "- Từ xơ nhân tạo (bao gồm cả sợi xe từ 2 hay (2) Số đo trên 10.000\nNhóm 56.07\nnhiều monofilament của CHƯƠNG 54 (**) decitex"}
+{"id": "phan:XI:kq:86#1", "text": "Chú thích cuối trang."}
+{"id": "phan:XI:kq:87#1", "text": "(*) Các tham khảo về các nguyên liệu dệt khác nhau cũng được áp dụng cho các nguyên liệu dệt hỗn hợp được phân loại theo các điều khoản của Chú giải 2 Phần XI (xem Phần (I) (A) của Chú giải Tổng quát này)."}
+{"id": "phan:XI:kq:88#1", "text": "(**) Tơ từ ruột con tằm của nhóm 50.06, sợi multifilament không xoắn hay chỉ xoắn dưới năm vòng trên một mét và monofilament của Chương 54 và sợi tô (tow) filament nhân tạo của Chương 55 thì trong bất kỳ trường hợp nào cũng không được phân loại vào nhóm 56.07."}
+{"id": "phan:XI:kq:89#1", "text": "(3) Sợi đã đóng gói để bán lẻ"}
+{"id": "phan:XI:kq:90#1", "text": "(xem Chú giải 4 Phần XI)"}
+{"id": "phan:XI:kq:91#1", "text": "Các nhóm trong các Chương 50,51,52,54 và 55 được đưa vào các điều khoản về sợi dệt đóng gói để bán lẻ. "}
+{"id": "phan:XI:kq:91#2", "text": "Để được xếp trong các nhóm này, sợi phải thoả mãn được các tiêu chuẩn sẽ được đưa ra ở Bảng II dưới đây."}
+{"id": "phan:XI:kq:92#1", "text": "Mặc dù vậy các loại sợi dưới đây không bao giờ được đưa vào phần đóng gói để bán lẻ."}
+{"id": "phan:XI:kq:93#1", "text": "(a) Sợi tơ đơn, phế liệu tơ, sợi bông hay sợi nhân tạo đã đóng gói."}
+{"id": "phan:XI:kq:94#1", "text": "(b) Sợi đơn, xe từ lông cừu hay lông động vật dạng mịn đã tẩy trắng, nhuộm hay in, có độ mảnh 5.000 decitex trở xuống, đã đóng gói."}
+{"id": "phan:XI:kq:95#1", "text": "(c) Sợi xe hay sợi cáp được xe từ tơ hay phế liệu tơ, chưa được tẩy trắng, đã đóng gói."}
+{"id": "phan:XI:kq:96#1", "text": "(d) Sợi xe hay sợi cáp được xe từ bông hay xơ nhân tạo, chưa tẩy trắng ở dạng con sợi hoặc cuộn sợi."}
+{"id": "phan:XI:kq:97#1", "text": "(e) Sợi xe hay sợi cáp làm từ tơ hay phế liệu tơ, đã tẩy trắng, nhuộm hay in có số đo từ 133 decitex trở xuống."}
+{"id": "phan:XI:kq:98#1", "text": "(f) Sợi đơn, sợi xe hay sợi cáp làm từ vật liệu dệt bất kỳ, ở dạng con sợi hoặc cuộn sợi cuốn chéo. (*)"}
+{"id": "phan:XI:kq:99#1", "text": "(g) Sợi đơn, sợi xe hay sợi cáp làm từ vật liệu dệt bất kỳ đã cuốn trong các lõi (ví dụ; "}
+{"id": "phan:XI:kq:99#2", "text": "các ống sợi con, các ống sợi máy xe, các suốt sợi ngang, các ống sợi côn hay các cọc sợi) hay ở một vài dạng khác (ví dụ: ở dạng kén cho các máy thêu, dạng bánh được tạo ra từ các máy kéo sợi li tâm) đã được chỉ rõ để sử dụng trong công nghiệp dệt."}
+{"id": "phan:XI:kq:100#1", "text": "Chú thích cuối trang"}
+{"id": "phan:XI:kq:101#1", "text": "(*) Cuốn chéo là sợi được cuốn theo đường chéo qua lại con sợi, tránh cho sợi khỏi bị tụt ra. "}
+{"id": "phan:XI:kq:101#2", "text": "Cuốn chéo là phương pháp thường được sử dụng khi nhuộm các con sợi."}
+{"id": "phan:XI:kq:102#1", "text": "BẢNG II"}
+{"id": "phan:XI:kq:103#1", "text": "Sợi đã đóng gói cho bán lẻ (tuân theo các loại trừ đã được đề cập ở trên)"}
+{"id": "phan:XI:kq:104#1", "text": "Nhũng điều kiện mà\nsợi được thừa nhận\nCách đóng gói Dạng sợi (**)\nnhư là đã đóng gói\ncho bán lẻ\nTrên bìa, trên cuộn, trên ống hay trên lõi (1) Sợi tơ, sợi phế liệu tơ Trọng lượng từ 85 g\ncuốn tương tự hay sợi filament nhân tạo trở xuống (kể cả lõi)\n"}
+{"id": "phan:XI:kq:104#2", "text": "(2) Sợi lông cừu, sợi lông\nTrên bìa, trên cuộn, trên ống hay trên lõi động vật loại mịn, sợi Trọng lượng từ 125 g\ncuốn tương tự bông, hoặc sợi từ xơ trở xuống (kể cả lõi)\nstapen nhân tạo\nNhũng điều kiện mà\nsợi được thừa nhận\nCách đóng gói Dạng sợi (**)\nnhư là đã đóng gói\ncho bán lẻ\n"}
+{"id": "phan:XI:kq:104#3", "text": "(1) Sợi filament nhân tạo\nDạ Dạng hình cầu, dạng con sợi hoặc có độ mảnh dưới 3.000 Trọng lượng từ 85 g\ndạng cuộn sợi decitex, sợi tơ hoặc sợi tơ trở xuống\nphế\nDạ Dạng hình cầu, dạng con sợi hoặc (2) Các sợi khác có độ Trọng lượng từ 125 g\ndạng cuộn sợi mảnh dưới 2.000 decitex trở xuống\nDạ Dạng hình cầu, dạng con sợi hoặc Trọng lượng từ 500 g\n"}
+{"id": "phan:XI:kq:104#4", "text": "(3) Các sợi khác\ndạng cuộn sợi trở xuống\ndạng con sợi hoặc dạng cuộn sợi bao gồm\nMỗi một cuộn sợi có\nvài con sợi hoặc cuộn sợi nhỏ hơn được (1) Sợi tơ, sợi tơ phế hoặc\ntrọng lượng đều nhau\ntách giữa chúng với nhau bằng sợi phân sợi filament nhân tạo\ntừ 85 g trở xuống\ntách để cho chúng được riêng rẽ với nhau\ndạng con sợi hoặc dạng cuộn sợi bao gồm (2) Sợi lông cừu, sợi lông\nMỗi một cuộn sợi có\nvài con sợi hoặc cuộn sợi nhỏ hơn được động vật loại mịn, sợi\ntrọng lượng đều nhau\ntách giữa chúng với nhau bằng sợi phân bông hoặc sợi từ xơ\ntừ 125 g trở xuống\ntách để cho chúng được riêng rẽ với nhau stapen nhân tạo"}
+{"id": "phan:XI:kq:105#1", "text": "Chú thích cuối trang"}
+{"id": "phan:XI:kq:106#1", "text": "(*) Liên quan tới các vật liệu dệt khác nhau cũng được áp dụng như đối với các nguyên liệu dệt hỗn hợp được phân loại theo các điều khoản của Chú giải 2 phần XI (xem Phần (I)(A) của Chú giải Tổng quát này)."}
+{"id": "phan:XI:kq:107#1", "text": "(**) Con sợi hay cuộn sợi bao gồm những con sợi hoặc cuộn sợi nhỏ hơn được tách riêng bằng một hoặc nhiều sợi phân tách dài liên tục, do vậy những con sợi hoặc những cuộn sợi thành phần dễ dàng được tách riêng. "}
+{"id": "phan:XI:kq:107#2", "text": "Người ta còn dùng một hay nhiều sợi riêng biệt xâu qua giữa các cuộn sợi và giữ cho chúng riêng biệt với các phần khác. "}
+{"id": "phan:XI:kq:107#3", "text": "Những con sợi hay cuộn sợi nhỏ hơn này thường được bọc quanh bằng băng giấy. "}
+{"id": "phan:XI:kq:107#4", "text": "Con sợi và cuộn sợi khác có cùng chiều dài liên tục, hoặc loại mà sợi phân tách không có chức năng chia con hoặc cuộn chính thành các con hoặc cuộn nhỏ hơn cùng trọng lượng nhưng chủ yếu là để tránh bị rối trong quá trình xử lý (ví dụ: nhuộm), thì không được coi là con hoặc cuộn được chia rẽ bởi các sợi phân tách và không được xem như là đã đóng gói để bán lẻ."}
+{"id": "phan:XI:kq:108#1", "text": "(4) Chỉ khâu."}
+{"id": "phan:XI:kq:109#1", "text": "(Xem Chú giải 5 Phần XI)"}
+{"id": "phan:XI:kq:110#1", "text": "Với mục đích của các nhóm 52.04, 54.01 và 55.08 khái niệm “chỉ khâu” nghĩa là sợi xe hay sợi cáp:"}
+{"id": "phan:XI:kq:111#1", "text": "(a) Được cuốn trên các lõi (ví dụ: Các cuộn, các ống) có trọng lượng (kể cả lõi) không vượt quá 1.000g;"}
+{"id": "phan:XI:kq:112#1", "text": "(b) Đã hoàn tất để sử dụng làm chỉ khâu; "}
+{"id": "phan:XI:kq:112#2", "text": "và"}
+{"id": "phan:XI:kq:113#1", "text": "(c) Với xoắn hình chữ “Z” cuối cùng."}
+{"id": "phan:XI:kq:114#1", "text": "Thuật ngữ “hoàn tất” có nghĩa là quá trình xử lý hoàn thiện. "}
+{"id": "phan:XI:kq:114#2", "text": "Quá trình xử lý này được thực hiện để sử dụng sợi dệt được dễ dàng như là chỉ khâu, ví dụ: tạo cho chỉ có tính chống ma sát hoặc chịu nhiệt, ngăn ngừa sự tạo thành tĩnh điện hay cải thiện hình dạng bên ngoài của chỉ. "}
+{"id": "phan:XI:kq:114#3", "text": "Sự xử lý như vậy có liên quan tới việc sử dụng các chất như silicon, tinh bột, sáp, parafin, v.v..."}
+{"id": "phan:XI:kq:115#1", "text": "Độ dài của cuộn chỉ thường được chỉ rõ trên lõi cuộn chỉ."}
+{"id": "phan:XI:kq:116#1", "text": "(5) Sợi có độ bền cao."}
+{"id": "phan:XI:kq:117#1", "text": "(Xem Chú giải 6 Phần XI)"}
+{"id": "phan:XI:kq:118#1", "text": "Các Chương từ 50 đến 59 có các điều khoản “sợi có độ bền cao” và vải dệt từ sợi đó"}
+{"id": "phan:XI:kq:119#1", "text": "Thuật ngữ “sợi có độ bền cao” là sợi có độ bền được tính bằng cN/tex (centinewtons một tex), phải lớn hơn:"}
+{"id": "phan:XI:kq:120#1", "text": "Sợi đơn làm từ nylon hoặc các polyamid khác hoặc các polyester…….60 cN/tex"}
+{"id": "phan:XI:kq:121#1", "text": "Sợi xe hay sợi cáp từ nylon, hay từ các polyamid khác, hay từ polyester.......53 cN/tex"}
+{"id": "phan:XI:kq:122#1", "text": "Sợi đơn, sợi xe hay sợi cáp làm từ sợi viscô rayon……………….27 cN/tex"}
+{"id": "phan:XI:kq:123#1", "text": "(6) Sợi đàn hồi và sợi dún."}
+{"id": "phan:XI:kq:124#1", "text": "(Xem Chú giải 13 của Phần XI)"}
+{"id": "phan:XI:kq:125#1", "text": "Sợi đàn hồi được định nghĩa trong Chú giải 13 của Phần này. "}
+{"id": "phan:XI:kq:125#2", "text": "Lưu ý rằng, sợi dún được nêu ở đây được định nghĩa trong Chú giải Chi tiết phân nhóm của các phân nhóm từ 5402.31 đến 5402.39."}
+{"id": "phan:XI:kq:126#1", "text": "(C) Vải dệt thoi"}
+{"id": "phan:XI:kq:127#1", "text": "Vải dệt thoi ở các Chương từ 50 đến 55 là những sản phẩm thu được bằng cách liên kết các sợi dệt (có cả những loại đã được phân loại trong các Chương từ 50 đến 55 hay những sản phẩm được xem như là dây xe, chão bện, v.v... của nhóm 56.07), sợi thô, sợi monofilament hay sợi dải và sợi tương tự như của Chương 54, sợi sùi vòng, các dải băng hẹp, dây bện hay vải khổ hẹp (bao gồm toàn sợi dọc mà không có sợi ngang được liên kết với nhau nhờ chất keo dính v.v...) trên các máy dệt."}
+{"id": "phan:XI:kq:128#1", "text": "Mặc dù vậy, vải dệt thoi vẫn loại trừ một số mặt hàng như:"}
+{"id": "phan:XI:kq:129#1", "text": "(a) Thảm và các loại thảm trải sàn khác (Chương 57)"}
+{"id": "phan:XI:kq:130#1", "text": "(b) Vải nổi vòng hoặc vải sơnin của nhóm 58.01, vải khăn lông và các loại vải dệt thoi tạo vòng lông tương tự nhóm 58.02, vải dệt quấn nhóm 58.03 thảm dệt tay nhóm 58.05 vải dệt thoi khổ hẹp nhóm 58.06 và vải dệt thoi từ sợi kim loại hoặc từ sợi trộn kim loại nhóm 58.09."}
+{"id": "phan:XI:kq:131#1", "text": "(c) Các loại vải được tráng, ngâm tẩm v.v... của các nhóm 59.01 và 59.03 đến 59.07; "}
+{"id": "phan:XI:kq:131#2", "text": "vải mành dùng làm lốp của nhóm 59.02 hay các các vải dệt phục vụ cho mục đích kỹ thuật nhóm 59.11."}
+{"id": "phan:XI:kq:132#1", "text": "(d) Các sản phẩm đã hoàn thiện theo nghĩa của Chú giải 7 Phần XI (xem đoạn II của Chú giải tổng quát này)."}
+{"id": "phan:XI:kq:133#1", "text": "Theo các quy định từ (a) đến (d) ở trên vải dệt thoi từ Chương 50 đến 55, bằng việc áp dụng Chú giải 9 Phần XI, gồm, ví dụ, vải chứa:"}
+{"id": "phan:XI:kq:134#1", "text": "- một lớp các sợi “dọc” song song đặt chồng lên một lớp các sợi “ngang” song song theo các góc nhọn hay vuông."}
+{"id": "phan:XI:kq:135#1", "text": "- hai lớp sợi “dọc” song song ở giữa hai lớp là một lớp sợi “ngang”, chúng được gài vào nhau tạo thành các góc nhọn hay vuông."}
+{"id": "phan:XI:kq:136#1", "text": "Đặc tính chủ yếu của các loại vải này là các sợi không đan vào nhau như những vải dệt thoi thông thường mà được liên kết ở các điểm giao nhau bằng một chất kết dính hay bằng liên kết nhiệt."}
+{"id": "phan:XI:kq:137#1", "text": "Những vải loại này đôi khi được xem như những tấm vải lưới lót, được sử dụng để gia cố cho các vật liệu khác (plastic, giấy, v.v...). "}
+{"id": "phan:XI:kq:137#2", "text": "Chúng còn được sử dụng ví dụ như các tấm che để bảo vệ dùng trong nông nghiệp."}
+{"id": "phan:XI:kq:138#1", "text": "Các loại vải dệt thoi ở các Chương từ 50 đến 55 có thể chưa được tẩy, đã giặt, đã tẩy, đã nhuộm, dệt từ các sợi có màu khác nhau, đã in, đã phủ màng, đã kiềm bóng, đã chuốt bóng, đã tạo nhiễu, đã chải tuyết (đã cào lông), đã xếp nếp, đã chuội và hồ, đã đốt lông (đốt đầu xơ) v.v... "}
+{"id": "phan:XI:kq:138#2", "text": "Vải dệt thoi ở đây còn bao gồm cả loại đã và chưa dệt hoa văn, và vải trang sức broché trong đó, nó được thiết kế bằng cách gài thêm những sợi dọc hoặc những sợi ngang theo mẫu trong quá trình dệt. "}
+{"id": "phan:XI:kq:138#3", "text": "Những vải này không được coi là những vải thêu."}
+{"id": "phan:XI:kq:139#1", "text": "Các Chương từ 50 đến 55 cũng bao gồm các loại vải mà những sợi ngang chỉ bị hoà tan tại những vị trí theo mẫu thiết kế, còn tại nơi khác thì cả sợi dọc lẫn sợi ngang vẫn còn (ví dụ: mặt hàng dệt nào đó có sợi dọc là sợi viscô rayon và sợi ngang là sợi từ xơ axetat, những sợi ngang đó một phần sẽ được loại bỏ bằng dung môi)."}
+{"id": "phan:XI:kq:140#1", "text": "Chú giải chi tiết phân nhóm."}
+{"id": "phan:XI:kq:141#1", "text": "Các loại vải dệt thoi từ sợi có màu khác nhau"}
+{"id": "phan:XI:kq:142#1", "text": "Các loại vải dệt thoi gồm những sợi đã được in màu khác nhau toàn bộ hay từng phần của sợi, hoặc là sợi đã in cùng một màu đậm nhạt khác nhau thì được coi như là “vải dệt thoi từ sợi có màu khác nhau” và cũng không phải là “vải dệt thoi đã nhuộm màu” hay “vải dệt thoi đã in màu”."}
+{"id": "phan:XI:kq:143#1", "text": "Các kiểu dệt"}
+{"id": "phan:XI:kq:144#1", "text": "Kiểu dệt vân điểm đã được định nghĩa trong Chú giải phân nhóm 1 (ij) Phần XI như “Là loại vải có cấu trúc trong đó mỗi sợi ngang tuần tự đan xen ở trên và ở dưới sợi dọc kế tiếp và mỗi sợi dọc tuần tự đan xen ở trên và dưới sợi ngang kế tiếp"}
+{"id": "phan:XI:kq:145#1", "text": "Kiểu dệt vân điểm được thể hiện ở biểu đồ dưới đây:"}
+{"id": "phan:XI:kq:146#1", "text": "Dệt vân điểm là kiểu dệt được sử dụng phổ biến nhất và đơn giản nhất. "}
+{"id": "phan:XI:kq:146#2", "text": "Cả hai mặt của vải dệt vân điểm giống hệt nhau (vải 2 mặt) bởi tỷ lệ cân xứng của các sợi ngang và các sợi dọc có thể thấy được trên mỗi mặt vải."}
+{"id": "phan:XI:kq:147#1", "text": "Trong loại vải dệt vân chéo, sợi dọc đầu tiên (sợi dọc) được đan với sợi ngang đầu tiên (sợi ngang), sợi dọc thứ hai được đan với sợi ngang thứ hai, sợi dọc thứ ba được đan với sợi ngang thứ ba và cứ tiếp tục như vậy. "}
+{"id": "phan:XI:kq:147#2", "text": "Bước chuyển của kiểu dệt này là một đối với cả sợi dọc lẫn sợi ngang. "}
+{"id": "phan:XI:kq:147#3", "text": "Cách dệt cứ lặp đi lặp lại như vậy, nghĩa là: số sợi dọc và số sợi ngang yêu cầu lặp lại mẫu thì luôn luôn phải lớn hơn hai. "}
+{"id": "phan:XI:kq:147#4", "text": "Kiểu dệt vân chéo có cấu trúc chặt chẽ là kiểu dệt mà trong đó mỗi sợi ngang được đan (nổi qua) trên hai sợi dọc. "}
+{"id": "phan:XI:kq:147#5", "text": "Đây là dệt vân chéo ba sợi. "}
+{"id": "phan:XI:kq:147#6", "text": "Trong kiểu dệt vân chéo bốn sợi thì một sợi ngang được đan qua trên ba sợi dọc."}
+{"id": "phan:XI:kq:148#1", "text": "Trong kiểu dệt vân chéo, các sọc đường chéo được hình thành bởi bước chuyển của những điểm đan xen nhau, kéo dài từ biên vải bên này cho đến biên vải bên kia, tạo thành những lằn sọc và cho ta cảm giác vải dệt là dệt chéo. "}
+{"id": "phan:XI:kq:148#2", "text": "Những sọc này có thể chạy theo hướng từ phải sang trái hay từ trái sang phải. "}
+{"id": "phan:XI:kq:148#3", "text": "Một sự khác biệt được tạo thành giữa kiểu dệt vân chéo hiệu ứng ngang là trong đó các điểm nổi của sợi ngang nhiều hơn và kiểu dệt vân chéo có hiệu ứng dọc là trong đó các điểm nổi của sợi dọc nhiều hơn. "}
+{"id": "phan:XI:kq:148#4", "text": "Cả hai loại vải dệt vân chéo này đều có sự khác nhau giữa mặt phải và mặt trái của chúng. "}
+{"id": "phan:XI:kq:148#5", "text": "Tuy nhiên, có một loại vải dệt chéo gọi là vải chéo hai mặt hay gọi là vải chéo chữ nhân, vải đó có hai mặt đều giống nhau."}
+{"id": "phan:XI:kq:149#1", "text": "Vải chéo hai mặt hay vải chéo chữ nhân luôn có lặp lại kiểu dệt bằng nhau. "}
+{"id": "phan:XI:kq:149#2", "text": "Điểm nổi ngang hay điểm nổi dọc nổi giống nhau ở cả hai bề mặt của vải, chỉ có hướng của các sọc chéo là ngược nhau. "}
+{"id": "phan:XI:kq:149#3", "text": "Kiểu dệt đơn giản nhất là kiểu dệt chéo chữ nhân bốn sợi: trong đó mỗi sợi dọc được chồng lên trên hai sợi ngang liên tiếp và bị đè xuống bởi hai sợi tiếp sau."}
+{"id": "phan:XI:kq:150#1", "text": "Cần chú ý rằng trong các nhóm 52.08, 52.09, 52.10, 52.11, 55.13 và 55.14, các phân nhóm liên quan tới “vải vân chéo ba sợi hay bốn sợi, bao gồm cả vải vân chéo hai mặt hay vải chéo chữ nhân”, bởi vì phần diễn tả giới hạn của chúng chỉ bao gồm những loại vải chéo được dệt theo mẫu chỉ ra dưới đây:"}
+{"id": "phan:XI:kq:151#1", "text": "Tuy nhiên, vải denim của các phân nhóm 5209.42 và 5211.42 không bao gồm vải chéo hai mặt 4 sợi hay vải chéo chữ nhân vì những phân nhóm này chỉ đề cập tới loại vải có hiệu ứng dọc (xem Chú giải phân nhóm 1 Chương 52)."}
+{"id": "phan:XI:kq:152#1", "text": "Hơn nữa là loại vải chéo 3 sợi có hiệu ứng dọc và vải chéo 4 sợi có hiệu ứng dọc thì những phân nhóm này cũng bao gồm cả vải vân chéo gẫy 4 sợi có hiệu ứng dọc, kiểu dệt của nó được thể hiện như hình dưới đây:"}
+{"id": "phan:XI:kq:153#1", "text": "(II) CÁC CHƯƠNG TỪ 56 ĐẾN 63"}
+{"id": "phan:XI:kq:154#1", "text": "Các Chương từ 56 đến 63 bao gồm một số loại vải dệt và các mặt hàng dệt khác ngoài các Chương từ 50 đến 55 (ví dụ: vải có tạo vòng lông; "}
+{"id": "phan:XI:kq:154#2", "text": "vải dệt thoi hẹp; "}
+{"id": "phan:XI:kq:154#3", "text": "sợi sơnin, sợi quấn, dải viền, dải trang sức và trang trí khác thuộc nhóm 56.06 hoặc 58.08; "}
+{"id": "phan:XI:kq:154#4", "text": "Các loại vải tuyn và các loại vải lưới khác; "}
+{"id": "phan:XI:kq:154#5", "text": "ren; "}
+{"id": "phan:XI:kq:154#6", "text": "thêu trên vải dệt thoi hoặc các vật liệu dệt khác; "}
+{"id": "phan:XI:kq:154#7", "text": "dệt kim hoặc móc). "}
+{"id": "phan:XI:kq:154#8", "text": "Các chương này cũng bao gồm các sản phẩm dệt hoàn thiện (loại trừ các sản phẩm nhất định đã phân loại ở một Chương khác ngoài các Chương trong Phần XI)."}
+{"id": "phan:XI:kq:155#1", "text": "Các mặt hàng hoàn thiện."}
+{"id": "phan:XI:kq:156#1", "text": "Theo Chú giải 7 của Phần này, khái niệm “hoàn thiện” trong các Chương từ 56 đến 63 có nghĩa là:"}
+{"id": "phan:XI:kq:157#1", "text": "(1) Chỉ được cắt thành hình, trừ dạng hình vuông hoặc hình chữ nhật, ví dụ: mẫu hàng may mặc bằng vật liệu dệt, hàng dệt có rìa viền đã được trang trí (ví dụ: một số loại khăn lau) cũng được coi như đã hoàn thiện."}
+{"id": "phan:XI:kq:158#1", "text": "(2) Sản phẩm ở dạng hoàn thiện, đã sẵn sàng cho sử dụng (hoặc chỉ cần tách ra một cách đơn giản bằng cách cắt các đường chỉ phân chia), mà không phải may khâu hay gia công thêm. "}
+{"id": "phan:XI:kq:158#2", "text": "Hàng hóa thuộc loại này bao gồm những sản phẩm đan hoặc móc trực tiếp theo những hình dạng đã được định sẵn và một số khăn lau, khăn mặt, khăn trải bàn, khăn quàng cổ, chăn, v.v... với những sợi dọc, sợi ngang ở biên không được dệt mà được cắt để tạo thành diềm. "}
+{"id": "phan:XI:kq:158#3", "text": "Những mặt hàng như vậy có thể được dệt riêng biệt trên khung dệt, hay cũng có thể được cắt một cách đơn giản dọc theo chiều dài của tấm vải dài mà những tấm vải đó đã có sẵn cạnh biên với những sợi không được dệt để tạo thành tua ở mép biến (thường là những sợi dọc) với những khoảng cách đều đặn. "}
+{"id": "phan:XI:kq:158#4", "text": "Độ dài của các tấm vải dệt từ những mặt hàng làm sẵn được mô tả ở trên có thể nhận được bằng cách đơn giản là cắt các sợi phân chia thì cũng được coi như mặt hàng “hoàn thiện”."}
+{"id": "phan:XI:kq:159#1", "text": "Tuy nhiên, những mặt hàng hình chữ nhật (kể cả hình vuông) được cắt một cách đơn giản ra từ những tấm lớn hơn mà chưa gia công tiếp các công đoạn khác hay chưa tạo viền mép bằng cách cắt các sợi phân chia thì không được coi là “dạng hoàn thiện” với nghĩa của Chú giải này. "}
+{"id": "phan:XI:kq:159#2", "text": "Thực tế cho thấy rằng những mặt hàng này có thể được sắp xếp hay đưa vào đóng gói (ví dụ: để bán lẻ) thì cũng không ảnh hưởng tới sự phân loại của nó."}
+{"id": "phan:XI:kq:160#1", "text": "(3) Cắt theo cỡ và có ít nhất một cạnh được làm kín bằng nhiệt mà đường viền được nén hoặc vuốt thon nhận ra dễ dàng và các cạnh khác được xử lý như đã mô tả trong phần khác bất kỳ của Chú giải này, nhưng trừ các vải có các mép đã được làm cho khỏi sổ bằng cách cát nóng hoặc bằng các phương pháp đơn giản khác."}
+{"id": "phan:XI:kq:161#1", "text": "(4) Đã viền hoặc cuốn mép hay đính tua thắt nút (có hay không kết hợp với đường chỉ thêm) ở bất kỳ các cạnh nào (ví dụ: khăn tay với đường viền hay khăn trải bàn có đính tua thắt nút) nhưng trừ những loại vải dệt có mép cắt được làm cho khỏi xổ sợi bằng cách khâu vắt hoặc bàng các cách đơn giản khác."}
+{"id": "phan:XI:kq:162#1", "text": "(5) Cắt theo cỡ và được gia công bằng cách rút chỉ. "}
+{"id": "phan:XI:kq:162#2", "text": "Về vấn đề này thì “gia công bằng cách rút chỉ” đơn giản có nghĩa là rút những sợi ngang hay sợi dọc sau khi dệt mà không làm thêm các công đoạn nào khác trên vải dệt (ví dụ như thêu). "}
+{"id": "phan:XI:kq:162#3", "text": "Những tấm vật liệu đã được xử lý đó thường dùng để sản xuất vải lót."}
+{"id": "phan:XI:kq:163#1", "text": "(6) Được ghép bằng cách khâu may, dán dính hay bằng cách khác. "}
+{"id": "phan:XI:kq:163#2", "text": "Những mặt hàng này có nhiều loại, kể cả quần áo. "}
+{"id": "phan:XI:kq:163#3", "text": "Tuy nhiên, cần chú ý rằng các loại hàng dệt có thể bao gồm hai hay nhiều đoạn có chiều dài khác nhau của cùng một loại nguyên liệu giống nhau được nối với nhau, hoặc từ hai hay nhiều lớp vật liệu dệt được ghép thành lớp, thì không được coi là đã “hoàn thiện”. "}
+{"id": "phan:XI:kq:163#4", "text": "Kể cả các sản phẩm dệt ở dạng tấm có một hoặc nhiều lớp vật liệu dệt nhồi được ghép lại bằng cách khâu hay bằng cách khác."}
+{"id": "phan:XI:kq:164#1", "text": "(7) Dệt kim hoặc móc thành các hình dạng, ở dạng các sản phẩm riêng biệt hoặc thể hiện ở dạng tập hợp một số chi tiết sản phẩm theo độ dài."}
+{"id": "phan:XI:kq:165#1", "text": "Chú giải Phân nhóm."}
+{"id": "phan:XI:kq:166#1", "text": "Các sản phẩm từ Chương 56 đến 63 có bề mặt tuyết nhung hay bề mặt tạo vòng"}
+{"id": "phan:XI:kq:167#1", "text": "Các điều khoản của Chú giải Phân nhóm 2 (B) (b) Phần XI áp dụng cho vải nền dù có hay không thể quan sát được một phần trên bề mặt có tuyết nhung hoặc vòng lông."}
+{"id": "phan:XI:kq:168#1", "text": "(III) CÁC SẢN PHẨM DỆT KẾT HỢP VỚI CHỈ CAO SU"}
+{"id": "phan:XI:kq:169#1", "text": "Theo Chú giải 10 của Phần này, các sản phẩm có tính đàn hồi bao gồm vật liệu dệt kết hợp với chỉ cao su đã được phân loại ở Phần XI."}
+{"id": "phan:XI:kq:170#1", "text": "Chỉ cao su và sợi (cord) cao su, được bọc bằng vật liệu dệt nằm trong nhóm 56.04."}
+{"id": "phan:XI:kq:171#1", "text": "Những sản phẩm dệt khác được kết hợp với chỉ cao su tùy theo từng trường hợp, được phân loại chi tiết trong các Chương từ 50 đến 55, 58 hay 60 đến 63."}
+{"id": "phan:XI:kq:172#1", "text": "(IV) MẶT HÀNG DỆT MAY KẾT HỢP CÁC THÀNH PHẦN HÓA HỌC, CƠ KHÍ HOẶC ĐIỆN TỬ"}
+{"id": "phan:XI:kq:173#1", "text": "Theo mục đích của Chú giải 15 của Phần này, hàng dệt, may và các mặt hàng dệt khác, kết hợp các thành phần hóa học, cơ khí hoặc điện tử để tạo thêm chức năng, cho dù được kết hợp dưới dạng các thành phần tích hợp hoặc bên trong sợi hoặc vải, được phân loại theo các nhóm tương ứng trong Phần XI, với điều kiện là chúng vẫn giữ được đặc tính cơ bản của hàng hóa thuộc Phần này. "}
+{"id": "phan:XI:kq:173#2", "text": "Các mặt hàng dệt may có thể mặc được hoặc không."}
+{"id": "phan:XI:kq:174#1", "text": "Chúng bao gồm, ví dụ:"}
+{"id": "phan:XI:kq:175#1", "text": "- Quần áo có tích hợp đèn LED và/hoặc thiết bị âm thanh;"}
+{"id": "phan:XI:kq:176#1", "text": "- Quần áo có tích hợp tai nghe có khung chụp qua đầu, kể cả ổ cắm cho điện thoại di động hoặc vật phẩm tương tự;"}
+{"id": "phan:XI:kq:177#1", "text": "- Quần áo có tích hợp thiết bị theo dõi chức năng cơ thể (ví dụ, áo lót thể thao có chức năng theo dõi nhịp tim và nhiệt độ);"}
+{"id": "phan:XI:kq:178#1", "text": "- Thảm có khả năng phát hiện áp lực hoặc chuyển động (phát hiện người nằm xuống hoặc phát hiện ngã);"}
+{"id": "phan:XI:kq:179#1", "text": "- Găng tay hoặc tất giữ nhiệt;"}
+{"id": "phan:XI:kq:180#1", "text": "- Lớp phủ tường chống động đất, đôi khi được gọi là 'giấy dán tường chống động đất', tích hợp các thành phần điện tử, như cảm biến quang học hoặc sợi quang, và được sử dụng trong xây dựng hoặc cải tạo các tòa nhà để gia cố và giám sát các công trình được xây dựng; "}
+{"id": "phan:XI:kq:180#2", "text": "và"}
+{"id": "phan:XI:kq:181#1", "text": "- Vải địa kỹ thuật có gán cảm biến hoặc sợi quang tích hợp hoàn toàn nhằm mục đích đo mức độ biến dạng và sức căng gây ra bởi, ví dụ, việc đào đất."}
+{"id": "phan:XI:kq:182#1", "text": "(V) MÔI TRƯỜNG TIÊU CHUẨN ĐỂ ĐIỀU HÒA VÀ THỬ NGHIỆM VẬT LIỆU DỆT"}
+{"id": "phan:XI:kq:183#1", "text": "(A) Phạm vi và lĩnh vực áp dụng:"}
+{"id": "phan:XI:kq:184#1", "text": "Các đặc điểm và sự sử dụng của các môi trường tiêu chuẩn cho việc điều hoà và xác định các tính chất vật lý và cơ học của vật liệu dệt được đưa ra ở sau đây để hướng dẫn."}
+{"id": "phan:XI:kq:185#1", "text": "(B) Các định nghĩa:"}
+{"id": "phan:XI:kq:186#1", "text": "(a) Độ ẩm tương đối: Tỷ lệ giữa áp suất hơi nước thực trong khí quyển với áp suất hơi bão hoà ở cùng nhiệt độ. "}
+{"id": "phan:XI:kq:186#2", "text": "Tỷ lệ này thường được thể hiện bằng tỷ lệ phần trăm."}
+{"id": "phan:XI:kq:187#1", "text": "(b) Môi trường điều hòa tiêu chuẩn: Một môi trường có độ ẩm tương đối là 65% và nhiệt độ là 20°C."}
+{"id": "phan:XI:kq:188#1", "text": "(c) Môi trường điều hòa cho thử nghiệm: Một môi trường có độ ẩm tương đối là 65% và nhiệt độ là 20°C."}
+{"id": "phan:XI:kq:189#1", "text": "CHÚ Ý -Tính từ “điều hòa” như được sử dụng ở trên được lựa chọn để giới hạn việc sử dụng trong công nghiệp dệt."}
+{"id": "phan:XI:kq:190#1", "text": "(C) Điều hoà sơ bộ."}
+{"id": "phan:XI:kq:191#1", "text": "Trước khi đưa vật liệu dệt vào điều hoà thì có thể cần phải điều hoà sơ bộ. "}
+{"id": "phan:XI:kq:191#2", "text": "Vì vậy, vật liệu dệt sẽ được làm cân bằng trong một môi trường có độ ẩm tương đối từ 10 đến 25% và nhiệt độ không được vượt quá 50°C."}
+{"id": "phan:XI:kq:192#1", "text": "Các điều kiện trên cũng có thể đạt được bằng cách đốt nóng không khí ở độ ẩm tương đối là 65% và nhiệt độ từ 20°C tới 50°C."}
+{"id": "phan:XI:kq:193#1", "text": "(D) Điều hoà."}
+{"id": "phan:XI:kq:194#1", "text": "Trước khi vật liệu dệt được thử nghiệm để xác định tính chất vật lý và cơ học, mẫu sẽ được điều hoà bằng cách đưa nó vào môi trường điều hoà tiêu chuẩn để thử nghiệm, bằng cách như vậy, các dòng không khí được thổi tự đo qua mẫu (vật liệu dệt) và giữ nó ở đó cho tới thời gian yêu cầu để đạt được cân bằng đối với môi trường."}
+{"id": "phan:XI:kq:195#1", "text": "Trừ khi có cách khác quy định trong phương pháp thử, vật liệu dệt phải được xem xét trong trạng thái cân bằng khi, cách khoảng 2 giờ, việc cân liên tục mẫu để phơi ra trước luồng không khí di chuyển cho thấy không có sự thay đổi hơn 0,25% trọng lượng giữa hai lần cân."}
+{"id": "phan:XI:kq:196#1", "text": "(E) Thử nghiệm."}
+{"id": "phan:XI:kq:197#1", "text": "Trừ các trường hợp đặc biệt (ví dụ: các phép thử ướt) các phép thử về cơ học và vật lý của vật liệu dệt được tiến hành trong trạng thái đã được điều hoà trong môi trường điều hòa tiêu chuẩn để thử nghiệm."}
