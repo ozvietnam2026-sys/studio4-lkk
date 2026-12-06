@@ -1,0 +1,72 @@
+{
+  "nhom": "8420",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là dụng cụ nén nho, hoa quả để làm rượu không?",
+      "neuCo": "8435",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "(b) Dụng cụ nén nho, hoa quả để làm rượu (nhóm 84.35)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy nghiền kiểu trụ dùng trong nghiền bột không?",
+      "neuCo": "8437",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "(d) Máy nghiền kiểu trụ dùng trong nghiền bột (nhóm 84.37)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy vắt quần áo không?",
+      "neuCo": "8451",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "(e) Máy vắt quần áo (nhóm 84.51)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy dát phẳng kim loại không?",
+      "neuCo": "8462",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "(g) Máy dát phẳng kim loại (nhóm 84.62)"
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy dập nổi trên tấm kim loại không?",
+      "neuCo": "8463",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "và các máy dập nổi trên tấm kim loại (nhóm 84.63)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "842010",
+      "fact": "laMayCanLaHoacMayCanEpKieuTrucLanKhacTruCanKimLoaiHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842010",
+      "trich": "842010 Machines; calendering or other rolling machines, for other than metal or glass"
+    },
+    {
+      "hs6": "842091",
+      "fact": "laTrucCanCuaMayCanLaHoacMayCanEpKieuTrucLanKhacTruCanKimLoaiHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842091",
+      "trich": "842091 Machines; parts, cylinders for calendering or other rolling machines, for other than metal or glass"
+    },
+    {
+      "hs6": "842099",
+      "fact": "laBoPhanKhacTruTrucCanCuaMayCanLaHoacMayCanEpKieuTrucLanKhacTruCanKimLoaiHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842099",
+      "trich": "842099 Machines; parts, (other than cylinders), for calendering or other rolling machines, for other than metal or glass"
+    }
+  ],
+  "khongTimThay": []
+}

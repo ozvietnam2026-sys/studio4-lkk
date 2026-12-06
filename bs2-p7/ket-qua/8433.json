@@ -1,0 +1,221 @@
+{
+  "nhom": "8433",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Thiết bị nâng, điều khiển, vận chuyển phụ (như băng tải, tời kéo rơm rạ và chuỗi gầu) của máy thu hoạch, máy gặt đập liên hợp, máy đập, máy đóng bó hoặc máy lựa chọn khi được trình bày riêng biệt",
+      "sangNhom": "8428",
+      "nguon": "nhom8433.nhom",
+      "trich": "những thiết bị này\n\nđược phân loại cùng với máy, với điều kiện chúng được trình bày cùng nhau; khi được trình bày riêng biệt chúng thuộc nhóm 84.28."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là máy cầm tay để cắt tỉa cỏ bãi, cắt cỏ (có động cơ đốt trong trong khung kim loại nhẹ hoặc mô tơ điện trên tay đẩy kim loại và thiết bị cắt bằng một hoặc nhiều sợi nylon mỏng) không?",
+      "neuCo": "8467",
+      "neuKhong": "8433",
+      "nguon": "nhom8433.nhom",
+      "trich": "Tuy nhiên, nhóm này không bao gồm những máy cầm tay để cắt tỉa cỏ bãi, cắt cỏ, ví dụ, dọc những bức tường, dậu hoặc dưới bụi cây. Những máy này có một động cơ đốt trong có đủ các bộ phận trong một khung kim loại nhẹ, hoặc một mô tơ điện được đặt trên một tay đẩy kim loại, và một thiết bị cắt thường bao gồm một hoặc nhiều sợi nylon mỏng, được phân loại ở nhóm 84.67."
+    },
+    {
+      "hoi": "Hàng hóa có phải là lưỡi cắt và bộ phận lưỡi của máy xén cỏ không?",
+      "neuCo": "8208",
+      "neuKhong": "8433",
+      "nguon": "nhom8433.nhom",
+      "trich": "(a) Lưỡi cắt và bộ phận lưỡi của máy xén cỏ (nhóm 82.08)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy chặt cây, máy nhổ rễ, máy cắt rơm loại dùng trong trang trại, máy cắt rễ, máy xay ngũ cốc hoặc máy kiểm tra trứng không?",
+      "neuCo": "8436",
+      "neuKhong": "8433",
+      "nguon": "nhom8433.nhom",
+      "trich": "(c) Máy chặt cây hoặc máy nhổ rễ và máy cắt rơm loại dùng trong trang trại, máy cắt rễ, máy xay ngũ cốc và máy kiểm tra trứng (nhóm 84.36)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy làm sạch, phân loại, hoặc lựa chọn hạt giống, hạt hoặc đậu khô không?",
+      "neuCo": "8437",
+      "neuKhong": "8433",
+      "nguon": "nhom8433.nhom",
+      "trich": "Loại trừ máy làm sạch, phân loại, hoặc lựa chọn hạt giống, hạt hoặc đậu khô (nhóm 84.37)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy tỉa hạt bông không?",
+      "neuCo": "8445",
+      "neuKhong": "8433",
+      "nguon": "nhom8433.nhom",
+      "trich": "(e) Máy tỉa hạt bông (nhóm 84.45)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy tước cọng lá thuốc lá hoặc thái lá không?",
+      "neuCo": "8478",
+      "neuKhong": "8433",
+      "nguon": "nhom8433.nhom",
+      "trich": "(f) Máy tước cọng lá thuốc lá hoặc thái lá) (nhóm 84.78)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "843311",
+      "fact": "laMayCatCoBaiCoCongVienHoacSanTheThaoChayBangDongCoVoiChiTietCatQuayTrenMatPhangNgang",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843311",
+      "trich": "843311 Mowers; lawn, parks or sports-grounds, powered, with the cutting device rotating in a horizontal plane"
+    },
+    {
+      "hs6": "843311",
+      "fact": "chayBangDongCoVoiChiTietCatQuayTrenMatPhangNgangTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84331100",
+      "trich": "84331100 - - Chạy bằng động cơ, với chi tiết cắt quay trên mặt phẳng ngang"
+    },
+    {
+      "hs6": "843319",
+      "fact": "laMayCatCoBaiCoCongVienHoacSanTheThaoKhacTruLoaiChiTietCatQuayTrenMatPhangNgang",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843319",
+      "trich": "843319 Mowers; for lawns, parks or sports-grounds, other than with the cutting device rotating in a horizontal plane"
+    },
+    {
+      "hs6": "843320",
+      "fact": "laMayCatCoKhacKeCaThanhCatLapVaoMayKeo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843320",
+      "trich": "843320 Mowers; n.e.c. in item no. 8433.1 (including cutter bars for tractor mounting)"
+    },
+    {
+      "hs6": "843320",
+      "fact": "laMayCatCoKhacKeCaCacThanhCatLapVaoMayKeoTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84332000",
+      "trich": "84332000 - Máy cắt cỏ khác, kể cả các thanh cắt lắp vào máy kéo"
+    },
+    {
+      "hs6": "843330",
+      "fact": "laMayCheBienCoKhoKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843330",
+      "trich": "843330 Haymaking machinery"
+    },
+    {
+      "hs6": "843330",
+      "fact": "laMayDonCoKhoKhacTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84333000",
+      "trich": "84333000 - Máy dọn cỏ khô khác"
+    },
+    {
+      "hs6": "843340",
+      "fact": "laMayDongBoBanhRomHoacCoKhoKeCaMayThuLuomBo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843340",
+      "trich": "843340 Balers; straw or fodder balers, including pick-up balers"
+    },
+    {
+      "hs6": "843340",
+      "fact": "laMayDongBoBanhKienRomHoacCoKhoKeCaMayNangCacKienDaDuocDong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84334000",
+      "trich": "84334000 - Máy đóng bó, bánh (kiện) rơm hoặc cỏ khô, kể cả máy nâng (thu dọn) các kiện đã được đóng"
+    },
+    {
+      "hs6": "843351",
+      "fact": "laMayGatDapLienHop",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843351",
+      "trich": "843351 Combine harvester-threshers"
+    },
+    {
+      "hs6": "843351",
+      "fact": "laMayGatDapLienHopTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84335100",
+      "trich": "84335100 - - Máy gặt đập liên hợp"
+    },
+    {
+      "hs6": "843352",
+      "fact": "laMayDapKhacTruMayGatDapLienHop",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843352",
+      "trich": "843352 Threshing machinery; other than combine harvester-threshers"
+    },
+    {
+      "hs6": "843352",
+      "fact": "laMayDapKhacTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84335200",
+      "trich": "84335200 - - Máy đập khác"
+    },
+    {
+      "hs6": "843353",
+      "fact": "laMayThuHoachSanPhamCuHoacRe",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843353",
+      "trich": "843353 Harvesting machinery; for roots or tubers"
+    },
+    {
+      "hs6": "843353",
+      "fact": "laMayThuHoachSanPhamCuHoacReTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84335300",
+      "trich": "84335300 - - Máy thu hoạch sản phẩm củ hoặc rễ"
+    },
+    {
+      "hs6": "843359",
+      "fact": "laMayThuHoachKhacChuaChiTietONoiKhacTrongNhom8433",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843359",
+      "trich": "843359 Harvesting machinery; n.e.c. in heading no. 8433"
+    },
+    {
+      "hs6": "843360",
+      "fact": "laMayLamSachPhanLoaiHoacLuaChonTrungHoaQuaHoacNongSanKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843360",
+      "trich": "843360 Machines; for cleaning, sorting or grading eggs, fruit or other agricultural produce"
+    },
+    {
+      "hs6": "843390",
+      "fact": "laBoPhanCuaMayThuHoachMayDapMayDongBoRomCoKhoHoacMayCatCo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843390",
+      "trich": "843390 Harvesting machinery; parts, including parts of threshing machinery, straw or fodder balers and grass or hay mowers"
+    }
+  ],
+  "khongTimThay": []
+}

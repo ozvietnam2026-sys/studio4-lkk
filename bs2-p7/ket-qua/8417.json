@@ -1,0 +1,80 @@
+{
+  "nhom": "8417",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các thiết bị nâng hoặc xử lý (đưa vào hoặc chuyển ra sản phẩm, đóng mở cửa lò, nắp lò, sàn hoặc làm nghiêng lò) không phải là một phần hợp thành không tách rời của lò",
+      "sangNhom": "8428",
+      "nguon": "nhom8417.nhom",
+      "trich": "Các thiết bị nâng hoặc xử lý này sẽ được phân loại theo lò nếu chúng là một phần hợp thành không tách rời của lò; nếu không, chúng được phân loại vào nhóm 84.28."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Thiết bị nâng hoặc xử lý dùng cho lò công nghiệp có phải là một phần hợp thành không tách rời của lò không?",
+      "neuCo": "8417",
+      "neuKhong": "8428",
+      "nguon": "nhom8417.nhom",
+      "trich": "Các thiết bị nâng hoặc xử lý này sẽ được phân loại theo lò nếu chúng là một phần hợp thành không tách rời của lò; nếu không, chúng được phân loại vào nhóm 84.28."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "841710",
+      "fact": "dungDeNungNauChayHoacXuLyNhietQuangQuangPiritHoacKimLoai",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841710",
+      "trich": "841710 Furnaces and ovens; non-electric, for the roasting, melting or other heat-treatment of ores, pyrites or of metals, for industrial or laboratory use"
+    },
+    {
+      "hs6": "841710",
+      "fact": "laLoLuyenNungNauChayHoacXuLyNhietQuangPiritHoacKimLoai",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "tax.84171000",
+      "trich": "84171000 - Lò luyện, nung và lò dùng để nung, nấu chảy hoặc xử lý nhiệt các loại quặng, quặng pirit hoặc kim loại"
+    },
+    {
+      "hs6": "841720",
+      "fact": "laLoNuongBanhKeCaBanhQuy",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841720",
+      "trich": "841720 Ovens; non-electric, bakery ovens, including biscuit ovens"
+    },
+    {
+      "hs6": "841720",
+      "fact": "laLoNuongBanhVaBanhQuy",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "tax.84172000",
+      "trich": "84172000 - Lò nướng bánh, kể cả lò nướng bánh quy"
+    },
+    {
+      "hs6": "841780",
+      "fact": "laLoCongNghiepHoacPhongThiNghiemKhongDungDienLoaiKhacKeCaLoDotRac",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841780",
+      "trich": "841780 Furnaces and ovens; including incinerators, non-electric, for industrial or laboratory use, n.e.c. in heading no. 8417"
+    },
+    {
+      "hs6": "841790",
+      "fact": "laBoPhanCuaLoNungLoLuyenKhongDungDien",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841790",
+      "trich": "841790 Furnaces and ovens; parts of non-electric furnaces and ovens (including incinerators), of industrial or laboratory use"
+    },
+    {
+      "hs6": "841790",
+      "fact": "laBoPhanCuaLoNhom8417",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "tax.84179000",
+      "trich": "84179000  - Bộ phận"
+    }
+  ],
+  "khongTimThay": []
+}
