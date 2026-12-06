@@ -1,0 +1,27 @@
+{
+  "nhom": "2919",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291910",
+      "fact": "laEstePhosphoricMuoiVaDanXuatCuaChungTris23DibromopropylPhosphat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291910",
+      "trich": "291910 Esters; phosphoric, and their salts, including lactophosphates, their halogenated, sulphonated, nitrated or nitrosated derivatives; tris(2,3-dibromopropyl) phosphate"
+    },
+    {
+      "hs6": "291990",
+      "fact": "laEstePhosphoricMuoiVaDanXuatCuaChungNgoaiTris23DibromopropylPhosphat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291990",
+      "trich": "291990 Esters; phosphoric, and their salts, including lactophosphates, their halogenated, sulphonated, nitrated or nitrosated derivatives; other than tris(2,3-dibromopropyl) phosphate"
+    }
+  ],
+  "khongTimThay": []
+}

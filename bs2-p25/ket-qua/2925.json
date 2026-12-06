@@ -1,0 +1,54 @@
+{
+  "nhom": "2925",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "292511",
+      "fact": "laImitVaDanXuatCuaChungSaccharinVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292511",
+      "trich": "292511 Imides and their derivatives; saccharin and its salts"
+    },
+    {
+      "hs6": "292512",
+      "fact": "laImitVaDanXuatCuaChungGlutethimide",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292512",
+      "trich": "292512 Imides and their derivatives; glutethimide (INN)"
+    },
+    {
+      "hs6": "292519",
+      "fact": "laImitVaDanXuatCuaChungNgoaiSaccharinVaGlutethimide",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292519",
+      "trich": "292519 Imides and their derivatives; other than saccharin and glutethimide (INN)"
+    },
+    {
+      "hs6": "292521",
+      "fact": "laIminDanXuatVaMuoiCuaChungChlordimeform",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292521",
+      "trich": "292521 Imines and their derivatives; salts thereof; chlordimeform (ISO)"
+    },
+    {
+      "hs6": "292529",
+      "fact": "laIminDanXuatVaMuoiCuaChungNgoaiChlordimeform",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292529",
+      "trich": "292529 Imines and their derivatives; salts thereof; other than chlordimeform (ISO)"
+    }
+  ],
+  "khongTimThay": []
+}

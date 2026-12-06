@@ -1,0 +1,45 @@
+{
+  "nhom": "7206",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Sắt thuộc nhóm 72.03 (iron of heading no. 7203)",
+      "sangNhom": "7203",
+      "nguon": "wco.720610",
+      "trich": "720610 Iron or non-alloy steel; ingots (excluding iron of heading no. 7203)"
+    }
+  ],
+  "phanBiet": [
+    {
+      "nhomNay": "7206",
+      "nhomKia": "7203",
+      "tieuChi": "loaiSatDauVaoVaDangNguyenThuy",
+      "hoi": "Sản phẩm là sắt thu được từ hoàn nguyên trực tiếp quặng sắt và các sản phẩm sắt xốp khác thuộc nhóm 72.03 (iron of heading no. 7203) hay là sắt và thép không hợp kim dạng thỏi đúc hoặc các dạng thô khác thuộc nhóm 72.06?",
+      "neuCo": "7203",
+      "neuKhong": "7206",
+      "nguon": "wco.720610",
+      "trich": "720610 Iron or non-alloy steel; ingots (excluding iron of heading no. 7203)"
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "720610",
+      "fact": "dangSanPhamSatThepKhongHopKim7206",
+      "op": "=",
+      "value": "ingots",
+      "hoi": "Có phải sắt hoặc thép không hợp kim ở dạng thỏi đúc, trừ sắt thuộc nhóm 72.03 (Iron or non-alloy steel; ingots (excluding iron of heading no. 7203) - phân nhóm 7206.10) không?",
+      "nguon": "wco.720610",
+      "trich": "720610 Iron or non-alloy steel; ingots (excluding iron of heading no. 7203)"
+    },
+    {
+      "hs6": "720690",
+      "fact": "dangSanPhamSatThepKhongHopKim7206",
+      "op": "=",
+      "value": "other_primary_forms",
+      "hoi": "Có phải sắt hoặc thép không hợp kim ở các dạng thô khác, trừ dạng thỏi đúc và sắt thuộc nhóm 72.03 (Iron or non-alloy steel; primary forms (excluding ingots and iron of heading no. 7203) - phân nhóm 7206.90) không?",
+      "nguon": "wco.720690",
+      "trich": "720690 Iron or non-alloy steel; primary forms (excluding ingots and iron of heading no. 7203)"
+    }
+  ],
+  "khongTimThay": []
+}

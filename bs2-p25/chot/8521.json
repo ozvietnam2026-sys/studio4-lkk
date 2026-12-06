@@ -1,0 +1,38 @@
+{
+  "nhom": "8521",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "852110",
+      "fact": "laThietBiGhiHoacTaiTaoVideoDangBangTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852110",
+      "trich": "852110 Video recording or reproducing apparatus; magnetic tape-type",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí thiết bị ghi hoặc tái tạo video dạng băng từ cho phân nhóm 8521.10 (bao quát 8521.10.10 và 8521.10.90) dùng đúng liên từ tuyển Hoac và trích dẫn nguyên văn wco.852110."
+      }
+    },
+    {
+      "hs6": "852190",
+      "fact": "laThietBiGhiHoacTaiTaoVideoTruDangBangTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852190",
+      "trich": "852190 Video recording or reproducing apparatus; other than magnetic tape-type",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù thiết bị ghi hoặc tái tạo video loại khác trừ dạng băng từ cho phân nhóm 8521.90 (bao quát các dòng đĩa quang/từ/số 8521.90.11 đến 8521.90.99) khớp nguyên văn wco.852190."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

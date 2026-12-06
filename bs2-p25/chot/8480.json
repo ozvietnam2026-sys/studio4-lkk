@@ -1,0 +1,184 @@
+{
+  "nhom": "8480",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Khuôn làm bằng gốm thuộc nhóm 69.03",
+      "sangNhom": "6903",
+      "nguon": "nhom8480.nhom",
+      "trich": "(c) Khuôn bất kỳ làm bằng gốm (nhóm 69.03 hoặc 69.09 tùy trường hợp).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn mục loại trừ (c) trong nhom8480.nhom (chưa có trong daCo.loaiTru); loại trừ chính xác khuôn bằng gốm chịu lửa sang nhóm 69.03."
+      }
+    },
+    {
+      "dieuKien": "Khuôn làm bằng gốm thuộc nhóm 69.09",
+      "sangNhom": "6909",
+      "nguon": "nhom8480.nhom",
+      "trich": "(c) Khuôn bất kỳ làm bằng gốm (nhóm 69.03 hoặc 69.09 tùy trường hợp).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn mục loại trừ (c) trong nhom8480.nhom (chưa có trong daCo.loaiTru); loại trừ chính xác khuôn bằng gốm kỹ thuật sang nhóm 69.09."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là khuôn làm bằng thủy tinh thuộc nhóm 70.20 không?",
+      "neuCo": "7020",
+      "neuKhong": "8480",
+      "nguon": "nhom8480.nhom",
+      "trich": "(d) Khuôn làm bằng thủy tinh (nhóm 70.20).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn mục (d) trong nhom8480.nhom (chưa có trong daCo.phanBiet); câu hỏi phân biệt đúng khuôn làm bằng thủy tinh thuộc nhóm 70.20 với khuôn thuộc nhóm 84.80."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là bản khuôn mẫu và bản gốc dùng để sản xuất bản ghi thuộc nhóm 85.23 không?",
+      "neuCo": "8523",
+      "neuKhong": "8480",
+      "nguon": "nhom8480.nhom",
+      "trich": "(g) Bản khuôn mẫu và bản gốc dùng để sản xuất bản ghi (nhóm 85.23).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn mục (g) trong nhom8480.nhom (chưa có trong daCo.phanBiet); câu hỏi phân biệt đúng bản khuôn mẫu và bản gốc dùng để sản xuất bản ghi thuộc nhóm 85.23."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "848010",
+      "fact": "laHopKhuonDucKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84801000",
+      "trich": "84801000 - Hộp khuôn đúc kim loại",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn tax.84801000 (khớp wco.848010); tiêu chí tách đúng phân nhóm 8480.10 cho hộp khuôn đúc kim loại."
+      }
+    },
+    {
+      "hs6": "848020",
+      "fact": "laDeKhuon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84802000",
+      "trich": "84802000 - Đế khuôn",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn tax.84802000; trong phạm vi nhóm 84.80, tiêu chí tách đúng phân nhóm 8480.20 cho đế khuôn."
+      }
+    },
+    {
+      "hs6": "848030",
+      "fact": "laMauDucKhuonChoKimLoaiCacbuaKimLoaiThuyTinhKhoangVatCaoSuHoacPlastic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848030",
+      "trich": "848030 Moulding patterns; of metal, metal carbides, glass, mineral materials, rubber or plastics",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848030; fact dùng toán tử Hoac phản ánh đúng phân nhóm 8480.30 cho mẫu làm khuôn thuộc phạm vi nhóm 84.80."
+      }
+    },
+    {
+      "hs6": "848041",
+      "fact": "laKhuonDucKimLoaiHoacCacbuaKimLoaiLoaiPhunHoacNen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848041",
+      "trich": "848041 Moulds; for metal or metal carbides, injection or compression types",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848041; fact dùng toán tử Hoac tách chính xác phân nhóm 8480.41 cho khuôn dùng cho kim loại hoặc cacbua kim loại loại phun hoặc nén."
+      }
+    },
+    {
+      "hs6": "848049",
+      "fact": "laKhuonDucKimLoaiHoacCacbuaKimLoaiTruLoaiPhunHoacNen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848049",
+      "trich": "848049 Moulds; for metal or metal carbides, other than injection or compression types",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848049; tiêu chí tách đúng phân nhóm 8480.49 cho khuôn dùng cho kim loại hoặc cacbua kim loại trừ loại phun hoặc nén."
+      }
+    },
+    {
+      "hs6": "848050",
+      "fact": "laKhuonDucThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84805000",
+      "trich": "84805000 - Khuôn đúc thủy tinh",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn tax.84805000 (khớp wco.848050); tiêu chí tách đúng phân nhóm 8480.50 cho khuôn đúc thủy tinh."
+      }
+    },
+    {
+      "hs6": "848060",
+      "fact": "laKhuonDucKhoangVat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84806000",
+      "trich": "84806000 - Khuôn đúc khoáng vật",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn tax.84806000 (khớp wco.848060); tiêu chí tách đúng phân nhóm 8480.60 cho khuôn đúc khoáng vật."
+      }
+    },
+    {
+      "hs6": "848071",
+      "fact": "laKhuonDucCaoSuHoacPlasticLoaiPhunHoacNen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848071",
+      "trich": "848071 Moulds; for rubber or plastics, injection or compression types",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848071; fact dùng toán tử Hoac tách chính xác phân nhóm 8480.71 cho khuôn đúc cao su hoặc plastic loại phun hoặc nén."
+      }
+    },
+    {
+      "hs6": "848079",
+      "fact": "laKhuonDucCaoSuHoacPlasticTruLoaiPhunHoacNen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848079",
+      "trich": "848079 Moulds; for rubber or plastics, other than injection or compression types",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848079; tiêu chí tách đúng phân nhóm 8480.79 cho khuôn đúc cao su hoặc plastic trừ loại phun hoặc nén."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

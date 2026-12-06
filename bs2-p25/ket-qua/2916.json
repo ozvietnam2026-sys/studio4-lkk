@@ -1,0 +1,117 @@
+{
+  "nhom": "2916",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291611",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoAxitAcrylicHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291611",
+      "trich": "291611 Acids; unsaturated acyclic monocarboxylic acids; acrylic acid and its salts"
+    },
+    {
+      "hs6": "291612",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoEsteCuaAxitAcrylic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291612",
+      "trich": "291612 Acids; unsaturated acyclic monocarboxylic acids; esters of acrylic acid"
+    },
+    {
+      "hs6": "291613",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoAxitMetacrylicHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291613",
+      "trich": "291613 Acids; unsaturated acyclic monocarboxylic acids; methacrylic acid and its salts"
+    },
+    {
+      "hs6": "291614",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoEsteCuaAxitMetacrylic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291614",
+      "trich": "291614 Acids; unsaturated acyclic monocarboxylic acids; esters of methacrylic acid"
+    },
+    {
+      "hs6": "291615",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoAxitOleicAxitLinoleicHoacAxitLinolenicHoacMuoiHoacEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291615",
+      "trich": "291615 Acids; unsaturated acyclic monocarboxylic acids; oleic, linoleic or linolenic acids, their salts and esters"
+    },
+    {
+      "hs6": "291616",
+      "fact": "laBinapacrylIso",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291616",
+      "trich": "291616 Acids; unsaturated acyclic monocarboxylic, cyclic monocarboxylic, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives, binapacryl (ISO)"
+    },
+    {
+      "hs6": "291619",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoHoacAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatCuaChungKhongThuoc291611Den291616",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291619",
+      "trich": "291619 Acids; unsaturated acyclic monocarboxylic, cyclic monocarboxylic, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in item no. 2916.1"
+    },
+    {
+      "hs6": "291620",
+      "fact": "laAxitCarboxylicDonChucCyclanicCyclenicHoacCycloterpenicHoacAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291620",
+      "trich": "291620 Acids; cyclanic, cyclenic or cycloterpenic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives"
+    },
+    {
+      "hs6": "291631",
+      "fact": "laAxitCarboxylicDonChucThomAxitBenzoicHoacMuoiHoacEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291631",
+      "trich": "291631 Acids; aromatic monocarboxylic acids, benzoic acid, its salts and esters"
+    },
+    {
+      "hs6": "291632",
+      "fact": "laBenzoylPeroxitHoacBenzoylClorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291632",
+      "trich": "291632 Acids; aromatic monocarboxylic acids, benzoyl peroxide and benzoyl chloride"
+    },
+    {
+      "hs6": "291634",
+      "fact": "laAxitCarboxylicDonChucThomAxitPhenylaxeticHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291634",
+      "trich": "291634 Acids; aromatic monocarboxylic acids, phenylacetic acid and its salts"
+    },
+    {
+      "hs6": "291639",
+      "fact": "laAxitCarboxylicDonChucThomHoacAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatCuaChungKhongPhaiAxitBenzoicMuoiEsteCuaNoHoacBenzoylPeroxitHoacBenzoylCloruaHoacAxitPhenylaxeticMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291639",
+      "trich": "291639 Acids; aromatic monocarboxylic acids, and their anhydrides, halides, peroxides, peroxyacids and their derivatives, other than benzoic acid, its salts and esters, benzoyl peroxide and benzoyl chloride, phenylacetic acid and its salts"
+    }
+  ],
+  "khongTimThay": []
+}

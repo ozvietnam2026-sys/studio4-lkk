@@ -1,0 +1,141 @@
+{
+  "nhom": "8442",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là màn lụa phục vụ cho việc in trên màn lụa (có hoặc không được tráng phủ) thuộc nhóm 59.11 không?",
+      "neuCo": "5911",
+      "neuKhong": "8442",
+      "nguon": "nhom8442.nhom",
+      "trich": "(c) Màn lụa phục vụ cho việc in trên màn lụa, có hoặc không được tráng phủ (nhóm 59.11);",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt trích nguyên văn vế đầu mục loại trừ (c) trong nhom8442.nhom cho màn lụa in lụa (có hoặc không tráng phủ) sang nhóm 59.11, chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là thiết bị đo đạc hoặc kiểm tra thuộc nhóm 90.17 không?",
+      "neuCo": "9017",
+      "neuKhong": "8442",
+      "nguon": "nhom8442.nhom",
+      "trich": "(ij) Các thiết bị đo đạc hoặc kiểm tra (nhóm 90.17 hoặc 90.31).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Mục (ij) nhom8442.nhom chỉ ghi chung 'Các thiết bị đo đạc hoặc kiểm tra (nhóm 90.17 hoặc 90.31)' mà không nêu dấu hiệu bản chất hàng hoá để tách 90.17 với 90.31; việc hỏi trực tiếp mã HS 90.17 không giúp người khai phân biệt được với câu hỏi 90.31 kế tiếp (trong khi daCo.loaiTru đã ghi nhận 9017|9031)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích mục (ij) nhom8442.nhom gộp chung nhóm 90.17 hoặc 90.31 mà không nêu dấu hiệu bản chất để tách 90.17 với 90.31."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là thiết bị đo đạc hoặc kiểm tra thuộc nhóm 90.31 không?",
+      "neuCo": "9031",
+      "neuKhong": "8442",
+      "nguon": "nhom8442.nhom",
+      "trich": "(ij) Các thiết bị đo đạc hoặc kiểm tra (nhóm 90.17 hoặc 90.31).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Mục (ij) nhom8442.nhom không cung cấp tiêu chí thực chất phân biệt giữa nhóm 90.17 và nhóm 90.31; câu hỏi lặp lại cùng mô tả 'thiết bị đo đạc hoặc kiểm tra' và chỉ gắn mã số 90.31 là câu hỏi vòng quanh theo mã số."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích mục (ij) nhom8442.nhom không có tiêu chí bản chất tách 90.31 với 90.17."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "844230",
+      "fact": "laMayThietBiVaDungCuDungDeChuanBiHoacCheTaoCacBoPhanInTruMayThuocNhom8456Den8465",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844230",
+      "trich": "844230 Machinery, apparatus and equipment (excluding machines of heading no. 8456 to 8465) for preparing or making printing components",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng liên từ 'Va' ('MayThietBiVaDungCu') dễ hiểu sai hàng hoá phải đồng thời vừa là máy, thiết bị vừa là dụng cụ; sửa thành 'Hoac' cho đúng logic phân loại một mặt hàng đơn lẻ.",
+        "sua": {
+          "hs6": "844230",
+          "fact": "laMayThietBiHoacDungCuDungDeChuanBiHoacCheTaoCacBoPhanInTruMayThuocNhom8456Den8465",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.844230",
+          "trich": "844230 Machinery, apparatus and equipment (excluding machines of heading no. 8456 to 8465) for preparing or making printing components"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong tên fact để một máy, thiết bị hoặc dụng cụ đơn lẻ đều thoả phân nhóm 844230, câu trích wco.844230 giữ nguyên văn."
+      }
+    },
+    {
+      "hs6": "844240",
+      "fact": "laBoPhanCuaMayThietBiVaDungCuDungDeChuanBiHoacCheTaoCacBoPhanIn",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844240",
+      "trich": "844240 Machinery, apparatus and equipment (excluding machines of heading no. 8456 to 8465) for preparing or making printing components; parts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact làm rơi mất điều kiện loại trừ 'TruMayThuocNhom8456Den8465' có trong wco.844240 (bộ phận của máy công cụ nhóm 84.56–84.65 thuộc nhóm 84.66 chứ không thuộc 8442.40) và dùng 'Va' thay vì 'Hoac'; sửa lại tên fact đầy đủ và chuẩn xác.",
+        "sua": {
+          "hs6": "844240",
+          "fact": "laBoPhanCuaMayThietBiHoacDungCuDungDeChuanBiHoacCheTaoCacBoPhanInTruMayThuocNhom8456Den8465",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.844240",
+          "trich": "844240 Machinery, apparatus and equipment (excluding machines of heading no. 8456 to 8465) for preparing or making printing components; parts thereof"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bổ sung điều kiện loại trừ TruMayThuocNhom8456Den8465 và dùng liên từ Hoac trong tên fact sát câu trích nguyên văn wco.844240."
+      }
+    },
+    {
+      "hs6": "844250",
+      "fact": "laKhuonInOngInVaCacBoPhanInKhacHoacDaInLitoDuocChuanBiChoMucDichIn",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844250",
+      "trich": "844250 Plates, cylinders and other printing components; lithographic stones prepared for printing purposes (for example, planed, grained or polished)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Nguồn wco.844250 và tên fact bỏ sót nhóm đối tượng 'khuôn in, ống in' được chuẩn bị cho mục đích in ở vế thứ hai (chỉ còn đá in ly tô), đồng thời tên fact dùng 'Va' thay vì 'Hoac'; chuyển sang nguồn luật tiếng Việt 1 gạch tax.84425000 đầy đủ cả hai vế và sửa tên fact dùng 'Hoac'.",
+        "sua": {
+          "hs6": "844250",
+          "fact": "laKhuonInOngInHoacBoPhanInKhacHoacKhuonInOngInHoacDaInLyToDuocChuanBiChoMucDichIn",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "tax.84425000",
+          "trich": "84425000 - Khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý chuyển sang nguồn dòng 1 gạch tax.84425000 có đầy đủ cả hai vế (bao gồm khuôn in, ống in và đá in ly tô được chuẩn bị cho các mục đích in) và dùng liên từ Hoac trong tên fact."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

@@ -1,0 +1,65 @@
+{
+ "nhom": "8403",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "840310",
+   "fact": "laNoiHoiDunSuoiTrungTamTruNhungLoaiThuocNhom8402",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.840310",
+   "trich": "840310 Boilers; central heating boilers (excluding those of heading no. 8402)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.840310, đúng phân nhóm 840310 trong dong8 và số hoá chính xác định danh nồi hơi đun sưởi trung tâm (trừ loại thuộc nhóm 84.02)."
+   }
+  },
+  {
+   "hs6": "840310",
+   "fact": "laNoiHoiNuocTrungTamSuoiAmBangSuTuanHoanCuaNuocHoacHoatDongBangDien",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "nhom8403.nhom",
+   "trich": "Nhóm này bao gồm các loại nồi hơi nước trung tâm đủ mọi kích cỡ (trừ các loại bếp có nồi hơi phụ của nhóm 73.21) dùng với bất kỳ loại nhiên liệu nào, (ví dụ: gỗ, than đá, than cốc, khí ga, dầu nhiên liệu, .v.v..) được dùng để sưởi ấm nhà ở, căn hộ, nhà máy, xưởng sản xuất, nhà kính v.v.. bằng sự tuần hoàn của nước; nhóm này cũng bao gồm nồi hơi nước sưởi trung tâm hoạt động bằng điện.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn đoạn định nghĩa mở đầu nhom8403.nhom, làm rõ bản chất hoạt động của nồi hơi đun sưởi trung tâm thuộc phân nhóm 840310 (dùng mọi nhiên liệu tuần hoàn nước hoặc hoạt động bằng điện)."
+   }
+  },
+  {
+   "hs6": "840390",
+   "fact": "laBoPhanCuaNoiHoiDunSuoiTrungTamThuocNhom8403",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.840390",
+   "trich": "840390 Boilers; parts of central heating boilers (excluding those of heading no. 8402)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.840390, đúng phân nhóm 840390 trong dong8 và số hoá chuẩn xác tiêu chí bộ phận của nồi hơi đun sưởi trung tâm thuộc nhóm 84.03."
+   }
+  },
+  {
+   "hs6": "840390",
+   "fact": "laBoPhanCuaNoiHoiNuocSuoiTrungTamNhuVoDayDaiNapDay",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "nhom8403.nhom",
+   "trich": "BỘ PHẬN Theo những quy tắc chung về phân loại các bộ phận (xem Chú giải Khái quát của phần XVI), nhóm này bao gồm các bộ phận của nồi hơi nước sưởi trung tâm như vỏ, đáy, đai, nắp đậy...",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn mục BỘ PHẬN trong nhom8403.nhom, nêu đúng dạng ví dụ minh hoạ (\"như vỏ, đáy, đai, nắp đậy...\") cho phân nhóm 840390 mà không gắn nhầm tiêu chí SEN cấp 8 số."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

@@ -1,0 +1,52 @@
+{
+  "nhom": "8487",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "848710",
+      "fact": "laChanVitCuaTauHoacThuyenHoacCanhCuaChanVit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848710",
+      "trich": "848710 Ships' or boats' propellers and blades therefor",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848710 (khớp tax.84871000); fact dùng toán tử Hoac bao quát đúng cả chân vịt của tàu hoặc thuyền và cánh rời của chân vịt thuộc phân nhóm 8487.10."
+      }
+    },
+    {
+      "hs6": "848790",
+      "fact": "laBoPhanMayMocKhongChuaChiTietDienKhongThuocNhomKhacTruChanVitTauThuyenVaCanhChanVit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848790",
+      "trich": "848790 Machinery parts; not containing electrical connectors, insulators, coils, contacts or other electrical features, n.e.c. in chapter 84, other than ships' or boats' propellers and blades therefor",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sửa lỗi phủ định De Morgan ở cụm TruChanVitTauThuyenVaCanhChanVit thành KhongPhaiLaChanVitCuaTauHoacThuyenHoacCanhCuaChanVit (để riêng chân vịt tàu/thuyền hoặc riêng cánh chân vịt đều bị loại trừ khỏi 8487.90) và nêu rõ phạm vi Chương 84 theo wco.848790.",
+        "sua": {
+          "hs6": "848790",
+          "fact": "laBoPhanMayMocKhongChuaChiTietDienChuaDuocChiTietONoiKhacTrongChuong84KhongPhaiLaChanVitCuaTauHoacThuyenHoacCanhCuaChanVit",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.848790",
+          "trich": "848790 Machinery parts; not containing electrical connectors, insulators, coils, contacts or other electrical features, n.e.c. in chapter 84, other than ships' or boats' propellers and blades therefor"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa tên fact dùng toán tử Hoac trong vế loại trừ chân vịt của tàu hoặc thuyền hoặc cánh của chân vịt và nêu rõ phạm vi Chương 84, câu trích trong sua đúng nguyên văn wco.848790."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

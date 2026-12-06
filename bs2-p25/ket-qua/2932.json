@@ -1,0 +1,141 @@
+{
+  "nhom": "2932",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Polyme vòng của thioaldehyt",
+      "sangNhom": "2930",
+      "nguon": "nhom2932.nhom",
+      "trich": "hoặc của thioaldehyt (nhóm 29.30)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là polyme vòng của thioaldehyt thuộc nhóm 29.30?",
+      "neuCo": "2930",
+      "neuKhong": "2932",
+      "nguon": "nhom2932.nhom",
+      "trich": "hoặc của thioaldehyt (nhóm 29.30)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "293211",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuTetrahydrofuran",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293211",
+      "trich": "293211 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, tetrahydrofuran"
+    },
+    {
+      "hs6": "293212",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTu2Furaldehyde",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293212",
+      "trich": "293212 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, 2-furaldehyde (furfuraldehyde)"
+    },
+    {
+      "hs6": "293213",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuFurfurylAlcoholVaTetrahydrofurfurylAlcohol",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293213",
+      "trich": "293213 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, furfuryl alcohol and tetrahydrofurfuryl alcohol"
+    },
+    {
+      "hs6": "293214",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuSucralose",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293214",
+      "trich": "293214 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, sucralose"
+    },
+    {
+      "hs6": "293219",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuChuaChiTietONoiKhacTrongPhanNhom29321",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293219",
+      "trich": "293219 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, n.e.c. in item no. 2932.1"
+    },
+    {
+      "hs6": "293220",
+      "fact": "laHopChatDiVongChiCoDiToOxyLacton",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293220",
+      "trich": "293220 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, lactones"
+    },
+    {
+      "hs6": "293291",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacIsosafrole",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293291",
+      "trich": "293291 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), isosafrole"
+    },
+    {
+      "hs6": "293292",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhac113Benzodioxol5Ylpropan2One",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293292",
+      "trich": "293292 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), 1-(1,3-Benzodioxol-5-yl)propan-2-one"
+    },
+    {
+      "hs6": "293293",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacPiperonal",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293293",
+      "trich": "293293 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), piperonal"
+    },
+    {
+      "hs6": "293294",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacSafrole",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293294",
+      "trich": "293294 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), safrole"
+    },
+    {
+      "hs6": "293295",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacTetrahydrocannabinolsTatCaCacDongPhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293295",
+      "trich": "293295 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), tetrahydrocannabinols (all isomers)"
+    },
+    {
+      "hs6": "293296",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacCarbofuran",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293296",
+      "trich": "293296 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), carbofuran (ISO)"
+    },
+    {
+      "hs6": "293299",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhongLactonHoacVongFuranChuaNgungTuKhacNgoai293291Den293296",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293299",
+      "trich": "293299 Heterocyclic compounds; with oxygen hetero-atom(s) only, no lactones or unfused furan rings in the structure, other than isosafrole, 1-(1,3-benzodiaxol-5-yl) propan-2-one, piperonal, safrole, tetrahydrocannabinols (all isomers), carbofuran (ISO)"
+    }
+  ],
+  "khongTimThay": []
+}
