@@ -1,0 +1,38 @@
+{
+  "nhom": "8478",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "847810",
+      "fact": "laMayDeCheBienHoacDongGoiThuocLaChuaDuocChiTietONoiKhacTrongChuong84",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847810",
+      "trich": "847810 Machinery; for preparing or making up tobacco, n.e.c. in this chapter",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.847810; fact dùng toán tử Hoac phản ánh chính xác phạm vi phân nhóm 8478.10 cho máy chế biến hoặc đóng gói thuốc lá chưa được chi tiết ở nơi khác trong Chương 84."
+      }
+    },
+    {
+      "hs6": "847890",
+      "fact": "laBoPhanCuaMayDeCheBienHoacDongGoiThuocLaThuocNhom8478",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847890",
+      "trich": "847890 Machinery; parts of those for preparing or making up tobacco, n.e.c. in this chapter",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.847890; tiêu chí tách đúng phân nhóm 8478.90 cho các bộ phận của máy chế biến hoặc đóng gói thuốc lá thuộc nhóm 84.78."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

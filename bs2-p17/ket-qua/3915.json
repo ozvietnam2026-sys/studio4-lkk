@@ -1,0 +1,135 @@
+{
+ "nhom": "3915",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "391510",
+   "fact": "pheLieuPheThaiVaManhVunTuPolymeEtylen",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391510",
+   "trich": "391510 Ethylene polymers; waste, parings and scrap",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu wco.391510: trich khớp nguyên văn, đúng phân nhóm 391510 trong dong8, fact/op/value (= true) phản ánh đúng phế liệu, phế thải và mảnh vụn từ polyme etylen."
+   }
+  },
+  {
+   "hs6": "391520",
+   "fact": "pheLieuPheThaiVaManhVunTuPolymeStyren",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391520",
+   "trich": "391520 Styrene polymers; waste, parings and scrap",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu wco.391520: trich khớp nguyên văn, đúng phân nhóm 391520 trong dong8, fact/op/value (= true) khớp hoàn toàn với phế liệu, phế thải, mảnh vụn từ polyme styren."
+   }
+  },
+  {
+   "hs6": "391530",
+   "fact": "pheLieuPheThaiVaManhVunTuPolymeVinylClorua",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391530",
+   "trich": "391530 Vinyl chloride polymers; waste, parings and scrap",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu wco.391530: trich khớp nguyên văn, đúng phân nhóm 391530 trong dong8, fact/op/value (= true) phản ánh chính xác phế liệu từ polyme vinyl clorua."
+   }
+  },
+  {
+   "hs6": "391590",
+   "fact": "pheLieuPheThaiVaManhVunTuPolymeEtylenStyrenHoacVinylClorua",
+   "op": "=",
+   "value": false,
+   "donVi": null,
+   "nguon": "wco.391590",
+   "trich": "391590 Plastics n.e.c. in heading no. 3915; waste, parings and scrap",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu wco.391590: trich khớp nguyên văn phân nhóm phần dư 391590 trong dong8; mã hóa đúng phép phủ định (= false) của etylen/styren/vinyl clorua (lưu ý gói nguồn 3915 còn Chú giải 7 Chương 39 và nhom3915.nhom loại trừ phế liệu nhựa nhiệt dẻo đơn đã chuyển sang dạng nguyên sinh về 39.01–39.14 nhưng loaiTru/phanBiet chưa bổ sung)."
+   }
+  },
+  {
+   "hs6": "391590",
+   "fact": "tuPolyEtyleneTerephthalate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.39159010",
+   "trich": "39159010 - - Từ poly(etylene terephthalate)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu tax.39159010: trich khớp nguyên văn dòng biểu thuế thuộc phân nhóm 391590 trong dong8, fact/op/value (= true) đúng vật liệu poly(etylene terephthalate)."
+   }
+  },
+  {
+   "hs6": "391590",
+   "fact": "tuPolypropylene",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.39159020",
+   "trich": "39159020 - - Từ polypropylene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu tax.39159020: trich khớp nguyên văn dòng biểu thuế thuộc phân nhóm 391590 trong dong8, fact/op/value (= true) đúng vật liệu polypropylene."
+   }
+  },
+  {
+   "hs6": "391590",
+   "fact": "tuPolycarbonate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.39159030",
+   "trich": "39159030 - - Từ polycarbonate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu tax.39159030: trich khớp nguyên văn dòng biểu thuế thuộc phân nhóm 391590 trong dong8, fact/op/value (= true) đúng vật liệu polycarbonate."
+   }
+  },
+  {
+   "hs6": "391590",
+   "fact": "tuCacPolyvinylAcetal",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.39159040",
+   "trich": "39159040 - - Từ các polyvinyl Acetal",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu tax.39159040: trich khớp nguyên văn dòng biểu thuế thuộc phân nhóm 391590 trong dong8, fact/op/value (= true) đúng vật liệu các polyvinyl Acetal."
+   }
+  },
+  {
+   "hs6": "391590",
+   "fact": "tuNhuaPhenolicNhuaAminoProteinDaLamCungHoacDanXuatHoaHocCuaCaoSuTuNhien",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.39159050",
+   "trich": "39159050 - - Từ các nhựa phenolic; từ các nhựa amino; từ các protein đã được làm cứng; từ các dẫn xuất hóa học của cao su tự nhiên",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-hydrogen",
+    "ketLuan": "GIU",
+    "lyDo": "Đối chiếu tax.39159050: trich khớp nguyên văn dòng biểu thuế thuộc phân nhóm 391590 trong dong8, fact/op/value (= true) bao quát đầy đủ cả 4 nhóm vật liệu liệt kê trong câu luật."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

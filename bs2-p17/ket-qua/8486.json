@@ -1,0 +1,149 @@
+{
+ "nhom": "8486",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "848610",
+   "fact": "laMayHoacThietBiLoaiChiDungHoacChuYeuDungDeSanXuatKhoiBanDanHoacTamBanDanMong",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.848610",
+   "trich": "848610 Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Đổi MayVaThietBi thành MayHoacThietBi vì một mặt hàng đơn lẻ thuộc phân nhóm 8486.10 là một máy hoặc một thiết bị (ví dụ 84861010 là thiết bị làm nóng nhanh, 84861020 là máy làm khô), không đồng thời là cả hai.",
+    "sua": {
+     "hs6": "848610",
+     "fact": "laMayHoacThietBiLoaiChiDungHoacChuYeuDungDeSanXuatKhoiBanDanHoacTamBanDanMong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.848610",
+     "trich": "848610 Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi MayVaThietBi thành MayHoacThietBi cho phân nhóm 8486.10, câu trích trong sua đúng nguyên văn wco.848610."
+   }
+  },
+  {
+   "hs6": "848620",
+   "fact": "laMayHoacThietBiLoaiChiDungHoacChuYeuDungDeSanXuatThietBiBanDanHoacMachDienTuTichHop",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.848620",
+   "trich": "848620 Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor devices or of electronic integrated circuits",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Đổi MayVaThietBi thành MayHoacThietBi vì mặt hàng đơn lẻ thuộc phân nhóm 8486.20 là máy hoặc thiết bị chuyên dùng để sản xuất thiết bị bán dẫn hoặc mạch điện tử tích hợp.",
+    "sua": {
+     "hs6": "848620",
+     "fact": "laMayHoacThietBiLoaiChiDungHoacChuYeuDungDeSanXuatThietBiBanDanHoacMachDienTuTichHop",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.848620",
+     "trich": "848620 Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor devices or of electronic integrated circuits"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi MayVaThietBi thành MayHoacThietBi cho phân nhóm 8486.20, câu trích trong sua đúng nguyên văn wco.848620."
+   }
+  },
+  {
+   "hs6": "848630",
+   "fact": "laMayHoacThietBiLoaiChiDungHoacChuYeuDungDeSanXuatManHinhDet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.848630",
+   "trich": "848630 Machines and apparatus of a kind used solely or principally for the manufacture of flat panel displays",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Đổi MayVaThietBi thành MayHoacThietBi vì mặt hàng đơn lẻ thuộc phân nhóm 8486.30 là máy hoặc thiết bị chuyên dùng để sản xuất màn hình dẹt.",
+    "sua": {
+     "hs6": "848630",
+     "fact": "laMayHoacThietBiLoaiChiDungHoacChuYeuDungDeSanXuatManHinhDet",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.848630",
+     "trich": "848630 Machines and apparatus of a kind used solely or principally for the manufacture of flat panel displays"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi MayVaThietBi thành MayHoacThietBi cho phân nhóm 8486.30, câu trích trong sua đúng nguyên văn wco.848630."
+   }
+  },
+  {
+   "hs6": "848640",
+   "fact": "laMayHoacThietBiLoaiChiDungHoacChuYeuDungDeSanXuatHoacSuaChuaManHoacLuoiQuangLapGhepThietBiBanDanHoacMachDienTuTichHopHoacNangGiuXepVaoHoacThaoDoHangHoaThuocNhom8486",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.848640",
+   "trich": "848640 Machines and apparatus of a kind used solely or principally for the manufacture or repair of masks and reticles, assembling semiconductor devices or electronic integrated circuits, or for lifting, handling, loading or unloading items of heading 8486",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Đổi MayVaThietBi thành MayHoacThietBi và đổi ManVaLuoiQuang thành ManHoacLuoiQuang (như nhom8486.nhom mục (D)(1) và dòng 84864070 nêu rõ 'màn hoặc lưới quang') để máy chỉ sản xuất hoặc sửa chữa riêng màn hoặc riêng lưới quang vẫn khớp phân nhóm 8486.40.",
+    "sua": {
+     "hs6": "848640",
+     "fact": "laMayHoacThietBiLoaiChiDungHoacChuYeuDungDeSanXuatHoacSuaChuaManHoacLuoiQuangLapGhepThietBiBanDanHoacMachDienTuTichHopHoacNangGiuXepVaoHoacThaoDoHangHoaThuocNhom8486",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.848640",
+     "trich": "848640 Machines and apparatus of a kind used solely or principally for the manufacture or repair of masks and reticles, assembling semiconductor devices or electronic integrated circuits, or for lifting, handling, loading or unloading items of heading 8486"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi MayVaThietBi thành MayHoacThietBi và ManVaLuoiQuang thành ManHoacLuoiQuang cho phân nhóm 8486.40, câu trích trong sua đúng nguyên văn wco.848640."
+   }
+  },
+  {
+   "hs6": "848690",
+   "fact": "laBoPhanHoacPhuKienCuaMayHoacThietBiThuocNhom8486",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.848690",
+   "trich": "848690 Machines and apparatus of heading 8486; parts and accessories",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Đổi BoPhanVaPhuKien thành BoPhanHoacPhuKien và đổi MayVaThietBi thành MayHoacThietBi vì mặt hàng đơn lẻ thuộc 8486.90 là một bộ phận hoặc một phụ kiện của máy hoặc thiết bị thuộc nhóm 84.86.",
+    "sua": {
+     "hs6": "848690",
+     "fact": "laBoPhanHoacPhuKienCuaMayHoacThietBiThuocNhom8486",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.848690",
+     "trich": "848690 Machines and apparatus of heading 8486; parts and accessories"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi BoPhanVaPhuKien thành BoPhanHoacPhuKien và MayVaThietBi thành MayHoacThietBi cho phân nhóm 8486.90, câu trích trong sua đúng nguyên văn wco.848690."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

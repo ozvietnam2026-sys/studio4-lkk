@@ -1,0 +1,134 @@
+{
+  "nhom": "8514",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc các hoạt động tương tự",
+      "sangNhom": "8419",
+      "nguon": "nhom8514.nhom",
+      "trich": "Nhóm này loại trừ các thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc các hoạt động tương tự (nhóm 84.19)."
+    },
+    {
+      "dieuKien": "Máy biến đổi điện xoay xuất trình riêng rẽ (không đi kèm cùng với các thiết bị xử lý nhiệt)",
+      "sangNhom": "8502",
+      "nguon": "nhom8514.nhom",
+      "trich": "Còn khi xuất trình riêng rẽ chúng được phân loại vào nhóm 85.02 hoặc 85.43, tùy trường hợp cụ thể."
+    },
+    {
+      "dieuKien": "Máy phát điện tần số cao xuất trình riêng rẽ (không đi kèm cùng với các thiết bị xử lý nhiệt)",
+      "sangNhom": "8543",
+      "nguon": "nhom8514.nhom",
+      "trich": "Còn khi xuất trình riêng rẽ chúng được phân loại vào nhóm 85.02 hoặc 85.43, tùy trường hợp cụ thể."
+    },
+    {
+      "dieuKien": "Điện trở đốt nóng bằng điện thuộc nhóm 85.16",
+      "sangNhom": "8516",
+      "nguon": "nhom8514.nhom",
+      "trich": "(c) Điện trở đốt nóng bằng điện (nhóm 85.16 hoặc 85.45, tùy trường hợp cụ thể)."
+    },
+    {
+      "dieuKien": "Điện trở đốt nóng bằng điện thuộc nhóm 85.45",
+      "sangNhom": "8545",
+      "nguon": "nhom8514.nhom",
+      "trich": "(c) Điện trở đốt nóng bằng điện (nhóm 85.16 hoặc 85.45, tùy trường hợp cụ thể)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc các hoạt động tương tự thuộc nhóm 84.19 không?",
+      "neuCo": "8419",
+      "neuKhong": "8514",
+      "nguon": "nhom8514.nhom",
+      "trich": "Nhóm này loại trừ các thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc các hoạt động tương tự (nhóm 84.19)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là thiết bị dùng để tách đồng vị thuộc nhóm 84.01 không?",
+      "neuCo": "8401",
+      "neuKhong": "8514",
+      "nguon": "nhom8514.nhom",
+      "trich": "Tuy nhiên, các thiết bị dùng để tách đồng vị thì được phân loại vào nhóm 84.01."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các điện cực làm bằng graphit hoặc carbon khác (có hoặc không có thành phần kim loại) thuộc nhóm 85.45 không?",
+      "neuCo": "8545",
+      "neuKhong": "8514",
+      "nguon": "nhom8514.nhom",
+      "trich": "(d) Các điện cực làm bằng graphit hoặc carbon khác, có hoặc không có thành phần kim loại (nhóm 85.45)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "851411",
+      "fact": "laLoNungVaLoSayGiaNhietBangDienTroDungTrongCongNghiepHoacPhongThiNghiemLoaiLoEpNongDangTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.851411",
+      "trich": "851411 Furnaces and ovens; electric, for industrial or laboratory use, resistance heated; hot isostatic presses"
+    },
+    {
+      "hs6": "851419",
+      "fact": "laLoNungVaLoSayGiaNhietBangDienTroDungTrongCongNghiepHoacPhongThiNghiemTruLoEpNongDangTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.851419",
+      "trich": "851419 Furnaces and ovens; electric, for industrial or laboratory use, resistance heated; other than hot isostatic presses, for the manufacture of semiconductor devices on semiconductor wafers"
+    },
+    {
+      "hs6": "851420",
+      "fact": "laLoNungVaLoSayDienDungTrongCongNghiepHoacPhongThiNghiemHoatDongBangCamUngDienHoacTonHaoDienMoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.851420",
+      "trich": "851420 Furnaces and ovens; electric, for industrial or laboratory use, functioning by induction or dielectric loss"
+    },
+    {
+      "hs6": "851431",
+      "fact": "laLoNungVaLoSayDienDungTrongCongNghiepHoacPhongThiNghiemTruLoaiGiaNhietBangDienTroCamUngHoacTonHaoDienMoiLoaiLoChumTiaDienTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.851431",
+      "trich": "851431 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, electron beam furnaces"
+    },
+    {
+      "hs6": "851432",
+      "fact": "laLoNungVaLoSayDienDungTrongCongNghiepHoacPhongThiNghiemTruLoaiGiaNhietBangDienTroCamUngHoacTonHaoDienMoiLoaiLoPlasmaVaLoHoQuangChanKhong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.851432",
+      "trich": "851432 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, plasma and vacuum arc furnaces"
+    },
+    {
+      "hs6": "851439",
+      "fact": "laLoNungVaLoSayDienDungTrongCongNghiepHoacPhongThiNghiemTruLoaiGiaNhietBangDienTroCamUngTonHaoDienMoiVaTruLoChumTiaDienTuLoPlasmaHoacLoHoQuangChanKhong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.851439",
+      "trich": "851439 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, other than electron beam, plasma or vacuum arc furnaces"
+    },
+    {
+      "hs6": "851440",
+      "fact": "laThietBiKhacTruLoNungVaLoSayDeXuLyNhietCacVatLieuBangCamUngDienHoacTonHaoDienMoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85144000",
+      "trich": "85144000 - Thiết bị khác để xử lý nhiệt các vật liệu bằng cảm ứng điện hoặc tổn hao điện môi"
+    },
+    {
+      "hs6": "851490",
+      "fact": "laBoPhanCuaLoNungLoSayVaThietBiXuLyNhietDungTrongCongNghiepHoacPhongThiNghiemThuocNhom8514",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.851490",
+      "trich": "851490 Furnaces, ovens and heating equipment; parts of the industrial or laboratory equipment of heading no. 8514"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,138 @@
+{
+  "nhom": "3906",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Dung dịch (trừ các dung dịch keo) gồm các polyme acrylic của nhóm 39.06 hòa tan trong dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch",
+      "sangNhom": "3208",
+      "nguon": "ch39.chuong",
+      "trich": "(e) Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08);",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn Chú giải 2(e) trong ch39.chuong, không trùng daCo và loại trừ đúng dung dịch polyme acrylic trong dung môi hữu cơ dễ bay hơi (> 50% trọng lượng dung dịch) sang nhóm 32.08."
+      }
+    },
+    {
+      "dieuKien": "Chế phẩm được chế tạo đặc biệt để sử dụng như chất dính có chứa phụ gia ngoài Chương 39 (ví dụ sáp) hoặc các sản phẩm thuộc nhóm 39.06 được đóng gói để bán lẻ như chất keo hoặc chất dính có trọng lượng tịnh không quá 1 kg",
+      "sangNhom": "3506",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục loại trừ (b) cuối Chú giải tổng quát Chương 39 trong ch39.chuong, không trùng daCo và phản ánh đúng ranh giới keo acrylic sang nhóm 35.06."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Sản phẩm là dung dịch (trừ dung dịch keo) của polyme acrylic trong dung môi hữu cơ dễ bay hơi có trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch?",
+      "neuCo": "3208",
+      "neuKhong": "3906",
+      "nguon": "ch39.chuong",
+      "trich": "(e) Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08);",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi nhị phân chính xác về tỷ trọng dung môi hữu cơ dễ bay hơi (> 50% trọng lượng dung dịch), hai vế 3208/3906 khớp nguyên văn Chú giải 2(e) trong ch39.chuong."
+      }
+    },
+    {
+      "hoi": "Sản phẩm được đóng gói để bán lẻ như chất keo hoặc chất dính với trọng lượng tịnh không quá 1 kg (hoặc chế tạo đặc biệt làm chất dính có chứa phụ gia ngoài Chương 39 như sáp)?",
+      "neuCo": "3506",
+      "neuKhong": "3906",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi có/không rõ ràng cho cả hai trường hợp keo acrylic sang 35.06 (đóng gói bán lẻ <= 1 kg hoặc pha phụ gia ngoài Chương 39), trích nguyên văn từ ch39.chuong."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "390610",
+      "fact": "laPolyMethylMethacrylatDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390610",
+      "trich": "390610 Acrylic polymers; poly(methyl methacrylate), in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.390610, số hoá chính xác định danh phân nhóm 3906.10 là poly(methyl methacrylate) ở dạng nguyên sinh."
+      }
+    },
+    {
+      "hs6": "390610",
+      "fact": "hamLuongDonViMonomeMethylMethacrylatTrongPolyme",
+      "op": ">=",
+      "value": 95,
+      "donVi": "%",
+      "nguon": "ch39.chuong",
+      "trich": "(1) Việc gọi tên một polyme trong 1 phân nhóm với tiếp đầu ngữ “poly” (ví dụ như polyetylen và polyamit -6,6) nghĩa là đơn vị monome cấu thành hoặc các đơn vị monome của polyme đã được gọi tên phải chiếm 95% trở lên tính theo trọng lượng trong tổng thành phần polyme.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn Chú giải phân nhóm 1(a)(1) trong ch39.chuong; vì nhóm 39.06 có phân nhóm \"Loại khác\" (3906.90) cùng cấp nên poly(methyl methacrylate) của 3906.10 phải có hàm lượng đơn vị monome methyl methacrylate >= 95%."
+      }
+    },
+    {
+      "hs6": "390690",
+      "fact": "laPolymeAcrylicKhacNgoaiPolyMethylMethacrylatDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390690",
+      "trich": "390690 Acrylic polymers; (other than polymethyl methacrylate), in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.390690, số hoá đầy đủ và chính xác tiêu chí phủ định của phân nhóm 3906.90 (polyme acrylic khác ngoài poly(methyl methacrylate) ở dạng nguyên sinh)."
+      }
+    },
+    {
+      "hs6": "390690",
+      "fact": "hamLuongDonViMonomeMethylMethacrylatTrongPolyme",
+      "op": "<",
+      "value": 95,
+      "donVi": "%",
+      "nguon": "ch39.chuong",
+      "trich": "(1) Việc gọi tên một polyme trong 1 phân nhóm với tiếp đầu ngữ “poly” (ví dụ như polyetylen và polyamit -6,6) nghĩa là đơn vị monome cấu thành hoặc các đơn vị monome của polyme đã được gọi tên phải chiếm 95% trở lên tính theo trọng lượng trong tổng thành phần polyme.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích Chú giải phân nhóm 1(a)(1) chỉ quy định điều kiện >= 95% cho phân nhóm có tiếp đầu ngữ \"poly\" (3906.10), không khẳng định mọi mặt hàng thuộc \"Loại khác\" (3906.90) đều phải có methyl methacrylate < 95%: theo Chú giải phân nhóm 1(a)(3) và quy tắc polyme pha trộn trong ch39.chuong, poly(methyl methacrylate) đã biến đổi hoá học (hoặc hỗn hợp pha trộn có thành phần biến đổi hoá học) vẫn xếp vào 3906.90 dù đơn vị methyl methacrylate >= 95%. Tiêu chí phủ định của 3906.90 đã đủ tại tieuChi6[2]."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: Chú giải phân nhóm 1(a)(1) chỉ quy định ngưỡng >= 95% cho phân nhóm 3906.10, trong khi poly(methyl methacrylate) đã biến đổi hóa học theo Chú giải phân nhóm 1(a)(3) vẫn thuộc 3906.90 dù đơn vị monome methyl methacrylate >= 95%; phân nhóm 3906.90 đã có tiêu chí đầy đủ tại tieuChi6[2] từ wco.390690."
+      }
+    },
+    {
+      "hs6": "390690",
+      "fact": "laPolymeAcrylicDaBienDoiHoaHocChuaMoTaChiTietHon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "ch39.chuong",
+      "trich": "(3) Các polyme đã biến đổi hóa học được xếp vào phân nhóm “Loại khác”, với điều kiện các polyme đã biến đổi hóa học không được mô tả chi tiết hơn trong một phân nhóm khác.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai logic điều kiện cần/đủ: Chú giải phân nhóm 1(a)(3) chỉ đưa polyme đã biến đổi hoá học về \"Loại khác\", nhưng gắn cứng laPolymeAcrylicDaBienDoiHoaHocChuaMoTaChiTietHon = true lên hs6 390690 sẽ biến nó thành điều kiện bắt buộc và loại sai toàn bộ các polyme/copolyme acrylic chưa biến đổi hoá học thuộc 3906.90 (như natri polyacrylat 3906.90.92, polyacrylonitrile, copolyme acrylic)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: việc gắn fact laPolymeAcrylicDaBienDoiHoaHocChuaMoTaChiTietHon = true lên 390690 biến một trường hợp con theo Chú giải phân nhóm 1(a)(3) thành điều kiện bắt buộc, làm loại sai các polyme và copolyme acrylic khác chưa biến đổi hóa học thuộc phân nhóm 3906.90."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

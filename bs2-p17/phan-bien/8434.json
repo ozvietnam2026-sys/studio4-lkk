@@ -1,0 +1,119 @@
+{
+  "nhom": "8434",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Đệm cao su của máy vắt sữa",
+      "sangNhom": "4016",
+      "nguon": "nhom8434.nhom",
+      "trich": "Thùng, nắp, máy kích thích mạch động, núm và các bộ phận (trừ những đệm cao su, v.v.. - nhóm 40.16) của máy vắt sữa; thùng làm bơ; ống lăn và bàn để tạo bơ; khuôn cho máy đổ khuôn bơ và pho mát.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn phần CÁC BỘ PHẬN trong nhom8434.nhom, bổ sung đúng điều kiện loại trừ đệm cao su của máy vắt sữa sang nhóm 40.16 đang thiếu trong daCo.loaiTru."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Bộ phận của máy vắt sữa có phải là đệm cao su thuộc nhóm 40.16 không?",
+      "neuCo": "4016",
+      "neuKhong": "8434",
+      "nguon": "nhom8434.nhom",
+      "trich": "Thùng, nắp, máy kích thích mạch động, núm và các bộ phận (trừ những đệm cao su, v.v.. - nhóm 40.16) của máy vắt sữa; thùng làm bơ; ống lăn và bàn để tạo bơ; khuôn cho máy đổ khuôn bơ và pho mát.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn phần CÁC BỘ PHẬN trong nhom8434.nhom; bổ sung câu hỏi phanBiet tách đệm cao su của máy vắt sữa (4016) khỏi bộ phận máy vắt sữa thuộc nhóm 8434 chưa có trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "843410",
+      "fact": "laMayVatSua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843410",
+      "trich": "843410 Milking machines",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843410, đúng khuôn chuẩn và xác định rõ máy vắt sữa thuộc phân nhóm 8434.10."
+      }
+    },
+    {
+      "hs6": "843410",
+      "fact": "laMayVatSuaTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84341000",
+      "trich": "84341000 - Máy vắt sữa",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8434.10 với tieuChi6[0], chỉ gắn hậu tố giả tạo TheoBieuThue vào tên fact."
+      }
+    },
+    {
+      "hs6": "843420",
+      "fact": "laMayCheBienSua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843420",
+      "trich": "843420 Dairy machinery",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843420, đúng khuôn chuẩn và xác định rõ máy chế biến sữa (dairy machinery) thuộc phân nhóm 8434.20."
+      }
+    },
+    {
+      "hs6": "843420",
+      "fact": "laMayCheBienSuaTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84342000",
+      "trich": "84342000 - Máy chế biến sữa",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8434.20 với tieuChi6[2], chỉ gắn hậu tố giả tạo TheoBieuThue vào tên fact."
+      }
+    },
+    {
+      "hs6": "843490",
+      "fact": "laBoPhanCuaMayVatSuaHoacMayCheBienSua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843490",
+      "trich": "843490 Milking machines and dairy machinery; parts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843490, đúng khuôn chuẩn và xác định rõ bộ phận của máy vắt sữa hoặc máy chế biến sữa thuộc phân nhóm 8434.90."
+      }
+    },
+    {
+      "hs6": "843490",
+      "fact": "laBoPhanTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84349000",
+      "trich": "84349000 - Bộ phận",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng tiêu chí phân nhóm 8434.90 với tieuChi6[4], gắn hậu tố giả tạo TheoBieuThue và tên fact thiếu đối tượng của \"Bộ phận\"."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}
