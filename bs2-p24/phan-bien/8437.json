@@ -1,0 +1,146 @@
+{
+  "nhom": "8437",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là máy làm khô ly tâm thuộc nhóm 84.21 không?",
+      "neuCo": "8421",
+      "neuKhong": "8437",
+      "nguon": "nhom8437.nhom",
+      "trich": "(b) Máy làm khô ly tâm (nhóm 84.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (b) phần (II)(A) trong nhom8437.nhom chuyển máy làm khô ly tâm sang nhóm 8421."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là băng tải hoặc máy nâng (ví dụ thuộc loại gầu xúc, băng chuyền hoặc máy hút bằng khí nén) thuộc nhóm 84.28 không?",
+      "neuCo": "8428",
+      "neuKhong": "8437",
+      "nguon": "nhom8437.nhom",
+      "trich": "(c) Băng tải và máy nâng (ví dụ: thuộc loại gầu xúc, băng chuyền hoặc máy hút bằng khí nén) (nhóm 84.28).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (c) phần (II)(A) trong nhom8437.nhom chuyển băng tải và máy nâng thuộc loại gầu xúc, băng chuyền hoặc máy hút khí nén sang nhóm 8428."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy sấy bột mì thuộc nhóm 84.19 không?",
+      "neuCo": "8419",
+      "neuKhong": "8437",
+      "nguon": "nhom8437.nhom",
+      "trich": "(a) Máy sấy bột mì (nhóm 84.19).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (a) phần (II)(C) trong nhom8437.nhom chuyển máy sấy bột mì sang nhóm 8419."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy lọc không khí và quạt gió được dùng để tách bụi ra khỏi không khí thải thoát ra từ máy lựa chọn hoặc máy giần sàng thuộc nhóm 84.21 không?",
+      "neuCo": "8421",
+      "neuKhong": "8437",
+      "nguon": "nhom8437.nhom",
+      "trich": "(b) Máy lọc không khí và “quạt gió” được dùng để tách bụi ra khỏi không khí thải thoát ra từ máy lựa chọn hoặc máy giần sàng (nhóm 84.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (b) phần (II)(C) trong nhom8437.nhom chuyển thiết bị lọc không khí và quạt gió tách bụi khí thải sang nhóm 8421."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy dùng để xử lý sau quá trình làm bột (ví dụ máy làm bánh, máy bảo quản hoặc máy làm macaroni) thuộc nhóm 84.38 không?",
+      "neuCo": "8438",
+      "neuKhong": "8437",
+      "nguon": "nhom8437.nhom",
+      "trich": "(b) Máy dùng để xử lý sau quá trình làm bột (ví dụ máy làm bánh, máy bảo quản hoặc máy làm macaroni) (nhóm 84.38).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (b) phần (III) trong nhom8437.nhom chuyển các máy xử lý sau quá trình làm bột sang nhóm 8438."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là vải dùng để rây, sàng đã hoặc chưa được làm sẵn thành sản phẩm thuộc nhóm 59.11 không?",
+      "neuCo": "5911",
+      "neuKhong": "8437",
+      "nguon": "nhom8437.nhom",
+      "trich": "Sàng và các khung rây được sử dụng trong công nghiệp xay lúa mì (trừ vải dùng để rây, sàng đã hoặc chưa được làm sẵn thành sản phẩm - nhóm 59.11)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn đoạn loại trừ vải dùng để rây, sàng trong phần CÁC BỘ PHẬN của nhom8437.nhom sang nhóm 5911."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là cối xay bằng đá thuộc nhóm 68.04 không?",
+      "neuCo": "6804",
+      "neuKhong": "8437",
+      "nguon": "nhom8437.nhom",
+      "trich": "Tuy nhiên loại trừ cối xay bằng đá (nhóm 68.04).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn câu loại trừ cối xay bằng đá ở cuối phần CÁC BỘ PHẬN của nhom8437.nhom sang nhóm 6804."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "843710",
+      "fact": "laMayLamSachPhanLoaiHoacChonLocHatGiongHatNgucocHoacRauDauKho",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843710",
+      "trich": "843710 Machines; for cleaning, sorting or grading seed, grain or dried leguminous vegetables",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn mô tả phân nhóm wco.843710 cho máy làm sạch, phân loại hoặc chọn lọc hạt giống, hạt ngũ cốc hoặc rau đậu khô."
+      }
+    },
+    {
+      "hs6": "843780",
+      "fact": "laMayDungTrongCongNghiepXayXatHoacCheBienNguCocHoacRauDauKhoTruMayLoaiDungTrongTrangTrai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843780",
+      "trich": "843780 Machinery; for use in the milling industry or for the working of cereals or dried leguminous vegetables, other than farm-type machinery",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn mô tả phân nhóm wco.843780 cho máy dùng trong công nghiệp xay xát hoặc chế biến ngũ cốc, rau đậu khô trừ loại dùng trong trang trại."
+      }
+    },
+    {
+      "hs6": "843790",
+      "fact": "laBoPhanCuaMayLamSachPhanLoaiChonLocHatHoacMayXayXatCheBienNguCocRauDauKhoTruMayTrangTrai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843790",
+      "trich": "843790 Machines; parts of those for cleaning, sorting or grading seed, grain or dried leguminous vegetables or for milling or working cereals or dried leguminous vegetables (not farm-type machinery)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact rút gọn vế đầu thành 'Hat' làm sót rau đậu khô (dried leguminous vegetables) của nhóm máy 8437.10 và thiếu liên từ Hoac giữa các công đoạn; sửa lại tên fact để bao quát đầy đủ các vế trong wco.843790.",
+        "sua": {
+          "hs6": "843790",
+          "fact": "laBoPhanCuaMayLamSachPhanLoaiHoacChonLocHatGiongHatNguCocHoacRauDauKhoHoacMayXayXatHoacCheBienNguCocHoacRauDauKhoTruMayTrangTrai",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.843790",
+          "trich": "843790 Machines; parts of those for cleaning, sorting or grading seed, grain or dried leguminous vegetables or for milling or working cereals or dried leguminous vegetables (not farm-type machinery)"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

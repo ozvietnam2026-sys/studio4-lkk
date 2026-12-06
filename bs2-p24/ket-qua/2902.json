@@ -1,0 +1,117 @@
+{
+  "nhom": "2902",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "290211",
+      "fact": "laHydrocarbonMachVongCyclohexan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290211",
+      "trich": "290211 Cyclic hydrocarbons; cyclohexane"
+    },
+    {
+      "hs6": "290219",
+      "fact": "laHydrocarbonMachVongCyclanCyclenVaCycloterpenTruCyclohexan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290219",
+      "trich": "290219 Cyclic hydrocarbons; cyclanes, cyclenes and cycloterpenes, excluding cyclohexane"
+    },
+    {
+      "hs6": "290220",
+      "fact": "laHydrocarbonMachVongBenzen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290220",
+      "trich": "290220 Cyclic hydrocarbons; benzene"
+    },
+    {
+      "hs6": "290230",
+      "fact": "laHydrocarbonMachVongToluen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290230",
+      "trich": "290230 Cyclic hydrocarbons; toluene"
+    },
+    {
+      "hs6": "290241",
+      "fact": "laHydrocarbonMachVongOXylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290241",
+      "trich": "290241 Cyclic hydrocarbons; o-xylene"
+    },
+    {
+      "hs6": "290242",
+      "fact": "laHydrocarbonMachVongMXylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290242",
+      "trich": "290242 Cyclic hydrocarbons; m-xylene"
+    },
+    {
+      "hs6": "290243",
+      "fact": "laHydrocarbonMachVongPXylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290243",
+      "trich": "290243 Cyclic hydrocarbons; p-xylene"
+    },
+    {
+      "hs6": "290244",
+      "fact": "laHydrocarbonMachVongCacDongPhanXylenHonHop",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290244",
+      "trich": "290244 Cyclic hydrocarbons; mixed xylene isomers"
+    },
+    {
+      "hs6": "290250",
+      "fact": "laHydrocarbonMachVongStyren",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290250",
+      "trich": "290250 Cyclic hydrocarbons; styrene"
+    },
+    {
+      "hs6": "290260",
+      "fact": "laHydrocarbonMachVongEtylbenzen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290260",
+      "trich": "290260 Cyclic hydrocarbons; ethylbenzene"
+    },
+    {
+      "hs6": "290270",
+      "fact": "laHydrocarbonMachVongCumen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290270",
+      "trich": "290270 Cyclic hydrocarbons; cumene"
+    },
+    {
+      "hs6": "290290",
+      "fact": "laHydrocarbonMachVongChuaChiTietONoiKhacTrongNhom2902",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290290",
+      "trich": "290290 Cyclic hydrocarbons; n.e.c. in heading no. 2902"
+    }
+  ],
+  "khongTimThay": []
+}

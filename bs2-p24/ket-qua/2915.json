@@ -1,0 +1,153 @@
+{
+  "nhom": "2915",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291511",
+      "fact": "laAxitFormic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291511",
+      "trich": "291511 Acids; saturated acyclic monocarboxylic acids; formic acid"
+    },
+    {
+      "hs6": "291512",
+      "fact": "laMuoiCuaAxitFormic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291512",
+      "trich": "291512 Acids; saturated acyclic monocarboxylic acids; salts of formic acids"
+    },
+    {
+      "hs6": "291513",
+      "fact": "laEsteCuaAxitFormic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291513",
+      "trich": "291513 Acids; saturated acyclic monocarboxylic acids; esters of formic acid"
+    },
+    {
+      "hs6": "291521",
+      "fact": "laAxitAxetic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291521",
+      "trich": "291521 Acids; saturated acyclic monocarboxylic acids; acetic acid"
+    },
+    {
+      "hs6": "291524",
+      "fact": "laAnhydritAxetic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291524",
+      "trich": "291524 Acids; saturated acyclic monocarboxylic acids; acetic anhydride"
+    },
+    {
+      "hs6": "291529",
+      "fact": "laMuoiCuaAxitAxetic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291529",
+      "trich": "291529 Acids; saturated acyclic monocarboxylic acids; acetic acid and its salts n.e.c. in item no. 2915.2"
+    },
+    {
+      "hs6": "291531",
+      "fact": "laEsteCuaAxitAxeticEtylAxetat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291531",
+      "trich": "291531 Acids; saturated acyclic monocarboxylic acids; ethyl acetate"
+    },
+    {
+      "hs6": "291532",
+      "fact": "laEsteCuaAxitAxeticVinylAxetat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291532",
+      "trich": "291532 Acids; saturated acyclic monocarboxylic acids; vinyl acetate"
+    },
+    {
+      "hs6": "291533",
+      "fact": "laEsteCuaAxitAxeticNButylAxetat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291533",
+      "trich": "291533 Acids; saturated acyclic monocarboxylic acids; n-butyl acetate"
+    },
+    {
+      "hs6": "291536",
+      "fact": "laEsteCuaAxitAxeticDinosebIsoAxetat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291536",
+      "trich": "291536 Acids; saturated acyclic monocarboxylic acids; dinoseb (ISO) acetate"
+    },
+    {
+      "hs6": "291539",
+      "fact": "laEsteCuaAxitAxeticKhongPhaiEtylAxetatHoacVinylAxetatHoacNButylAxetatHoacDinosebIsoAxetat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291539",
+      "trich": "291539 Acids; saturated acyclic monocarboxylic acids; esters of acetic acid n.e.c. in item no. 2915.3"
+    },
+    {
+      "hs6": "291540",
+      "fact": "laAxitMonoDiHoacTricloroaxeticHoacMuoiHoacEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291540",
+      "trich": "291540 Acids; saturated acyclic monocarboxylic acids; mono-, di- or trichloroacetic acids, their salts and esters"
+    },
+    {
+      "hs6": "291550",
+      "fact": "laAxitPropionicHoacMuoiHoacEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291550",
+      "trich": "291550 Acids; saturated acyclic monocarboxylic acids; propionic acid, its salts and esters"
+    },
+    {
+      "hs6": "291560",
+      "fact": "laAxitButanoicHoacAxitPentanoicHoacMuoiHoacEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291560",
+      "trich": "291560 Acids; saturated acyclic monocarboxylic acids; butanoic acids, pentanoic acids, their salts and esters"
+    },
+    {
+      "hs6": "291570",
+      "fact": "laAxitPalmiticHoacAxitStearicHoacMuoiHoacEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291570",
+      "trich": "291570 Acids; saturated acyclic monocarboxylic acids; palmitic acid, stearic acid, their salts and esters"
+    },
+    {
+      "hs6": "291590",
+      "fact": "laAxitCarboxylicDonChucMachHoBaoHoaHoacAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphoHoaNitratHoaNitrosoHoaKhongThuoc291511Den291570",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291590",
+      "trich": "291590 Acids; saturated acyclic monocarboxylic acids; anhydrides, halides, peroxides, peroxyacids and halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2915"
+    }
+  ],
+  "khongTimThay": []
+}

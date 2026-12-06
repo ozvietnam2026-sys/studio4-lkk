@@ -1,0 +1,348 @@
+{
+ "nhom": "8514",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Các thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc các hoạt động tương tự",
+   "sangNhom": "8419",
+   "nguon": "nhom8514.nhom",
+   "trich": "Nhóm này loại trừ các thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc các hoạt động tương tự (nhóm 84.19).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Điều kiện loại trừ các thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc hoạt động tương tự sang nhóm 84.19 trích nguyên văn nhom8514.nhom và bổ sung đúng câu loại trừ chưa có trong daCo.loaiTru."
+   }
+  },
+  {
+   "dieuKien": "Máy biến đổi điện xoay xuất trình riêng rẽ (không đi kèm cùng với các thiết bị xử lý nhiệt)",
+   "sangNhom": "8502",
+   "nguon": "nhom8514.nhom",
+   "trich": "Máy biến đổi điện xoay và các máy phát điện tần số cao khi đi kèm cùng với các thiết bị xử lý nhiệt cũng được phân loại vào nhóm này. Còn khi xuất trình riêng rẽ chúng được phân loại vào nhóm 85.02 hoặc 85.43, tùy trường hợp cụ thể.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích hiện tại bị cắt cụt làm đại từ 'chúng' mất tiền ngữ, không thể hiện đối tượng bị loại trừ là máy biến đổi điện xoay; cần trích đầy đủ đoạn hai câu liền kề nguyên văn trong nhom8514.nhom.",
+    "sua": {
+     "dieuKien": "Máy biến đổi điện xoay xuất trình riêng rẽ (không đi kèm cùng với các thiết bị xử lý nhiệt)",
+     "sangNhom": "8502",
+     "nguon": "nhom8514.nhom",
+     "trich": "Máy biến đổi điện xoay và các máy phát điện tần số cao khi đi kèm cùng với các thiết bị xử lý nhiệt cũng được phân loại vào nhóm này. Còn khi xuất trình riêng rẽ chúng được phân loại vào nhóm 85.02 hoặc 85.43, tùy trường hợp cụ thể."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý mở rộng trích dẫn gồm cả câu liền trước để xác định rõ đối tượng của đại từ 'chúng', câu trích trong sua đúng nguyên văn nhom8514.nhom."
+   }
+  },
+  {
+   "dieuKien": "Máy phát điện tần số cao xuất trình riêng rẽ (không đi kèm cùng với các thiết bị xử lý nhiệt)",
+   "sangNhom": "8543",
+   "nguon": "nhom8514.nhom",
+   "trich": "Máy biến đổi điện xoay và các máy phát điện tần số cao khi đi kèm cùng với các thiết bị xử lý nhiệt cũng được phân loại vào nhóm này. Còn khi xuất trình riêng rẽ chúng được phân loại vào nhóm 85.02 hoặc 85.43, tùy trường hợp cụ thể.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích đơn lẻ chứa đại từ 'chúng' không rõ nghĩa nếu thiếu câu đứng trước nêu máy phát điện tần số cao; cần mở rộng trích dẫn nguyên văn hai câu liền nhau trong nhom8514.nhom để tự đủ nghĩa pháp lý.",
+    "sua": {
+     "dieuKien": "Máy phát điện tần số cao xuất trình riêng rẽ (không đi kèm cùng với các thiết bị xử lý nhiệt)",
+     "sangNhom": "8543",
+     "nguon": "nhom8514.nhom",
+     "trich": "Máy biến đổi điện xoay và các máy phát điện tần số cao khi đi kèm cùng với các thiết bị xử lý nhiệt cũng được phân loại vào nhóm này. Còn khi xuất trình riêng rẽ chúng được phân loại vào nhóm 85.02 hoặc 85.43, tùy trường hợp cụ thể."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý mở rộng trích dẫn gồm cả câu liền trước nêu máy phát điện tần số cao, câu trích trong sua đúng nguyên văn nhom8514.nhom."
+   }
+  },
+  {
+   "dieuKien": "Điện trở đốt nóng bằng điện thuộc nhóm 85.16",
+   "sangNhom": "8516",
+   "nguon": "nhom8514.nhom",
+   "trich": "(c) Điện trở đốt nóng bằng điện (nhóm 85.16 hoặc 85.45, tùy trường hợp cụ thể).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Loại trừ điện trở đốt nóng bằng điện (loại kim loại/khác ngoài carbon) sang nhóm 85.16 trích nguyên văn mục (c) nhom8514.nhom, khác với mục máy điện nhiệt gia dụng đã có trong daCo.loaiTru."
+   }
+  },
+  {
+   "dieuKien": "Điện trở đốt nóng bằng điện thuộc nhóm 85.45",
+   "sangNhom": "8545",
+   "nguon": "nhom8514.nhom",
+   "trich": "(c) Điện trở đốt nóng bằng điện (nhóm 85.16 hoặc 85.45, tùy trường hợp cụ thể).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Loại trừ điện trở đốt nóng bằng điện (bằng carbon) sang nhóm 85.45 trích nguyên văn mục (c) nhom8514.nhom, bổ sung cho mục (d) về điện cực carbon trong daCo.loaiTru."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hóa có phải là thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc các hoạt động tương tự thuộc nhóm 84.19 không?",
+   "neuCo": "8419",
+   "neuKhong": "8514",
+   "nguon": "nhom8514.nhom",
+   "trich": "Nhóm này loại trừ các thiết bị nhiệt điện dùng cho sấy, khử trùng hoặc các hoạt động tương tự (nhóm 84.19).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt thiết bị nhiệt điện dùng cho sấy, khử trùng sang nhóm 84.19 trích nguyên văn nhom8514.nhom và không trùng với câu hỏi về lò hồ quang chưng cất trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là thiết bị dùng để tách đồng vị thuộc nhóm 84.01 không?",
+   "neuCo": "8401",
+   "neuKhong": "8514",
+   "nguon": "nhom8514.nhom",
+   "trich": "Tuy nhiên, các thiết bị dùng để tách đồng vị thì được phân loại vào nhóm 84.01.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt thiết bị tách đồng vị sang nhóm 84.01 (đối lập với lò xử lý nhiệt chất thải phóng xạ/vật liệu phân hạch thuộc 85.14) trích nguyên văn nhom8514.nhom và chưa có trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là các điện cực làm bằng graphit hoặc carbon khác (có hoặc không có thành phần kim loại) thuộc nhóm 85.45 không?",
+   "neuCo": "8545",
+   "neuKhong": "8514",
+   "nguon": "nhom8514.nhom",
+   "trich": "(d) Các điện cực làm bằng graphit hoặc carbon khác, có hoặc không có thành phần kim loại (nhóm 85.45).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt điện cực bằng graphit hoặc carbon sang nhóm 85.45 (khác với điện cực kim loại thuộc bộ phận của 85.14) trích nguyên văn mục (d) nhom8514.nhom và chưa có trong daCo.phanBiet."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "851411",
+   "fact": "laLoNungHoacLoSayGiaNhietBangDienTroDungTrongCongNghiepHoacPhongThiNghiemLoaiLoEpNongDangTinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.851411",
+   "trich": "851411 Furnaces and ovens; electric, for industrial or laboratory use, resistance heated; hot isostatic presses",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va (LoNungVaLoSay) sai logic đối với một mặt hàng đơn lẻ vì thiết bị thực tế là lò nung hoặc lò sấy (như tax.85142020 ghi 'Lò luyện, nung hoặc lò sấy điện'); cần đổi sang Hoac.",
+    "sua": {
+     "hs6": "851411",
+     "fact": "laLoNungHoacLoSayGiaNhietBangDienTroDungTrongCongNghiepHoacPhongThiNghiemLoaiLoEpNongDangTinh",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.851411",
+     "trich": "851411 Furnaces and ovens; electric, for industrial or laboratory use, resistance heated; hot isostatic presses"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi LoNungVaLoSay thành LoNungHoacLoSay cho phân nhóm 8514.11, câu trích trong sua đúng nguyên văn wco.851411."
+   }
+  },
+  {
+   "hs6": "851419",
+   "fact": "laLoNungHoacLoSayGiaNhietBangDienTroDungTrongCongNghiepHoacPhongThiNghiemKhongPhaiLoEpNongDangTinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.85141900",
+   "trich": "85141900 - - Loại khác",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng sai liên từ Va (LoNungVaLoSay), đồng thời câu trích wco.851419 dính cụm từ lỗi thời 'for the manufacture of semiconductor devices on semiconductor wafers' trái với Chú giải 1(c) Chương 85 và mục (b) nhom8514.nhom (lò sản xuất tấm bán dẫn thuộc nhóm 84.86); cần sửa fact sang Hoac và dẫn nguồn tax.85141900.",
+    "sua": {
+     "hs6": "851419",
+     "fact": "laLoNungHoacLoSayGiaNhietBangDienTroDungTrongCongNghiepHoacPhongThiNghiemKhongPhaiLoEpNongDangTinh",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.85141900",
+     "trich": "85141900 - - Loại khác"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi LoNungVaLoSay thành LoNungHoacLoSay và chuyển nguồn sang tax.85141900 để tránh cụm từ lỗi thời trong wco.851419, câu trích trong sua đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "851420",
+   "fact": "laLoNungHoacLoSayDienDungTrongCongNghiepHoacPhongThiNghiemHoatDongBangCamUngDienHoacTonHaoDienMoi",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.851420",
+   "trich": "851420 Furnaces and ovens; electric, for industrial or laboratory use, functioning by induction or dielectric loss",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va (LoNungVaLoSay) buộc hàng hóa vừa là lò nung vừa là lò sấy, trong khi biểu thuế Việt Nam (tax.85142020) quy định rõ 'Lò luyện, nung hoặc lò sấy điện'; cần đổi Va thành Hoac.",
+    "sua": {
+     "hs6": "851420",
+     "fact": "laLoNungHoacLoSayDienDungTrongCongNghiepHoacPhongThiNghiemHoatDongBangCamUngDienHoacTonHaoDienMoi",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.851420",
+     "trich": "851420 Furnaces and ovens; electric, for industrial or laboratory use, functioning by induction or dielectric loss"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi LoNungVaLoSay thành LoNungHoacLoSay cho phân nhóm 8514.20, câu trích trong sua đúng nguyên văn wco.851420."
+   }
+  },
+  {
+   "hs6": "851431",
+   "fact": "laLoNungHoacLoSayDienDungTrongCongNghiepHoacPhongThiNghiemKhongHoatDongBangDienTroCamUngDienHoacTonHaoDienMoiLoaiLoChumTiaDienTu",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.851431",
+   "trich": "851431 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, electron beam furnaces",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact cho 8514.31 dùng sai liên từ hội Va trong LoNungVaLoSay thay vì tuyển Hoac đối với một lò điện đơn lẻ; cần sửa lại thành laLoNungHoacLoSayDien...KhongHoatDongBangDienTroCamUngDienHoacTonHaoDienMoiLoaiLoChumTiaDienTu.",
+    "sua": {
+     "hs6": "851431",
+     "fact": "laLoNungHoacLoSayDienDungTrongCongNghiepHoacPhongThiNghiemKhongHoatDongBangDienTroCamUngDienHoacTonHaoDienMoiLoaiLoChumTiaDienTu",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.851431",
+     "trich": "851431 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, electron beam furnaces"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi LoNungVaLoSay thành LoNungHoacLoSay cho phân nhóm 8514.31, câu trích trong sua đúng nguyên văn wco.851431."
+   }
+  },
+  {
+   "hs6": "851432",
+   "fact": "laLoNungHoacLoSayDienDungTrongCongNghiepHoacPhongThiNghiemKhongHoatDongBangDienTroCamUngDienHoacTonHaoDienMoiLoaiLoPlasmaHoacLoHoQuangChanKhong",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.851432",
+   "trich": "851432 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, plasma and vacuum arc furnaces",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact mắc lỗi hội kép ở cả LoNungVaLoSay lẫn LoaiLoPlasmaVaLoHoQuangChanKhong (một lò plasma không đồng thời là lò hồ quang chân không); phải đổi cả hai liên từ Va sang Hoac để phân loại đúng từng loại lò.",
+    "sua": {
+     "hs6": "851432",
+     "fact": "laLoNungHoacLoSayDienDungTrongCongNghiepHoacPhongThiNghiemKhongHoatDongBangDienTroCamUngDienHoacTonHaoDienMoiLoaiLoPlasmaHoacLoHoQuangChanKhong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.851432",
+     "trich": "851432 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, plasma and vacuum arc furnaces"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac ở LoNungHoacLoSay và LoaiLoPlasmaHoacLoHoQuangChanKhong cho phân nhóm 8514.32, câu trích trong sua đúng nguyên văn wco.851432."
+   }
+  },
+  {
+   "hs6": "851439",
+   "fact": "laLoNungHoacLoSayDienDungTrongCongNghiepHoacPhongThiNghiemKhongHoatDongBangDienTroCamUngDienHoacTonHaoDienMoiVaKhongPhaiLoChumTiaDienTuLoPlasmaHoacLoHoQuangChanKhong",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.851439",
+   "trich": "851439 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, other than electron beam, plasma or vacuum arc furnaces",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng sai liên từ Va ở LoNungVaLoSay và thiếu liên từ Hoac trong cụm DienTroCamUngTonHaoDienMoi; cần chuẩn hóa sang tuyển Hoac và phủ định tường minh cho nhánh phần bù 8514.39.",
+    "sua": {
+     "hs6": "851439",
+     "fact": "laLoNungHoacLoSayDienDungTrongCongNghiepHoacPhongThiNghiemKhongHoatDongBangDienTroCamUngDienHoacTonHaoDienMoiVaKhongPhaiLoChumTiaDienTuLoPlasmaHoacLoHoQuangChanKhong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.851439",
+     "trich": "851439 Furnaces and ovens; electric, for industrial or laboratory use, other than those functioning by induction, dielectric loss or resistance heated, other than electron beam, plasma or vacuum arc furnaces"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý chuẩn hóa liên từ Hoac trong tên fact của phân nhóm 8514.39, câu trích trong sua đúng nguyên văn wco.851439."
+   }
+  },
+  {
+   "hs6": "851440",
+   "fact": "laThietBiKhacDungTrongCongNghiepHoacPhongThiNghiemKhongPhaiLoNungHoacLoSayDeXuLyNhietCacVatLieuBangCamUngDienHoacTonHaoDienMoi",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.851440",
+   "trich": "851440 Heating equipment; for the heat treatment of materials by induction or dielectric loss, industrial or laboratory, other than furnaces and ovens",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact mắc lỗi phủ định De Morgan (TruLoNungVaLoSay thay vì KhongPhaiLoNungHoacLoSay) và bỏ sót điều kiện dùng trong công nghiệp hoặc phòng thí nghiệm; cần sửa fact và dẫn nguồn wco.851440 để đầy đủ phạm vi.",
+    "sua": {
+     "hs6": "851440",
+     "fact": "laThietBiKhacDungTrongCongNghiepHoacPhongThiNghiemKhongPhaiLoNungHoacLoSayDeXuLyNhietCacVatLieuBangCamUngDienHoacTonHaoDienMoi",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.851440",
+     "trich": "851440 Heating equipment; for the heat treatment of materials by induction or dielectric loss, industrial or laboratory, other than furnaces and ovens"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý chuyển nguồn sang wco.851440 và sửa tên fact bổ sung phạm vi công nghiệp hoặc phòng thí nghiệm và KhongPhaiLoNungHoacLoSay, câu trích trong sua đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "851490",
+   "fact": "laBoPhanCuaLoNungLoSayHoacThietBiXuLyNhietDungTrongCongNghiepHoacPhongThiNghiemThuocNhom8514",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.851490",
+   "trich": "851490 Furnaces, ovens and heating equipment; parts of the industrial or laboratory equipment of heading no. 8514",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va (LoNungLoSayVaThietBiXuLyNhiet) làm sai nghĩa bộ phận phải dùng chung cho cả ba loại thiết bị cùng lúc; cần đổi thành Hoac vì bộ phận chuyên dùng cho một trong các máy thuộc nhóm 85.14 đều thuộc 8514.90.",
+    "sua": {
+     "hs6": "851490",
+     "fact": "laBoPhanCuaLoNungLoSayHoacThietBiXuLyNhietDungTrongCongNghiepHoacPhongThiNghiemThuocNhom8514",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.851490",
+     "trich": "851490 Furnaces, ovens and heating equipment; parts of the industrial or laboratory equipment of heading no. 8514"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong LoNungLoSayHoacThietBiXuLyNhiet cho phân nhóm 8514.90, câu trích trong sua đúng nguyên văn wco.851490."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

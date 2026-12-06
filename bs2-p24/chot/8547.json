@@ -1,0 +1,66 @@
+{
+  "nhom": "8547",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "854710",
+      "fact": "laPhuKienCachDienBangGomSu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85471000",
+      "trich": "85471000 - Phụ kiện cách điện bằng gốm sứ",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Dòng 1 gạch tax.85471000 tự thân đầy đủ ngữ cảnh trong phạm vi nhóm 85.47 và khớp với wco.854710 cho phụ kiện cách điện bằng gốm sứ."
+      }
+    },
+    {
+      "hs6": "854720",
+      "fact": "laPhuKienCachDienBangPlastic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85472000",
+      "trich": "85472000 - Phụ kiện cách điện bằng plastic",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Dòng 1 gạch tax.85472000 tự thân đầy đủ ngữ cảnh trong phạm vi nhóm 85.47 và khớp với wco.854720 cho phụ kiện cách điện bằng plastic."
+      }
+    },
+    {
+      "hs6": "854790",
+      "fact": "laPhuKienCachDienKhacTruBangGomSuHoacPlasticDungChoMayDienThietBiDienTruVatCachDienThuocNhom8546",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854790",
+      "trich": "854790 Insulating fittings; (other than of ceramics or plastics), for electrical machines, appliances and equipment, excluding insulators of heading no. 8546",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Bản rút gọn wco.854790 bỏ sót toàn bộ nhánh thứ hai của nhóm 85.47 là ống dẫn dây điện và các khớp nối của chúng bằng kim loại cơ bản được lót vật liệu cách điện (dòng 8547.90.10, mục B nhom8547.nhom); cần bổ sung vế Hoac cho nhánh ống dẫn dây điện và khớp nối này theo nhom8547.nhom.",
+        "sua": {
+          "hs6": "854790",
+          "fact": "laPhuKienCachDienBangVatLieuKhacKhongPhaiGomSuHoacPlasticHoacLaOngDanDayDienVaKhopNoiBangKimLoaiCoBanDuocLotVatLieuCachDien",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom8547.nhom",
+          "trich": "Chúng có thể làm từ bất kỳ vật liệu cách điện nào (ví dụ: thủy tinh, gốm, steatit, cao su cứng, nhựa, giấy hoặc bìa thấm nhựa, ximăng amiăng hoặc mica).\n\nNhững phụ kiện này mang hình dáng rất đa dạng. Nhóm này bao gồm, không kể những cái khác, các tấm phủ, đế và các bộ phận khác của chuyển mạch, cầu dao,….; đế và giá đỡ cho\n\ncầu chì; vòng đai và các bộ phận khác cho đui đèn; khung của điện trở hoặc cuộn dây; các kẹp nối và domino chưa gắn các đầu nối; lõi cuộn dây và dây quấn các loại; thân bugi đánh lửa.\n\nNhóm này không bao gồm những phụ kiện, mặc dù được làm hoàn toàn từ vật liệu cách điện (hoặc làm hoàn toàn từ vật liệu cách điện trừ các thành phần nhỏ bằng kim loại được gắn vào trong quá trình đúc chỉ nhằm mục đích lắp ráp), không có cấu trúc đặc biệt cho mục đích cách điện, chẳng hạn các vỏ bọc, các tấm phủ và các tấm vách ngăn ắc quy (nhóm 85.07).\n\n(B) CÁC ỐNG DẪN DÂY ĐIỆN VÀ CÁC KHỚP NỐI CỦA CHÚNG, BẰNG KIM LOẠI CƠ BẢN ĐƯỢC LÓT BÊN TRONG BẰNG VẬT LIỆU CÁCH ĐIỆN"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bổ sung vế Hoac cho ống dẫn dây điện và các khớp nối của chúng bằng kim loại cơ bản được lót bên trong bằng vật liệu cách điện thuộc phân nhóm 8547.90; phần sửa trích đúng nguyên văn nhom8547.nhom."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

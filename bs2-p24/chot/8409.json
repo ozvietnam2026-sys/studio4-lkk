@@ -1,0 +1,122 @@
+{
+  "nhom": "8409",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là bơm phun các loại dùng cho động cơ đốt trong kiểu piston không?",
+      "neuCo": "8413",
+      "neuKhong": "8409",
+      "nguon": "nhom8409.nhom",
+      "trich": "(a) Bơm phun các loại (nhóm 84.13).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (a) trong nhom8409.nhom; daCo mới có mục loaiTru sang 8413 nhưng chưa có câu hỏi phanBiet tương ứng giữa 8409 và 8413."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "840910",
+      "fact": "dungChoDongCoPhuongTienBay",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840910",
+      "trich": "840910 Engines; parts of aircraft engines (spark-ignition reciprocating or rotary internal combustion piston engines)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.840910 nguyên văn và nêu đầy đủ đối tượng bộ phận dùng cho động cơ phương tiện bay thuộc phân nhóm 8409.10, nhưng cần sửa \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null đúng khuôn chuẩn.",
+        "sua": {
+          "hs6": "840910",
+          "fact": "laBoPhanDungChoDongCoPhuongTienBay",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.840910",
+          "trich": "840910 Engines; parts of aircraft engines (spark-ignition reciprocating or rotary internal combustion piston engines)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa trường \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null và làm rõ tên fact laBoPhanDungChoDongCoPhuongTienBay sát câu trích nguyên văn wco.840910."
+      }
+    },
+    {
+      "hs6": "840910",
+      "fact": "laBoPhanDongCoPhuongTienBay",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "tax.84091000",
+      "trich": "84091000 - Dùng cho động cơ phương tiện bay",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8409.10 với tieuChi6[0] (đều kiểm tra bộ phận dùng cho động cơ phương tiện bay); ngoài ra câu trích tax.84091000 cụt danh từ gốc \"bộ phận\" và bản ghi ghi sai trường \"giaTri\"."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng hoàn toàn tiêu chí phân nhóm 840910 với tieuChi6[0] (wco.840910) và câu trích tax.84091000 thiếu danh từ gốc \"bộ phận\"."
+      }
+    },
+    {
+      "hs6": "840991",
+      "fact": "chiHoacChuYeuDungChoDongCoDanhLuaCuongBucTruPhuongTienBay",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840991",
+      "trich": "840991 Engines; parts, suitable for use solely or principally with spark-ignition internal combustion piston engines (for other than aircraft)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.840991 nguyên văn và phản ánh chính xác hai điều kiện của phân nhóm 8409.91 (không dùng cho phương tiện bay và chỉ/chủ yếu dùng cho động cơ piston đánh lửa cưỡng bức), nhưng phải đổi \"giaTri\": \"co\" sang \"value\": true, \"donVi\": null.",
+        "sua": {
+          "hs6": "840991",
+          "fact": "chiHoacChuYeuDungChoDongCoDanhLuaCuongBucTruPhuongTienBay",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.840991",
+          "trich": "840991 Engines; parts, suitable for use solely or principally with spark-ignition internal combustion piston engines (for other than aircraft)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa trường \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null theo đúng khuôn chuẩn tieuChi6, câu trích wco.840991 giữ nguyên văn."
+      }
+    },
+    {
+      "hs6": "840999",
+      "fact": "dungChoDongCoPistonDotTrongKhacTruDanhLuaCuongBuc",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840999",
+      "trich": "840999 Engines; parts for internal combustion piston engines (excluding spark-ignition)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.840999 nguyên văn và tách phân nhóm còn lại 8409.99 (bộ phận động cơ đốt trong kiểu piston trừ loại đánh lửa cưỡng bức), nhưng bản soạn ghi sai trường \"giaTri\": \"co\" thay vì \"value\": true, \"donVi\": null.",
+        "sua": {
+          "hs6": "840999",
+          "fact": "laBoPhanChoDongCoPistonDotTrongTruLoaiDanhLuaCuongBuc",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.840999",
+          "trich": "840999 Engines; parts for internal combustion piston engines (excluding spark-ignition)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa trường \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null và làm rõ tên fact laBoPhanChoDongCoPistonDotTrongTruLoaiDanhLuaCuongBuc theo câu trích nguyên văn wco.840999."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}
