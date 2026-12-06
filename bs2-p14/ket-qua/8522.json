@@ -1,0 +1,27 @@
+{
+  "nhom": "8522",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "852210",
+      "fact": "laCumDauDocGhi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85221000",
+      "trich": "85221000 - Cụm đầu đọc - ghi"
+    },
+    {
+      "hs6": "852290",
+      "fact": "laBoPhanVaPhuKienCuaThietBiGhiHoacTaiTaoAmThanhHoacVideoTruCumDauDocGhi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852290",
+      "trich": "852290 Sound or video recording or reproducing apparatus; parts and accessories thereof, other than pick-up cartridges"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,143 @@
+{
+  "nhom": "8405",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Bộ phận lọc khí và thiết bị lọc dùng cho máy sản xuất khí ga khi được trình bày riêng rẽ (không đi kèm đồng bộ với máy sản xuất khí)",
+      "sangNhom": "8421",
+      "nguon": "nhom8405.nhom",
+      "trich": "Những bộ phận lọc và thiết bị phụ trợ được phân loại cùng với máy khi đi cùng với nhau, với điều kiện chúng hoàn toàn phù hợp để sử dụng cùng nhau. Nếu được trình bày riêng rẽ, chúng sẽ được phân loại vào các nhóm phù hợp với chúng (ví dụ cho máy lọc, nhóm 84.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đoạn quy định bộ phận lọc và thiết bị phụ trợ trong nhom8405.nhom, không trùng daCo.loaiTru và xác định đúng máy lọc khí trình bày riêng rẽ thuộc nhóm 84.21."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Bộ phận lọc khí (thiết bị lọc dùng cho máy sản xuất khí ga) được trình bày riêng rẽ hay đi kèm đồng bộ cùng với máy sản xuất khí?",
+      "neuCo": "8421",
+      "neuKhong": "8405",
+      "nguon": "nhom8405.nhom",
+      "trich": "Những bộ phận lọc và thiết bị phụ trợ được phân loại cùng với máy khi đi cùng với nhau, với điều kiện chúng hoàn toàn phù hợp để sử dụng cùng nhau. Nếu được trình bày riêng rẽ, chúng sẽ được phân loại vào các nhóm phù hợp với chúng (ví dụ cho máy lọc, nhóm 84.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Ý phân biệt giữa bộ phận lọc trình bày riêng rẽ (8421) và đi kèm đồng bộ với máy sản xuất khí (8405) là đúng, nhưng trường hoi đang đặt dưới dạng câu hỏi lựa chọn \"A hay B?\" thay vì câu hỏi nhị phân Có/Không như quy định tại AGENTS.md, khiến hai nhánh neuCo/neuKhong không trả lời trực tiếp được. Cần sửa lại thành câu hỏi Có/Không.",
+        "sua": {
+          "hoi": "Bộ phận lọc khí (máy lọc dùng cho máy sản xuất khí ga) có được trình bày riêng rẽ (không đi kèm đồng bộ cùng với máy sản xuất khí) không?",
+          "neuCo": "8421",
+          "neuKhong": "8405",
+          "nguon": "nhom8405.nhom",
+          "trich": "Những bộ phận lọc và thiết bị phụ trợ được phân loại cùng với máy khi đi cùng với nhau, với điều kiện chúng hoàn toàn phù hợp để sử dụng cùng nhau. Nếu được trình bày riêng rẽ, chúng sẽ được phân loại vào các nhóm phù hợp với chúng (ví dụ cho máy lọc, nhóm 84.21)."
+        }
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là thiết bị tạo gió có cơ cấu piston dịch chuyển tự do dùng cho tua bin khí?",
+      "neuCo": "8414",
+      "neuKhong": "8405",
+      "nguon": "nhom8405.nhom",
+      "trich": "(a) Thiết bị tạo gió có cơ cấu piston dịch chuyển tự do dùng cho tua bin khí (nhóm 84.14).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục loại trừ (a) trong nhom8405.nhom, câu hỏi nhị phân chính xác tách nhóm 8414 với 8405 và bổ sung đúng mục còn thiếu trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy sản xuất và khuếch tán ô zôn hoạt động bằng điện không dùng cho y tế hoặc máy sản xuất khí gas bằng điện (như nitrogen dioxide, hydrogen sulphide, axit prussic)?",
+      "neuCo": "8543",
+      "neuKhong": "8405",
+      "nguon": "nhom8405.nhom",
+      "trich": "(c) Máy sản xuất và khuếch tán ô zôn, hoạt động bằng điện, không dùng cho các mục đích y tế (ví dụ trong công nghiệp, xử lý ô zôn của các khu nhà), và máy sản xuất khí gas bằng điện.. ví dụ: nitrogen dioxide, hydrogen sulphide hoặc axit prussic (nhóm 85.43) và các loại máy xử lý ô zôn trong y tế (nhóm 90.19).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục loại trừ (c) trong nhom8405.nhom (nêu rõ vế đầu thuộc nhóm 85.43), câu hỏi có/không đối chiếu đúng cặp nhóm 8543 và 8405 đang thiếu trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy xử lý ô zôn dùng trong y tế?",
+      "neuCo": "9019",
+      "neuKhong": "8405",
+      "nguon": "nhom8405.nhom",
+      "trich": "(c) Máy sản xuất và khuếch tán ô zôn, hoạt động bằng điện, không dùng cho các mục đích y tế (ví dụ trong công nghiệp, xử lý ô zôn của các khu nhà), và máy sản xuất khí gas bằng điện.. ví dụ: nitrogen dioxide, hydrogen sulphide hoặc axit prussic (nhóm 85.43) và các loại máy xử lý ô zôn trong y tế (nhóm 90.19).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục loại trừ (c) trong nhom8405.nhom (nêu rõ máy xử lý ô zôn trong y tế thuộc nhóm 90.19), câu hỏi nhị phân chính xác bổ sung cặp đối chiếu 9019/8405 chưa có trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "840510",
+      "fact": "laMaySanXuatChatKhiHoacHoiNuocMaySanXuatKhiAxetylenVaMaySanXuatChatKhiTheoQuyTrinhNuocTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840510",
+      "trich": "840510 Generators; producer gas, water gas, acetylene gas and similar water process gas generators, with or without their purifiers",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840510, đúng phân nhóm 840510 trong dong8 và số hoá chính xác định danh các loại máy sản xuất chất khí, hơi nước, khí axetylen và máy sản xuất khí theo quy trình nước tương tự."
+      }
+    },
+    {
+      "hs6": "840510",
+      "fact": "laMayVaThietBiDongBoDungDeSanXuatKhiGaCacLoaiCoHoacKhongKemTheoBoLoc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8405.nhom",
+      "trich": "Nhóm này bao gồm các loại máy và thiết bị đồng bộ được dùng để sản xuất khí ga các loại (ví dụ máy sản xuất chất khí, hơi nước và hỗn hợp của nó, hoặc acetylene), không phụ thuộc vào mục đích sử dụng của khí ga sẽ được sản xuất (dùng để thắp sáng, đun nóng công nghiệp, vận hành động cơ hoạt động bằng khí, dùng để hàn hoặc cắt kim loại, tổng hợp hoá học.v.v..).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Đoạn trích mở đầu nhom8405.nhom bổ sung đúng tiêu chí máy và thiết bị đồng bộ sản xuất khí ga không phụ thuộc mục đích sử dụng của khí được sản xuất cho 840510, nhưng tên fact hiện tại lại gắn thêm \"CoHoacKhongKemTheoBoLoc\" vốn không hề có trong câu trích này. Cần sửa tên fact cho khớp đúng nội dung câu trích.",
+        "sua": {
+          "hs6": "840510",
+          "fact": "laMayVaThietBiDongBoSanXuatKhiGaNhuChatKhiHoiNuocHoacAcetyleneKhongPhuThuocMucDichSuDung",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom8405.nhom",
+          "trich": "Nhóm này bao gồm các loại máy và thiết bị đồng bộ được dùng để sản xuất khí ga các loại (ví dụ máy sản xuất chất khí, hơi nước và hỗn hợp của nó, hoặc acetylene), không phụ thuộc vào mục đích sử dụng của khí ga sẽ được sản xuất (dùng để thắp sáng, đun nóng công nghiệp, vận hành động cơ hoạt động bằng khí, dùng để hàn hoặc cắt kim loại, tổng hợp hoá học.v.v..)."
+        }
+      }
+    },
+    {
+      "hs6": "840590",
+      "fact": "laBoPhanCuaMaySanXuatChatKhiHoiNuocKhiAxetylenHoacMaySanXuatKhiTheoQuyTrinhNuocThuocNhom8405",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840590",
+      "trich": "840590 Generators; parts of producer gas, water gas, acetylene gas and similar water process gas generators, with or without their purifiers",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840590, đúng phân nhóm 840590 trong dong8 và số hoá chính xác tiêu chí bộ phận của các máy sản xuất khí thuộc nhóm 84.05."
+      }
+    },
+    {
+      "hs6": "840590",
+      "fact": "laBoPhanCuaThietBiSanXuatKhiNhuThanMayTaoKhiGhiLoBoPhanThuKhiGaBoPhanTronNuocVaDatDen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8405.nhom",
+      "trich": "BỘ PHẬN Theo các quy tắc chung về phân loại các bộ phận (xem phần Chú giải tổng quát Phần XVI), các bộ phận của các thiết bị trong nhóm này cũng được phân loại ở đây (ví dụ như, thân máy tạo khí, ghi lò, bộ phận thu khí ga, bộ phận trộn nước và đất đèn).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục BỘ PHẬN trong nhom8405.nhom, dùng đúng dạng liệt kê ví dụ (\"Nhu...\") giúp nhận diện các bộ phận đặc thù của thiết bị sản xuất khí thuộc phân nhóm 840590."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

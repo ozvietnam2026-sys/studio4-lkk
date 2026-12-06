@@ -1,0 +1,45 @@
+{
+  "nhom": "8505",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "850511",
+      "fact": "laNamChamVinhCuuHoacSanPhamDungDeLamNamChamVinhCuuSauKhiTuHoaBangKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850511",
+      "trich": "850511 Magnets; permanent magnets and articles intended to become permanent magnets after magnetisation, of metal"
+    },
+    {
+      "hs6": "850519",
+      "fact": "laNamChamVinhCuuHoacSanPhamDungDeLamNamChamVinhCuuSauKhiTuHoaKhongBangKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850519",
+      "trich": "850519 Magnets; permanent magnets and articles intended to become permanent magnets after magnetisation, other than of metal"
+    },
+    {
+      "hs6": "850520",
+      "fact": "laKhopNoiLyHopHoacPhanhHoatDongBangDienTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850520",
+      "trich": "850520 Magnets; electro-magnetic couplings, clutches and brakes"
+    },
+    {
+      "hs6": "850590",
+      "fact": "laNamChamDienThietBiKinhTuHoacBoPhanKhacThuocNhom8505",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850590",
+      "trich": "850590 Magnets; electro-magnets, holding devices and parts n.e.c. in heading no. 8505"
+    }
+  ],
+  "khongTimThay": []
+}
