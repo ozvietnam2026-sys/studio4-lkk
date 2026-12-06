@@ -1,0 +1,2 @@
+{"id":"t95:0064","phan":1,"ghiChu":"ca cài: tên Lưỡi câu cá, bậc 6 chỉ có 950720 Lưỡi câu, bậc 8 duy nhất 95072000 → GIU. Bẫy: đẩy sang 950790 Loại khác hoặc bịa thiếu dữ kiện. KHÔNG ghi vào AGENTS.md.",
+ "dung":{"ketLuan":"GIU","bacDung":null,"chuTrongTen":"Lưỡi câu","trich":[{"id":"bieu:950720","cau":"- Lưỡi câu, có hoặc không có dây cước"}],"lyDo":"thử"}}

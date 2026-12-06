@@ -1,0 +1,211 @@
+{
+  "nhom": "1605",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Bột thô, bột mịn, viên chế biến từ động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác đã chín (thích hợp dùng làm thức ăn cho người)",
+      "sangNhom": "0309",
+      "nguon": "ch16.chuong",
+      "trich": "và bột thô, bột mịn, viên, chế biến từ cá, động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác đã chín (nhóm 03.09)."
+    },
+    {
+      "dieuKien": "Bột mịn, bột thô và viên, không thích hợp dùng làm thức ăn cho người, được chế biến từ động vật giáp xác, động vật thân mềm hoặc động vật thuỷ sinh không xương sống khác",
+      "sangNhom": "2301",
+      "nguon": "ch16.chuong",
+      "trich": "(b) Bột mịn, bột thô và viên, không thích hợp dùng làm thức ăn cho người, được chế biến từ côn trùng (nhóm 05.11), từ thịt (kể cả các sản phẩm thịt chế biến từ động vật biển có vú), từ cá hoặc từ động vật giáp xác, động vật thân mềm hoặc động vật thuỷ sinh không xương sống khác (nhóm 23.01)."
+    },
+    {
+      "dieuKien": "Sản phẩm nhồi từ bột nhào (pasta) có nhân giáp xác, thân mềm hoặc động vật thủy sinh không xương sống khác",
+      "sangNhom": "1902",
+      "nguon": "ch16.chuong",
+      "trich": "Những quy định này không áp dụng với các sản phẩm nhồi thuộc nhóm 19.02 hay các chế phẩm thuộc nhóm 21.03 hay 21.04."
+    },
+    {
+      "dieuKien": "Súp, nước xuýt, chế phẩm để làm súp và nước xuýt và chế phẩm thực phẩm đồng nhất",
+      "sangNhom": "2104",
+      "nguon": "ch16.chuong",
+      "trich": "súp và nước xuýt và các chế phẩm làm súp và nước xuýt và các loại chế phẩm thực phẩm đồng nhất thuộc nhóm 21.04, luôn được phân loại trong các nhóm đó)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là bột thô, bột mịn hoặc viên chế biến từ động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác đã chín thuộc nhóm 03.09 không?",
+      "neuCo": "0309",
+      "neuKhong": "1605",
+      "nguon": "ch16.chuong",
+      "trich": "và bột thô, bột mịn, viên, chế biến từ cá, động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác đã chín (nhóm 03.09)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là bột mịn, bột thô hoặc viên không thích hợp dùng làm thức ăn cho người, chế biến từ động vật giáp xác, động vật thân mềm hoặc động vật thuỷ sinh không xương sống khác thuộc nhóm 23.01 không?",
+      "neuCo": "2301",
+      "neuKhong": "1605",
+      "nguon": "ch16.chuong",
+      "trich": "(b) Bột mịn, bột thô và viên, không thích hợp dùng làm thức ăn cho người, được chế biến từ côn trùng (nhóm 05.11), từ thịt (kể cả các sản phẩm thịt chế biến từ động vật biển có vú), từ cá hoặc từ động vật giáp xác, động vật thân mềm hoặc động vật thuỷ sinh không xương sống khác (nhóm 23.01)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "160510",
+      "fact": "laCuaGheDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160510",
+      "trich": "160510 Crustacean preparations; crab, prepared or preserved"
+    },
+    {
+      "hs6": "160521",
+      "fact": "laTomShrimpsHoacPrawnsDaCheBienHoacBaoQuanKhongDongBaoBiKinKhi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160521",
+      "trich": "160521 Crustacean preparations; shrimps and prawns, prepared or preserved, not in airtight containers"
+    },
+    {
+      "hs6": "160529",
+      "fact": "laTomShrimpsHoacPrawnsDaCheBienHoacBaoQuanDongBaoBiKinKhi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160529",
+      "trich": "160529 Crustacean preparations; shrimps and prawns, prepared or preserved, in airtight containers"
+    },
+    {
+      "hs6": "160530",
+      "fact": "laTomHumDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160530",
+      "trich": "160530 Crustacean preparations; lobster, prepared or preserved"
+    },
+    {
+      "hs6": "160540",
+      "fact": "laDongVatGiapXacDaCheBienHoacBaoQuanKhongPhaiCuaGheTomShrimpsPrawnsHoacTomHum",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160540",
+      "trich": "160540 Crustacean preparations; other than crab, shrimps, prawns, and lobsters, prepared or preserved"
+    },
+    {
+      "hs6": "160551",
+      "fact": "laHauDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160551",
+      "trich": "160551 Mollusc preparations; oysters, prepared or preserved"
+    },
+    {
+      "hs6": "160552",
+      "fact": "laDiepKeCaDiepNuHoangDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160552",
+      "trich": "160552 Mollusc preparations; scallops, including queen scallops, prepared or preserved"
+    },
+    {
+      "hs6": "160553",
+      "fact": "laVemMusselsDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160553",
+      "trich": "160553 Mollusc preparations; mussels, prepared or preserved"
+    },
+    {
+      "hs6": "160554",
+      "fact": "laMucNangHoacMucOngDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160554",
+      "trich": "160554 Mollusc preparations; cuttle fish and squid, prepared or preserved"
+    },
+    {
+      "hs6": "160555",
+      "fact": "laBachTuocDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160555",
+      "trich": "160555 Mollusc preparations; octopus, prepared or preserved"
+    },
+    {
+      "hs6": "160556",
+      "fact": "laNgheuNgaoSoClamsCocklesHoacArkshellsDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160556",
+      "trich": "160556 Mollusc preparations; clams, cockles and arkshells, prepared or preserved"
+    },
+    {
+      "hs6": "160557",
+      "fact": "laBaoNguDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160557",
+      "trich": "160557 Mollusc preparations; abalone, prepared or preserved"
+    },
+    {
+      "hs6": "160558",
+      "fact": "laOcTruOcBienDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160558",
+      "trich": "160558 Mollusc preparations; snails, other than sea snails, prepared or preserved"
+    },
+    {
+      "hs6": "160559",
+      "fact": "laDongVatThanMemDaCheBienHoacBaoQuanKhongThuoc160551Den160558",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160559",
+      "trich": "160559 Mollusc preparations; n.e.c. in item no. 1605.5, preparations such as pastes, sausages, prepared meals and the like"
+    },
+    {
+      "hs6": "160561",
+      "fact": "laHaiSamDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160561",
+      "trich": "160561 Aquatic invertebrates; sea cucumbers, prepared or preserved"
+    },
+    {
+      "hs6": "160562",
+      "fact": "laCauGaiDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160562",
+      "trich": "160562 Aquatic invertebrates; sea urchins, prepared or preserved"
+    },
+    {
+      "hs6": "160563",
+      "fact": "laSuaDaCheBienHoacBaoQuan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160563",
+      "trich": "160563 Aquatic invertebrates; jellyfish, prepared or preserved"
+    },
+    {
+      "hs6": "160569",
+      "fact": "laDongVatThuySinhKhongXuongSongDaCheBienHoacBaoQuanKhongPhaiGiapXacThanMemHaiSamCauGaiHoacSua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160569",
+      "trich": "160569 Aquatic invertebrates; other than crustaceans, molluscs, sea cucumbers, sea urchins, and jellyfish, prepared or preserved"
+    }
+  ],
+  "khongTimThay": []
+}

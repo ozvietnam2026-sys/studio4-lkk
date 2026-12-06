@@ -1,0 +1,126 @@
+{
+  "nhom": "7217",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Dây xe hoặc dây thừng được gia cố với dây kim loại",
+      "sangNhom": "5607",
+      "nguon": "nhom7217.nhom",
+      "trich": "dây xe hoặc dây thừng được gia cố với dây (nhóm 56.07).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng khuôn loaiTru theo AGENTS.md; trích dẫn nguyên văn nhom7217.nhom mục (a), bổ sung tách riêng mã đích 5607 không trùng với mục '5605|5607' trong daCo."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng có phải là dây xe hoặc dây thừng được gia cố với dây sắt hoặc thép thuộc nhóm 56.07 không?",
+      "neuCo": "5607",
+      "neuKhong": "7217",
+      "nguon": "nhom7217.nhom",
+      "trich": "dây xe hoặc dây thừng được gia cố với dây (nhóm 56.07).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Câu hỏi 'hoi' lộ mã đích 'thuộc nhóm 56.07'; sửa lại thành câu hỏi Có/Không chỉ hỏi về bản chất hàng hóa theo nguyên văn nhom7217.nhom.",
+        "sua": {
+          "hoi": "Hàng có phải là dây xe hoặc dây thừng được gia cố với dây sắt hoặc thép không?",
+          "neuCo": "5607",
+          "neuKhong": "7217",
+          "nguon": "nhom7217.nhom",
+          "trich": "dây xe hoặc dây thừng được gia cố với dây (nhóm 56.07)."
+        }
+      }
+    },
+    {
+      "hoi": "Hàng có phải là dây có răng để sử dụng như kim chải (kim chải bằng thép hoàn toàn) thuộc nhóm 84.48 không?",
+      "neuCo": "8448",
+      "neuKhong": "7217",
+      "nguon": "nhom7217.nhom",
+      "trich": "(f) Dây có răng để sử dụng như kim chải, (kim chải bằng thép hoàn toàn) (nhóm 84.48).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Câu hỏi 'hoi' lộ mã đích 'thuộc nhóm 84.48'; sửa lại thành câu hỏi Có/Không chỉ mô tả bản chất hàng hóa theo nguyên văn nhom7217.nhom mục (f).",
+        "sua": {
+          "hoi": "Hàng có phải là dây có răng để sử dụng như kim chải (kim chải bằng thép hoàn toàn) không?",
+          "neuCo": "8448",
+          "neuKhong": "7217",
+          "nguon": "nhom7217.nhom",
+          "trich": "(f) Dây có răng để sử dụng như kim chải, (kim chải bằng thép hoàn toàn) (nhóm 84.48)."
+        }
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "721710",
+      "fact": "laDaySatHoacThepKhongHopKimChuaMaHoacTrangDaHoacChuaDanhBong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721710",
+      "trich": "721710 Iron or non-alloy steel; wire, (not plated or coated), whether or not polished",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng khuôn tieuChi6 theo AGENTS.md; trích dẫn nguyên văn wco.721710, mô tả chính xác dây sắt hoặc thép không hợp kim chưa mạ hoặc tráng, đã hoặc chưa đánh bóng."
+      }
+    },
+    {
+      "hs6": "721720",
+      "fact": "laDaySatHoacThepKhongHopKimDuocMaHoacTrangKem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721720",
+      "trich": "721720 Iron or non-alloy steel; wire, plated or coated with zinc",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng khuôn tieuChi6 theo AGENTS.md; trích dẫn nguyên văn wco.721720, mô tả chính xác dây sắt hoặc thép không hợp kim được mạ hoặc tráng kẽm."
+      }
+    },
+    {
+      "hs6": "721730",
+      "fact": "laDaySatHoacThepKhongHopKimDuocMaHoacTrangBangKimLoaiCoBanKhacKhongPhaiKem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721730",
+      "trich": "721730 Iron or non-alloy steel; wire, plated or coated with base metals (other than zinc)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng khuôn tieuChi6 theo AGENTS.md; trích dẫn nguyên văn wco.721730, mô tả chính xác dây sắt hoặc thép không hợp kim được mạ hoặc tráng bằng kim loại cơ bản khác ngoài kẽm."
+      }
+    },
+    {
+      "hs6": "721790",
+      "fact": "laDaySatHoacThepKhongHopKimDuocMaHoacTrangBangChatKhacKhongPhaiKimLoaiCoBanKhongThuoc721710Den721730",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721790",
+      "trich": "721790 Iron or non-alloy steel; wire, n.e.c. in heading no. 7217",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "fact cũ ghi 'DuocMaHoacTrangBangChatKhacKhongPhaiKimLoaiCoBan' đã thu hẹp phạm vi phần bù 7217.90 ('Loại khác'), bỏ sót trường hợp dây được bao phủ bằng vật liệu như vật liệu dệt theo nhom7217.nhom hoặc dây phủ (clad) kim loại theo ch72.chuong phần (IV)(C)(2)(e); chuẩn hóa fact thành phần bù đầy đủ ngoài 7217.10–7217.30.",
+        "sua": {
+          "hs6": "721790",
+          "fact": "laDaySatHoacThepKhongHopKimLoaiKhacDuocPhuBaoPhuHoacMaCladKhongThuoc721710Den721730",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721790",
+          "trich": "721790 Iron or non-alloy steel; wire, n.e.c. in heading no. 7217"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

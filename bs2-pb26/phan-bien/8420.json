@@ -1,0 +1,113 @@
+{
+  "nhom": "8420",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là dụng cụ nén nho, hoa quả để làm rượu không?",
+      "neuCo": "8435",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "(b) Dụng cụ nén nho, hoa quả để làm rượu (nhóm 84.35).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (b) trong nhom8420.nhom; daCo mới có mục loaiTru sang 8435 nhưng chưa có câu hỏi phanBiet tương ứng giữa 8420 và 8435."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy nghiền kiểu trụ dùng trong nghiền bột không?",
+      "neuCo": "8437",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "(d) Máy nghiền kiểu trụ dùng trong nghiền bột (nhóm 84.37).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (d) trong nhom8420.nhom; bổ sung đúng câu hỏi phân biệt máy cán trục lăn nhóm 84.20 với máy nghiền kiểu trụ nghiền bột nhóm 84.37 đang thiếu trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy vắt quần áo không?",
+      "neuCo": "8451",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "(e) Máy vắt quần áo (nhóm 84.51).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (e) trong nhom8420.nhom; bổ sung câu hỏi phanBiet sang 8451 tương ứng với mục loaiTru đã có trong daCo nhưng chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy dát phẳng kim loại không?",
+      "neuCo": "8462",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "(g) Máy dát phẳng kim loại (nhóm 84.62)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn vế đầu điểm loại trừ (g) trong nhom8420.nhom; bổ sung câu hỏi phân biệt 8420 với 8462 đang khuyết trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy dập nổi trên tấm kim loại không?",
+      "neuCo": "8463",
+      "neuKhong": "8420",
+      "nguon": "nhom8420.nhom",
+      "trich": "và các máy dập nổi trên tấm kim loại (nhóm 84.63).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn vế sau điểm loại trừ (g) trong nhom8420.nhom; tách riêng câu hỏi phân biệt 8420 với 8463 đúng chuẩn mã 4 số đơn và không trùng daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "842010",
+      "fact": "laMayCanLaHoacMayCanEpKieuTrucLanKhacTruCanKimLoaiHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842010",
+      "trich": "842010 Machines; calendering or other rolling machines, for other than metal or glass",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842010, đúng khuôn chuẩn value/donVi và tách rõ máy hoàn chỉnh thuộc phân nhóm 8420.10 với các phân nhóm bộ phận 8420.91 và 8420.99."
+      }
+    },
+    {
+      "hs6": "842091",
+      "fact": "laTrucCanCuaMayCanLaHoacMayCanEpKieuTrucLanKhacTruCanKimLoaiHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842091",
+      "trich": "842091 Machines; parts, cylinders for calendering or other rolling machines, for other than metal or glass",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842091, đúng khuôn chuẩn và tách chính xác bộ phận là trục cán (8420.91) khỏi máy hoàn chỉnh (8420.10) và bộ phận khác (8420.99)."
+      }
+    },
+    {
+      "hs6": "842099",
+      "fact": "laBoPhanKhacTruTrucCanCuaMayCanLaHoacMayCanEpKieuTrucLanKhacTruCanKimLoaiHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842099",
+      "trich": "842099 Machines; parts, (other than cylinders), for calendering or other rolling machines, for other than metal or glass",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842099, ghi rõ điều kiện phần bù bộ phận trừ trục cán của máy thuộc nhóm 84.20, đúng khuôn chuẩn."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

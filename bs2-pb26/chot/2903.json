@@ -1,0 +1,822 @@
+{
+  "nhom": "2903",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "290311",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoClorometanVaCloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290311",
+      "trich": "290311 Saturated chlorinated derivatives of acyclic hydrocarbons; chloromethane (methyl chloride) and chloroethane (ethyl chloride)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Clorometan (metyl clorua, CH3Cl) và cloroetan (etyl clorua, C2H5Cl) là hai hợp chất xác định về mặt hóa học riêng biệt theo Chú giải 1(a) Chương 29 (tách tiếp thành hai dòng 29031110 và 29031190); tên fact dùng liên từ Va là sai logic hóa học nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290311",
+          "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoClorometanHoacCloroetan",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290311",
+          "trich": "290311 Saturated chlorinated derivatives of acyclic hydrocarbons; chloromethane (methyl chloride) and chloroethane (ethyl chloride)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa clorometan hoặc cloroetan cho phân nhóm 2903.11; phần sửa trích đúng nguyên văn wco.290311."
+      }
+    },
+    {
+      "hs6": "290312",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoDiclorometan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290312",
+      "trich": "290312 Saturated chlorinated derivatives of acyclic hydrocarbons; dichloromethane (methylene chloride)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất clo hóa bão hòa của hydrocarbon mạch hở là diclorometan (metylen clorua, CH2Cl2) tách chính xác phân nhóm 2903.12 theo nguyên văn wco.290312."
+      }
+    },
+    {
+      "hs6": "290313",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoCloroformTriclorometan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290313",
+      "trich": "290313 Saturated chlorinated derivatives of acyclic hydrocarbons; chloroform (trichloromethane)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất clo hóa bão hòa của hydrocarbon mạch hở là cloroform (triclorometan, CHCl3) tách chính xác phân nhóm 2903.13 theo nguyên văn wco.290313."
+      }
+    },
+    {
+      "hs6": "290314",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoCacbonTetraclorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290314",
+      "trich": "290314 Saturated chlorinated derivatives of acyclic hydrocarbons; carbon tetrachloride",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất clo hóa bão hòa của hydrocarbon mạch hở là carbon tetraclorua (CCl4 chưa đóng nạp bình chữa cháy nhóm 38.13) tách chính xác phân nhóm 2903.14 theo nguyên văn wco.290314."
+      }
+    },
+    {
+      "hs6": "290315",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoEtylenDiclorua12Dicloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290315",
+      "trich": "290315 Saturated chlorinated derivatives of acyclic hydrocarbons; ethylene dichloride (ISO) (1,2-dichloroethane)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất clo hóa bão hòa của hydrocarbon mạch hở là etylen diclorua (ISO) (1,2-dicloroetan) tách chính xác phân nhóm 2903.15 khỏi đồng phân 1,1-dicloroetan (thuộc 2903.19) theo nguyên văn wco.290315."
+      }
+    },
+    {
+      "hs6": "290319",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29031",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290319",
+      "trich": "290319 Saturated chlorinated derivatives of acyclic hydrocarbons; n.e.c. in item no. 2903.1",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất clo hóa bão hòa của hydrocarbon mạch hở chưa được chi tiết ở nơi khác trong phân nhóm 2903.1 (như 1,1,1-tricloroetan, 1,2-dicloropropan, diclorobutan) khớp đúng phân nhóm 2903.19 theo nguyên văn wco.290319."
+      }
+    },
+    {
+      "hs6": "290321",
+      "fact": "laDanXuatCloHoaKhongBaoHoaCuaHydrocarbonMachHoVinylCloruaCloroetylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290321",
+      "trich": "290321 Unsaturated chlorinated derivatives of acyclic hydrocarbons; vinyl chloride (chloroethylene)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất clo hóa chưa no của hydrocarbon mạch hở là vinyl clorua (cloroetylen, CH2=CHCl) tách chính xác phân nhóm 2903.21 theo nguyên văn wco.290321."
+      }
+    },
+    {
+      "hs6": "290322",
+      "fact": "laDanXuatCloHoaKhongBaoHoaCuaHydrocarbonMachHoTricloroetylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290322",
+      "trich": "290322 Unsaturated chlorinated derivatives of acyclic hydrocarbons; trichloroethylene",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất clo hóa chưa no của hydrocarbon mạch hở là tricloroetylen (CHCl=CCl2) tách chính xác phân nhóm 2903.22 theo nguyên văn wco.290322."
+      }
+    },
+    {
+      "hs6": "290323",
+      "fact": "laDanXuatCloHoaKhongBaoHoaCuaHydrocarbonMachHoTetracloroetylenPercloroetylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290323",
+      "trich": "290323 Unsaturated chlorinated derivatives of acyclic hydrocarbons; tetrachloroethylene (perchloroethylene)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất clo hóa chưa no của hydrocarbon mạch hở là tetracloroetylen (percloroetylen, CCl2=CCl2) tách chính xác phân nhóm 2903.23 theo nguyên văn wco.290323."
+      }
+    },
+    {
+      "hs6": "290329",
+      "fact": "laDanXuatCloHoaKhongBaoHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29032",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290329",
+      "trich": "290329 Unsaturated chlorinated derivatives of acyclic hydrocarbons; n.e.c. in item no. 2903.2",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất clo hóa chưa no của hydrocarbon mạch hở chưa được chi tiết ở nơi khác trong phân nhóm 2903.2 (như vinyliden clorua, allyl clorua) khớp đúng phân nhóm 2903.29 theo nguyên văn wco.290329."
+      }
+    },
+    {
+      "hs6": "290341",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoTriflorometanHfc23",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290341",
+      "trich": "290341 Saturated fluorinated derivatives of acyclic hydrocarbons; trifluoromethane (HFC-23)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất flo hóa bão hòa của hydrocarbon mạch hở là triflorometan (HFC-23, CHF3) tách chính xác phân nhóm 2903.41 theo nguyên văn wco.290341."
+      }
+    },
+    {
+      "hs6": "290342",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoDiflorometanHfc32",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290342",
+      "trich": "290342 Saturated fluorinated derivatives of acyclic hydrocarbons; difluoromethane (HFC-32)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất flo hóa bão hòa của hydrocarbon mạch hở là diflorometan (HFC-32, CH2F2) tách chính xác phân nhóm 2903.42 theo nguyên văn wco.290342."
+      }
+    },
+    {
+      "hs6": "290343",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoFlorometan12DifloroetanVa11Difloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290343",
+      "trich": "290343 Saturated fluorinated derivatives of acyclic hydrocarbons; fluoromethane (HFC-41), 1,2-difluoroethane (HFC-152) and 1,1-difluoroethane (HFC-152a)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Florometan (HFC-41, CH3F), 1,2-difloroetan (HFC-152) và 1,1-difloroetan (HFC-152a) là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29 (hỗn hợp chất làm lạnh khác công thức bị loại sang nhóm 38.27); dùng liên từ Va là sai logic hóa học nên cần đổi sang Hoac kèm ký hiệu HFC.",
+        "sua": {
+          "hs6": "290343",
+          "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoFlorometanHfc41Hoac12DifloroetanHfc152Hoac11DifloroetanHfc152a",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290343",
+          "trich": "290343 Saturated fluorinated derivatives of acyclic hydrocarbons; fluoromethane (HFC-41), 1,2-difluoroethane (HFC-152) and 1,1-difluoroethane (HFC-152a)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac và ghi rõ ký hiệu HFC-41, HFC-152, HFC-152a cho phân nhóm 2903.43; phần sửa trích đúng nguyên văn wco.290343."
+      }
+    },
+    {
+      "hs6": "290344",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoPentafloroetan111TrifloroetanVa112Trifloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290344",
+      "trich": "290344 Saturated fluorinated derivatives of acyclic hydrocarbons; pentafluoroethane (HFC-125), 1,1,1-trifluoroethane (HFC-143a) and 1,1,2-trifluoroethane (HFC-143)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Pentafloroetan (HFC-125, C2HF5), 1,1,1-trifloroetan (HFC-143a) và 1,1,2-trifloroetan (HFC-143) là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29 (hỗn hợp HFC-125 với HFC-143a thuộc nhóm 38.27); dùng liên từ Va trong fact là sai nên cần đổi sang Hoac.",
+        "sua": {
+          "hs6": "290344",
+          "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoPentafloroetanHfc125Hoac111TrifloroetanHfc143aHoac112TrifloroetanHfc143",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290344",
+          "trich": "290344 Saturated fluorinated derivatives of acyclic hydrocarbons; pentafluoroethane (HFC-125), 1,1,1-trifluoroethane (HFC-143a) and 1,1,2-trifluoroethane (HFC-143)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa HFC-125, HFC-143a hoặc HFC-143 cho phân nhóm 2903.44; phần sửa trích đúng nguyên văn wco.290344."
+      }
+    },
+    {
+      "hs6": "290345",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHo1112TetrafloroetanVa1122Tetrafloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290345",
+      "trich": "290345 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,2-tetrafluoroethane (HFC-134a) and 1,1,2,2-tetrafluoroethane (HFC-134)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Môi chất lạnh tinh khiết 1,1,1,2-tetrafloroetan (HFC-134a) hoặc 1,1,2,2-tetrafloroetan (HFC-134) đều thuộc 2903.45 mà không cần hiện diện đồng thời cả hai đồng phân; tên fact dùng Va sẽ loại sai HFC-134a tinh khiết nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290345",
+          "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHo1112TetrafloroetanHfc134aHoac1122TetrafloroetanHfc134",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290345",
+          "trich": "290345 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,2-tetrafluoroethane (HFC-134a) and 1,1,2,2-tetrafluoroethane (HFC-134)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa HFC-134a hoặc HFC-134 cho phân nhóm 2903.45; phần sửa trích đúng nguyên văn wco.290345."
+      }
+    },
+    {
+      "hs6": "290346",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoHfc227eaHfc236cbHfc236eaVaHfc236fa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290346",
+      "trich": "290346 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,2,3,3,3-heptafluoropropane (HFC-227ea), 1,1,1,2,2,3-hexafluoropropane (HFC-236cb), 1,1,1,2,3,3-hexafluoropropane (HFC-236ea) and 1,1,1,3,3,3-hexafluoropropane (HFC-236fa)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "HFC-227ea (C3HF7) và ba đồng phân HFC-236cb, HFC-236ea, HFC-236fa (C3H2F6) là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29; dùng liên từ Va buộc mặt hàng đồng thời là cả bốn chất nên cần đổi sang Hoac.",
+        "sua": {
+          "hs6": "290346",
+          "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoHfc227eaHfc236cbHfc236eaHoacHfc236fa",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290346",
+          "trich": "290346 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,2,3,3,3-heptafluoropropane (HFC-227ea), 1,1,1,2,2,3-hexafluoropropane (HFC-236cb), 1,1,1,2,3,3-hexafluoropropane (HFC-236ea) and 1,1,1,3,3,3-hexafluoropropane (HFC-236fa)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa bốn hợp chất HFC-227ea, HFC-236cb, HFC-236ea hoặc HFC-236fa cho phân nhóm 2903.46; phần sửa trích đúng nguyên văn wco.290346."
+      }
+    },
+    {
+      "hs6": "290347",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHo11133PentafloropropanVa11223Pentafloropropan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290347",
+      "trich": "290347 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,3,3-pentafluoropropane (HFC-245fa) and 1,1,2,2,3-pentafluoropropane (HFC-245ca)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Chất tạo xốp tinh khiết 1,1,1,3,3-pentafloropropan (HFC-245fa) hoặc 1,1,2,2,3-pentafloropropan (HFC-245ca) đều thuộc 2903.47 ở dạng hợp chất riêng biệt; dùng liên từ Va sẽ loại sai từng đồng phân tinh khiết nên cần đổi sang Hoac.",
+        "sua": {
+          "hs6": "290347",
+          "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHo11133PentafloropropanHfc245faHoac11223PentafloropropanHfc245ca",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290347",
+          "trich": "290347 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,3,3-pentafluoropropane (HFC-245fa) and 1,1,2,2,3-pentafluoropropane (HFC-245ca)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa HFC-245fa hoặc HFC-245ca cho phân nhóm 2903.47; phần sửa trích đúng nguyên văn wco.290347."
+      }
+    },
+    {
+      "hs6": "290348",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoHfc365mfcVaHfc4310mee",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290348",
+      "trich": "290348 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,3,3-pentafluorobutane (HFC-365mfc) and 1,1,1,2,2,3,4,5,5,5-decafluoropentane (HFC-43-10mee)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "1,1,1,3,3-Pentaflorobutan (HFC-365mfc, C4H5F5) và 1,1,1,2,2,3,4,5,5,5-decafloropentan (HFC-43-10mee, C5H2F10) là hai hợp chất khác mạch cacbon theo Chú giải 1(a) Chương 29; dùng liên từ Va là bất khả thi về hóa học nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290348",
+          "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoHfc365mfcHoacHfc4310mee",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290348",
+          "trich": "290348 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,3,3-pentafluorobutane (HFC-365mfc) and 1,1,1,2,2,3,4,5,5,5-decafluoropentane (HFC-43-10mee)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa HFC-365mfc hoặc HFC-43-10mee cho phân nhóm 2903.48; phần sửa trích đúng nguyên văn wco.290348."
+      }
+    },
+    {
+      "hs6": "290349",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29034",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290349",
+      "trich": "290349 Saturated fluorinated derivatives of acyclic hydrocarbons; n.e.c. in item no 2903.4",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất flo hóa bão hòa của hydrocarbon mạch hở chưa được chi tiết ở nơi khác trong phân nhóm 2903.4 (như perflorocacbon CF4, C2F6, C3F8 hoặc các HFC bão hòa khác) khớp đúng phân nhóm 2903.49 theo nguyên văn wco.290349."
+      }
+    },
+    {
+      "hs6": "290351",
+      "fact": "laDanXuatFloHoaKhongBaoHoaCuaHydrocarbonMachHoHfo1234yfHfo1234zeVaHfo1336mzz",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290351",
+      "trich": "290351 Unsaturated fluorinated derivatives of acyclic hydrocarbons; 2,3,3,3-tetrafluoropropene (HFO-1234yf), 1,3,3,3-tetrafluoropropene (HFO-1234ze) and (Z)-1,1,1,4,4,4-hexafluoro-2-butene (HFO-1336mzz)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "HFO-1234yf (C3H2F4), HFO-1234ze (C3H2F4) và HFO-1336mzz ((Z)-C4H2F6) là các hydrofluoroolefin riêng biệt theo Chú giải 1(a) Chương 29; dùng liên từ Va buộc mặt hàng đồng thời là cả ba hợp chất nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290351",
+          "fact": "laDanXuatFloHoaKhongBaoHoaCuaHydrocarbonMachHoHfo1234yfHfo1234zeHoacHfo1336mzz",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290351",
+          "trich": "290351 Unsaturated fluorinated derivatives of acyclic hydrocarbons; 2,3,3,3-tetrafluoropropene (HFO-1234yf), 1,3,3,3-tetrafluoropropene (HFO-1234ze) and (Z)-1,1,1,4,4,4-hexafluoro-2-butene (HFO-1336mzz)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa HFO-1234yf, HFO-1234ze hoặc HFO-1336mzz cho phân nhóm 2903.51; phần sửa trích đúng nguyên văn wco.290351."
+      }
+    },
+    {
+      "hs6": "290359",
+      "fact": "laDanXuatFloHoaKhongBaoHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29035",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290359",
+      "trich": "290359 Unsaturated fluorinated derivatives of acyclic hydrocarbons; n.e.c. in item no. 2903.5",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất flo hóa chưa no của hydrocarbon mạch hở chưa được chi tiết ở nơi khác trong phân nhóm 2903.5 (như vinyl florua, vinyliden florua, tetrafloroetylen, hexafloropropen) khớp đúng phân nhóm 2903.59 theo nguyên văn wco.290359."
+      }
+    },
+    {
+      "hs6": "290361",
+      "fact": "laDanXuatBromHoaHoacIodHoaCuaHydrocarbonMachHoMetylBromuaBromometan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290361",
+      "trich": "290361 Brominated or iodinated derivatives of acyclic hydrocarbons; methyl bromide (bromomethane)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất brôm hóa hoặc iốt hóa của hydrocarbon mạch hở là metyl bromua (bromometan, CH3Br chưa nạp bình chữa cháy nhóm 38.13) tách chính xác phân nhóm 2903.61 theo nguyên văn wco.290361."
+      }
+    },
+    {
+      "hs6": "290362",
+      "fact": "laDanXuatBromHoaHoacIodHoaCuaHydrocarbonMachHoEtylenDibromua12Dibromoetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290362",
+      "trich": "290362 Brominated or iodinated derivatives of acyclic hydrocarbons; ethylene dibromide (ISO) (1,2-dibromoethane)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất brôm hóa hoặc iốt hóa của hydrocarbon mạch hở là etylen dibromua (ISO) (1,2-dibromoetan) tách chính xác phân nhóm 2903.62 theo nguyên văn wco.290362."
+      }
+    },
+    {
+      "hs6": "290369",
+      "fact": "laDanXuatBromHoaHoacIodHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29036",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290369",
+      "trich": "290369 Brominated or iodinated derivatives of acyclic hydrocarbons; n.e.c. in item no. 2903.6",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất brôm hóa hoặc iốt hóa của hydrocarbon mạch hở chưa được chi tiết ở nơi khác trong phân nhóm 2903.6 (như bromoetan, bromoform, iodometan, iodoform) khớp đúng phân nhóm 2903.69 theo nguyên văn wco.290369."
+      }
+    },
+    {
+      "hs6": "290371",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenClorodiflorometanHcfc22",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290371",
+      "trich": "290371 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; chlorodifluoromethane (HCFC-22)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất halogen hóa của hydrocarbon mạch hở chứa từ hai halogen khác nhau trở lên là clorodiflorometan (HCFC-22, CHClF2) tách chính xác phân nhóm 2903.71 theo nguyên văn wco.290371."
+      }
+    },
+    {
+      "hs6": "290372",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenDiclorotrifloroetanHcfc123",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290372",
+      "trich": "290372 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; dichlorotrifluoroethane (HCFC-123)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất halogen hóa của hydrocarbon mạch hở chứa từ hai halogen khác nhau trở lên là diclorotrifloroetan (HCFC-123, C2HCl2F3) tách chính xác phân nhóm 2903.72 theo nguyên văn wco.290372."
+      }
+    },
+    {
+      "hs6": "290373",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenDiclorofloroetanHcfc141Va141b",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290373",
+      "trich": "290373 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; dichlorofluoroethanes (HCFC-141, 141b)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Nguồn wco.290373 ghi dichlorofluoroethanes (HCFC-141, 141b) không có liên từ and; chất thương phẩm phổ biến HCFC-141b tinh khiết không đồng thời chứa HCFC-141 nên dùng Va trong fact là sai, cần đổi sang Hoac.",
+        "sua": {
+          "hs6": "290373",
+          "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenDiclorofloroetanHcfc141Hoac141b",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290373",
+          "trich": "290373 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; dichlorofluoroethanes (HCFC-141, 141b)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa HCFC-141 hoặc HCFC-141b cho phân nhóm 2903.73; phần sửa trích đúng nguyên văn wco.290373."
+      }
+    },
+    {
+      "hs6": "290374",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenClorodifloroetanHcfc142Va142b",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290374",
+      "trich": "290374 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; chlorodifluoroethanes HCFC-142, 142b)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Nguồn wco.290374 liệt kê chlorodifluoroethanes HCFC-142, 142b; mỗi đồng phân riêng biệt như HCFC-142b (1-cloro-1,1-difloroetan) tự nó đã thuộc 2903.74 nên dùng liên từ Va trong fact là sai, phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290374",
+          "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenClorodifloroetanHcfc142Hoac142b",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290374",
+          "trich": "290374 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; chlorodifluoroethanes HCFC-142, 142b)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa HCFC-142 hoặc HCFC-142b cho phân nhóm 2903.74; phần sửa trích đúng nguyên văn wco.290374."
+      }
+    },
+    {
+      "hs6": "290375",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenDicloropentafloropropanHcfc225Va225caVa225cb",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290375",
+      "trich": "290375 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; dichloropentafluoropropanes (HCFC-225, 225ca, 225cb)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Nguồn wco.290375 ghi dichloropentafluoropropanes (HCFC-225, 225ca, 225cb); dung môi tinh khiết HCFC-225ca hoặc HCFC-225cb riêng lẻ đều thuộc 2903.75 nên dùng chuỗi Va trong fact là sai, cần đổi sang Hoac.",
+        "sua": {
+          "hs6": "290375",
+          "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenDicloropentafloropropanHcfc225Hoac225caHoac225cb",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290375",
+          "trich": "290375 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; dichloropentafluoropropanes (HCFC-225, 225ca, 225cb)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa HCFC-225, HCFC-225ca hoặc HCFC-225cb cho phân nhóm 2903.75; phần sửa trích đúng nguyên văn wco.290375."
+      }
+    },
+    {
+      "hs6": "290376",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenHalon1211Halon1301VaHalon2402",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290376",
+      "trich": "290376 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301), and dibromotetrafluoroethanes (Halon-2402)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Bromoclorodiflorometan (Halon-1211, CF2ClBr), bromotriflorometan (Halon-1301, CF3Br) và dibromotetrafloroetan (Halon-2402, C2F4Br2) là ba hợp chất riêng biệt theo Chú giải 1(a) Chương 29; dùng liên từ Va là bất khả thi về hóa học nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290376",
+          "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenHalon1211HoacHalon1301HoacHalon2402",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290376",
+          "trich": "290376 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301), and dibromotetrafluoroethanes (Halon-2402)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa Halon-1211, Halon-1301 hoặc Halon-2402 cho phân nhóm 2903.76; phần sửa trích đúng nguyên văn wco.290376."
+      }
+    },
+    {
+      "hs6": "290377",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenPerhalogenHoaChiVoiFloVaCloKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290377",
+      "trich": "290377 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; n.e.c. in headings 290371 to 290376, perhalogenated only with fluorine and chlorine",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất perhalogen hóa chỉ với flo và clo (tức các CFC chứa đồng thời cả F và Cl và không còn nguyên tử H/Br/I, như CFC-11, CFC-12, CFC-113, CFC-114, CFC-115) tách chính xác phân nhóm 2903.77 theo nguyên văn wco.290377."
+      }
+    },
+    {
+      "hs6": "290378",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenPerhalogenHoaKhacNgoaiFloVaClo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290378",
+      "trich": "290378 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; perhalogenated derivatives, other than those only with fluorine and chlorine, n.e.c. in item no. 2903.71 to 2903.76",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Cụm NgoaiFloVaClo dịch sai nghĩa other than those only with fluorine and chlorine (hợp chất thuộc 2903.78 vẫn có thể chứa F hoặc Cl kèm Br/I), đồng thời tên fact bỏ sót điều kiện loại trừ 2903.71 đến 2903.76 khiến trùng hoàn toàn với Halon-1211, Halon-1301, Halon-2402 (vốn cũng là dẫn xuất perhalogen hóa thuộc 2903.76).",
+        "sua": {
+          "hs6": "290378",
+          "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenPerhalogenHoaKhongPhaiChiVoiFloVaCloChuaChiTietO290371Den290376",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290378",
+          "trich": "290378 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; perhalogenated derivatives, other than those only with fluorine and chlorine, n.e.c. in item no. 2903.71 to 2903.76"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa KhongPhaiChiVoiFloVaClo và bổ sung điều kiện loại trừ 2903.71 đến 2903.76 cho phân nhóm 2903.78; phần sửa trích đúng nguyên văn wco.290378."
+      }
+    },
+    {
+      "hs6": "290379",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenChuaChiTietONoiKhacTrongPhanNhom29037",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290379",
+      "trich": "290379 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; n.e.c. in item no. 2903.7",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất halogen hóa của hydrocarbon mạch hở chứa từ hai halogen khác nhau trở lên chưa được chi tiết ở nơi khác trong phân nhóm 2903.7 (như các HCFC, HBFC, HCFO chưa perhalogen hóa khác) khớp đúng phân nhóm 2903.79 theo nguyên văn wco.290379."
+      }
+    },
+    {
+      "hs6": "290381",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenic123456HexaclorocyclohexanHchKeCaLindan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290381",
+      "trich": "290381 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; 1,2,3,4,5,6-Hexachlorocyclohexane (HCH (ISO)), including lindane (ISO, INN)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất halogen hóa của hydrocarbon cyclanic, cyclenic hoặc cycloterpenic là 1,2,3,4,5,6-hexaclorocyclohexan (HCH (ISO)), kể cả lindan (ISO, INN), tách chính xác phân nhóm 2903.81 theo nguyên văn wco.290381."
+      }
+    },
+    {
+      "hs6": "290382",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenicAldrinClordanVaHeptaclo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290382",
+      "trich": "290382 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; aldrin (ISO), chlordane (ISO), and heptachlor (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Aldrin (C12H8Cl6), clordan (C10H6Cl8) và heptaclo (C10H5Cl7) là ba hợp chất riêng biệt theo Chú giải 1(a) Chương 29 (chế phẩm hỗn hợp diệt côn trùng sang nhóm 38.08); dùng liên từ Va trong fact là sai nên cần đổi sang Hoac.",
+        "sua": {
+          "hs6": "290382",
+          "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenicAldrinClordanHoacHeptaclo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290382",
+          "trich": "290382 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; aldrin (ISO), chlordane (ISO), and heptachlor (ISO)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa aldrin, clordan hoặc heptaclo cho phân nhóm 2903.82; phần sửa trích đúng nguyên văn wco.290382."
+      }
+    },
+    {
+      "hs6": "290383",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenicMirex",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290383",
+      "trich": "290383 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; mirex (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất halogen hóa cấu trúc lồng mirex (ISO) (C10Cl12) tách chính xác phân nhóm 2903.83 theo nguyên văn wco.290383."
+      }
+    },
+    {
+      "hs6": "290389",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenicChuaChiTietONoiKhacTrongPhanNhom29038",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290389",
+      "trich": "290389 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; n.e.c. in item no. 2903.8",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất halogen hóa của hydrocarbon cyclanic, cyclenic hoặc cycloterpenic chưa được chi tiết ở nơi khác trong phân nhóm 2903.8 (như clorocamphen, bornyl clorua) khớp đúng phân nhóm 2903.89 theo nguyên văn wco.290389."
+      }
+    },
+    {
+      "hs6": "290391",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomClorobenzenODiclorobenzenVaPDiclorobenzen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290391",
+      "trich": "290391 Halogenated derivatives of aromatic hydrocarbons; chlorobenzene, o-dichlorobenzene, and p-dichlorobenzene",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Clorobenzen (C6H5Cl), o-diclorobenzen và p-diclorobenzen (C6H4Cl2) là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29 (còn m-diclorobenzen thuộc 2903.99); dùng liên từ Va buộc mặt hàng đồng thời là cả ba chất nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290391",
+          "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomClorobenzenODiclorobenzenHoacPDiclorobenzen",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290391",
+          "trich": "290391 Halogenated derivatives of aromatic hydrocarbons; chlorobenzene, o-dichlorobenzene, and p-dichlorobenzene"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa clorobenzen, o-diclorobenzen hoặc p-diclorobenzen cho phân nhóm 2903.91; phần sửa trích đúng nguyên văn wco.290391."
+      }
+    },
+    {
+      "hs6": "290392",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomHexaclorobenzenVaDdt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290392",
+      "trich": "290392 Halogenated derivatives of aromatic hydrocarbons; hexachlorobenzene (ISO) and DDT (ISO) (clofenotane (INN), and 1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Hexaclorobenzen (ISO) (C6Cl6) và DDT (ISO) (clofenotane, C14H9Cl5) là hai hợp chất thơm clo hóa hoàn toàn khác nhau theo Chú giải 1(a) Chương 29; dùng liên từ Va trong fact là bất khả thi về hóa học nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290392",
+          "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomHexaclorobenzenHoacDdt",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290392",
+          "trich": "290392 Halogenated derivatives of aromatic hydrocarbons; hexachlorobenzene (ISO) and DDT (ISO) (clofenotane (INN), and 1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa hexaclorobenzen hoặc DDT cho phân nhóm 2903.92; phần sửa trích đúng nguyên văn wco.290392."
+      }
+    },
+    {
+      "hs6": "290393",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomPentaclorobenzen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290393",
+      "trich": "290393 Halogenated derivatives of aromatic hydrocarbons; pentachlorobenzene (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất halogen hóa của hydrocarbon thơm là pentaclorobenzen (ISO) (C6HCl5) tách chính xác phân nhóm 2903.93 theo nguyên văn wco.290393."
+      }
+    },
+    {
+      "hs6": "290394",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomHexabromobiphenyls",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290394",
+      "trich": "290394 Halogenated derivatives of aromatic hydrocarbons; hexabromobiphenyls",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí đồng phân hexabromobiphenyl riêng biệt (hỗn hợp đồng phân đã bị loại sang nhóm 38.24 ở bậc nhóm 29.03) tách chính xác phân nhóm 2903.94 theo nguyên văn wco.290394."
+      }
+    },
+    {
+      "hs6": "290399",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomChuaChiTietO290391Den290394",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290399",
+      "trich": "290399 Halogenated derivatives of aromatic hydrocarbons; n.e.c. in item no. 2903.91, 2903.92, 2903.93 and 2903.94",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất halogen hóa của hydrocarbon thơm chưa được chi tiết ở 2903.91 đến 2903.94 (như m-diclorobenzen, benzyl clorua, monocloronaphtalen, bromostyren) khớp đúng phân nhóm 2903.99 theo nguyên văn wco.290399."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

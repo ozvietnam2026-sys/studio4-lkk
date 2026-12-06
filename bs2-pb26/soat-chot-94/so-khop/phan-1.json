@@ -1,0 +1,28 @@
+{
+ "khop": 49,
+ "lech": 3,
+ "kieu": {
+  "lệch bậc 4/6": 1,
+  "CAN_DIEU_KIEN↔GIU": 2
+ },
+ "dsLech": [
+  {
+   "id": "t94:0169",
+   "ban1": "CAN_DIEU_KIEN@4",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "lệch bậc 4/6"
+  },
+  {
+   "id": "t90:0176",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  },
+  {
+   "id": "t94:0216",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  }
+ ]
+}

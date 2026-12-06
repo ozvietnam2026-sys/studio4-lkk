@@ -1,0 +1,37 @@
+{
+ "nhom": "2929",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "292910",
+   "fact": "laHopChatChucNitoChuaChiTietONoiKhacTrongChuong29Isoxyanat",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292910",
+   "trich": "292910 Nitrogen-function compounds; n.e.c. in chapter 29, isocyanates",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2929.10: các hợp chất isoxyanat thuộc nhóm hợp chất có chức nitơ khác (nhóm 29.29)."
+   }
+  },
+  {
+   "hs6": "292990",
+   "fact": "laHopChatChucNitoChuaChiTietONoiKhacTrongChuong29TruIsoxyanat",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292990",
+   "trich": "292990 Nitrogen-function compounds; n.e.c. in chapter 29, excluding isocyanates",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhóm 29.29: hợp chất có chức nitơ khác (như xyclamat, isoxyanit, azit axit carboxylic, nitrosamin) trừ isoxyanat của 2929.10."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

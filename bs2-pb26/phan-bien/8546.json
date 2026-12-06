@@ -1,0 +1,61 @@
+{
+  "nhom": "8546",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "854610",
+      "fact": "laVatCachDienBangThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854610",
+      "trich": "854610 Electrical insulators; of glass",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí vật cách điện bằng thủy tinh tách chính xác phân nhóm 8546.10 theo nguyên văn wco.854610 (khớp dòng thuế 85461000)."
+      }
+    },
+    {
+      "hs6": "854620",
+      "fact": "laVatCachDienBangGomSu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854620",
+      "trich": "854620 Electrical insulators; of ceramics",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí vật cách điện bằng gốm sứ tách đúng phân nhóm 8546.20 theo nguyên văn wco.854620."
+      }
+    },
+    {
+      "hs6": "854690",
+      "fact": "laVatCachDienBangVatLieuKhacTruThuyTinhVaGomSu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854690",
+      "trich": "854690 Electrical insulators; other than of glass and ceramics",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Trong mệnh đề phủ định TruThuyTinhVaGomSu, liên từ Va dễ gây lỗi De Morgan (hiểu thành chỉ loại trừ loại vừa bằng thủy tinh vừa bằng gốm sứ); đổi sang KhongPhaiBangThuyTinhHoacGomSu để loại trừ riêng từng vật liệu của 8546.10 và 8546.20.",
+        "sua": {
+          "hs6": "854690",
+          "fact": "laVatCachDienBangVatLieuKhacKhongPhaiBangThuyTinhHoacGomSu",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.854690",
+          "trich": "854690 Electrical insulators; other than of glass and ceramics"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

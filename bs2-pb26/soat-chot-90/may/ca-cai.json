@@ -1,0 +1,2 @@
+{"id":"t90:0157","phan":1,"ghiChu":"ca cài: tên Gậy massage cơ không nói chạy điện hay không; bậc 8 tách Hoạt động bằng điện / Loại khác; mô tả có không dùng điện. KHÔNG ghi vào AGENTS.md.",
+ "dung":{"ketLuan":"CAN_DIEU_KIEN","bacDung":8,"duKienThieu":"máy xoa bóp hoạt động bằng điện hay không","anhEm":["bieu:90191010"],"dieuKienTuMoTa":"không dùng điện","trich":[{"id":"bieu:90191090","cau":"- - Loại khác"}],"lyDo":"thử"}}

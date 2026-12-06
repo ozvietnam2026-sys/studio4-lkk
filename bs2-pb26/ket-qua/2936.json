@@ -1,0 +1,188 @@
+{
+ "nhom": "2936",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [
+  {
+   "hoi": "Hàng có phải là chất thay thế tổng hợp cho vitamin K thuộc loại Vitamin K6 (1,4-diamino-2-methylnaphthalene) không?",
+   "neuCo": "2921",
+   "neuKhong": "2936",
+   "nguon": "nhom2936.nhom",
+   "trich": "(b) Vitamin K6: 1,4-diamino-2-methylnaphthalene (heading 29.21).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn mục loại trừ (2)(b) trong nhom2936.nhom chưa có ở daCo.phanBiet; câu hỏi kiểm tra đúng bản chất hóa học của Vitamin K6 (1,4-diamino-2-methylnaphthalene), không lộ mã đích, chiều rẽ nhánh sang 2921 chuẩn xác."
+   }
+  },
+  {
+   "hoi": "Hàng có phải là chất thay thế tổng hợp cho vitamin K thuộc loại Vitamin K5 (4-amino-2-methyl-1-naphthol hydrochloride) không?",
+   "neuCo": "2922",
+   "neuKhong": "2936",
+   "nguon": "nhom2936.nhom",
+   "trich": "(c) Vitamin K5: 4-amino-2-methyl-1-naphthol hydrochloride (heading 29.22).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn mục loại trừ (2)(c) trong nhom2936.nhom chưa có ở daCo.phanBiet; câu hỏi kiểm tra đúng bản chất hóa học của Vitamin K5 (4-amino-2-methyl-1-naphthol hydrochloride), không lộ mã đích, chiều rẽ nhánh sang 2922 chuẩn xác."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "293621",
+   "fact": "laVitaminAHoacDanXuatCuaChungChuaPhaTron",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293621",
+   "trich": "293621 Vitamins; vitamins A and their derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293621, khớp tax.29362100; fact dùng đúng liên từ Hoac và điều kiện chưa pha trộn (unmixed) của nhánh 2936.2."
+   }
+  },
+  {
+   "hs6": "293622",
+   "fact": "laVitaminB1HoacDanXuatCuaNoChuaPhaTron",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293622",
+   "trich": "293622 Vitamins; vitamin B1 and its derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293622, khớp tax.29362200; fact dùng liên từ Hoac và ràng buộc chưa pha trộn đúng phạm vi phân nhóm 2936.22."
+   }
+  },
+  {
+   "hs6": "293623",
+   "fact": "laVitaminB2HoacDanXuatCuaNoChuaPhaTron",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293623",
+   "trich": "293623 Vitamins; vitamin B2 and its derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293623, khớp tax.29362300; fact mô tả đúng vitamin B2 hoặc dẫn xuất của nó ở dạng chưa pha trộn."
+   }
+  },
+  {
+   "hs6": "293624",
+   "fact": "laAxitDHoacDlPantothenicVitaminB5HoacDanXuatCuaNoChuaPhaTron",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293624",
+   "trich": "293624 Vitamins; D- or DL-pantothenic acid (vitamin B5) and its derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293624, khớp tax.29362400 và Chú giải phân nhóm 2936.90 (chỉ dẫn xuất đơn lẻ chưa pha trộn của axit D- hoặc DL-pantothenic mới thuộc 2936.24); tên fact dùng liên từ Hoac chuẩn xác."
+   }
+  },
+  {
+   "hs6": "293625",
+   "fact": "laVitaminB6HoacDanXuatCuaNoChuaPhaTron",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293625",
+   "trich": "293625 Vitamins; vitamin B6 and its derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293625, khớp tax.29362500; fact diễn đạt chính xác vitamin B6 hoặc dẫn xuất của nó ở dạng chưa pha trộn."
+   }
+  },
+  {
+   "hs6": "293626",
+   "fact": "laVitaminB12HoacDanXuatCuaNoChuaPhaTron",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293626",
+   "trich": "293626 Vitamins; vitamin B12 and its derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293626, khớp tax.29362600; fact diễn đạt chính xác vitamin B12 hoặc dẫn xuất của nó ở dạng chưa pha trộn."
+   }
+  },
+  {
+   "hs6": "293627",
+   "fact": "laVitaminCHoacDanXuatCuaNoChuaPhaTron",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293627",
+   "trich": "293627 Vitamins; vitamin C and its derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293627, khớp tax.29362700; fact diễn đạt chính xác vitamin C hoặc dẫn xuất của nó ở dạng chưa pha trộn."
+   }
+  },
+  {
+   "hs6": "293628",
+   "fact": "laVitaminEHoacDanXuatCuaNoChuaPhaTron",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293628",
+   "trich": "293628 Vitamins; vitamin E and its derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293628, khớp tax.29362800; fact diễn đạt chính xác vitamin E hoặc dẫn xuất của nó ở dạng chưa pha trộn."
+   }
+  },
+  {
+   "hs6": "293629",
+   "fact": "laVitaminKhacHoacDanXuatCuaChungChuaPhaTronKhongThuoc293621Den293628",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293629",
+   "trich": "293629 Vitamins; n.e.c. in item no. 2936.2, and their derivatives, unmixed",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293629, khớp tax.29362900; fact phản ánh chính xác các vitamin khác (như vitamin D, H, K, B3/PP, B9) hoặc dẫn xuất của chúng ở dạng chưa pha trộn không thuộc 2936.21–2936.28."
+   }
+  },
+  {
+   "hs6": "293690",
+   "fact": "laTienVitaminDanXuatTienVitaminHonHopPhaTronCuaTienVitaminVitaminHoacDanXuatHoacChatCoDacTuNhienKhongThuoc293621Den293629",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29369000",
+   "trich": "29369000 - Loại khác, kể cả các chất cô đặc tự nhiên",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ chỉ liệt kê tiền vitamin, hỗn hợp vitamin hoặc chất cô đặc tự nhiên mà bỏ sót dẫn xuất của tiền vitamin (mục (A)(5)–(7) nhom2936.nhom như ergosteryl axetat không chiếu xạ) và đặc biệt bỏ sót hỗn hợp pha trộn của từ hai dẫn xuất vitamin trở lên theo Chú giải phân nhóm 2936.90 (ví dụ hỗn hợp ete etyl D-pantothenol và dexpanthenol); chuyển sang tax.29369000 và bổ sung đầy đủ phạm vi phần bù vào fact.",
+    "sua": {
+     "hs6": "293690",
+     "fact": "laTienVitaminDanXuatTienVitaminHonHopPhaTronCuaTienVitaminVitaminHoacDanXuatHoacChatCoDacTuNhienKhongThuoc293621Den293629",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29369000",
+     "trich": "29369000 - Loại khác, kể cả các chất cô đặc tự nhiên"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua chuyển sang tax.29369000 và bổ sung đầy đủ dẫn xuất của tiền vitamin cùng hỗn hợp pha trộn của tiền vitamin, vitamin hoặc dẫn xuất theo Chú giải phân nhóm 2936.90 trong nhom2936.nhom."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

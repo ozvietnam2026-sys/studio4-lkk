@@ -1,0 +1,3131 @@
+{
+ "chuong": "82",
+ "phan": 1,
+ "nguoiDoc1": "gemini-4-argon",
+ "nguoiDoc2": "gemini-4-carbon",
+ "soMuc": 6,
+ "muc": [
+  {
+   "id": "t82:0016",
+   "ten": "Mũi taro xoắn",
+   "moTa": "Mũi taro xoắn ; chất liệu: thép hợp kim ; công dụng: gia công kim loại",
+   "chot": {
+    "ma": "82074000",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8207",
+      "trich": [
+       {
+        "id": "bieu:8207",
+        "cau": "Các dụng cụ có thể thay đổi được dùng cho các dụng cụ cầm tay, có hoặc không hoạt động bằng điện, hoặc dùng cho máy công cụ (ví dụ, để ép, dập, đục lỗ, ta rô, ren, khoan, chuốt, phay, cán, tiện hoặc bắt, đóng vít), kể cả khuôn kéo để kéo hoặc ép đùn kim loại, và các loại dụng cụ để khoan đá hoặc khoan đất",
+        "nut": "bieu:8207",
+        "tu": 0,
+        "den": 306,
+        "moHinh": "A"
+       },
+       {
+        "id": "nhom:8207:ct:16",
+        "cau": "(4) Các dụng cụ để tarô hoặc ren như mũi tarô, bàn ren và hộp ren",
+        "nut": "nhom:8207:ct:16",
+        "tu": 0,
+        "den": 65,
+        "moHinh": "B"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:820740",
+      "trich": [
+       {
+        "id": "bieu:820740",
+        "cau": "- Dụng cụ để tarô hoặc ren",
+        "nut": "bieu:820740",
+        "tu": 0,
+        "den": 26,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:82074000",
+      "trich": [
+       {
+        "id": "bieu:82074000",
+        "cau": "- Dụng cụ để tarô hoặc ren",
+        "nut": "bieu:82074000",
+        "tu": 0,
+        "den": 26,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-high",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:8207",
+    "bac6": "6:8207",
+    "bac8": "8:820740"
+   },
+   "dong6": [
+    {
+     "id": "bieu:820713",
+     "chu": "- - Có bộ phận làm việc bằng gốm kim loại"
+    },
+    {
+     "id": "bieu:820719",
+     "chu": "- - Loại khác, kể cả các bộ phận"
+    },
+    {
+     "id": "bieu:820720",
+     "chu": "- Khuôn dùng để kéo hoặc ép đùn kim loại"
+    },
+    {
+     "id": "bieu:820730",
+     "chu": "- Dụng cụ để ép, dập hoặc đục lỗ"
+    },
+    {
+     "id": "bieu:820740",
+     "chu": "- Dụng cụ để tarô hoặc ren"
+    },
+    {
+     "id": "bieu:820750",
+     "chu": "- Dụng cụ để khoan, trừ các loại để khoan đá"
+    },
+    {
+     "id": "bieu:820760",
+     "chu": "- Dụng cụ để doa hoặc chuốt"
+    },
+    {
+     "id": "bieu:820770",
+     "chu": "- Dụng cụ để cán"
+    },
+    {
+     "id": "bieu:820780",
+     "chu": "- Dụng cụ để tiện"
+    },
+    {
+     "id": "bieu:820790",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:82074000",
+     "chu": "- Dụng cụ để tarô hoặc ren"
+    }
+   ]
+  },
+  {
+   "id": "t82:0019",
+   "ten": "Mũi khoan chân lục giác",
+   "moTa": "Mũi khoan chân lục giác ; chất liệu: Thép hợp kim ; công dụng: Dùng cho máy cầm tay khoan inox, sắt, nhôm",
+   "chot": {
+    "ma": "82075000",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8207",
+      "trich": [
+       {
+        "id": "bieu:8207",
+        "cau": "Các dụng cụ có thể thay đổi được dùng cho các dụng cụ cầm tay, có hoặc không hoạt động bằng điện, hoặc dùng cho máy công cụ (ví dụ, để ép, dập, đục lỗ, ta rô, ren, khoan, chuốt, phay, cán, tiện hoặc bắt, đóng vít), kể cả khuôn kéo để kéo hoặc ép đùn kim loại, và các loại dụng cụ để khoan đá hoặc khoan đất",
+        "nut": "bieu:8207",
+        "tu": 0,
+        "den": 306,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:820750",
+      "trich": [
+       {
+        "id": "bieu:820750",
+        "cau": "- Dụng cụ để khoan, trừ các loại để khoan đá",
+        "nut": "bieu:820750",
+        "tu": 0,
+        "den": 44,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:82075000",
+      "trich": [
+       {
+        "id": "bieu:82075000",
+        "cau": "- Dụng cụ để khoan, trừ các loại để khoan đá",
+        "nut": "bieu:82075000",
+        "tu": 0,
+        "den": 44,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-high",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:8207",
+    "bac6": "6:8207",
+    "bac8": "8:820750"
+   },
+   "dong6": [
+    {
+     "id": "bieu:820713",
+     "chu": "- - Có bộ phận làm việc bằng gốm kim loại"
+    },
+    {
+     "id": "bieu:820719",
+     "chu": "- - Loại khác, kể cả các bộ phận"
+    },
+    {
+     "id": "bieu:820720",
+     "chu": "- Khuôn dùng để kéo hoặc ép đùn kim loại"
+    },
+    {
+     "id": "bieu:820730",
+     "chu": "- Dụng cụ để ép, dập hoặc đục lỗ"
+    },
+    {
+     "id": "bieu:820740",
+     "chu": "- Dụng cụ để tarô hoặc ren"
+    },
+    {
+     "id": "bieu:820750",
+     "chu": "- Dụng cụ để khoan, trừ các loại để khoan đá"
+    },
+    {
+     "id": "bieu:820760",
+     "chu": "- Dụng cụ để doa hoặc chuốt"
+    },
+    {
+     "id": "bieu:820770",
+     "chu": "- Dụng cụ để cán"
+    },
+    {
+     "id": "bieu:820780",
+     "chu": "- Dụng cụ để tiện"
+    },
+    {
+     "id": "bieu:820790",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:82075000",
+     "chu": "- Dụng cụ để khoan, trừ các loại để khoan đá"
+    }
+   ]
+  },
+  {
+   "id": "t82:0021",
+   "ten": "Đầu vít 4 cạnh",
+   "moTa": "Đầu vít 4 cạnh ; chất liệu: thép ; công dụng: dùng cho dụng cụ cơ khí cầm tay có thể tháo lắp thay thế",
+   "chot": {
+    "ma": "82079000",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8207",
+      "trich": [
+       {
+        "id": "bieu:8207",
+        "cau": "Các dụng cụ có thể thay đổi được dùng cho các dụng cụ cầm tay, có hoặc không hoạt động bằng điện, hoặc dùng cho máy công cụ (ví dụ, để ép, dập, đục lỗ, ta rô, ren, khoan, chuốt, phay, cán, tiện hoặc bắt, đóng vít), kể cả khuôn kéo để kéo hoặc ép đùn kim loại, và các loại dụng cụ để khoan đá hoặc khoan đất",
+        "nut": "bieu:8207",
+        "tu": 0,
+        "den": 306,
+        "moHinh": "A"
+       },
+       {
+        "id": "nhom:8205:ct:29",
+        "cau": "Các dụng cụ có thể tháo lắp thay thế, được thiết kế để sử dụng trong các dụng cụ cầm tay, dụng cụ cơ khí hoặc không, trong máy cắt gọt kim loại (máy công cụ) hoặc dụng cụ cầm tay có động cơ (ví dụ mũi văn vít, mũi khoan đá) (nhóm 82.07)",
+        "nut": "nhom:8205:ct:29",
+        "tu": 4,
+        "den": 240,
+        "moHinh": "B"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:820790",
+      "trich": [
+       {
+        "id": "bieu:820790",
+        "cau": "- Các dụng cụ có thể thay đổi được khác",
+        "nut": "bieu:820790",
+        "tu": 0,
+        "den": 39,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:82079000",
+      "trich": [
+       {
+        "id": "bieu:82079000",
+        "cau": "- Các dụng cụ có thể thay đổi được khác",
+        "nut": "bieu:82079000",
+        "tu": 0,
+        "den": 39,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-high",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:8207",
+    "bac6": "6:8207",
+    "bac8": "8:820790"
+   },
+   "dong6": [
+    {
+     "id": "bieu:820713",
+     "chu": "- - Có bộ phận làm việc bằng gốm kim loại"
+    },
+    {
+     "id": "bieu:820719",
+     "chu": "- - Loại khác, kể cả các bộ phận"
+    },
+    {
+     "id": "bieu:820720",
+     "chu": "- Khuôn dùng để kéo hoặc ép đùn kim loại"
+    },
+    {
+     "id": "bieu:820730",
+     "chu": "- Dụng cụ để ép, dập hoặc đục lỗ"
+    },
+    {
+     "id": "bieu:820740",
+     "chu": "- Dụng cụ để tarô hoặc ren"
+    },
+    {
+     "id": "bieu:820750",
+     "chu": "- Dụng cụ để khoan, trừ các loại để khoan đá"
+    },
+    {
+     "id": "bieu:820760",
+     "chu": "- Dụng cụ để doa hoặc chuốt"
+    },
+    {
+     "id": "bieu:820770",
+     "chu": "- Dụng cụ để cán"
+    },
+    {
+     "id": "bieu:820780",
+     "chu": "- Dụng cụ để tiện"
+    },
+    {
+     "id": "bieu:820790",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:82079000",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    }
+   ]
+  },
+  {
+   "id": "t82:0043",
+   "ten": "Dao dưới máy vắt sổ",
+   "moTa": "Dao dưới máy vắt sổ ; chất liệu: sắt ; công dụng: Xén vải, dùng trong ngành công nghiệp may mặc",
+   "chot": {
+    "ma": "82089000",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8208",
+      "trich": [
+       {
+        "id": "bieu:8208",
+        "cau": "Dao và lưỡi cắt, dùng cho máy hoặc dụng cụ cơ khí",
+        "nut": "bieu:8208",
+        "tu": 0,
+        "den": 49,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:820890",
+      "trich": [
+       {
+        "id": "bieu:820890",
+        "cau": "- Loại khác",
+        "nut": "bieu:820890",
+        "tu": 0,
+        "den": 11,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:82089000",
+      "trich": [
+       {
+        "id": "bieu:82089000",
+        "cau": "- Loại khác",
+        "nut": "bieu:82089000",
+        "tu": 0,
+        "den": 11,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-high",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:8208",
+    "bac6": "6:8208",
+    "bac8": "8:820890"
+   },
+   "dong6": [
+    {
+     "id": "bieu:820810",
+     "chu": "- Để gia công kim loại"
+    },
+    {
+     "id": "bieu:820820",
+     "chu": "- Để gia công gỗ"
+    },
+    {
+     "id": "bieu:820830",
+     "chu": "- Dùng cho dụng cụ nhà bếp hoặc cho máy dùng trong công nghiệp thực phẩm"
+    },
+    {
+     "id": "bieu:820840",
+     "chu": "- Dùng cho máy nông nghiệp, làm vườn hoặc lâm nghiệp"
+    },
+    {
+     "id": "bieu:820890",
+     "chu": "- Loại khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:82089000",
+     "chu": "- Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t82:0001",
+   "ten": "Bấm móng tay",
+   "moTa": "Bấm móng tay ; chất liệu: Thép",
+   "chot": {
+    "ma": "82142000",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8214",
+      "trich": [
+       {
+        "id": "bieu:8214",
+        "cau": "Đồ dao kéo khác (ví dụ, tông đơ cắt tóc, dao pha dùng cho cửa hàng thịt hoặc làm bếp, dao bầu và dao băm, dao rọc giấy); bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)",
+        "nut": "bieu:8214",
+        "tu": 0,
+        "den": 186,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:821420",
+      "trich": [
+       {
+        "id": "bieu:821420",
+        "cau": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)",
+        "nut": "bieu:821420",
+        "tu": 0,
+        "den": 67,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:82142000",
+      "trich": [
+       {
+        "id": "bieu:82142000",
+        "cau": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)",
+        "nut": "bieu:82142000",
+        "tu": 0,
+        "den": 67,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-high",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "caCai": true,
+   "goi": {
+    "bac4": "4:8214,9605",
+    "bac6": "6:8214",
+    "bac8": "8:821420"
+   },
+   "dong6": [
+    {
+     "id": "bieu:821410",
+     "chu": "- Dao rọc giấy, dao mở thư, dao cào giấy, vót bút chì và lưỡi của các loại dao đó"
+    },
+    {
+     "id": "bieu:821420",
+     "chu": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)"
+    },
+    {
+     "id": "bieu:821490",
+     "chu": "- Loại khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:82142000",
+     "chu": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)"
+    }
+   ]
+  },
+  {
+   "id": "t82:0039",
+   "ten": "Bấm móng tay nhỏ",
+   "moTa": "Bấm móng tay nhỏ ; chất liệu: thép ; công dụng: bấm móng tay",
+   "chot": {
+    "ma": "82142000",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8214",
+      "trich": [
+       {
+        "id": "bieu:8214",
+        "cau": "Đồ dao kéo khác (ví dụ, tông đơ cắt tóc, dao pha dùng cho cửa hàng thịt hoặc làm bếp, dao bầu và dao băm, dao rọc giấy); bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)",
+        "nut": "bieu:8214",
+        "tu": 0,
+        "den": 186,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:821420",
+      "trich": [
+       {
+        "id": "bieu:821420",
+        "cau": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)",
+        "nut": "bieu:821420",
+        "tu": 0,
+        "den": 67,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:82142000",
+      "trich": [
+       {
+        "id": "bieu:82142000",
+        "cau": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)",
+        "nut": "bieu:82142000",
+        "tu": 0,
+        "den": 67,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-high",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:8214",
+    "bac6": "6:8214",
+    "bac8": "8:821420"
+   },
+   "dong6": [
+    {
+     "id": "bieu:821410",
+     "chu": "- Dao rọc giấy, dao mở thư, dao cào giấy, vót bút chì và lưỡi của các loại dao đó"
+    },
+    {
+     "id": "bieu:821420",
+     "chu": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)"
+    },
+    {
+     "id": "bieu:821490",
+     "chu": "- Loại khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:82142000",
+     "chu": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)"
+    }
+   ]
+  }
+ ],
+ "goi": {
+  "4:8207": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:8207",
+     "chu": "Các dụng cụ có thể thay đổi được dùng cho các dụng cụ cầm tay, có hoặc không hoạt động bằng điện, hoặc dùng cho máy công cụ (ví dụ, để ép, dập, đục lỗ, ta rô, ren, khoan, chuốt, phay, cán, tiện hoặc bắt, đóng vít), kể cả khuôn kéo để kéo hoặc ép đùn kim loại, và các loại dụng cụ để khoan đá hoặc khoan đất"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "chuong:82:kq:18",
+       "nguyenVan": "(a) Các dụng cụ, kéo và các bộ dụng cụ cắt khác thuộc loại được sử dụng như các thiết bị hoặc dụng cụ dùng cho ngành y, nha khoa, phẫu thuật hoặc thú y (nhóm 90.18)."
+      }
+     ],
+     "conLai": 1
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 60,
+    "CHU_GIAI_CHUONG": 25,
+    "LOAI_TRU_VAO": 7,
+    "NHAC_TOI": 28,
+    "DUOC_NHAC": 13,
+    "CHU_GIAI_NHOM": 27,
+    "SEN": 1,
+    "PHAN_BIET": 3,
+    "PHAN_BIET_NGHIA": 7
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "phan:XV",
+     "nhom": [
+      "bieu:8207"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:a": "(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.10, 32.12, 32.13 hoặc 32.15);",
+      "phan:XV:cg:1:b": "(b) Hợp kim ferro-xeri hoặc các hợp kim tự cháy khác (nhóm 36.06);",
+      "phan:XV:cg:1:c": "(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc nhóm 65.06 hoặc 65.07;",
+      "phan:XV:cg:1:d": "(d) Khung ô hoặc các sản phẩm khác thuộc nhóm 66.03;",
+      "phan:XV:cg:1:e": "(e) Hàng hóa thuộc Chương 71 (ví dụ, hợp kim kim loại quý, kim loại cơ bản dát phủ kim loại quý, đồ trang sức làm bằng chất liệu khác);",
+      "phan:XV:cg:1:f": "(f) Các sản phẩm thuộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);",
+      "phan:XV:cg:1:g": "(g) Đường ray đường sắt hoặc đường ray tàu điện đã được lắp ráp (nhóm 86.08) hoặc các sản phẩm khác thuộc Phần XVII (xe, tàu và thuyền, phương tiện bay);",
+      "phan:XV:cg:1:h": "(h) Dụng cụ hoặc thiết bị phụ tùng thuộc Phần XVIII, kể cả dây cót của đồng hồ cá nhân hoặc đồng hồ thời gian khác;",
+      "phan:XV:cg:1:ij": "(ij) Các viên chì nhỏ được chế tạo để sản xuất đạn dược (nhóm 93.06) hoặc các sản phẩm khác thuộc Phần XIX (vũ khí và đạn dược);",
+      "phan:XV:cg:1:k": "(k) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất, khung nệm, đèn (luminaires) và bộ đèn, biển hiệu được chiếu sáng, nhà lắp ghép);",
+      "phan:XV:cg:1:l": "(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao);",
+      "phan:XV:cg:1:m": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các sản phẩm tương tự hoặc các sản phẩm khác thuộc Chương 96 (các mặt hàng khác); hoặc",
+      "phan:XV:cg:1:n": "(n) Các sản phẩm thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật).",
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và"
+     }
+    },
+    {
+     "goc": "chuong:82",
+     "nhom": [
+      "bieu:8207"
+     ],
+     "cau": {
+      "chuong:82:cg:2": "2. Các bộ phận bằng kim loại cơ bản của các sản phẩm thuộc Chương này được phân loại theo các sản phẩm đó, trừ các bộ phận được chi tiết riêng và tay cầm cho các loại dụng cụ cầm tay (nhóm 84.66).\nTuy nhiên, các bộ phận có công dụng chung nêu trong Chú giải 2 Phần XV được loại trừ khỏi Chương này trong mọi trường hợp.\nĐầu, lưỡi dao và lưỡi cắt của máy cạo râu dùng điện hoặc tông đơ cắt tóc dùng điện được xếp vào nhóm 85.10."
+     }
+    },
+    {
+     "goc": "nhom:8207",
+     "nhom": [
+      "bieu:8207"
+     ],
+     "cau": {
+      "nhom:8207:ct:28": "(a) Đĩa đánh bóng, bánh xe và các dụng cụ khác có các bộ phận vận hành bằng cao su, da, nỉ... được phân loại theo các chất liệu cấu thành (Chương 40, 42, 59...).",
+      "nhom:8207:ct:29": "(b) Các loại lưỡi cưa (nhóm 82.02).",
+      "nhom:8207:ct:30": "(c) Lưỡi bào và các bộ phận tương tự của dụng cụ (nhóm 82.05).",
+      "nhom:8207:ct:31": "(d) Dao và lưỡi cắt dùng cho máy hoặc các dụng cụ cơ khí (nhóm 82.08).",
+      "nhom:8207:ct:32": "(e) Đĩa cán, chọp và các bộ phận tương tự của các dụng cụ chưa lắp ráp, làm bằng gốm kim loại (nhóm 82.09)",
+      "nhom:8207:ct:33": "(f) Máy đùn ép sợi để đùn ra sợi nhân tạo (nhóm 84.48).",
+      "nhom:8207:ct:34": "(g) Bộ phần kẹp dụng cụ của máy cơ khí hoặc dụng cụ cầm tay, bộ phận tự mở (nhóm 84.66).",
+      "nhom:8207:ct:35": "(h) Khuôn để kéo sợi thuỷ tinh (nhóm 84.75).",
+      "nhom:8207:ct:36": "(ij) Ban chải (kim loại hoặc không) được sử dụng như những bộ phận của máy) (nhóm 96.03)."
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "chuong:82:cg:2"
+     ],
+     "cau": {
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:71",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:e"
+     ],
+     "cau": {
+      "chuong:71:cg:3": "3. Chương này không bao gồm:",
+      "chuong:71:cg:3:k#1": "(k) Những sản phẩm dùng để mài mòn thuộc nhóm 68.04 hoặc 68.05 hoặc Chương 82, có chứa bụi hoặc bột đá quý hoặc đá bán quý (tự nhiên hoặc tổng hợp); ",
+      "chuong:71:cg:3:k#2": "các sản phẩm thuộc Chương 82 có bộ phận làm việc bằng đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo); "
+     }
+    },
+    {
+     "den": "phan:XVI",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:f"
+     ],
+     "cau": {
+      "phan:XVI:cg:1": "1. Phần này không bao gồm:",
+      "phan:XVI:cg:1:c": "(c) Ống chỉ, trục cuốn, ống lõi sợi con, lõi ống sợi, lõi ống côn, lõi guồng hoặc các loại lõi tương tự, bằng vật liệu bất kỳ (ví dụ, Chương 39, 40, 44 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:d": "(d) Thẻ đục lỗ dùng cho máy Jacquard hoặc các máy tương tự (ví dụ, Chương 39 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:g": "(g) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVI:cg:1:ij": "(ij) Đai liên tục bằng dây hoặc dải kim loại (Phần XV);",
+      "phan:XVI:cg:1:k": "(k) Các sản phẩm thuộc Chương 82 hoặc 83;",
+      "phan:XVI:cg:1:o#1": "(o) Các dụng cụ có thể thay đổi thuộc nhóm 82.07 hoặc bàn chải sử dụng như các bộ phận của máy (nhóm 96.03); "
+     }
+    },
+    {
+     "den": "phan:XVII",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:g"
+     ],
+     "cau": {
+      "phan:XVII:cg:2": "2. Khái niệm \"bộ phận\" và \"bộ phận và phụ kiện\" không áp dụng cho các sản phẩm sau đây, dù chúng có hoặc không được nhận biết như những bộ phận dùng cho hàng hoá thuộc Phần này:",
+      "phan:XVII:cg:2:b": "(b) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVII:cg:2:c": "(c) Các mặt hàng thuộc Chương 82 (dụng cụ các loại);"
+     }
+    }
+   ],
+   "chuGiaiDichConLai": [
+    "chuong:94",
+    "chuong:95",
+    "chuong:96"
+   ],
+   "kichThuoc": 11162
+  },
+  "6:8207": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 8207",
+   "nut": "bieu:8207",
+   "duongDan": [
+    "bieu:82",
+    "bieu:8207"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:82071",
+     "chu": "- Dụng cụ để khoan đá hoặc khoan đất:",
+     "en": "Rock drilling or earth boring tools:",
+     "dieuKien": [
+      "Dụng cụ có dùng để khoan đá hoặc khoan đất (kể cả đào hầm mỏ, khoan giếng dầu, dò sâu) không? [mô tả: nhom:8207:ct:13#1]"
+     ]
+    },
+    {
+     "id": "bieu:820720",
+     "chu": "- Khuôn dùng để kéo hoặc ép đùn kim loại",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), dies for drawing or extruding metal",
+     "dieuKien": [
+      "Hàng hóa có phải khuôn dùng để kéo hoặc ép đùn kim loại (kể cả đĩa kéo) không? [mô tả: nhom:8207:ct:14#1]"
+     ]
+    },
+    {
+     "id": "bieu:820730",
+     "chu": "- Dụng cụ để ép, dập hoặc đục lỗ",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), tools for pressing, stamping or punching",
+     "dieuKien": [
+      "Dụng cụ có dùng để ép, dập hoặc đục lỗ (khuôn ép nguội, khuôn dập tấm kim loại, khuôn rèn, khuôn cắt hình) không? [mô tả: nhom:8207:ct:15#1]"
+     ]
+    },
+    {
+     "id": "bieu:820740",
+     "chu": "- Dụng cụ để tarô hoặc ren",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), tools for tapping or threading",
+     "dieuKien": [
+      "Dụng cụ có dùng để tarô hoặc ren (mũi tarô, bàn ren, hộp ren) không? [mô tả: nhom:8207:ct:16#1]"
+     ]
+    },
+    {
+     "id": "bieu:820750",
+     "chu": "- Dụng cụ để khoan, trừ các loại để khoan đá",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), tools for drilling (other than rock)",
+     "dieuKien": [
+      "Dụng cụ có dùng để khoan (trừ các loại để khoan đá), ví dụ mũi khoan xoắn, mũi khoan giữa không? [mô tả: nhom:8207:ct:17#1]"
+     ]
+    },
+    {
+     "id": "bieu:820760",
+     "chu": "- Dụng cụ để doa hoặc chuốt",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), for boring or broaching",
+     "dieuKien": [
+      "Dụng cụ có dùng để doa hoặc chuốt (kể cả xoáy rộng) không? [mô tả: nhom:8207:ct:18#1]"
+     ]
+    },
+    {
+     "id": "bieu:820770",
+     "chu": "- Dụng cụ để cán",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), for milling",
+     "dieuKien": [
+      "Dụng cụ có dùng để cán theo lời biểu thuế phân nhóm 8207.70 không (điểm mơ hồ dmh:8207:1 với Chú giải chi tiết mục (7) g… [mô tả: nhom:8207:ct:19#1]",
+      "Dụng cụ có dùng để phay (theo Chú giải chi tiết nhóm 82.07 mục (7) — điểm mơ hồ dmh:8207:1, ví dụ lưỡi dao phay, dao pha… [mô tả: nhom:8207:ct:19#1, nhom:8207:ct:19#2]"
+     ]
+    },
+    {
+     "id": "bieu:820780",
+     "chu": "- Dụng cụ để tiện",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), for turning",
+     "dieuKien": [
+      "Dụng cụ có dùng để tiện không? [mô tả: nhom:8207:ct:20#1]"
+     ]
+    },
+    {
+     "id": "bieu:820790",
+     "chu": "- Các dụng cụ có thể thay đổi được khác",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), for screw-driving or uses n.e.c. in heading no. 8207",
+     "dieuKien": [
+      "Hàng hóa có phải dụng cụ có thể thay đổi được (như dụng cụ làm nhẵn bóng, bào phẳng, cắt rãnh, đục lỗ mộng gỗ, khuấy trộ… [mô tả: nhom:8207:ct:22#1, nhom:8207:ct:23#1]",
+      "Hàng hóa có phải dụng cụ để khoan đá hoặc khoan đất (phân nhóm 1 gạch 8207.1) không? [nghĩa thường, luật không định nghĩa]",
+      "Hàng hóa có phải khuôn dùng để kéo hoặc ép đùn kim loại (phân nhóm 8207.20) không? [nghĩa thường, luật không định nghĩa]",
+      "Hàng hóa có phải dụng cụ để ép, dập hoặc đục lỗ (phân nhóm 8207.30) không? [nghĩa thường, luật không định nghĩa]",
+      "Hàng hóa có phải dụng cụ để tarô hoặc ren (phân nhóm 8207.40) không? [nghĩa thường, luật không định nghĩa]",
+      "Hàng hóa có phải dụng cụ để khoan, trừ các loại để khoan đá (phân nhóm 8207.50) không? [nghĩa thường, luật không định nghĩa]",
+      "Hàng hóa có phải dụng cụ để doa hoặc chuốt (phân nhóm 8207.60) không? [nghĩa thường, luật không định nghĩa]",
+      "Hàng hóa có phải dụng cụ để cán (phân nhóm 8207.70) không? [nghĩa thường, luật không định nghĩa]",
+      "Hàng hóa có phải dụng cụ để tiện (phân nhóm 8207.80) không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 79,
+    "CHU_GIAI_CHUONG": 26,
+    "LOAI_TRU_RA": 12,
+    "LOAI_TRU_VAO": 7,
+    "NHAC_TOI": 28,
+    "DUOC_NHAC": 13,
+    "CHU_GIAI_NHOM": 36,
+    "SEN": 1,
+    "PHAN_BIET": 3,
+    "PHAN_BIET_NGHIA": 12
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "dmh:8207:2",
+     "van": "Khuôn dập, đục lỗ hoặc dụng cụ thay thế dùng cho máy ngoài danh sách 84.57–84.65/84.79/84.67/84.30 xếp vào 82.07 hay bộ phận của máy?",
+     "luat": [
+      "nhom:8207:ct:3#1",
+      "nhom:8207:ct:6#1",
+      "nhom:8207:ct:7#1"
+     ],
+     "ketLuan": "CHỐT",
+     "cachChot": ""
+    }
+   ],
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:82071",
+      "bieu:820790"
+     ],
+     "theo": "bieu:820790#1",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    },
+    {
+     "cap": [
+      "bieu:820720",
+      "bieu:820790"
+     ],
+     "theo": "bieu:820790#1",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    },
+    {
+     "cap": [
+      "bieu:820730",
+      "bieu:820790"
+     ],
+     "theo": "bieu:820790#1",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    },
+    {
+     "cap": [
+      "bieu:820740",
+      "bieu:820790"
+     ],
+     "theo": "bieu:820790#1",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    },
+    {
+     "cap": [
+      "bieu:820750",
+      "bieu:820790"
+     ],
+     "theo": "bieu:820790#1",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    },
+    {
+     "cap": [
+      "bieu:820760",
+      "bieu:820790"
+     ],
+     "theo": "bieu:820790#1",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    },
+    {
+     "cap": [
+      "bieu:820770",
+      "bieu:820790"
+     ],
+     "theo": "bieu:820790#1",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    },
+    {
+     "cap": [
+      "bieu:820780",
+      "bieu:820790"
+     ],
+     "theo": "bieu:820790#1",
+     "chu": "- Các dụng cụ có thể thay đổi được khác"
+    }
+   ],
+   "nguonDieuKien": {
+    "nhom:8207:ct:13#1": "(1) Dụng cụ khoan đá hoặc khoan đào đất, kể cả các dụng cụ đào hầm mỏ, khoan giếng dầu hoặc các dụng cụ dò sâu (Ví dụ: máy khoan, mũi khoan và búa khoan).",
+    "nhom:8207:ct:14#1": "(2) Khuôn kéo hoặc ép đùn kim loại, kể cả đĩa kéo.",
+    "nhom:8207:ct:15#1": "(3) Các dụng cụ để ép, dập hoặc đục lỗ, kể cả các lỗ và khuôn để ép nguội hoặc dập các tấm kim loại, khuôn rèn hoặc khuôn cắt hình và các lỗ cho máy cắt gọt kim loại (máy công cụ).",
+    "nhom:8207:ct:16#1": "(4) Các dụng cụ để tarô hoặc ren như mũi tarô, bàn ren và hộp ren.",
+    "nhom:8207:ct:17#1": "(5) Các dụng cụ khoan trừ khoan đá, kể cả các mũi khoan (khoan xoắn hoặc trôn ốc, mũi khoan giữa,...) mũi khoan tay..."
+   },
+   "kichThuoc": 8137
+  },
+  "8:820740": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 820740",
+   "nut": "bieu:820740",
+   "duongDan": [
+    "bieu:82",
+    "bieu:8207",
+    "bieu:820740"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:82074000",
+     "chu": "- Dụng cụ để tarô hoặc ren",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), tools for tapping or threading",
+     "dieuKien": [
+      "Dụng cụ có dùng để tarô hoặc ren không? [mô tả: nhom:8207:ct:16#1]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 12,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:29",
+       "cauDau": "(b) Các loại lưỡi cưa (nhóm 82.02)."
+      },
+      {
+       "id": "nhom:8207:ct:30",
+       "cauDau": "(c) Lưỡi bào và các bộ phận tương tự của dụng cụ (nhóm 82.05)."
+      },
+      {
+       "id": "nhom:8207:ct:31",
+       "cauDau": "(d) Dao và lưỡi cắt dùng cho máy hoặc các dụng cụ cơ khí (nhóm 82.08)."
+      },
+      {
+       "id": "nhom:8207:ct:32",
+       "cauDau": "(e) Đĩa cán, chọp và các bộ phận tương tự của các dụng cụ chưa lắp ráp, làm bằng gốm kim loại (nhóm 82.09)"
+      },
+      {
+       "id": "nhom:8207:ct:33",
+       "cauDau": "(f) Máy đùn ép sợi để đùn ra sợi nhân tạo (nhóm 84.48)."
+      },
+      {
+       "id": "chuong:82:cg:2",
+       "cauDau": "2. Các bộ phận bằng kim loại cơ bản của các sản phẩm thuộc Chương này được phân loại theo các sản phẩm đó, trừ các bộ p…"
+      },
+      {
+       "id": "nhom:8207:ct:34",
+       "cauDau": "(g) Bộ phần kẹp dụng cụ của máy cơ khí hoặc dụng cụ cầm tay, bộ phận tự mở (nhóm 84.66)."
+      },
+      {
+       "id": "nhom:8207:ct:35",
+       "cauDau": "(h) Khuôn để kéo sợi thuỷ tinh (nhóm 84.75)."
+      },
+      {
+       "id": "chuong:82:kq:18",
+       "cauDau": "(a) Các dụng cụ, kéo và các bộ dụng cụ cắt khác thuộc loại được sử dụng như các thiết bị hoặc dụng cụ dùng cho ngành y,…"
+      },
+      {
+       "id": "nhom:8207:ct:36",
+       "cauDau": "(ij) Ban chải (kim loại hoặc không) được sử dụng như những bộ phận của máy) (nhóm 96.03)."
+      },
+      {
+       "id": "nhom:8207:ct:28",
+       "cauDau": "(a) Đĩa đánh bóng, bánh xe và các dụng cụ khác có các bộ phận vận hành bằng cao su, da, nỉ..."
+      },
+      {
+       "id": "nhom:8207:ct:11",
+       "cauDau": "Nhóm này còn bao gồm các dụng cụ có bộ phận làm việc bằng kim loại cơ bản gắn hoặc bọc bằng vật liệu chịu mòn miễn là n…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:6804:ct:8",
+       "cauDau": "Tuy nhiên cũng cần lưu ý một số dụng cụ mài bị loại trừ và được xếp vào Chương 82."
+      },
+      {
+       "id": "nhom:7228:ct:5",
+       "cauDau": "Thép làm mũi khoan được làm ra bằng cách khoan xuyên qua các thỏi thép hợp kim hoặc không hợp kim, những thỏi mà sau đó…"
+      },
+      {
+       "id": "nhom:8202:ct:17",
+       "cauDau": "(b) Lưỡi cắt các chuỗi lỗ mộng (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8203:ct:13",
+       "cauDau": "(a) Kìm đục lỗ và giũa (kể cả giũa tròn) cho máy công cụ (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8205:ct:3",
+       "cauDau": "(A) Dụng cụ để khoan, rèn hoặc Taro như dụng cụ soi lỗ, khoan lỗ (Kể cả các kiểu bánh cóc) khoan tỳ ngực và khoan tay;"
+      },
+      {
+       "id": "nhom:8431:ct:23",
+       "cauDau": "(g) Choòng, đục, mũi khoan đá, ống khoan lõi, mũi khoan và các dụng cụ khoan hoặc hàn tương tự (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8480:ct:5",
+       "cauDau": "Nói chung, chức năng chủ yếu của khuôn là duy trì vật liệu theo hình dạng được thiết kế trước;"
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 36,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:1",
+       "cauDau": "Trong khi (trừ một số ngoại lệ như lưỡi cưa máy) những nhóm trước thuộc Chương này áp dụng cho các dụng cụ bằng tay để …"
+      },
+      {
+       "id": "nhom:8207:ct:2",
+       "cauDau": "(A) Các dụng cụ cầm tay, có hoặc không có động cơ (Ví dụ khoan tay, khoan tay, bàn ren),"
+      },
+      {
+       "id": "nhom:8207:ct:3",
+       "cauDau": "(B) Dụng cụ cơ khí thuộc từ nhóm 84.57 đến nhóm 84.65 hoặc thuộc nhóm 84.79 theo phần chú giải 7 thuộc Chương 84,"
+      },
+      {
+       "id": "nhom:8207:ct:4",
+       "cauDau": "(C) Các dụng cụ thuộc nhóm 84.67,"
+      },
+      {
+       "id": "nhom:8207:ct:5",
+       "cauDau": "dùng để ép nghiền, dập, đục lỗ, tarô, ren, khoan, doa, chuốt, cán, gia công răng, cán, tiện hay kéo..."
+      },
+      {
+       "id": "nhom:8207:ct:6",
+       "cauDau": "Nhóm này cũng có các dụng cụ sử dụng để khoan đá hoặc máy khoan đất nhóm 84.30."
+      },
+      {
+       "id": "nhom:8207:ct:7",
+       "cauDau": "Khuôn dập, đục lỗ, khoan và các dụng cụ thay thế được khác dùng cho các loại máy móc và cộng cụ trừ các dụng cụ riêng b…"
+      },
+      {
+       "id": "nhom:8207:ct:8",
+       "cauDau": "Các dụng cụ thuộc nhóm này có thể hoặc ở dạng đơn nhất hoặc ở dạng dạng tổ hợp (phức hợp)"
+      },
+      {
+       "id": "nhom:8207:ct:9",
+       "cauDau": "Dụng cụ đơn nhất được làm toàn từ một chất liệu, thường làm bằng hợp kim thép hoặc bằng thép các bon cao."
+      },
+      {
+       "id": "nhom:8207:ct:10",
+       "cauDau": "Dụng cụ phức hợp bao gồm một hoặc nhiều bộ phận làm việc làm bằng kim loại cơ bản, cacbua kim loại, hoặc bằng gốm kim l…"
+      },
+      {
+       "id": "nhom:8207:ct:12",
+       "cauDau": "Các dụng cụ được phân loại trong nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:8207:ct:13",
+       "cauDau": "(1) Dụng cụ khoan đá hoặc khoan đào đất, kể cả các dụng cụ đào hầm mỏ, khoan giếng dầu hoặc các dụng cụ dò sâu (Ví dụ:"
+      },
+      {
+       "id": "nhom:8207:ct:14",
+       "cauDau": "(2) Khuôn kéo hoặc ép đùn kim loại, kể cả đĩa kéo."
+      },
+      {
+       "id": "nhom:8207:ct:15",
+       "cauDau": "(3) Các dụng cụ để ép, dập hoặc đục lỗ, kể cả các lỗ và khuôn để ép nguội hoặc dập các tấm kim loại, khuôn rèn hoặc khu…"
+      },
+      {
+       "id": "nhom:8207:ct:16",
+       "cauDau": "(4) Các dụng cụ để tarô hoặc ren như mũi tarô, bàn ren và hộp ren."
+      },
+      {
+       "id": "nhom:8207:ct:17",
+       "cauDau": "(5) Các dụng cụ khoan trừ khoan đá, kể cả các mũi khoan (khoan xoắn hoặc trôn ốc, mũi khoan giữa,...) mũi khoan tay..."
+      },
+      {
+       "id": "nhom:8207:ct:18",
+       "cauDau": "(6) Dụng cụ để doa hoặc chuốt, kể cả việc xoáy rộng"
+      },
+      {
+       "id": "nhom:8207:ct:19",
+       "cauDau": "(7) Dụng cụ để phay."
+      },
+      {
+       "id": "nhom:8207:ct:20",
+       "cauDau": "(8) Dụng cụ để tiện."
+      },
+      {
+       "id": "nhom:8207:ct:21",
+       "cauDau": "(9) Các dụng cụ có thể tháo lắp, thay thế được khác, ví dụ:"
+      },
+      {
+       "id": "nhom:8207:ct:22",
+       "cauDau": "(a) Các dụng cụ để dùng cho việc làm nhẵn bóng, dụng cụ máy bào phẳng, dụng cụ cắt rãnh, dụng cụ rà, dụng cụ điều chỉnh."
+      }
+     ],
+     "conLai": 15
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:phan:XV:1",
+       "cauDau": "CÁCH ĐO LƯỜNG CÁC ỐNG Liên quan đến việc đo lường các ống (hình tròn, hình vuông hoặc hình chữ nhật,…) áp dụng khái niệ…"
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 79,
+    "CHU_GIAI_CHUONG": 26,
+    "NHAC_TOI": 3,
+    "PHAN_BIET": 3,
+    "PHAN_BIET_NGHIA": 12
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "nguonDieuKien": {
+    "nhom:8207:ct:16#1": "(4) Các dụng cụ để tarô hoặc ren như mũi tarô, bàn ren và hộp ren."
+   },
+   "kichThuoc": 8056
+  },
+  "8:820750": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 820750",
+   "nut": "bieu:820750",
+   "duongDan": [
+    "bieu:82",
+    "bieu:8207",
+    "bieu:820750"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:82075000",
+     "chu": "- Dụng cụ để khoan, trừ các loại để khoan đá",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), tools for drilling (other than rock)",
+     "dieuKien": [
+      "Dụng cụ có dùng để khoan (trừ các loại để khoan đá) không? [mô tả: nhom:8207:ct:17#1]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 12,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:29",
+       "cauDau": "(b) Các loại lưỡi cưa (nhóm 82.02)."
+      },
+      {
+       "id": "nhom:8207:ct:30",
+       "cauDau": "(c) Lưỡi bào và các bộ phận tương tự của dụng cụ (nhóm 82.05)."
+      },
+      {
+       "id": "nhom:8207:ct:31",
+       "cauDau": "(d) Dao và lưỡi cắt dùng cho máy hoặc các dụng cụ cơ khí (nhóm 82.08)."
+      },
+      {
+       "id": "nhom:8207:ct:32",
+       "cauDau": "(e) Đĩa cán, chọp và các bộ phận tương tự của các dụng cụ chưa lắp ráp, làm bằng gốm kim loại (nhóm 82.09)"
+      },
+      {
+       "id": "nhom:8207:ct:33",
+       "cauDau": "(f) Máy đùn ép sợi để đùn ra sợi nhân tạo (nhóm 84.48)."
+      },
+      {
+       "id": "chuong:82:cg:2",
+       "cauDau": "2. Các bộ phận bằng kim loại cơ bản của các sản phẩm thuộc Chương này được phân loại theo các sản phẩm đó, trừ các bộ p…"
+      },
+      {
+       "id": "nhom:8207:ct:34",
+       "cauDau": "(g) Bộ phần kẹp dụng cụ của máy cơ khí hoặc dụng cụ cầm tay, bộ phận tự mở (nhóm 84.66)."
+      },
+      {
+       "id": "nhom:8207:ct:35",
+       "cauDau": "(h) Khuôn để kéo sợi thuỷ tinh (nhóm 84.75)."
+      },
+      {
+       "id": "chuong:82:kq:18",
+       "cauDau": "(a) Các dụng cụ, kéo và các bộ dụng cụ cắt khác thuộc loại được sử dụng như các thiết bị hoặc dụng cụ dùng cho ngành y,…"
+      },
+      {
+       "id": "nhom:8207:ct:36",
+       "cauDau": "(ij) Ban chải (kim loại hoặc không) được sử dụng như những bộ phận của máy) (nhóm 96.03)."
+      },
+      {
+       "id": "nhom:8207:ct:28",
+       "cauDau": "(a) Đĩa đánh bóng, bánh xe và các dụng cụ khác có các bộ phận vận hành bằng cao su, da, nỉ..."
+      },
+      {
+       "id": "nhom:8207:ct:11",
+       "cauDau": "Nhóm này còn bao gồm các dụng cụ có bộ phận làm việc bằng kim loại cơ bản gắn hoặc bọc bằng vật liệu chịu mòn miễn là n…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:6804:ct:8",
+       "cauDau": "Tuy nhiên cũng cần lưu ý một số dụng cụ mài bị loại trừ và được xếp vào Chương 82."
+      },
+      {
+       "id": "nhom:7228:ct:5",
+       "cauDau": "Thép làm mũi khoan được làm ra bằng cách khoan xuyên qua các thỏi thép hợp kim hoặc không hợp kim, những thỏi mà sau đó…"
+      },
+      {
+       "id": "nhom:8202:ct:17",
+       "cauDau": "(b) Lưỡi cắt các chuỗi lỗ mộng (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8203:ct:13",
+       "cauDau": "(a) Kìm đục lỗ và giũa (kể cả giũa tròn) cho máy công cụ (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8205:ct:3",
+       "cauDau": "(A) Dụng cụ để khoan, rèn hoặc Taro như dụng cụ soi lỗ, khoan lỗ (Kể cả các kiểu bánh cóc) khoan tỳ ngực và khoan tay;"
+      },
+      {
+       "id": "nhom:8431:ct:23",
+       "cauDau": "(g) Choòng, đục, mũi khoan đá, ống khoan lõi, mũi khoan và các dụng cụ khoan hoặc hàn tương tự (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8480:ct:5",
+       "cauDau": "Nói chung, chức năng chủ yếu của khuôn là duy trì vật liệu theo hình dạng được thiết kế trước;"
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 36,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:1",
+       "cauDau": "Trong khi (trừ một số ngoại lệ như lưỡi cưa máy) những nhóm trước thuộc Chương này áp dụng cho các dụng cụ bằng tay để …"
+      },
+      {
+       "id": "nhom:8207:ct:2",
+       "cauDau": "(A) Các dụng cụ cầm tay, có hoặc không có động cơ (Ví dụ khoan tay, khoan tay, bàn ren),"
+      },
+      {
+       "id": "nhom:8207:ct:3",
+       "cauDau": "(B) Dụng cụ cơ khí thuộc từ nhóm 84.57 đến nhóm 84.65 hoặc thuộc nhóm 84.79 theo phần chú giải 7 thuộc Chương 84,"
+      },
+      {
+       "id": "nhom:8207:ct:4",
+       "cauDau": "(C) Các dụng cụ thuộc nhóm 84.67,"
+      },
+      {
+       "id": "nhom:8207:ct:5",
+       "cauDau": "dùng để ép nghiền, dập, đục lỗ, tarô, ren, khoan, doa, chuốt, cán, gia công răng, cán, tiện hay kéo..."
+      },
+      {
+       "id": "nhom:8207:ct:6",
+       "cauDau": "Nhóm này cũng có các dụng cụ sử dụng để khoan đá hoặc máy khoan đất nhóm 84.30."
+      },
+      {
+       "id": "nhom:8207:ct:7",
+       "cauDau": "Khuôn dập, đục lỗ, khoan và các dụng cụ thay thế được khác dùng cho các loại máy móc và cộng cụ trừ các dụng cụ riêng b…"
+      },
+      {
+       "id": "nhom:8207:ct:8",
+       "cauDau": "Các dụng cụ thuộc nhóm này có thể hoặc ở dạng đơn nhất hoặc ở dạng dạng tổ hợp (phức hợp)"
+      },
+      {
+       "id": "nhom:8207:ct:9",
+       "cauDau": "Dụng cụ đơn nhất được làm toàn từ một chất liệu, thường làm bằng hợp kim thép hoặc bằng thép các bon cao."
+      },
+      {
+       "id": "nhom:8207:ct:10",
+       "cauDau": "Dụng cụ phức hợp bao gồm một hoặc nhiều bộ phận làm việc làm bằng kim loại cơ bản, cacbua kim loại, hoặc bằng gốm kim l…"
+      },
+      {
+       "id": "nhom:8207:ct:12",
+       "cauDau": "Các dụng cụ được phân loại trong nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:8207:ct:13",
+       "cauDau": "(1) Dụng cụ khoan đá hoặc khoan đào đất, kể cả các dụng cụ đào hầm mỏ, khoan giếng dầu hoặc các dụng cụ dò sâu (Ví dụ:"
+      },
+      {
+       "id": "nhom:8207:ct:14",
+       "cauDau": "(2) Khuôn kéo hoặc ép đùn kim loại, kể cả đĩa kéo."
+      },
+      {
+       "id": "nhom:8207:ct:15",
+       "cauDau": "(3) Các dụng cụ để ép, dập hoặc đục lỗ, kể cả các lỗ và khuôn để ép nguội hoặc dập các tấm kim loại, khuôn rèn hoặc khu…"
+      },
+      {
+       "id": "nhom:8207:ct:16",
+       "cauDau": "(4) Các dụng cụ để tarô hoặc ren như mũi tarô, bàn ren và hộp ren."
+      },
+      {
+       "id": "nhom:8207:ct:17",
+       "cauDau": "(5) Các dụng cụ khoan trừ khoan đá, kể cả các mũi khoan (khoan xoắn hoặc trôn ốc, mũi khoan giữa,...) mũi khoan tay..."
+      },
+      {
+       "id": "nhom:8207:ct:18",
+       "cauDau": "(6) Dụng cụ để doa hoặc chuốt, kể cả việc xoáy rộng"
+      },
+      {
+       "id": "nhom:8207:ct:19",
+       "cauDau": "(7) Dụng cụ để phay."
+      },
+      {
+       "id": "nhom:8207:ct:20",
+       "cauDau": "(8) Dụng cụ để tiện."
+      },
+      {
+       "id": "nhom:8207:ct:21",
+       "cauDau": "(9) Các dụng cụ có thể tháo lắp, thay thế được khác, ví dụ:"
+      },
+      {
+       "id": "nhom:8207:ct:22",
+       "cauDau": "(a) Các dụng cụ để dùng cho việc làm nhẵn bóng, dụng cụ máy bào phẳng, dụng cụ cắt rãnh, dụng cụ rà, dụng cụ điều chỉnh."
+      }
+     ],
+     "conLai": 15
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:phan:XV:1",
+       "cauDau": "CÁCH ĐO LƯỜNG CÁC ỐNG Liên quan đến việc đo lường các ống (hình tròn, hình vuông hoặc hình chữ nhật,…) áp dụng khái niệ…"
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 79,
+    "CHU_GIAI_CHUONG": 26,
+    "NHAC_TOI": 3,
+    "PHAN_BIET": 3,
+    "PHAN_BIET_NGHIA": 12
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "nguonDieuKien": {
+    "nhom:8207:ct:17#1": "(5) Các dụng cụ khoan trừ khoan đá, kể cả các mũi khoan (khoan xoắn hoặc trôn ốc, mũi khoan giữa,...) mũi khoan tay..."
+   },
+   "kichThuoc": 8173
+  },
+  "8:820790": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 820790",
+   "nut": "bieu:820790",
+   "duongDan": [
+    "bieu:82",
+    "bieu:8207",
+    "bieu:820790"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:82079000",
+     "chu": "- Các dụng cụ có thể thay đổi được khác",
+     "en": "Tools, interchangeable; (for machine or hand tools, whether or not power-operated), for screw-driving or uses n.e.c. in heading no. 8207",
+     "dieuKien": [
+      "Hàng hóa có phải dụng cụ có thể thay đổi được thuộc phân nhóm 8207.90 không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 12,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:29",
+       "cauDau": "(b) Các loại lưỡi cưa (nhóm 82.02)."
+      },
+      {
+       "id": "nhom:8207:ct:30",
+       "cauDau": "(c) Lưỡi bào và các bộ phận tương tự của dụng cụ (nhóm 82.05)."
+      },
+      {
+       "id": "nhom:8207:ct:31",
+       "cauDau": "(d) Dao và lưỡi cắt dùng cho máy hoặc các dụng cụ cơ khí (nhóm 82.08)."
+      },
+      {
+       "id": "nhom:8207:ct:32",
+       "cauDau": "(e) Đĩa cán, chọp và các bộ phận tương tự của các dụng cụ chưa lắp ráp, làm bằng gốm kim loại (nhóm 82.09)"
+      },
+      {
+       "id": "nhom:8207:ct:33",
+       "cauDau": "(f) Máy đùn ép sợi để đùn ra sợi nhân tạo (nhóm 84.48)."
+      },
+      {
+       "id": "chuong:82:cg:2",
+       "cauDau": "2. Các bộ phận bằng kim loại cơ bản của các sản phẩm thuộc Chương này được phân loại theo các sản phẩm đó, trừ các bộ p…"
+      },
+      {
+       "id": "nhom:8207:ct:34",
+       "cauDau": "(g) Bộ phần kẹp dụng cụ của máy cơ khí hoặc dụng cụ cầm tay, bộ phận tự mở (nhóm 84.66)."
+      },
+      {
+       "id": "nhom:8207:ct:35",
+       "cauDau": "(h) Khuôn để kéo sợi thuỷ tinh (nhóm 84.75)."
+      },
+      {
+       "id": "chuong:82:kq:18",
+       "cauDau": "(a) Các dụng cụ, kéo và các bộ dụng cụ cắt khác thuộc loại được sử dụng như các thiết bị hoặc dụng cụ dùng cho ngành y,…"
+      },
+      {
+       "id": "nhom:8207:ct:36",
+       "cauDau": "(ij) Ban chải (kim loại hoặc không) được sử dụng như những bộ phận của máy) (nhóm 96.03)."
+      },
+      {
+       "id": "nhom:8207:ct:28",
+       "cauDau": "(a) Đĩa đánh bóng, bánh xe và các dụng cụ khác có các bộ phận vận hành bằng cao su, da, nỉ..."
+      },
+      {
+       "id": "nhom:8207:ct:11",
+       "cauDau": "Nhóm này còn bao gồm các dụng cụ có bộ phận làm việc bằng kim loại cơ bản gắn hoặc bọc bằng vật liệu chịu mòn miễn là n…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:6804:ct:8",
+       "cauDau": "Tuy nhiên cũng cần lưu ý một số dụng cụ mài bị loại trừ và được xếp vào Chương 82."
+      },
+      {
+       "id": "nhom:7228:ct:5",
+       "cauDau": "Thép làm mũi khoan được làm ra bằng cách khoan xuyên qua các thỏi thép hợp kim hoặc không hợp kim, những thỏi mà sau đó…"
+      },
+      {
+       "id": "nhom:8202:ct:17",
+       "cauDau": "(b) Lưỡi cắt các chuỗi lỗ mộng (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8203:ct:13",
+       "cauDau": "(a) Kìm đục lỗ và giũa (kể cả giũa tròn) cho máy công cụ (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8205:ct:3",
+       "cauDau": "(A) Dụng cụ để khoan, rèn hoặc Taro như dụng cụ soi lỗ, khoan lỗ (Kể cả các kiểu bánh cóc) khoan tỳ ngực và khoan tay;"
+      },
+      {
+       "id": "nhom:8431:ct:23",
+       "cauDau": "(g) Choòng, đục, mũi khoan đá, ống khoan lõi, mũi khoan và các dụng cụ khoan hoặc hàn tương tự (nhóm 82.07)."
+      },
+      {
+       "id": "nhom:8480:ct:5",
+       "cauDau": "Nói chung, chức năng chủ yếu của khuôn là duy trì vật liệu theo hình dạng được thiết kế trước;"
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 36,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:1",
+       "cauDau": "Trong khi (trừ một số ngoại lệ như lưỡi cưa máy) những nhóm trước thuộc Chương này áp dụng cho các dụng cụ bằng tay để …"
+      },
+      {
+       "id": "nhom:8207:ct:2",
+       "cauDau": "(A) Các dụng cụ cầm tay, có hoặc không có động cơ (Ví dụ khoan tay, khoan tay, bàn ren),"
+      },
+      {
+       "id": "nhom:8207:ct:3",
+       "cauDau": "(B) Dụng cụ cơ khí thuộc từ nhóm 84.57 đến nhóm 84.65 hoặc thuộc nhóm 84.79 theo phần chú giải 7 thuộc Chương 84,"
+      },
+      {
+       "id": "nhom:8207:ct:4",
+       "cauDau": "(C) Các dụng cụ thuộc nhóm 84.67,"
+      },
+      {
+       "id": "nhom:8207:ct:5",
+       "cauDau": "dùng để ép nghiền, dập, đục lỗ, tarô, ren, khoan, doa, chuốt, cán, gia công răng, cán, tiện hay kéo..."
+      },
+      {
+       "id": "nhom:8207:ct:6",
+       "cauDau": "Nhóm này cũng có các dụng cụ sử dụng để khoan đá hoặc máy khoan đất nhóm 84.30."
+      },
+      {
+       "id": "nhom:8207:ct:7",
+       "cauDau": "Khuôn dập, đục lỗ, khoan và các dụng cụ thay thế được khác dùng cho các loại máy móc và cộng cụ trừ các dụng cụ riêng b…"
+      },
+      {
+       "id": "nhom:8207:ct:8",
+       "cauDau": "Các dụng cụ thuộc nhóm này có thể hoặc ở dạng đơn nhất hoặc ở dạng dạng tổ hợp (phức hợp)"
+      },
+      {
+       "id": "nhom:8207:ct:9",
+       "cauDau": "Dụng cụ đơn nhất được làm toàn từ một chất liệu, thường làm bằng hợp kim thép hoặc bằng thép các bon cao."
+      },
+      {
+       "id": "nhom:8207:ct:10",
+       "cauDau": "Dụng cụ phức hợp bao gồm một hoặc nhiều bộ phận làm việc làm bằng kim loại cơ bản, cacbua kim loại, hoặc bằng gốm kim l…"
+      },
+      {
+       "id": "nhom:8207:ct:12",
+       "cauDau": "Các dụng cụ được phân loại trong nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:8207:ct:13",
+       "cauDau": "(1) Dụng cụ khoan đá hoặc khoan đào đất, kể cả các dụng cụ đào hầm mỏ, khoan giếng dầu hoặc các dụng cụ dò sâu (Ví dụ:"
+      },
+      {
+       "id": "nhom:8207:ct:14",
+       "cauDau": "(2) Khuôn kéo hoặc ép đùn kim loại, kể cả đĩa kéo."
+      },
+      {
+       "id": "nhom:8207:ct:15",
+       "cauDau": "(3) Các dụng cụ để ép, dập hoặc đục lỗ, kể cả các lỗ và khuôn để ép nguội hoặc dập các tấm kim loại, khuôn rèn hoặc khu…"
+      },
+      {
+       "id": "nhom:8207:ct:16",
+       "cauDau": "(4) Các dụng cụ để tarô hoặc ren như mũi tarô, bàn ren và hộp ren."
+      },
+      {
+       "id": "nhom:8207:ct:17",
+       "cauDau": "(5) Các dụng cụ khoan trừ khoan đá, kể cả các mũi khoan (khoan xoắn hoặc trôn ốc, mũi khoan giữa,...) mũi khoan tay..."
+      },
+      {
+       "id": "nhom:8207:ct:18",
+       "cauDau": "(6) Dụng cụ để doa hoặc chuốt, kể cả việc xoáy rộng"
+      },
+      {
+       "id": "nhom:8207:ct:19",
+       "cauDau": "(7) Dụng cụ để phay."
+      },
+      {
+       "id": "nhom:8207:ct:20",
+       "cauDau": "(8) Dụng cụ để tiện."
+      },
+      {
+       "id": "nhom:8207:ct:21",
+       "cauDau": "(9) Các dụng cụ có thể tháo lắp, thay thế được khác, ví dụ:"
+      },
+      {
+       "id": "nhom:8207:ct:22",
+       "cauDau": "(a) Các dụng cụ để dùng cho việc làm nhẵn bóng, dụng cụ máy bào phẳng, dụng cụ cắt rãnh, dụng cụ rà, dụng cụ điều chỉnh."
+      }
+     ],
+     "conLai": 15
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:phan:XV:1",
+       "cauDau": "CÁCH ĐO LƯỜNG CÁC ỐNG Liên quan đến việc đo lường các ống (hình tròn, hình vuông hoặc hình chữ nhật,…) áp dụng khái niệ…"
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 79,
+    "CHU_GIAI_CHUONG": 26,
+    "NHAC_TOI": 3,
+    "PHAN_BIET": 3,
+    "PHAN_BIET_NGHIA": 12
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "kichThuoc": 8039
+  },
+  "4:8208": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:8208",
+     "chu": "Dao và lưỡi cắt, dùng cho máy hoặc dụng cụ cơ khí"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 4,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:31",
+       "nguyenVan": "(d) Dao và lưỡi cắt dùng cho máy hoặc các dụng cụ cơ khí (nhóm 82.08)."
+      }
+     ],
+     "conLai": 3
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 60,
+    "CHU_GIAI_CHUONG": 25,
+    "NHAC_TOI": 5,
+    "DUOC_NHAC": 9,
+    "CHU_GIAI_NHOM": 12,
+    "SEN": 1,
+    "PHAN_BIET": 2,
+    "PHAN_BIET_NGHIA": 5
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "phan:XV",
+     "nhom": [
+      "bieu:8208"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:a": "(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.10, 32.12, 32.13 hoặc 32.15);",
+      "phan:XV:cg:1:b": "(b) Hợp kim ferro-xeri hoặc các hợp kim tự cháy khác (nhóm 36.06);",
+      "phan:XV:cg:1:c": "(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc nhóm 65.06 hoặc 65.07;",
+      "phan:XV:cg:1:d": "(d) Khung ô hoặc các sản phẩm khác thuộc nhóm 66.03;",
+      "phan:XV:cg:1:e": "(e) Hàng hóa thuộc Chương 71 (ví dụ, hợp kim kim loại quý, kim loại cơ bản dát phủ kim loại quý, đồ trang sức làm bằng chất liệu khác);",
+      "phan:XV:cg:1:f": "(f) Các sản phẩm thuộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);",
+      "phan:XV:cg:1:g": "(g) Đường ray đường sắt hoặc đường ray tàu điện đã được lắp ráp (nhóm 86.08) hoặc các sản phẩm khác thuộc Phần XVII (xe, tàu và thuyền, phương tiện bay);",
+      "phan:XV:cg:1:h": "(h) Dụng cụ hoặc thiết bị phụ tùng thuộc Phần XVIII, kể cả dây cót của đồng hồ cá nhân hoặc đồng hồ thời gian khác;",
+      "phan:XV:cg:1:ij": "(ij) Các viên chì nhỏ được chế tạo để sản xuất đạn dược (nhóm 93.06) hoặc các sản phẩm khác thuộc Phần XIX (vũ khí và đạn dược);",
+      "phan:XV:cg:1:k": "(k) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất, khung nệm, đèn (luminaires) và bộ đèn, biển hiệu được chiếu sáng, nhà lắp ghép);",
+      "phan:XV:cg:1:l": "(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao);",
+      "phan:XV:cg:1:m": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các sản phẩm tương tự hoặc các sản phẩm khác thuộc Chương 96 (các mặt hàng khác); hoặc",
+      "phan:XV:cg:1:n": "(n) Các sản phẩm thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật).",
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và"
+     }
+    },
+    {
+     "goc": "chuong:82",
+     "nhom": [
+      "bieu:8208"
+     ],
+     "cau": {
+      "chuong:82:cg:2": "2. Các bộ phận bằng kim loại cơ bản của các sản phẩm thuộc Chương này được phân loại theo các sản phẩm đó, trừ các bộ phận được chi tiết riêng và tay cầm cho các loại dụng cụ cầm tay (nhóm 84.66).\nTuy nhiên, các bộ phận có công dụng chung nêu trong Chú giải 2 Phần XV được loại trừ khỏi Chương này trong mọi trường hợp.\nĐầu, lưỡi dao và lưỡi cắt của máy cạo râu dùng điện hoặc tông đơ cắt tóc dùng điện được xếp vào nhóm 85.10."
+     }
+    },
+    {
+     "goc": "nhom:8208",
+     "nhom": [
+      "bieu:8208"
+     ],
+     "cau": {
+      "nhom:8208:ct:1": "Nhóm này áp dụng cho các loại dao chưa lắp hoặc các lưỡi cắt có hình chữ nhật, hình tròn hoặc hình dạng khác, dùng cho các máy móc hoặc thiết bị cơ khí. Tuy vậy nhóm này không bao gồm các lưỡi cắt hoặc dao của các dụng cụ cầm tay thuộc nhóm 82.01 đến 82.05 (ví dụ: lưỡi bào)."
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "chuong:82:cg:2"
+     ],
+     "cau": {
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:71",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:e"
+     ],
+     "cau": {
+      "chuong:71:cg:3": "3. Chương này không bao gồm:",
+      "chuong:71:cg:3:k#1": "(k) Những sản phẩm dùng để mài mòn thuộc nhóm 68.04 hoặc 68.05 hoặc Chương 82, có chứa bụi hoặc bột đá quý hoặc đá bán quý (tự nhiên hoặc tổng hợp); ",
+      "chuong:71:cg:3:k#2": "các sản phẩm thuộc Chương 82 có bộ phận làm việc bằng đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo); "
+     }
+    },
+    {
+     "den": "phan:XVI",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:f"
+     ],
+     "cau": {
+      "phan:XVI:cg:1": "1. Phần này không bao gồm:",
+      "phan:XVI:cg:1:c": "(c) Ống chỉ, trục cuốn, ống lõi sợi con, lõi ống sợi, lõi ống côn, lõi guồng hoặc các loại lõi tương tự, bằng vật liệu bất kỳ (ví dụ, Chương 39, 40, 44 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:d": "(d) Thẻ đục lỗ dùng cho máy Jacquard hoặc các máy tương tự (ví dụ, Chương 39 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:g": "(g) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVI:cg:1:ij": "(ij) Đai liên tục bằng dây hoặc dải kim loại (Phần XV);",
+      "phan:XVI:cg:1:k": "(k) Các sản phẩm thuộc Chương 82 hoặc 83;",
+      "phan:XVI:cg:1:o#1": "(o) Các dụng cụ có thể thay đổi thuộc nhóm 82.07 hoặc bàn chải sử dụng như các bộ phận của máy (nhóm 96.03); "
+     }
+    },
+    {
+     "den": "phan:XVII",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:g"
+     ],
+     "cau": {
+      "phan:XVII:cg:2": "2. Khái niệm \"bộ phận\" và \"bộ phận và phụ kiện\" không áp dụng cho các sản phẩm sau đây, dù chúng có hoặc không được nhận biết như những bộ phận dùng cho hàng hoá thuộc Phần này:",
+      "phan:XVII:cg:2:b": "(b) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVII:cg:2:c": "(c) Các mặt hàng thuộc Chương 82 (dụng cụ các loại);"
+     }
+    },
+    {
+     "den": "chuong:94",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:k"
+     ],
+     "cau": {
+      "chuong:94:cg:1": "1. Chương này không bao gồm:",
+      "chuong:94:cg:1:d": "(d) Các bộ phận có công dụng chung như đã định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các loại hàng hóa tương tự bằng plastic (Chương 39), hoặc két an toàn thuộc nhóm 83.03;"
+     }
+    }
+   ],
+   "chuGiaiDichConLai": [
+    "chuong:95",
+    "chuong:96"
+   ],
+   "kichThuoc": 10332
+  },
+  "6:8208": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 8208",
+   "nut": "bieu:8208",
+   "duongDan": [
+    "bieu:82",
+    "bieu:8208"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:820810",
+     "chu": "- Để gia công kim loại",
+     "en": "Tools; knives and cutting blades, for machines or for mechanical appliances, for metal working",
+     "dieuKien": [
+      "Dao hoặc lưỡi cắt có dùng để gia công kim loại không? [mô tả: nhom:8208:ct:3#1]"
+     ]
+    },
+    {
+     "id": "bieu:820820",
+     "chu": "- Để gia công gỗ",
+     "en": "Tools; knives and cutting blades, for wood working machines or mechanical appliances",
+     "dieuKien": [
+      "Dao hoặc lưỡi cắt có dùng để gia công gỗ không? [mô tả: nhom:8208:ct:6#1]"
+     ]
+    },
+    {
+     "id": "bieu:820830",
+     "chu": "- Dùng cho dụng cụ nhà bếp hoặc cho máy dùng trong công nghiệp thực phẩm",
+     "en": "Tools; knives and cutting blades, for kitchen appliances or for machines used by the food industry",
+     "dieuKien": [
+      "Dao hoặc lưỡi cắt có dùng cho dụng cụ nhà bếp hoặc máy trong công nghiệp thực phẩm không? [mô tả: nhom:8208:ct:9#1]"
+     ]
+    },
+    {
+     "id": "bieu:820840",
+     "chu": "- Dùng cho máy nông nghiệp, làm vườn hoặc lâm nghiệp",
+     "en": "Tools; knives and cutting blades, for agricultural, horticultural or forestry machines or mechanical appliances",
+     "dieuKien": [
+      "Dao hoặc lưỡi cắt có dùng cho máy nông nghiệp, làm vườn hoặc lâm nghiệp không? [mô tả: nhom:8208:ct:10#1]"
+     ]
+    },
+    {
+     "id": "bieu:820890",
+     "chu": "- Loại khác",
+     "en": "Tools; knives and cutting blades, for machines or mechanical appliances, n.e.c. in heading no. 8208"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 79,
+     "muc": [
+      {
+       "id": "phan:XV:cg:1",
+       "cauDau": "1. Phần này không bao gồm:"
+      },
+      {
+       "id": "phan:XV:cg:1:a",
+       "cauDau": "(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.…"
+      }
+     ],
+     "conLai": 77
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:8208:ct:1",
+       "cauDau": "Nhóm này áp dụng cho các loại dao chưa lắp hoặc các lưỡi cắt có hình chữ nhật, hình tròn hoặc hình dạng khác, dùng cho …"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 4,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:31",
+       "cauDau": "(d) Dao và lưỡi cắt dùng cho máy hoặc các dụng cụ cơ khí (nhóm 82.08)."
+      },
+      {
+       "id": "nhom:8211:ct:1",
+       "cauDau": "Nhóm này bao gồm các loại dao có lưỡi cắt, có răng cưa hoặc không, trừ loại dao thuộc nhóm 82.08, các dụng cụ nhất định…"
+      },
+      {
+       "id": "nhom:8439:ct:47",
+       "cauDau": "(d) Dao máy hoặc lưỡi dao cắt (nhóm 82.08)."
+      },
+      {
+       "id": "nhom:8440:ct:23",
+       "cauDau": "(b) Dao của máy cắt (nhóm 82.08)."
+      }
+     ]
+    },
+    {
+     "buoc": "NHAC_TOI",
+     "tong": 5,
+     "muc": [
+      {
+       "id": "bieu:8201",
+       "cauDau": "Tuy vậy nhóm này không bao gồm các lưỡi cắt hoặc dao của các dụng cụ cầm tay thuộc nhóm 82.01 đến 82.05 (ví dụ:"
+      },
+      {
+       "id": "bieu:8202",
+       "cauDau": "Tuy vậy nhóm này không bao gồm các lưỡi cắt hoặc dao của các dụng cụ cầm tay thuộc nhóm 82.01 đến 82.05 (ví dụ:"
+      },
+      {
+       "id": "bieu:8203",
+       "cauDau": "Tuy vậy nhóm này không bao gồm các lưỡi cắt hoặc dao của các dụng cụ cầm tay thuộc nhóm 82.01 đến 82.05 (ví dụ:"
+      },
+      {
+       "id": "bieu:8204",
+       "cauDau": "Tuy vậy nhóm này không bao gồm các lưỡi cắt hoặc dao của các dụng cụ cầm tay thuộc nhóm 82.01 đến 82.05 (ví dụ:"
+      },
+      {
+       "id": "bieu:8205",
+       "cauDau": "Tuy vậy nhóm này không bao gồm các lưỡi cắt hoặc dao của các dụng cụ cầm tay thuộc nhóm 82.01 đến 82.05 (ví dụ:"
+      }
+     ]
+    },
+    {
+     "buoc": "DUOC_NHAC",
+     "tong": 9,
+     "muc": [
+      {
+       "id": "chuong:82:kq:6",
+       "cauDau": "(C) Các dụng cụ có thể tháo lắp thay thế được dùng cho các dụng cụ cầm tay, dùng cho các máy công cụ hoặc dùng cho các …"
+      },
+      {
+       "id": "chuong:82:kq:16",
+       "cauDau": "Bộ dao kéo và các mặt hàng khác được phân loại trong nhóm 82.08 tới 82.15 có thể gắn đầu tỉa nhỏ bằng kim loại quý hoặc…"
+      },
+      {
+       "id": "nhom:8436:ct:28",
+       "cauDau": "(a) Những lưỡi dao hoặc dao cắt cho máy thái củ, máy cắt rơm, v.v.."
+      }
+     ],
+     "conLai": 6
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 13,
+     "muc": [
+      {
+       "id": "nhom:8208:ct:2",
+       "cauDau": "Nhóm này bao gồm có các loại dao hoặc lưỡi cắt:"
+      },
+      {
+       "id": "nhom:8208:ct:3",
+       "cauDau": "(1) Gia công kim loại:"
+      },
+      {
+       "id": "nhom:8208:ct:4",
+       "cauDau": "(a) Lưỡi cắt và dao để ghép chặt vào các dụng cụ của máy cắt gọt kim loại, ví dụ:"
+      },
+      {
+       "id": "nhom:8208:ct:5",
+       "cauDau": "(b) Lưỡi cắt cho máy xén hình máy chém hoặc máy cắt để cắt kim loại tấm, dây kim loại, thanh..."
+      },
+      {
+       "id": "nhom:8208:ct:6",
+       "cauDau": "(2) Để chế biến gỗ:"
+      },
+      {
+       "id": "nhom:8208:ct:7",
+       "cauDau": "(a) Lưỡi và lưỡi thép để bào hoặc dùng cho các máy chế biến gỗ tương tự"
+      },
+      {
+       "id": "nhom:8208:ct:8",
+       "cauDau": "(b) Lưỡi cho các máy cắt gỗ dán."
+      },
+      {
+       "id": "nhom:8208:ct:9",
+       "cauDau": "(3) Cho các thiết bị nhà bếp hoặc cho máy móc sử dụng trong công nghiệp thực phẩm như là các lưỡi cắt dùng cho các dụng…"
+      },
+      {
+       "id": "nhom:8208:ct:10",
+       "cauDau": "(4) Dùng cho máy nông nghiệp, làm vườn và lâm nghiệp Ví dụ:"
+      },
+      {
+       "id": "nhom:8208:ct:11",
+       "cauDau": "(5) Cho các máy móc khác và các dụng cụ cơ khí như:"
+      },
+      {
+       "id": "nhom:8208:ct:12",
+       "cauDau": "(a) Lưỡi cắt và dao cắt, kể cả lưỡi cắt hình cung hoặc lưỡi cắt có hình vòng bít dùng cho các loại máy móc sử dụng tron…"
+      },
+      {
+       "id": "nhom:8208:ct:13",
+       "cauDau": "(b) Lưỡi cắt và dao cắt dùng cho máy móc để xén giấy, hàng dệt, nhựa...;"
+      }
+     ],
+     "conLai": 1
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:phan:XV:1",
+       "cauDau": "CÁCH ĐO LƯỜNG CÁC ỐNG Liên quan đến việc đo lường các ống (hình tròn, hình vuông hoặc hình chữ nhật,…) áp dụng khái niệ…"
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET_NGHIA",
+     "tong": 6,
+     "muc": [
+      {
+       "id": "nhom:8433:ct:2",
+       "cauDau": "(A) Thu hoạch hoa màu (ví dụ:"
+      },
+      {
+       "id": "bieu:8211",
+       "cauDau": "Dao có lưỡi cắt, có hoặc không có răng cưa (kể cả dao tỉa), trừ loại dao thuộc nhóm 82.08, và lưỡi của nó"
+      },
+      {
+       "id": "nhom:8433:ct:38",
+       "cauDau": "(a) Lưỡi cắt và bộ phận lưỡi của máy xén cỏ (nhóm 82.08)."
+      }
+     ],
+     "conLai": 3
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 26,
+    "PHAN_BIET": 2
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "nguonDieuKien": {
+    "nhom:8208:ct:3#1": "(1) Gia công kim loại:",
+    "nhom:8208:ct:6#1": "(2) Để chế biến gỗ:",
+    "nhom:8208:ct:9#1": "(3) Cho các thiết bị nhà bếp hoặc cho máy móc sử dụng trong công nghiệp thực phẩm như là các lưỡi cắt dùng cho các dụng cụ hoặc máy móc sử dụng trong việc trong nhà, hoặc của người hàng thịt, người bán bánh, sử dụng chún…",
+    "nhom:8208:ct:10#1": "(4) Dùng cho máy nông nghiệp, làm vườn và lâm nghiệp Ví dụ: lưỡi cắt và dao cắt cho máy đào rễ, máy cắt rơm rạ... hoặc các lưỡi dùng cho máy cắt cỏ, lưỡi hái và các đoạn của lưỡi cắt dùng cho máy gặt và máy thu hoạch. "
+   },
+   "kichThuoc": 8178
+  },
+  "8:820890": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 820890",
+   "nut": "bieu:820890",
+   "duongDan": [
+    "bieu:82",
+    "bieu:8208",
+    "bieu:820890"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:82089000",
+     "chu": "- Loại khác",
+     "en": "Tools; knives and cutting blades, for machines or mechanical appliances, n.e.c. in heading no. 8208"
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 79,
+     "muc": [
+      {
+       "id": "phan:XV:cg:1",
+       "cauDau": "1. Phần này không bao gồm:"
+      },
+      {
+       "id": "phan:XV:cg:1:a",
+       "cauDau": "(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.…"
+      },
+      {
+       "id": "phan:XV:cg:1:b",
+       "cauDau": "(b) Hợp kim ferro-xeri hoặc các hợp kim tự cháy khác (nhóm 36.06);"
+      },
+      {
+       "id": "phan:XV:cg:1:c",
+       "cauDau": "(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc nhóm 65.06 hoặc 65.07;"
+      },
+      {
+       "id": "phan:XV:cg:1:d",
+       "cauDau": "(d) Khung ô hoặc các sản phẩm khác thuộc nhóm 66.03;"
+      },
+      {
+       "id": "phan:XV:cg:1:e",
+       "cauDau": "(e) Hàng hóa thuộc Chương 71 (ví dụ, hợp kim kim loại quý, kim loại cơ bản dát phủ kim loại quý, đồ trang sức làm bằng …"
+      },
+      {
+       "id": "phan:XV:cg:1:f",
+       "cauDau": "(f) Các sản phẩm thuộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);"
+      },
+      {
+       "id": "phan:XV:cg:1:g",
+       "cauDau": "(g) Đường ray đường sắt hoặc đường ray tàu điện đã được lắp ráp (nhóm 86.08) hoặc các sản phẩm khác thuộc Phần XVII (xe…"
+      },
+      {
+       "id": "phan:XV:cg:1:h",
+       "cauDau": "(h) Dụng cụ hoặc thiết bị phụ tùng thuộc Phần XVIII, kể cả dây cót của đồng hồ cá nhân hoặc đồng hồ thời gian khác;"
+      },
+      {
+       "id": "phan:XV:cg:1:ij",
+       "cauDau": "(ij) Các viên chì nhỏ được chế tạo để sản xuất đạn dược (nhóm 93.06) hoặc các sản phẩm khác thuộc Phần XIX (vũ khí và đ…"
+      },
+      {
+       "id": "phan:XV:cg:1:k",
+       "cauDau": "(k) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất, khung nệm, đèn (luminaires) và bộ đèn, biển hiệu được chiếu sáng,…"
+      },
+      {
+       "id": "phan:XV:cg:1:l",
+       "cauDau": "(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao);"
+      },
+      {
+       "id": "phan:XV:cg:1:m",
+       "cauDau": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba c…"
+      },
+      {
+       "id": "phan:XV:cg:1:n",
+       "cauDau": "(n) Các sản phẩm thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật)."
+      },
+      {
+       "id": "phan:XV:cg:2",
+       "cauDau": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:"
+      },
+      {
+       "id": "phan:XV:cg:2:a",
+       "cauDau": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, t…"
+      },
+      {
+       "id": "phan:XV:cg:2:b",
+       "cauDau": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.…"
+      },
+      {
+       "id": "phan:XV:cg:2:c",
+       "cauDau": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06."
+      },
+      {
+       "id": "phan:XV:cg:2:ket",
+       "cauDau": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chươ…"
+      },
+      {
+       "id": "phan:XV:cg:3",
+       "cauDau": "3. Trong Danh mục này, khái niệm “kim loại cơ bản” có nghĩa là:"
+      },
+      {
+       "id": "phan:XV:cg:4",
+       "cauDau": "4. Trong Danh mục này, khái niệm “gốm kim loại” chỉ các sản phẩm có sự kết hợp dị thể của một thành phần kim loại và mộ…"
+      },
+      {
+       "id": "phan:XV:cg:5",
+       "cauDau": "5. Việc phân loại các hợp kim (trừ hợp kim fero và các hợp kim chủ như đã được xác định trong Chương 72 và 74):"
+      },
+      {
+       "id": "phan:XV:cg:5:a",
+       "cauDau": "(a) Một hợp kim cấu thành từ các kim loại cơ bản được phân loại vào nhóm hợp kim của kim loại có hàm lượng trội hơn so …"
+      },
+      {
+       "id": "phan:XV:cg:5:b",
+       "cauDau": "(b) Một hợp kim mà thành phần gồm các kim loại cơ bản thuộc Phần này và các nguyên tố không thuộc Phần này thì hợp kim …"
+      },
+      {
+       "id": "phan:XV:cg:5:c",
+       "cauDau": "(c) Trong Phần này khái niệm \"hợp kim\" kể cả hỗn hợp bột kim loại thiêu kết, hỗn hợp dị thể trộn kỹ thu được bằng cách …"
+      }
+     ],
+     "conLai": 54
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:8208:ct:1",
+       "cauDau": "Nhóm này áp dụng cho các loại dao chưa lắp hoặc các lưỡi cắt có hình chữ nhật, hình tròn hoặc hình dạng khác, dùng cho …"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 4,
+     "muc": [
+      {
+       "id": "nhom:8207:ct:31",
+       "cauDau": "(d) Dao và lưỡi cắt dùng cho máy hoặc các dụng cụ cơ khí (nhóm 82.08)."
+      },
+      {
+       "id": "nhom:8211:ct:1",
+       "cauDau": "Nhóm này bao gồm các loại dao có lưỡi cắt, có răng cưa hoặc không, trừ loại dao thuộc nhóm 82.08, các dụng cụ nhất định…"
+      },
+      {
+       "id": "nhom:8439:ct:47",
+       "cauDau": "(d) Dao máy hoặc lưỡi dao cắt (nhóm 82.08)."
+      },
+      {
+       "id": "nhom:8440:ct:23",
+       "cauDau": "(b) Dao của máy cắt (nhóm 82.08)."
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 13,
+     "muc": [
+      {
+       "id": "nhom:8208:ct:2",
+       "cauDau": "Nhóm này bao gồm có các loại dao hoặc lưỡi cắt:"
+      },
+      {
+       "id": "nhom:8208:ct:3",
+       "cauDau": "(1) Gia công kim loại:"
+      },
+      {
+       "id": "nhom:8208:ct:4",
+       "cauDau": "(a) Lưỡi cắt và dao để ghép chặt vào các dụng cụ của máy cắt gọt kim loại, ví dụ:"
+      },
+      {
+       "id": "nhom:8208:ct:5",
+       "cauDau": "(b) Lưỡi cắt cho máy xén hình máy chém hoặc máy cắt để cắt kim loại tấm, dây kim loại, thanh..."
+      },
+      {
+       "id": "nhom:8208:ct:6",
+       "cauDau": "(2) Để chế biến gỗ:"
+      },
+      {
+       "id": "nhom:8208:ct:7",
+       "cauDau": "(a) Lưỡi và lưỡi thép để bào hoặc dùng cho các máy chế biến gỗ tương tự"
+      },
+      {
+       "id": "nhom:8208:ct:8",
+       "cauDau": "(b) Lưỡi cho các máy cắt gỗ dán."
+      },
+      {
+       "id": "nhom:8208:ct:9",
+       "cauDau": "(3) Cho các thiết bị nhà bếp hoặc cho máy móc sử dụng trong công nghiệp thực phẩm như là các lưỡi cắt dùng cho các dụng…"
+      },
+      {
+       "id": "nhom:8208:ct:10",
+       "cauDau": "(4) Dùng cho máy nông nghiệp, làm vườn và lâm nghiệp Ví dụ:"
+      },
+      {
+       "id": "nhom:8208:ct:11",
+       "cauDau": "(5) Cho các máy móc khác và các dụng cụ cơ khí như:"
+      },
+      {
+       "id": "nhom:8208:ct:12",
+       "cauDau": "(a) Lưỡi cắt và dao cắt, kể cả lưỡi cắt hình cung hoặc lưỡi cắt có hình vòng bít dùng cho các loại máy móc sử dụng tron…"
+      },
+      {
+       "id": "nhom:8208:ct:13",
+       "cauDau": "(b) Lưỡi cắt và dao cắt dùng cho máy móc để xén giấy, hàng dệt, nhựa...;"
+      }
+     ],
+     "conLai": 1
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:phan:XV:1",
+       "cauDau": "CÁCH ĐO LƯỜNG CÁC ỐNG Liên quan đến việc đo lường các ống (hình tròn, hình vuông hoặc hình chữ nhật,…) áp dụng khái niệ…"
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET_NGHIA",
+     "tong": 6,
+     "muc": [
+      {
+       "id": "nhom:8433:ct:2",
+       "cauDau": "(A) Thu hoạch hoa màu (ví dụ:"
+      },
+      {
+       "id": "bieu:8211",
+       "cauDau": "Dao có lưỡi cắt, có hoặc không có răng cưa (kể cả dao tỉa), trừ loại dao thuộc nhóm 82.08, và lưỡi của nó"
+      },
+      {
+       "id": "nhom:8433:ct:38",
+       "cauDau": "(a) Lưỡi cắt và bộ phận lưỡi của máy xén cỏ (nhóm 82.08)."
+      }
+     ],
+     "conLai": 3
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 26,
+    "PHAN_BIET": 2
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng.",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "kichThuoc": 8041
+  },
+  "4:8214,9605": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:8214",
+     "chu": "Đồ dao kéo khác (ví dụ, tông đơ cắt tóc, dao pha dùng cho cửa hàng thịt hoặc làm bếp, dao bầu và dao băm, dao rọc giấy); bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)"
+    },
+    {
+     "id": "bieu:9605",
+     "chu": "Bộ đồ du lịch dùng cho vệ sinh cá nhân, bộ đồ khâu hoặc bộ đồ làm sạch giày dép hoặc quần áo"
+    }
+   ],
+   "phanBiet": [
+    {
+     "id": "C5:9605>8214:dd546fecf98d",
+     "cap": "8214-9605",
+     "noiDung": "Bộ cắt sửa móng tay, chân",
+     "trich": "Nhóm này không bao gồm bộ cắt sửa móng tay, chân (nhóm 82.14)."
+    }
+   ],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 60,
+    "CHU_GIAI_CHUONG": 33,
+    "LOAI_TRU_RA": 1,
+    "LOAI_TRU_VAO": 7,
+    "NHAC_TOI": 4,
+    "DUOC_NHAC": 16,
+    "CHU_GIAI_NHOM": 11,
+    "SEN": 1,
+    "WCO": 1,
+    "PHAN_BIET": 1,
+    "PHAN_BIET_NGHIA": 8
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "phan:XV",
+     "nhom": [
+      "bieu:8214"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:a": "(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.10, 32.12, 32.13 hoặc 32.15);",
+      "phan:XV:cg:1:b": "(b) Hợp kim ferro-xeri hoặc các hợp kim tự cháy khác (nhóm 36.06);",
+      "phan:XV:cg:1:c": "(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc nhóm 65.06 hoặc 65.07;",
+      "phan:XV:cg:1:d": "(d) Khung ô hoặc các sản phẩm khác thuộc nhóm 66.03;",
+      "phan:XV:cg:1:e": "(e) Hàng hóa thuộc Chương 71 (ví dụ, hợp kim kim loại quý, kim loại cơ bản dát phủ kim loại quý, đồ trang sức làm bằng chất liệu khác);",
+      "phan:XV:cg:1:f": "(f) Các sản phẩm thuộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);",
+      "phan:XV:cg:1:g": "(g) Đường ray đường sắt hoặc đường ray tàu điện đã được lắp ráp (nhóm 86.08) hoặc các sản phẩm khác thuộc Phần XVII (xe, tàu và thuyền, phương tiện bay);",
+      "phan:XV:cg:1:h": "(h) Dụng cụ hoặc thiết bị phụ tùng thuộc Phần XVIII, kể cả dây cót của đồng hồ cá nhân hoặc đồng hồ thời gian khác;",
+      "phan:XV:cg:1:ij": "(ij) Các viên chì nhỏ được chế tạo để sản xuất đạn dược (nhóm 93.06) hoặc các sản phẩm khác thuộc Phần XIX (vũ khí và đạn dược);",
+      "phan:XV:cg:1:k": "(k) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất, khung nệm, đèn (luminaires) và bộ đèn, biển hiệu được chiếu sáng, nhà lắp ghép);",
+      "phan:XV:cg:1:l": "(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao);",
+      "phan:XV:cg:1:m": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các sản phẩm tương tự hoặc các sản phẩm khác thuộc Chương 96 (các mặt hàng khác); hoặc",
+      "phan:XV:cg:1:n": "(n) Các sản phẩm thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật).",
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và"
+     }
+    },
+    {
+     "goc": "chuong:82",
+     "nhom": [
+      "bieu:8214"
+     ],
+     "cau": {
+      "chuong:82:cg:2": "2. Các bộ phận bằng kim loại cơ bản của các sản phẩm thuộc Chương này được phân loại theo các sản phẩm đó, trừ các bộ phận được chi tiết riêng và tay cầm cho các loại dụng cụ cầm tay (nhóm 84.66).\nTuy nhiên, các bộ phận có công dụng chung nêu trong Chú giải 2 Phần XV được loại trừ khỏi Chương này trong mọi trường hợp.\nĐầu, lưỡi dao và lưỡi cắt của máy cạo râu dùng điện hoặc tông đơ cắt tóc dùng điện được xếp vào nhóm 85.10."
+     }
+    },
+    {
+     "goc": "nhom:8214",
+     "nhom": [
+      "bieu:8214"
+     ],
+     "cau": {
+      "nhom:8214:ct:2": "(1) Dao dọc giấy, dao mở thư, dao cạo giấy, dao gọt bút chì (Kể cả các loại bỏ túi) và các lưỡi của chúng, nhưng trừ các loại máy gọt bút chì thuộc nhóm 84.72.",
+      "nhom:8214:ct:5": "Tông đơ cắt tóc dùng điện có gắn động cơ điện bên trong được phân loại ở nhóm 85.10 kéo xén cơ khí dùng để xén lông động vật, thường được gắn trên giá và được gắn với một dụng cụ chuyển tải linh hoạt được phân loại tại nhóm 84.36."
+     }
+    },
+    {
+     "goc": "chuong:96",
+     "nhom": [
+      "bieu:9605"
+     ],
+     "cau": {
+      "chuong:96:cg:1": "1. Chương này không bao gồm:",
+      "chuong:96:cg:1:a": "(a) Bút chì dùng để trang điểm (Chương 33);",
+      "chuong:96:cg:1:b": "(b) Các mặt hàng thuộc Chương 66 (ví dụ, các bộ phận của ô hoặc gậy chống);",
+      "chuong:96:cg:1:c": "(c) Đồ trang sức làm bằng chất liệu khác (nhóm 71.17);",
+      "chuong:96:cg:1:d": "(d) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "chuong:96:cg:1:e": "(e) Dao kéo hoặc các mặt hàng khác thuộc Chương 82 có cán hoặc các bộ phận khác được khảm hoặc đúc; tuy nhiên, cán hoặc các bộ phận khác được khảm hoặc đúc của các mặt hàng này được trình bày riêng lẻ thuộc nhóm 96.01 hoặc 96.02;",
+      "chuong:96:cg:1:f": "(f) Các mặt hàng thuộc Chương 90 (ví dụ, gọng kính đeo (nhóm 90.03), bút vẽ toán học (nhóm 90.17), bàn chải chuyên dùng trong nha khoa hoặc y tế, phẫu thuật hoặc thú y (nhóm 90.18));",
+      "chuong:96:cg:1:g": "(g) Các mặt hàng thuộc Chương 91 (ví dụ, vỏ đồng hồ cá nhân hoặc vỏ đồng hồ thời gian);",
+      "chuong:96:cg:1:h": "(h) Nhạc cụ hoặc bộ phận hoặc phụ kiện của chúng (Chương 92);",
+      "chuong:96:cg:1:ij": "(ij) Các mặt hàng thuộc Chương 93 (vũ khí và bộ phận của chúng);",
+      "chuong:96:cg:1:k": "(k) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất, đèn (luminaires) và bộ đèn);",
+      "chuong:96:cg:1:l": "(l) Các sản phẩm thuộc Chương 95 (đồ chơi, trò chơi, dụng cụ, thiết bị thể thao); hoặc",
+      "chuong:96:cg:1:m": "(m) Tác phẩm nghệ thuật, đồ sưu tầm hoặc đồ cổ (Chương 97)."
+     }
+    },
+    {
+     "goc": "nhom:9605",
+     "nhom": [
+      "bieu:9605"
+     ],
+     "cau": {
+      "nhom:9605:ct:6": "Nhóm này không bao gồm bộ cắt sửa móng tay, chân (nhóm 82.14)."
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "chuong:82:cg:2",
+      "chuong:96:cg:1:d"
+     ],
+     "cau": {
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    },
+    {
+     "den": "phan:XV:cg:5",
+     "tu": [
+      "phan:XV:cg:6",
+      "phan:XV:cg:7:b"
+     ],
+     "cau": {
+      "phan:XV:cg:5": "5. Việc phân loại các hợp kim (trừ hợp kim fero và các hợp kim chủ như đã được xác định trong Chương 72 và 74):",
+      "phan:XV:cg:5:a": "(a) Một hợp kim cấu thành từ các kim loại cơ bản được phân loại vào nhóm hợp kim của kim loại có hàm lượng trội hơn so với từng kim loại khác có trong hợp kim;",
+      "phan:XV:cg:5:b": "(b) Một hợp kim mà thành phần gồm các kim loại cơ bản thuộc Phần này và các nguyên tố không thuộc Phần này thì hợp kim đó sẽ được coi như hợp kim của các kim loại thuộc phần này nếu tổng khối lượng của các kim loại cơ bản đó bằng hoặc lớn hơn tổng khối lượng của các thành phần khác có mặt trong hợp kim;",
+      "phan:XV:cg:5:c": "(c) Trong Phần này khái niệm \"hợp kim\" kể cả hỗn hợp bột kim loại thiêu kết, hỗn hợp dị thể trộn kỹ thu được bằng cách nung chảy (trừ gốm kim loại), và hợp chất liên kết kim loại (thường gọi là hợp chất liên kim)."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:96",
+     "vi": "CO_UNG_VIEN",
+     "tu": [
+      "phan:XV:cg:1:m#1"
+     ],
+     "cau": {
+      "chuong:96:cg:1:e#1": "(e) Dao kéo hoặc các mặt hàng khác thuộc Chương 82 có cán hoặc các bộ phận khác được khảm hoặc đúc; ",
+      "chuong:96:cg:1:e#2": "tuy nhiên, cán hoặc các bộ phận khác được khảm hoặc đúc của các mặt hàng này được trình bày riêng lẻ thuộc nhóm 96.01 hoặc 96.02;",
+      "chuong:96:cg:4#1": "4. Các mặt hàng thuộc Chương này, trừ các nhóm từ 96.01 đến 96.06 hoặc 96.15, vẫn được phân loại vào Chương này dù có hoặc không chứa một phần hoặc toàn bộ kim loại quý hoặc kim loại dát phủ kim loại quý, ngọc trai thiên nhiên hoặc nuôi cấy, hoặc đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo). ",
+      "chuong:96:cg:4#2": "Tuy nhiên, các nhóm từ 96.01 đến 96.06 và 96.15 kể cả các mặt hàng có chứa ngọc trai thiên nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo), kim loại quý hoặc kim loại dát phủ kim loại quý nhưng những chất liệu này chỉ là thành phần phụ."
+     }
+    },
+    {
+     "den": "phan:XV",
+     "vi": "CO_UNG_VIEN",
+     "tu": [
+      "chuong:96:cg:1:d"
+     ],
+     "cau": {
+      "phan:XV:cg:1:m#1": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các sản phẩm tương tự hoặc các sản phẩm khác thuộc Chương 96 (các mặt hàng khác); ",
+      "phan:XV:cg:2:ket#2": "Theo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81.",
+      "phan:XV:cg:6": "6. Trừ khi có những yêu cầu khác, khi việc xem xét có liên quan đến bất cứ một kim loại cơ bản nào trong Danh mục này, cũng cần phải xem xét những hợp kim mà chúng được phân loại như những hợp kim của kim loại đó theo Chú giải 5 ở trên.",
+      "phan:XV:cg:7": "7. Việc phân loại các sản phẩm hỗn hợp: Trừ khi các nhóm có yêu cầu khác, các sản phẩm bằng kim loại cơ bản (kể cả các sản phẩm bằng nguyên vật liệu pha trộn được coi như sản phẩm bằng kim loại cơ bản theo các Quy tắc tổng quát giải thích việc phân loại hàng hóa) gồm hai hoặc nhiều kim loại cơ bản thì được coi như sản phẩm của kim loại cơ bản nào có hàm lượng trội hơn tính theo khối lượng so với từng kim loại khác. Theo mục đích này:",
+      "phan:XV:cg:7:b": "(b) Một hợp kim được coi như chứa toàn bộ một loại kim loại khi mà hợp kim của kim loại đó được phân loại theo Chú giải 5; và",
+      "phan:XV:cg:9": "9. Theo mục đích của các Chương từ 74 đến 76 và 78 đến 81, các khái niệm sau đây có nghĩa:",
+      "phan:XV:cg:9:a": "(a) Thanh và que Các sản phẩm được cán, ép đùn, kéo hoặc rèn, không ở dạng cuộn, có mặt cắt ngang đông đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả \"hình tròn phẳng\" và \"hình chữ nhật biến dạng\", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả \"hình chữ nhật biến dạng\") phải trên 1/10 chiều rộng. Khái niệm này cũng áp dụng cho các sản phẩm được đúc hoặc thiêu kết có cùng hình dạng và kích thước đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của các nhóm khác. Tuy nhiên, các loại que và thanh dây thuộc Chương 74 có các đầu được làm nhọn hoặc được xử lý đơn giản khác để dễ đưa vào máy cho quá trình gia công tiếp theo, ví dụ, thành thanh kéo (thanh dây) hoặc ống, được đưa vào đồng chưa gia công thuộc nhóm 74.03. Quy định này áp dụng với những sửa đổi thích hợp đối với các sản phẩm thuộc Chương 81."
+     }
+    },
+    {
+     "den": "chuong:82",
+     "vi": "CO_UNG_VIEN",
+     "tu": [
+      "chuong:96:cg:1:e#1"
+     ],
+     "cau": {
+      "chuong:82:cg:1": "1. Ngoài các mặt hàng như đèn hàn, bộ bệ rèn xách tay, các loại đá mài có lắp gá đỡ, bộ sửa móng tay hoặc móng chân, và các mặt hàng thuộc nhóm 82.09, Chương này chỉ bao gồm các sản phẩm có lưỡi, cạnh sắc, bề mặt làm việc hoặc bộ phận làm việc khác bằng:",
+      "chuong:82:cg:3": "3. Bộ gồm một hoặc nhiều dao thuộc nhóm 82.11 và ít nhất là một số lượng tương đương các sản phẩm thuộc nhóm 82.15 được phân loại trong nhóm 82.15."
+     }
+    },
+    {
+     "den": "chuong:71",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:e"
+     ],
+     "cau": {
+      "chuong:71:cg:3": "3. Chương này không bao gồm:",
+      "chuong:71:cg:3:k": "(k) Những sản phẩm dùng để mài mòn thuộc nhóm 68.04 hoặc 68.05 hoặc Chương 82, có chứa bụi hoặc bột đá quý hoặc đá bán quý (tự nhiên hoặc tổng hợp); các sản phẩm thuộc Chương 82 có bộ phận làm việc bằng đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo); máy móc, các thiết bị cơ khí hoặc hàng điện tử, hoặc các bộ phận của chúng, thuộc Phần XVI. Tuy nhiên, các sản phẩm và các bộ phận của chúng, toàn bộ bằng đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) vẫn được phân loại trong Chương này, trừ đá saphia và kim cương đã được gia công nhưng chưa được gắn dùng cho đầu kim máy hát (nhóm 85.22);"
+     }
+    }
+   ],
+   "chuGiaiDichConLai": [
+    "phan:XVI",
+    "phan:XVII",
+    "chuong:94",
+    "chuong:95",
+    "chuong:39",
+    "chuong:90",
+    "chuong:92"
+   ],
+   "kichThuoc": 17942
+  },
+  "6:8214": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 8214",
+   "nut": "bieu:8214",
+   "duongDan": [
+    "bieu:82",
+    "bieu:8214"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:821410",
+     "chu": "- Dao rọc giấy, dao mở thư, dao cào giấy, vót bút chì và lưỡi của các loại dao đó",
+     "en": "Cutlery; paper knives, letter openers, erasing knives, pencil sharpeners and blades therefore",
+     "dieuKien": [
+      "Mặt hàng có phải dao rọc giấy, dao mở thư, dao cào giấy, vót bút chì hay lưỡi của các loại dao đó không? [mô tả: nhom:8214:ct:2#1]"
+     ]
+    },
+    {
+     "id": "bieu:821420",
+     "chu": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)",
+     "en": "Manicure or pedicure sets and instruments; (including nail files)",
+     "dieuKien": [
+      "Mặt hàng có phải bộ đồ hoặc dụng cụ cắt sửa móng tay/móng chân (kể cả dũa móng) không? [mô tả: nhom:8214:ct:3#1]"
+     ]
+    },
+    {
+     "id": "bieu:821490",
+     "chu": "- Loại khác",
+     "en": "Cutlery; hair clippers and mincing knives"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 79,
+     "muc": [
+      {
+       "id": "phan:XV:cg:1",
+       "cauDau": "1. Phần này không bao gồm:"
+      },
+      {
+       "id": "phan:XV:cg:1:a",
+       "cauDau": "(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.…"
+      },
+      {
+       "id": "phan:XV:cg:1:b",
+       "cauDau": "(b) Hợp kim ferro-xeri hoặc các hợp kim tự cháy khác (nhóm 36.06);"
+      },
+      {
+       "id": "phan:XV:cg:1:c",
+       "cauDau": "(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc nhóm 65.06 hoặc 65.07;"
+      }
+     ],
+     "conLai": 75
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "nhom:8214:ct:2",
+       "cauDau": "(1) Dao dọc giấy, dao mở thư, dao cạo giấy, dao gọt bút chì (Kể cả các loại bỏ túi) và các lưỡi của chúng, nhưng trừ cá…"
+      },
+      {
+       "id": "nhom:8214:ct:5",
+       "cauDau": "Tông đơ cắt tóc dùng điện có gắn động cơ điện bên trong được phân loại ở nhóm 85.10 kéo xén cơ khí dùng để xén lông độn…"
+      },
+      {
+       "id": "chuong:82:kq:18",
+       "cauDau": "(a) Các dụng cụ, kéo và các bộ dụng cụ cắt khác thuộc loại được sử dụng như các thiết bị hoặc dụng cụ dùng cho ngành y,…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:8203:ct:14",
+       "cauDau": "(b) Giũa móng tay, kìm bấm khóe móng tay và kiềm cắt móng tay (nhóm 82.14)."
+      },
+      {
+       "id": "nhom:8211:ct:12",
+       "cauDau": "(b) Các loại dụng cụ cắt thuộc nhóm 82.14."
+      },
+      {
+       "id": "nhom:8436:ct:19",
+       "cauDau": "Loại trừ những kéo cắt lông cầm tay thông thường (nhóm 82.14 hoặc 85.10)."
+      },
+      {
+       "id": "nhom:8472:ct:15",
+       "cauDau": "Nhóm này không bao gồm những cái gọt bút chì không có hoạt động cơ khí;"
+      },
+      {
+       "id": "nhom:8510:ct:6",
+       "cauDau": "Tông đơ được hoạt động bằng một trục linh hoạt điều khiển bởi một động cơ điện riêng rẽ được phân loại ở nhóm 82.14, độ…"
+      },
+      {
+       "id": "nhom:9018:ct:8",
+       "cauDau": "(f) Các dụng cụ và bộ dụng cụ sửa móng tay hay móng chân (nhóm 82.14)"
+      },
+      {
+       "id": "nhom:9605:ct:6",
+       "cauDau": "Nhóm này không bao gồm bộ cắt sửa móng tay, chân (nhóm 82.14)."
+      }
+     ]
+    },
+    {
+     "buoc": "NHAC_TOI",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "bieu:8472",
+       "cauDau": "(1) Dao dọc giấy, dao mở thư, dao cạo giấy, dao gọt bút chì (Kể cả các loại bỏ túi) và các lưỡi của chúng, nhưng trừ cá…"
+      },
+      {
+       "id": "bieu:8510",
+       "cauDau": "Tông đơ cắt tóc dùng điện có gắn động cơ điện bên trong được phân loại ở nhóm 85.10 kéo xén cơ khí dùng để xén lông độn…"
+      },
+      {
+       "id": "bieu:8436",
+       "cauDau": "Tông đơ cắt tóc dùng điện có gắn động cơ điện bên trong được phân loại ở nhóm 85.10 kéo xén cơ khí dùng để xén lông độn…"
+      }
+     ]
+    },
+    {
+     "buoc": "DUOC_NHAC",
+     "tong": 13,
+     "muc": [
+      {
+       "id": "chuong:82:kq:7",
+       "cauDau": "(D) Các mặt hàng dao, kéo (mục đích chuyên dùng, cho cá nhân hoặc mục đích gia dụng) một số các thiết bị cơ khí gia dụn…"
+      },
+      {
+       "id": "chuong:82:kq:16",
+       "cauDau": "Bộ dao kéo và các mặt hàng khác được phân loại trong nhóm 82.08 tới 82.15 có thể gắn đầu tỉa nhỏ bằng kim loại quý hoặc…"
+      },
+      {
+       "id": "gir:3:b:ct:5",
+       "cauDau": "(3) Bộ dụng cụ vẽ gồm:"
+      },
+      {
+       "id": "nhom:7323:ct:18",
+       "cauDau": "(e) Dao và muỗng, nĩa, môi,..."
+      },
+      {
+       "id": "nhom:7418:ct:6",
+       "cauDau": "(c) Dao kéo và thìa, dĩa, muôi,..."
+      },
+      {
+       "id": "nhom:7615:ct:5",
+       "cauDau": "(c) Dao kéo, thìa, muôi, dĩa và các sản phẩm khác thuộc nhóm 82.11 đến 82.15."
+      }
+     ],
+     "conLai": 7
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:8214:ct:1",
+       "cauDau": "Nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:8214:ct:3",
+       "cauDau": "(2) Các bộ đồ dùng cắt sửa móng tay, móng chân kể cả giũa móng tay móng chân (gấp được hoặc không)."
+      },
+      {
+       "id": "nhom:8214:ct:4",
+       "cauDau": "(3) Tông đơ cắt tóc cầm tay, không dùng điện."
+      },
+      {
+       "id": "nhom:8214:ct:6",
+       "cauDau": "Nhóm này không chỉ gồm có các phụ tùng của tông đơ cắt tóc mà còn bao gồm các đĩa cắt và lưỡi cắt dùng cho kéo xén cơ k…"
+      },
+      {
+       "id": "nhom:8214:ct:7",
+       "cauDau": "(4) Dao mổ hoặc làm bếp, dao bầu và dao băm."
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:phan:XV:1",
+       "cauDau": "CÁCH ĐO LƯỜNG CÁC ỐNG Liên quan đến việc đo lường các ống (hình tròn, hình vuông hoặc hình chữ nhật,…) áp dụng khái niệ…"
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET_NGHIA",
+     "tong": 10,
+     "muc": [
+      {
+       "id": "nhom:8472:ct:14",
+       "cauDau": "(7) Máy gọt bút chì kể cả máy hoạt động bằng tay."
+      }
+     ],
+     "conLai": 9
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 26,
+    "PHAN_BIET": 3
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "dmh:8214:1",
+     "van": "Lưỡi/đĩa cắt dùng cho tông đơ cắt tóc hoặc kéo xén lông động vật thuộc 82.14 hay 85.10/84.36?",
+     "luat": {
+      "chuong:82:cg:2#3": "Đầu, lưỡi dao và lưỡi cắt của máy cạo râu dùng điện hoặc tông đơ cắt tóc dùng điện được xếp vào nhóm 85.10.",
+      "nhom:8214:ct:4#1": "(3) Tông đơ cắt tóc cầm tay, không dùng điện.",
+      "nhom:8214:ct:5#1": "Tông đơ cắt tóc dùng điện có gắn động cơ điện bên trong được phân loại ở nhóm 85.10 kéo xén cơ khí dùng để xén lông động vật, thường được gắn trên giá và được g…",
+      "nhom:8214:ct:6#1": "Nhóm này không chỉ gồm có các phụ tùng của tông đơ cắt tóc mà còn bao gồm các đĩa cắt và lưỡi cắt dùng cho kéo xén cơ khí của nhóm 84.36."
+     },
+     "ketLuan": "CHỐT",
+     "cachChot": ""
+    }
+   ],
+   "nguonDieuKien": {
+    "nhom:8214:ct:2#1": "(1) Dao dọc giấy, dao mở thư, dao cạo giấy, dao gọt bút chì (Kể cả các loại bỏ túi) và các lưỡi của chúng, nhưng trừ các loại máy gọt bút chì thuộc nhóm 84.72.",
+    "nhom:8214:ct:3#1": "(2) Các bộ đồ dùng cắt sửa móng tay, móng chân kể cả giũa móng tay móng chân (gấp được hoặc không). "
+   },
+   "kichThuoc": 8094
+  },
+  "8:821420": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 821420",
+   "nut": "bieu:821420",
+   "duongDan": [
+    "bieu:82",
+    "bieu:8214",
+    "bieu:821420"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:82142000",
+     "chu": "- Bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)",
+     "en": "Manicure or pedicure sets and instruments; (including nail files)",
+     "dieuKien": [
+      "Mặt hàng có phải bộ đồ hoặc dụng cụ cắt sửa móng tay/móng chân (kể cả dũa móng) không? [mô tả: nhom:8214:ct:3#1]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 79,
+     "muc": [
+      {
+       "id": "phan:XV:cg:1",
+       "cauDau": "1. Phần này không bao gồm:"
+      },
+      {
+       "id": "phan:XV:cg:1:a",
+       "cauDau": "(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.…"
+      },
+      {
+       "id": "phan:XV:cg:1:b",
+       "cauDau": "(b) Hợp kim ferro-xeri hoặc các hợp kim tự cháy khác (nhóm 36.06);"
+      },
+      {
+       "id": "phan:XV:cg:1:c",
+       "cauDau": "(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc nhóm 65.06 hoặc 65.07;"
+      },
+      {
+       "id": "phan:XV:cg:1:d",
+       "cauDau": "(d) Khung ô hoặc các sản phẩm khác thuộc nhóm 66.03;"
+      },
+      {
+       "id": "phan:XV:cg:1:e",
+       "cauDau": "(e) Hàng hóa thuộc Chương 71 (ví dụ, hợp kim kim loại quý, kim loại cơ bản dát phủ kim loại quý, đồ trang sức làm bằng …"
+      },
+      {
+       "id": "phan:XV:cg:1:f",
+       "cauDau": "(f) Các sản phẩm thuộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);"
+      },
+      {
+       "id": "phan:XV:cg:1:g",
+       "cauDau": "(g) Đường ray đường sắt hoặc đường ray tàu điện đã được lắp ráp (nhóm 86.08) hoặc các sản phẩm khác thuộc Phần XVII (xe…"
+      },
+      {
+       "id": "phan:XV:cg:1:h",
+       "cauDau": "(h) Dụng cụ hoặc thiết bị phụ tùng thuộc Phần XVIII, kể cả dây cót của đồng hồ cá nhân hoặc đồng hồ thời gian khác;"
+      },
+      {
+       "id": "phan:XV:cg:1:ij",
+       "cauDau": "(ij) Các viên chì nhỏ được chế tạo để sản xuất đạn dược (nhóm 93.06) hoặc các sản phẩm khác thuộc Phần XIX (vũ khí và đ…"
+      },
+      {
+       "id": "phan:XV:cg:1:k",
+       "cauDau": "(k) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất, khung nệm, đèn (luminaires) và bộ đèn, biển hiệu được chiếu sáng,…"
+      },
+      {
+       "id": "phan:XV:cg:1:l",
+       "cauDau": "(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao);"
+      },
+      {
+       "id": "phan:XV:cg:1:m",
+       "cauDau": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba c…"
+      },
+      {
+       "id": "phan:XV:cg:1:n",
+       "cauDau": "(n) Các sản phẩm thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật)."
+      },
+      {
+       "id": "phan:XV:cg:2",
+       "cauDau": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:"
+      },
+      {
+       "id": "phan:XV:cg:2:a",
+       "cauDau": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, t…"
+      },
+      {
+       "id": "phan:XV:cg:2:b",
+       "cauDau": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.…"
+      },
+      {
+       "id": "phan:XV:cg:2:c",
+       "cauDau": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06."
+      }
+     ],
+     "conLai": 61
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "nhom:8214:ct:2",
+       "cauDau": "(1) Dao dọc giấy, dao mở thư, dao cạo giấy, dao gọt bút chì (Kể cả các loại bỏ túi) và các lưỡi của chúng, nhưng trừ cá…"
+      },
+      {
+       "id": "nhom:8214:ct:5",
+       "cauDau": "Tông đơ cắt tóc dùng điện có gắn động cơ điện bên trong được phân loại ở nhóm 85.10 kéo xén cơ khí dùng để xén lông độn…"
+      },
+      {
+       "id": "chuong:82:kq:18",
+       "cauDau": "(a) Các dụng cụ, kéo và các bộ dụng cụ cắt khác thuộc loại được sử dụng như các thiết bị hoặc dụng cụ dùng cho ngành y,…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:8203:ct:14",
+       "cauDau": "(b) Giũa móng tay, kìm bấm khóe móng tay và kiềm cắt móng tay (nhóm 82.14)."
+      },
+      {
+       "id": "nhom:8211:ct:12",
+       "cauDau": "(b) Các loại dụng cụ cắt thuộc nhóm 82.14."
+      },
+      {
+       "id": "nhom:8436:ct:19",
+       "cauDau": "Loại trừ những kéo cắt lông cầm tay thông thường (nhóm 82.14 hoặc 85.10)."
+      },
+      {
+       "id": "nhom:8472:ct:15",
+       "cauDau": "Nhóm này không bao gồm những cái gọt bút chì không có hoạt động cơ khí;"
+      },
+      {
+       "id": "nhom:8510:ct:6",
+       "cauDau": "Tông đơ được hoạt động bằng một trục linh hoạt điều khiển bởi một động cơ điện riêng rẽ được phân loại ở nhóm 82.14, độ…"
+      },
+      {
+       "id": "nhom:9018:ct:8",
+       "cauDau": "(f) Các dụng cụ và bộ dụng cụ sửa móng tay hay móng chân (nhóm 82.14)"
+      },
+      {
+       "id": "nhom:9605:ct:6",
+       "cauDau": "Nhóm này không bao gồm bộ cắt sửa móng tay, chân (nhóm 82.14)."
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:8214:ct:1",
+       "cauDau": "Nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:8214:ct:3",
+       "cauDau": "(2) Các bộ đồ dùng cắt sửa móng tay, móng chân kể cả giũa móng tay móng chân (gấp được hoặc không)."
+      },
+      {
+       "id": "nhom:8214:ct:4",
+       "cauDau": "(3) Tông đơ cắt tóc cầm tay, không dùng điện."
+      },
+      {
+       "id": "nhom:8214:ct:6",
+       "cauDau": "Nhóm này không chỉ gồm có các phụ tùng của tông đơ cắt tóc mà còn bao gồm các đĩa cắt và lưỡi cắt dùng cho kéo xén cơ k…"
+      },
+      {
+       "id": "nhom:8214:ct:7",
+       "cauDau": "(4) Dao mổ hoặc làm bếp, dao bầu và dao băm."
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:phan:XV:1",
+       "cauDau": "CÁCH ĐO LƯỜNG CÁC ỐNG Liên quan đến việc đo lường các ống (hình tròn, hình vuông hoặc hình chữ nhật,…) áp dụng khái niệ…"
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET_NGHIA",
+     "tong": 10,
+     "muc": [
+      {
+       "id": "nhom:8472:ct:14",
+       "cauDau": "(7) Máy gọt bút chì kể cả máy hoạt động bằng tay."
+      }
+     ],
+     "conLai": 9
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 26,
+    "PHAN_BIET": 3
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "dmh:8214:2",
+     "van": "Các vật phẩm đi kèm trong bộ sửa móng (kéo, nhíp, dụng cụ làm bóng móng phi kim) được phân loại thế nào khi bán bộ so với bán lẻ?",
+     "luat": {
+      "chuong:82:cg:1#1": "1. Ngoài các mặt hàng như đèn hàn, bộ bệ rèn xách tay, các loại đá mài có lắp gá đỡ, bộ sửa móng tay hoặc móng chân, và các mặt hàng thuộc nhóm 82.09, Chương nà…",
+      "nhom:8214:ct:3#3": "Bộ đồ sửa móng tay, móng chân thường có các loại đồ dùng như vậy để trong các hộp, hom... thường bao gồm kéo, dụng cụ làm bóng móng không phải là kim loại, dụng…"
+     },
+     "ketLuan": "CHỐT",
+     "cachChot": ""
+    }
+   ],
+   "nguonDieuKien": {
+    "nhom:8214:ct:3#1": "(2) Các bộ đồ dùng cắt sửa móng tay, móng chân kể cả giũa móng tay móng chân (gấp được hoặc không). "
+   },
+   "kichThuoc": 8118
+  },
+  "4:8214": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:8214",
+     "chu": "Đồ dao kéo khác (ví dụ, tông đơ cắt tóc, dao pha dùng cho cửa hàng thịt hoặc làm bếp, dao bầu và dao băm, dao rọc giấy); bộ đồ và dụng cụ cắt sửa móng tay hoặc móng chân (kể cả dũa móng)"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "chuong:82:kq:18",
+       "nguyenVan": "(a) Các dụng cụ, kéo và các bộ dụng cụ cắt khác thuộc loại được sử dụng như các thiết bị hoặc dụng cụ dùng cho ngành y, nha khoa, phẫu thuật hoặc thú y (nhóm 90.18)."
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 60,
+    "CHU_GIAI_CHUONG": 25,
+    "LOAI_TRU_VAO": 7,
+    "NHAC_TOI": 3,
+    "DUOC_NHAC": 13,
+    "CHU_GIAI_NHOM": 5,
+    "SEN": 1,
+    "PHAN_BIET": 2,
+    "PHAN_BIET_NGHIA": 8
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "phan:XV",
+     "nhom": [
+      "bieu:8214"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:a": "(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.10, 32.12, 32.13 hoặc 32.15);",
+      "phan:XV:cg:1:b": "(b) Hợp kim ferro-xeri hoặc các hợp kim tự cháy khác (nhóm 36.06);",
+      "phan:XV:cg:1:c": "(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc nhóm 65.06 hoặc 65.07;",
+      "phan:XV:cg:1:d": "(d) Khung ô hoặc các sản phẩm khác thuộc nhóm 66.03;",
+      "phan:XV:cg:1:e": "(e) Hàng hóa thuộc Chương 71 (ví dụ, hợp kim kim loại quý, kim loại cơ bản dát phủ kim loại quý, đồ trang sức làm bằng chất liệu khác);",
+      "phan:XV:cg:1:f": "(f) Các sản phẩm thuộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);",
+      "phan:XV:cg:1:g": "(g) Đường ray đường sắt hoặc đường ray tàu điện đã được lắp ráp (nhóm 86.08) hoặc các sản phẩm khác thuộc Phần XVII (xe, tàu và thuyền, phương tiện bay);",
+      "phan:XV:cg:1:h": "(h) Dụng cụ hoặc thiết bị phụ tùng thuộc Phần XVIII, kể cả dây cót của đồng hồ cá nhân hoặc đồng hồ thời gian khác;",
+      "phan:XV:cg:1:ij": "(ij) Các viên chì nhỏ được chế tạo để sản xuất đạn dược (nhóm 93.06) hoặc các sản phẩm khác thuộc Phần XIX (vũ khí và đạn dược);",
+      "phan:XV:cg:1:k": "(k) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất, khung nệm, đèn (luminaires) và bộ đèn, biển hiệu được chiếu sáng, nhà lắp ghép);",
+      "phan:XV:cg:1:l": "(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao);",
+      "phan:XV:cg:1:m": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các sản phẩm tương tự hoặc các sản phẩm khác thuộc Chương 96 (các mặt hàng khác); hoặc",
+      "phan:XV:cg:1:n": "(n) Các sản phẩm thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật).",
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và"
+     }
+    },
+    {
+     "goc": "chuong:82",
+     "nhom": [
+      "bieu:8214"
+     ],
+     "cau": {
+      "chuong:82:cg:2": "2. Các bộ phận bằng kim loại cơ bản của các sản phẩm thuộc Chương này được phân loại theo các sản phẩm đó, trừ các bộ phận được chi tiết riêng và tay cầm cho các loại dụng cụ cầm tay (nhóm 84.66).\nTuy nhiên, các bộ phận có công dụng chung nêu trong Chú giải 2 Phần XV được loại trừ khỏi Chương này trong mọi trường hợp.\nĐầu, lưỡi dao và lưỡi cắt của máy cạo râu dùng điện hoặc tông đơ cắt tóc dùng điện được xếp vào nhóm 85.10."
+     }
+    },
+    {
+     "goc": "nhom:8214",
+     "nhom": [
+      "bieu:8214"
+     ],
+     "cau": {
+      "nhom:8214:ct:2": "(1) Dao dọc giấy, dao mở thư, dao cạo giấy, dao gọt bút chì (Kể cả các loại bỏ túi) và các lưỡi của chúng, nhưng trừ các loại máy gọt bút chì thuộc nhóm 84.72.",
+      "nhom:8214:ct:5": "Tông đơ cắt tóc dùng điện có gắn động cơ điện bên trong được phân loại ở nhóm 85.10 kéo xén cơ khí dùng để xén lông động vật, thường được gắn trên giá và được gắn với một dụng cụ chuyển tải linh hoạt được phân loại tại nhóm 84.36."
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "chuong:82:cg:2"
+     ],
+     "cau": {
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:71",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:e"
+     ],
+     "cau": {
+      "chuong:71:cg:3": "3. Chương này không bao gồm:",
+      "chuong:71:cg:3:k#1": "(k) Những sản phẩm dùng để mài mòn thuộc nhóm 68.04 hoặc 68.05 hoặc Chương 82, có chứa bụi hoặc bột đá quý hoặc đá bán quý (tự nhiên hoặc tổng hợp); ",
+      "chuong:71:cg:3:k#2": "các sản phẩm thuộc Chương 82 có bộ phận làm việc bằng đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo); "
+     }
+    },
+    {
+     "den": "phan:XVI",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:f"
+     ],
+     "cau": {
+      "phan:XVI:cg:1": "1. Phần này không bao gồm:",
+      "phan:XVI:cg:1:c": "(c) Ống chỉ, trục cuốn, ống lõi sợi con, lõi ống sợi, lõi ống côn, lõi guồng hoặc các loại lõi tương tự, bằng vật liệu bất kỳ (ví dụ, Chương 39, 40, 44 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:d": "(d) Thẻ đục lỗ dùng cho máy Jacquard hoặc các máy tương tự (ví dụ, Chương 39 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:g": "(g) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVI:cg:1:ij": "(ij) Đai liên tục bằng dây hoặc dải kim loại (Phần XV);",
+      "phan:XVI:cg:1:k": "(k) Các sản phẩm thuộc Chương 82 hoặc 83;",
+      "phan:XVI:cg:1:o#1": "(o) Các dụng cụ có thể thay đổi thuộc nhóm 82.07 hoặc bàn chải sử dụng như các bộ phận của máy (nhóm 96.03); "
+     }
+    },
+    {
+     "den": "phan:XVII",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:g"
+     ],
+     "cau": {
+      "phan:XVII:cg:2": "2. Khái niệm \"bộ phận\" và \"bộ phận và phụ kiện\" không áp dụng cho các sản phẩm sau đây, dù chúng có hoặc không được nhận biết như những bộ phận dùng cho hàng hoá thuộc Phần này:",
+      "phan:XVII:cg:2:b": "(b) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVII:cg:2:c": "(c) Các mặt hàng thuộc Chương 82 (dụng cụ các loại);"
+     }
+    },
+    {
+     "den": "chuong:94",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XV:cg:1:k"
+     ],
+     "cau": {
+      "chuong:94:cg:1": "1. Chương này không bao gồm:",
+      "chuong:94:cg:1:d": "(d) Các bộ phận có công dụng chung như đã định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các loại hàng hóa tương tự bằng plastic (Chương 39), hoặc két an toàn thuộc nhóm 83.03;"
+     }
+    }
+   ],
+   "chuGiaiDichConLai": [
+    "chuong:95",
+    "chuong:96"
+   ],
+   "kichThuoc": 10831
+  }
+ }
+}

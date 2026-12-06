@@ -1,0 +1,238 @@
+{
+  "nhom": "7202",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "720211",
+      "fact": "laHopKimFeroFeroManganCoHamLuongCarbonTren2PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720211",
+      "trich": "720211 Ferro-alloys; ferro-manganese, containing by weight more than 2% of carbon",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720211, khớp tax.72021100; fact kết hợp đầy đủ bản chất fero-mangan (theo Chú giải 1(c) và Chú giải phân nhóm 2 Chương 72) với ngưỡng hàm lượng carbon trên 2% tính theo khối lượng."
+      }
+    },
+    {
+      "hs6": "720219",
+      "fact": "laHopKimFeroFeroManganCoHamLuongCarbonKhongQua2PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720219",
+      "trich": "720219 Ferro-alloys; ferro-manganese, containing by weight 2% or less of carbon",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720219, khớp phần bù tax.72021900; fact phản ánh chính xác fero-mangan có hàm lượng carbon không quá 2% tính theo khối lượng."
+      }
+    },
+    {
+      "hs6": "720221",
+      "fact": "laHopKimFeroFeroSilicCoHamLuongSilicTren55PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720221",
+      "trich": "720221 Ferro-alloys; ferro-silicon, containing by weight more than 55% of silicon",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720221, khớp tax.72022100; fact kết hợp đầy đủ bản chất fero-silic với ngưỡng hàm lượng silic trên 55% tính theo khối lượng."
+      }
+    },
+    {
+      "hs6": "720229",
+      "fact": "laHopKimFeroFeroSilicCoHamLuongSilicKhongQua55PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720229",
+      "trich": "720229 Ferro-alloys; ferro-silicon, containing by weight 55% or less of silicon",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720229, khớp phần bù tax.72022900; fact phản ánh chính xác fero-silic có hàm lượng silic không quá 55% (nhưng vẫn trên 8% theo Chú giải 1(c) Chương 72)."
+      }
+    },
+    {
+      "hs6": "720230",
+      "fact": "laHopKimFeroFeroSilicMangan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720230",
+      "trich": "720230 Ferro-alloys; ferro-silico-manganese",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720230, khớp tax.72023000; fact định danh chính xác hợp kim ba nguyên tố fero-silic-mangan theo Chú giải phân nhóm 2 Chương 72."
+      }
+    },
+    {
+      "hs6": "720241",
+      "fact": "laHopKimFeroFeroCromCoHamLuongCarbonTren4PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720241",
+      "trich": "720241 Ferro-alloys; ferro-chromium, containing by weight more than 4% of carbon",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720241, khớp tax.72024100; fact kết hợp đầy đủ bản chất fero-crôm với ngưỡng hàm lượng carbon trên 4% tính theo khối lượng."
+      }
+    },
+    {
+      "hs6": "720249",
+      "fact": "laHopKimFeroFeroCromCoHamLuongCarbonKhongQua4PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720249",
+      "trich": "720249 Ferro-alloys; ferro-chromium, containing by weight 4% or less of carbon",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720249, khớp phần bù tax.72024900; fact phản ánh chính xác fero-crôm có hàm lượng carbon không quá 4% tính theo khối lượng."
+      }
+    },
+    {
+      "hs6": "720250",
+      "fact": "laHopKimFeroFeroSilicCrom",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720250",
+      "trich": "720250 Ferro-alloys; ferro-silico-chromium",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720250, khớp tax.72025000; fact định danh chính xác hợp kim ba nguyên tố fero-silic-crôm theo Chú giải phân nhóm 2 Chương 72."
+      }
+    },
+    {
+      "hs6": "720260",
+      "fact": "laHopKimFeroFeroNiken",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720260",
+      "trich": "720260 Ferro-alloys; ferro-nickel",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720260, khớp tax.72026000; fact định danh chính xác hợp kim hai nguyên tố fero-niken thuộc nhóm 72.02."
+      }
+    },
+    {
+      "hs6": "720270",
+      "fact": "laHopKimFeroFeroMolipden",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720270",
+      "trich": "720270 Ferro-alloys; ferro-molybdenum",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720270, khớp tax.72027000; fact định danh chính xác hợp kim hai nguyên tố fero-molipđen thuộc phân nhóm 7202.70."
+      }
+    },
+    {
+      "hs6": "720280",
+      "fact": "laHopKimFeroFeroVonframVaFeroSilicVonfram",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720280",
+      "trich": "720280 Ferro-alloys; ferro-tungsten and ferro-silico-tungsten",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải phân nhóm 2 Chương 72, hợp kim 2 nguyên tố fero-vonfram (chỉ W vượt ngưỡng tối thiểu) và hợp kim 3 nguyên tố fero-silic-vonfram (cả Si và W đều vượt ngưỡng tối thiểu) loại trừ lẫn nhau về thành phần; sửa liên từ 'Va' thành 'Hoac' trong fact.",
+        "sua": {
+          "hs6": "720280",
+          "fact": "laHopKimFeroFeroVonframHoacFeroSilicVonfram",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720280",
+          "trich": "720280 Ferro-alloys; ferro-tungsten and ferro-silico-tungsten"
+        }
+      }
+    },
+    {
+      "hs6": "720291",
+      "fact": "laHopKimFeroFeroTitanVaFeroSilicTitan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720291",
+      "trich": "720291 Ferro-alloys; ferro-titanium and ferro-silico-titanium",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải phân nhóm 2 Chương 72, hợp kim 2 nguyên tố fero-titan và hợp kim 3 nguyên tố fero-silic-titan loại trừ lẫn nhau về số nguyên tố vượt ngưỡng tối thiểu; sửa liên từ 'Va' thành 'Hoac' trong fact.",
+        "sua": {
+          "hs6": "720291",
+          "fact": "laHopKimFeroFeroTitanHoacFeroSilicTitan",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720291",
+          "trich": "720291 Ferro-alloys; ferro-titanium and ferro-silico-titanium"
+        }
+      }
+    },
+    {
+      "hs6": "720292",
+      "fact": "laHopKimFeroFeroVanadi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720292",
+      "trich": "720292 Ferro-alloys; ferro-vanadium",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720292, khớp tax.72029200; fact định danh chính xác hợp kim hai nguyên tố fero-vanadi."
+      }
+    },
+    {
+      "hs6": "720293",
+      "fact": "laHopKimFeroFeroNiobi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720293",
+      "trich": "720293 Ferro-alloys; ferro-niobium",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720293, khớp tax.72029300; fact định danh chính xác hợp kim hai nguyên tố fero-niobi."
+      }
+    },
+    {
+      "hs6": "720299",
+      "fact": "laHopKimFeroChuaChiTietONoiKhacTrongNhom7202",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720299",
+      "trich": "720299 Ferro-alloys; n.e.c. in heading no. 7202",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.720299, khớp tax.72029900; fact diễn đạt chính xác phần bù các hợp kim fero khác thuộc nhóm 72.02 ngoài 7202.11–7202.93 (như fero-phospho, fero-bo, fero-silico-magiê, fero-silico-canxi)."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

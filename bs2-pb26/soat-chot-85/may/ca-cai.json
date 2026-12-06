@@ -1,0 +1,2 @@
+{"id":"t85:0283","phan":1,"ghiChu":"ca cài: tên chỉ Bugi đánh lửa, mô tả mới có dùng cho máy cắt cỏ (bậc 8: máy bay / ô tô / loại khác). KHÔNG ghi vào AGENTS.md.",
+ "dung":{"ketLuan":"CAN_DIEU_KIEN","bacDung":8,"duKienThieu":"bugi dùng cho động cơ phương tiện bay, động cơ ô tô hay loại khác","anhEm":["bieu:85111010","bieu:85111020"],"dieuKienTuMoTa":"dùng cho máy cắt cỏ","trich":[{"id":"bieu:85111090","cau":"Loại khác"}],"lyDo":"thử"}}

@@ -1,0 +1,93 @@
+{
+ "nhom": "2923",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "292310",
+   "fact": "laCholinHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292310",
+   "trich": "292310 Quaternary ammonium salts and hydroxides; choline and its salts, whether or not chemically defined",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2923.10 (khớp 29231000): cholin hoặc muối của nó (các dẫn xuất như axetylcholin sang 2923.90)."
+   }
+  },
+  {
+   "hs6": "292320",
+   "fact": "laLecithinHoacPhosphoaminolipidKhac",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292320",
+   "trich": "292320 Lecithins and other phosphoaminolipids, whether or not chemically defined",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2923.20: lecithin hoặc phosphoaminolipid khác (đã hoặc chưa xác định về mặt hóa học)."
+   }
+  },
+  {
+   "hs6": "292330",
+   "fact": "laTetraethylammoniumPerfluorooctaneSulphonate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292330",
+   "trich": "292330 Quaternary ammonium salts and hydroxides; tetraethylammonium perfluorooctane sulphonate, whether or not chemically defined",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh hợp chất tetraethylammonium perfluorooctane sulphonate của phân nhóm 2923.30, khớp biểu thuế 29233000."
+   }
+  },
+  {
+   "hs6": "292340",
+   "fact": "laDidecyldimethylammoniumPerfluorooctaneSulphonate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292340",
+   "trich": "292340 Quaternary ammonium salts and hydroxides; didecyldimethylammonium perfluorooctane sulphonate, whether or not chemically defined",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh hợp chất didecyldimethylammonium perfluorooctane sulphonate của phân nhóm 2923.40, khớp biểu thuế 29234000."
+   }
+  },
+  {
+   "hs6": "292390",
+   "fact": "laMuoiHoacHydroxitAmoniBacBonKhongThuoc292310Den292340",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292390",
+   "trich": "292390 Quaternary ammonium salts and hydroxides; whether or not chemically defined n.e.c. in heading no. 2923",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ dùng 'MuoiVaHydroxitAmoniBacBon' dễ hiểu là phải đồng thời vừa là muối vừa là hydroxit, đồng thời cần loại trừ trọn các phân nhóm 2923.10–2923.40 (gồm cả phosphoaminolipid lưỡng cực chứa nhóm amoni bậc bốn của 2923.20).",
+    "sua": {
+     "hs6": "292390",
+     "fact": "laMuoiHoacHydroxitAmoniBacBonKhongThuoc292310Den292340",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292390",
+     "trich": "292390 Quaternary ammonium salts and hydroxides; whether or not chemically defined n.e.c. in heading no. 2923"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: dùng phép tuyển Hoac và loại trừ trọn các phân nhóm 2923.10–2923.40 phản ánh chính xác phần bù 2923.90; trích dẫn wco.292390 đúng nguyên văn."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

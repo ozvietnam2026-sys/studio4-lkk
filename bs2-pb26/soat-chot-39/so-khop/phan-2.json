@@ -1,0 +1,51 @@
+{
+ "khop": 7,
+ "lech": 7,
+ "kieu": {
+  "CAN_DIEU_KIEN↔GIU": 7
+ },
+ "dsLech": [
+  {
+   "id": "t40:0114",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  },
+  {
+   "id": "t40:0124",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  },
+  {
+   "id": "t40:0120",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  },
+  {
+   "id": "t40:0116",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  },
+  {
+   "id": "t40:0118",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  },
+  {
+   "id": "t40:0122",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  },
+  {
+   "id": "t40:0119",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  }
+ ]
+}

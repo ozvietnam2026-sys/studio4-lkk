@@ -1,0 +1,262 @@
+{
+ "nhom": "2921",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "292111",
+   "fact": "laAminDonChucMachHoMetylaminDiHoacTrimetylaminHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292111",
+   "trich": "292111 Amine-function compounds; acyclic monoamines and their derivatives, methylamine, di- or trimethylamine and their salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2921.11: metylamin, di- hoặc trimetylamin hoặc muối của chúng (các dẫn xuất khác sang 2921.19 theo Chú giải phân nhóm 1 Chương 29)."
+   }
+  },
+  {
+   "hs6": "292112",
+   "fact": "laAminDonChucMachHo2NNDimethylaminoethylchlorideHydrochloride",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292112",
+   "trich": "292112 Amine-function compounds; acyclic monoamines and their derivatives, and salts thereof, 2-(N,N-Dimethylamino)ethylchloride hydrochloride",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh hợp chất 2-(N,N-Dimethylamino)ethylchloride hydrochloride của phân nhóm 2921.12, khớp biểu thuế 29211200 và trích dẫn nguyên văn."
+   }
+  },
+  {
+   "hs6": "292113",
+   "fact": "laAminDonChucMachHo2NNDiethylaminoethylchlorideHydrochloride",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292113",
+   "trich": "292113 Amine-function compounds; acyclic monoamines and their derivatives, and salts thereof, 2-(N,N-Diethylamino)ethylchloride hydrochloride",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh hợp chất 2-(N,N-Diethylamino)ethylchloride hydrochloride của phân nhóm 2921.13, khớp biểu thuế 29211300 và trích dẫn nguyên văn."
+   }
+  },
+  {
+   "hs6": "292114",
+   "fact": "laAminDonChucMachHo2NNDiisopropylaminoethylchlorideHydrochloride",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292114",
+   "trich": "292114 Amine-function compounds; acyclic monoamines and their derivatives, and salts thereof, 2-(N,N-Diisopropylamino)ethylchloride hydrochloride",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh hợp chất 2-(N,N-Diisopropylamino)ethylchloride hydrochloride của phân nhóm 2921.14, khớp biểu thuế 29211400 và trích dẫn nguyên văn."
+   }
+  },
+  {
+   "hs6": "292119",
+   "fact": "laAminDonChucMachHoHoacDanXuatHoacMuoiCuaChungKhongThuoc292111Den292114",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292119",
+   "trich": "292119 Amine-function compounds; acyclic monoamines and their derivatives, and salts thereof, n.e.c. in item no. 2921.1",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhánh 2921.1: amin đơn chức mạch hở, dẫn xuất hoặc muối của chúng không thuộc các phân nhóm từ 2921.11 đến 2921.14."
+   }
+  },
+  {
+   "hs6": "292121",
+   "fact": "laAminDaChucMachHoEtylendiaminHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292121",
+   "trich": "292121 Amine-function compounds; acyclic polyamines and their derivatives, ethylenediamine and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phạm vi phân nhóm 2921.21: etylendiamin hoặc muối của nó (dẫn xuất xếp sang 2921.29 theo Chú giải phân nhóm 1 Chương 29)."
+   }
+  },
+  {
+   "hs6": "292122",
+   "fact": "laAminDaChucMachHoHexametylendiaminHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292122",
+   "trich": "292122 Amine-function compounds; acyclic polyamines and their derivatives, hexamethylenediamine and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phạm vi phân nhóm 2921.22: hexametylendiamin hoặc muối của nó (dẫn xuất xếp sang 2921.29 theo Chú giải phân nhóm 1 Chương 29)."
+   }
+  },
+  {
+   "hs6": "292129",
+   "fact": "laAminDaChucMachHoHoacDanXuatHoacMuoiCuaChungKhongPhaiEtylendiaminHoacHexametylendiaminHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292129",
+   "trich": "292129 Amine-function compounds; acyclic polyamines and their derivatives, and salts thereof, n.e.c. in item no. 2921.2",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhánh 2921.2: amin đa chức mạch hở, dẫn xuất (kể cả dẫn xuất của etylendiamin, hexametylendiamin) hoặc muối của chúng ngoài 2921.21 và 2921.22."
+   }
+  },
+  {
+   "hs6": "292130",
+   "fact": "laAminDonHoacDaChucCyclanicCyclenicHoacCycloterpenicHoacDanXuatHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292130",
+   "trich": "292130 Amine-function compounds; cyclanic, cyclenic or cycloterpenic mono- or polyamines and their derivatives; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2921.30: amin đơn hoặc đa chức cyclanic, cyclenic hoặc cycloterpenic, dẫn xuất hoặc muối của chúng."
+   }
+  },
+  {
+   "hs6": "292141",
+   "fact": "laAminThomDonChucAnilinHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292141",
+   "trich": "292141 Amine-function compounds; aromatic monoamines and their derivatives, aniline and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phạm vi phân nhóm 2921.41: anilin hoặc muối của nó (các dẫn xuất của anilin tách riêng ở phân nhóm 2921.42)."
+   }
+  },
+  {
+   "hs6": "292142",
+   "fact": "laAminThomDonChucDanXuatAnilinHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292142",
+   "trich": "292142 Amine-function-compounds; aromatic monoamines and their derivatives, aniline derivatives and their salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phạm vi phân nhóm 2921.42: dẫn xuất anilin (theo Chú giải phân nhóm 2921.42–2921.49 và Chú giải chi tiết mục D.1) hoặc muối của chúng."
+   }
+  },
+  {
+   "hs6": "292143",
+   "fact": "laAminThomDonChucToluidinHoacDanXuatHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292143",
+   "trich": "292143 Amine-function compounds; aromatic monoamines and their derivatives, toluidines and their derivatives; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2921.43: toluidin, dẫn xuất của toluidin hoặc muối của chúng, khớp biểu thuế 29214300."
+   }
+  },
+  {
+   "hs6": "292144",
+   "fact": "laAminThomDonChucDiphenylaminHoacDanXuatHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292144",
+   "trich": "292144 Amine-function compounds; aromatic monoamines and their derivatives, diphenylamine and its derivatives; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2921.44: diphenylamin, dẫn xuất của nó hoặc muối của chúng, khớp biểu thuế 29214400."
+   }
+  },
+  {
+   "hs6": "292145",
+   "fact": "laAminThomDonChuc1NaphthylamineHoac2NaphthylamineHoacDanXuatHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292145",
+   "trich": "292145 Amine-function compounds; aromatic monoamines and their derivatives; 1-naphthylamine (alpha-naphthylamine), 2-naphthylamine (beta-naphthaylamine) and their derivatives; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2921.45: 1-naphthylamin, 2-naphthylamin, dẫn xuất của chúng hoặc muối của chúng."
+   }
+  },
+  {
+   "hs6": "292146",
+   "fact": "laAminThomDonChucAmfetamineBenzfetamineDexamfetamineEtilamfetamineFencamfaminLefetamineLevamfetamineMefenorexHoacPhentermineHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292146",
+   "trich": "292146 Amine-function compounds; aromatic monoamines and derivatives; amfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) and phentermine (INN); salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng danh mục 9 chất INN nêu đích danh tại phân nhóm 2921.46 hoặc muối của chúng (dẫn xuất khác xếp sang 2921.49)."
+   }
+  },
+  {
+   "hs6": "292149",
+   "fact": "laAminThomDonChucHoacDanXuatHoacMuoiCuaChungKhongThuoc292141Den292146",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292149",
+   "trich": "292149 Amine-function compounds; aromatic monoamines and their derivatives; salts thereof; n.e.c. in item no. 2921.4",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhánh 2921.4: amin thơm đơn chức (ví dụ xylidin), dẫn xuất hoặc muối của chúng không thuộc 2921.41 đến 2921.46."
+   }
+  },
+  {
+   "hs6": "292151",
+   "fact": "laAminThomDaChucOMPPhenylenediamineHoacDiaminotoluenesHoacDanXuatHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292151",
+   "trich": "292151 Amine-function compounds; aromatic amines and their derivatives; o-, m-, p-phenylenediamine, diaminotoluenes and their derivatives; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2921.51: o-, m-, p-phenylenediamine, diaminotoluenes, dẫn xuất của chúng hoặc muối của chúng."
+   }
+  },
+  {
+   "hs6": "292159",
+   "fact": "laAminThomDaChucHoacDanXuatHoacMuoiCuaChungKhongThuocPhanNhom292151",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292159",
+   "trich": "292159 Amine-function compounds; aromatic polyamines and their derivatives, other than item no. 2921.51",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhánh 2921.5: amin thơm đa chức (như benzidin, diaminostilbene), dẫn xuất hoặc muối của chúng không thuộc phân nhóm 2921.51."
+   }
+  }
+ ],
+ "khongTimThay": [],
+ "thieuPhanBien": []
+}

@@ -1,0 +1,191 @@
+{
+ "nhom": "2902",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "290211",
+   "fact": "laHydrocarbonMachVongCyclohexan",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290211",
+   "trich": "290211 Cyclic hydrocarbons; cyclohexane",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí hydrocarbon mạch vòng là cyclohexan (C6H12) tách chính xác phân nhóm 2902.11 theo nguyên văn wco.290211."
+   }
+  },
+  {
+   "hs6": "290219",
+   "fact": "laHydrocarbonMachVongCyclanCyclenHoacCycloterpenTruCyclohexan",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290219",
+   "trich": "290219 Cyclic hydrocarbons; cyclanes, cyclenes and cycloterpenes, excluding cyclohexane",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Mỗi hợp chất riêng biệt thuộc phân nhóm 2902.19 chỉ thuộc một trong ba nhóm cấu trúc cyclan (trừ cyclohexan), cyclen hoặc cycloterpen chứ không thể đồng thời là cả ba; cần đổi liên từ Va sang Hoac để tránh điều kiện giao sai.",
+    "sua": {
+     "hs6": "290219",
+     "fact": "laHydrocarbonMachVongCyclanCyclenHoacCycloterpenTruCyclohexan",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.290219",
+     "trich": "290219 Cyclic hydrocarbons; cyclanes, cyclenes and cycloterpenes, excluding cyclohexane"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa cyclan, cyclen hoặc cycloterpen (trừ cyclohexan) cho phân nhóm 2902.19; phần sửa trích đúng nguyên văn wco.290219."
+   }
+  },
+  {
+   "hs6": "290220",
+   "fact": "laHydrocarbonMachVongBenzen",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290220",
+   "trich": "290220 Cyclic hydrocarbons; benzene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí hydrocarbon mạch vòng là benzen (C6H6 đạt chuẩn tinh khiết của nhóm 29.02) tách chính xác phân nhóm 2902.20 theo nguyên văn wco.290220."
+   }
+  },
+  {
+   "hs6": "290230",
+   "fact": "laHydrocarbonMachVongToluen",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290230",
+   "trich": "290230 Cyclic hydrocarbons; toluene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí hydrocarbon mạch vòng là toluen (metylbenzen, C6H5CH3 đạt chuẩn tinh khiết của nhóm 29.02) tách chính xác phân nhóm 2902.30 theo nguyên văn wco.290230."
+   }
+  },
+  {
+   "hs6": "290241",
+   "fact": "laHydrocarbonMachVongOXylen",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290241",
+   "trich": "290241 Cyclic hydrocarbons; o-xylene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí đồng phân riêng biệt o-xylen tách chính xác phân nhóm 2902.41 khỏi m-xylen, p-xylen và hỗn hợp đồng phân xylen theo nguyên văn wco.290241."
+   }
+  },
+  {
+   "hs6": "290242",
+   "fact": "laHydrocarbonMachVongMXylen",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290242",
+   "trich": "290242 Cyclic hydrocarbons; m-xylene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí đồng phân riêng biệt m-xylen tách chính xác phân nhóm 2902.42 khỏi o-xylen, p-xylen và hỗn hợp đồng phân xylen theo nguyên văn wco.290242."
+   }
+  },
+  {
+   "hs6": "290243",
+   "fact": "laHydrocarbonMachVongPXylen",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290243",
+   "trich": "290243 Cyclic hydrocarbons; p-xylene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí đồng phân riêng biệt p-xylen tách chính xác phân nhóm 2902.43 khỏi o-xylen, m-xylen và hỗn hợp đồng phân xylen theo nguyên văn wco.290243."
+   }
+  },
+  {
+   "hs6": "290244",
+   "fact": "laHydrocarbonMachVongCacDongPhanXylenHonHop",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290244",
+   "trich": "290244 Cyclic hydrocarbons; mixed xylene isomers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí hỗn hợp các đồng phân xylen (được phép thuộc Chương 29 theo Chú giải 1(b) với tổng đồng phân xylen từ 95% trở lên) tách chính xác phân nhóm 2902.44 theo nguyên văn wco.290244."
+   }
+  },
+  {
+   "hs6": "290250",
+   "fact": "laHydrocarbonMachVongStyren",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290250",
+   "trich": "290250 Cyclic hydrocarbons; styrene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí hydrocarbon mạch vòng là styren (C6H5CH=CH2) tách chính xác phân nhóm 2902.50 theo nguyên văn wco.290250."
+   }
+  },
+  {
+   "hs6": "290260",
+   "fact": "laHydrocarbonMachVongEtylbenzen",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290260",
+   "trich": "290260 Cyclic hydrocarbons; ethylbenzene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí hydrocarbon mạch vòng là etylbenzen (C6H5C2H5) tách chính xác phân nhóm 2902.60 theo nguyên văn wco.290260."
+   }
+  },
+  {
+   "hs6": "290270",
+   "fact": "laHydrocarbonMachVongCumen",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290270",
+   "trich": "290270 Cyclic hydrocarbons; cumene",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí hydrocarbon mạch vòng là cumen (isopropylbenzen, C6H5CH(CH3)2) tách chính xác phân nhóm 2902.70 theo nguyên văn wco.290270."
+   }
+  },
+  {
+   "hs6": "290290",
+   "fact": "laHydrocarbonMachVongChuaChiTietONoiKhacTrongNhom2902",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.290290",
+   "trich": "290290 Cyclic hydrocarbons; n.e.c. in heading no. 2902",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù hydrocarbon mạch vòng chưa được chi tiết ở nơi khác trong nhóm 29.02 (như naphtalen, anthracen, biphenyl, dodecylbenzen riêng biệt, p-cymen tinh khiết) khớp đúng phân nhóm 2902.90 theo nguyên văn wco.290290."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

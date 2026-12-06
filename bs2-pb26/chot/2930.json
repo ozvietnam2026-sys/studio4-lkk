@@ -1,0 +1,150 @@
+{
+ "nhom": "2930",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "293010",
+   "fact": "la2NNDimethylaminoEthanethiol",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29301000",
+   "trich": "29301000 - 2-(N,N-Dimethylamino) ethanethiol",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh 2-(N,N-dimethylamino)ethanethiol theo biểu thuế 29301000 (tránh được lỗi in nhầm thành diethylamino trong chuỗi wco.293010)."
+   }
+  },
+  {
+   "hs6": "293020",
+   "fact": "laHopChatLuuHuynhHuuCoThiocarbamatesVaDithiocarbamates",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293020",
+   "trich": "293020 Organo-sulphur compounds; thiocarbamates and dithiocarbamates",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) Chương 29, một hợp chất xác định riêng biệt là thiocarbamat HOẶC dithiocarbamat chứ không đồng thời là cả hai; cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293020",
+     "fact": "laHopChatLuuHuynhHuuCoThiocarbamatHoacDithiocarbamat",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293020",
+     "trich": "293020 Organo-sulphur compounds; thiocarbamates and dithiocarbamates"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: đổi Va thành phép tuyển Hoac giữa thiocarbamat và dithiocarbamat đúng bản chất từng hợp chất xác định riêng biệt theo Chú giải 1(a) Chương 29; trích dẫn wco.293020 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "293030",
+   "fact": "laHopChatLuuHuynhHuuCoThiuramMonoDiHoacTetrasulphua",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293030",
+   "trich": "293030 Organo-sulphur compounds; thiuram mono-, di- or tetrasulphides",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2930.30 (khớp 29303000): thiuram mono-, di- hoặc tetrasulphua."
+   }
+  },
+  {
+   "hs6": "293040",
+   "fact": "laHopChatLuuHuynhHuuCoMethionin",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293040",
+   "trich": "293040 Organo-sulphur compounds; methionine",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh methionin của phân nhóm 2930.40, khớp biểu thuế 29304000."
+   }
+  },
+  {
+   "hs6": "293060",
+   "fact": "laHopChatLuuHuynhHuuCo2NNDiethylaminoethanethiol",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293060",
+   "trich": "293060 Organo-sulphur compounds; 2-(N,N-Diethylamino)ethanethiol",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh 2-(N,N-diethylamino)ethanethiol của phân nhóm 2930.60, khớp biểu thuế 29306000."
+   }
+  },
+  {
+   "hs6": "293070",
+   "fact": "laHopChatLuuHuynhHuuCoBis2HydroxyethylsulfideThiodiglycol",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293070",
+   "trich": "293070 Organo-sulphur compounds; bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh bis(2-hydroxyethyl)sulfide (thiodiglycol (INN)) của phân nhóm 2930.70, khớp biểu thuế 29307000."
+   }
+  },
+  {
+   "hs6": "293080",
+   "fact": "laHopChatLuuHuynhHuuCoAldicarbCaptafolVaMethamidophos",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293080",
+   "trich": "293080 Organo-sulphur compounds; aldicarb (ISO), captafol (ISO) and methamidophos (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt thuộc 2930.80 là aldicarb (ISO) HOẶC captafol (ISO) HOẶC methamidophos (ISO), không phải hỗn hợp cả ba; cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293080",
+     "fact": "laHopChatLuuHuynhHuuCoAldicarbIsoCaptafolIsoHoacMethamidophosIso",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293080",
+     "trich": "293080 Organo-sulphur compounds; aldicarb (ISO), captafol (ISO) and methamidophos (ISO)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: đổi Va thành phép tuyển Hoac cho 3 hợp chất đích danh aldicarb (ISO), captafol (ISO) hoặc methamidophos (ISO) đúng Chú giải 1(a) Chương 29; trích dẫn wco.293080 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "293090",
+   "fact": "laHopChatLuuHuynhHuuCoChuaChiTietONoiKhacTrongNhom2930",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293090",
+   "trich": "293090 Organo-sulphur compounds; n.e.c. in heading no. 2930",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhóm 29.30: các hợp chất lưu huỳnh hữu cơ khác (như dithiocarbonat/xanthat, thioure, mercaptan, sulphon, isothioxyanat) không thuộc các phân nhóm từ 2930.10 đến 2930.80."
+   }
+  }
+ ],
+ "khongTimThay": [],
+ "thieuPhanBien": []
+}

@@ -1,0 +1,4866 @@
+{
+ "chuong": "le",
+ "phan": 1,
+ "nguoiDoc1": "gemini-4-argon",
+ "nguoiDoc2": "gemini-4-carbon",
+ "soMuc": 8,
+ "muc": [
+  {
+   "id": "t90:0172",
+   "ten": "Máy đo huyết áp bắp tay tự động OMRON",
+   "moTa": "Máy đo huyết áp bắp tay tự động OMRON",
+   "chot": {
+    "ma": "90181900",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:9018",
+      "trich": [
+       {
+        "id": "nhom:9018:ct:48",
+        "cau": "(3) Máy đo áp lực động mạch, huyết áp kế và dao động kế (để đo huyết áp)",
+        "nut": "nhom:9018:ct:48",
+        "tu": 0,
+        "den": 72,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:901819",
+      "trich": [
+       {
+        "id": "bieu:901819",
+        "cau": "- - Loại khác",
+        "nut": "bieu:901819",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:90181900",
+      "trich": [
+       {
+        "id": "bieu:90181900",
+        "cau": "- - Loại khác",
+        "nut": "bieu:90181900",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-max",
+     "khop": true,
+     "cach": "TRONG_TAI",
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:9018",
+    "bac6": "6:9018",
+    "bac8": "8:901819"
+   },
+   "dong6": [
+    {
+     "id": "bieu:901811",
+     "chu": "- - Thiết bị điện tim"
+    },
+    {
+     "id": "bieu:901812",
+     "chu": "- - Thiết bị siêu âm"
+    },
+    {
+     "id": "bieu:901813",
+     "chu": "- - Thiết bị chụp cộng hưởng từ"
+    },
+    {
+     "id": "bieu:901814",
+     "chu": "- - Thiết bị ghi biểu đồ nhấp nháy"
+    },
+    {
+     "id": "bieu:901819",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:901820",
+     "chu": "- Thiết bị tia cực tím hoặc tia hồng ngoại"
+    },
+    {
+     "id": "bieu:901831",
+     "chu": "- - Bơm tiêm, có hoặc không có kim tiêm:"
+    },
+    {
+     "id": "bieu:901832",
+     "chu": "- - Kim tiêm bằng kim loại và kim khâu vết thương"
+    },
+    {
+     "id": "bieu:901839",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:901841",
+     "chu": "- - Khoan dùng trong nha khoa, có hoặc không gắn liền cùng một giá đỡ với thiết bị nha khoa khác"
+    },
+    {
+     "id": "bieu:901849",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:901850",
+     "chu": "- Thiết bị và dụng cụ nhãn khoa khác"
+    },
+    {
+     "id": "bieu:901890",
+     "chu": "- Thiết bị và dụng cụ khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:90181900",
+     "chu": "- - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t87:0041",
+   "ten": "Trục giữa xe đạp điện",
+   "moTa": "Trục giữa xe đạp điện ; chất liệu: thép",
+   "chot": {
+    "ma": "87149690",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8714",
+      "trich": [
+       {
+        "id": "nhom:8714:ct:11",
+        "cau": "(7) Bộ bàn đạp và bộ phận của chúng (đĩa, đùi, trục, v.v...), các bàn đạp và bộ phận của nó (trục,v.v...); các bánh tỳ (cố định bàn đạp với chân đạp)",
+        "nut": "nhom:8714:ct:11",
+        "tu": 0,
+        "den": 149,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:871496",
+      "trich": [
+       {
+        "id": "bieu:871496",
+        "cau": "- - Pê đan và đùi đĩa, và bộ phận của chúng",
+        "nut": "bieu:871496",
+        "tu": 0,
+        "den": 43,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:87149690",
+      "trich": [
+       {
+        "id": "bieu:87149690",
+        "cau": "- - - Loại khác",
+        "nut": "bieu:87149690",
+        "tu": 0,
+        "den": 15,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-max",
+     "B": "gemini-4-hydrogen-max",
+     "khop": true,
+     "cach": "TRONG_TAI",
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:8714",
+    "bac6": "6:8714",
+    "bac8": "8:871496"
+   },
+   "dong6": [
+    {
+     "id": "bieu:871410",
+     "chu": "- Của mô tô (kể cả xe gắn máy có bàn đạp (moped)):"
+    },
+    {
+     "id": "bieu:871420",
+     "chu": "- Của xe dành cho người tàn tật:"
+    },
+    {
+     "id": "bieu:871491",
+     "chu": "- - Khung xe và càng xe, và các bộ phận của chúng:"
+    },
+    {
+     "id": "bieu:871492",
+     "chu": "- - Vành bánh xe và nan hoa:"
+    },
+    {
+     "id": "bieu:871493",
+     "chu": "- - Moay ơ, trừ moay ơ kèm phanh (coaster braking hub) và phanh moay ơ, và líp xe:"
+    },
+    {
+     "id": "bieu:871494",
+     "chu": "- - Phanh, kể cả moay ơ kèm phanh (coaster braking hub) và phanh moay ơ, và các bộ phận của chúng:"
+    },
+    {
+     "id": "bieu:871495",
+     "chu": "- - Yên xe:"
+    },
+    {
+     "id": "bieu:871496",
+     "chu": "- - Pê đan và đùi đĩa, và bộ phận của chúng:"
+    },
+    {
+     "id": "bieu:871499",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:87149610",
+     "chu": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20 (SEN)"
+    },
+    {
+     "id": "bieu:87149690",
+     "chu": "- - - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t96:0098",
+   "ten": "Kẹp tách tóc",
+   "moTa": "Kẹp tách tóc ; chất liệu: thép ; công dụng: Trang trí tóc",
+   "chot": {
+    "ma": "96159012",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:9615",
+      "trich": [
+       {
+        "id": "bieu:9615",
+        "cau": "Lược, trâm cài tóc và loại tương tự; ghim cài tóc, cặp uốn tóc, kẹp uốn tóc, lô cuộn tóc và loại tương tự, trừ các loại thuộc nhóm 85.16, và bộ phận của chúng",
+        "nut": "bieu:9615",
+        "tu": 0,
+        "den": 158,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:961590",
+      "trich": [
+       {
+        "id": "bieu:961590",
+        "cau": "- Loại khác",
+        "nut": "bieu:961590",
+        "tu": 0,
+        "den": 11,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:96159012",
+      "trich": [
+       {
+        "id": "bieu:96159012",
+        "cau": "- - - Bằng sắt hoặc thép",
+        "nut": "bieu:96159012",
+        "tu": 0,
+        "den": 24,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-max",
+     "B": "gemini-4-hydrogen-max",
+     "khop": true,
+     "cach": "TRONG_TAI",
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:9615",
+    "bac6": "6:9615",
+    "bac8": "8:961590"
+   },
+   "dong6": [
+    {
+     "id": "bieu:961511",
+     "chu": "- - Bằng cao su cứng hoặc plastic:"
+    },
+    {
+     "id": "bieu:961519",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:961590",
+     "chu": "- Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:9615901",
+     "chu": "- - Ghim cài tóc trang trí:"
+    },
+    {
+     "id": "bieu:96159011",
+     "chu": "- - - Bằng nhôm"
+    },
+    {
+     "id": "bieu:96159012",
+     "chu": "- - - Bằng sắt hoặc thép"
+    },
+    {
+     "id": "bieu:96159013",
+     "chu": "- - - Bằng plastic"
+    },
+    {
+     "id": "bieu:96159019",
+     "chu": "- - - Loại khác"
+    },
+    {
+     "id": "bieu:9615902",
+     "chu": "- - Bộ phận:"
+    },
+    {
+     "id": "bieu:96159021",
+     "chu": "- - - Bằng plastic"
+    },
+    {
+     "id": "bieu:96159022",
+     "chu": "- - - Bằng sắt hoặc thép"
+    },
+    {
+     "id": "bieu:96159023",
+     "chu": "- - - Bằng nhôm"
+    },
+    {
+     "id": "bieu:96159029",
+     "chu": "- - - Loại khác"
+    },
+    {
+     "id": "bieu:9615909",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:96159091",
+     "chu": "- - - Bằng nhôm"
+    },
+    {
+     "id": "bieu:96159092",
+     "chu": "- - - Bằng sắt hoặc thép"
+    },
+    {
+     "id": "bieu:96159093",
+     "chu": "- - - Bằng plastic"
+    },
+    {
+     "id": "bieu:96159099",
+     "chu": "- - - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t96:0091",
+   "ten": "Kẹp tóc",
+   "moTa": "Kẹp tóc ; chất liệu: nhựa PVC ; công dụng: ghim cài tóc trang trí",
+   "chot": {
+    "ma": "96159013",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:9615",
+      "trich": [
+       {
+        "id": "bieu:9615",
+        "cau": "Lược, trâm cài tóc và loại tương tự; ghim cài tóc, cặp uốn tóc, kẹp uốn tóc, lô cuộn tóc và loại tương tự, trừ các loại thuộc nhóm 85.16, và bộ phận của chúng",
+        "nut": "bieu:9615",
+        "tu": 0,
+        "den": 158,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:961590",
+      "trich": [
+       {
+        "id": "bieu:961590",
+        "cau": "- Loại khác",
+        "nut": "bieu:961590",
+        "tu": 0,
+        "den": 11,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:96159013",
+      "trich": [
+       {
+        "id": "bieu:96159013",
+        "cau": "- - - Bằng plastic",
+        "nut": "bieu:96159013",
+        "tu": 0,
+        "den": 18,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-max",
+     "B": "gemini-4-hydrogen-max",
+     "khop": true,
+     "cach": "TRONG_TAI",
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:9615,8516",
+    "bac6": "6:9615",
+    "bac8": "8:961590"
+   },
+   "dong6": [
+    {
+     "id": "bieu:961511",
+     "chu": "- - Bằng cao su cứng hoặc plastic:"
+    },
+    {
+     "id": "bieu:961519",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:961590",
+     "chu": "- Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:9615901",
+     "chu": "- - Ghim cài tóc trang trí:"
+    },
+    {
+     "id": "bieu:96159011",
+     "chu": "- - - Bằng nhôm"
+    },
+    {
+     "id": "bieu:96159012",
+     "chu": "- - - Bằng sắt hoặc thép"
+    },
+    {
+     "id": "bieu:96159013",
+     "chu": "- - - Bằng plastic"
+    },
+    {
+     "id": "bieu:96159019",
+     "chu": "- - - Loại khác"
+    },
+    {
+     "id": "bieu:9615902",
+     "chu": "- - Bộ phận:"
+    },
+    {
+     "id": "bieu:96159021",
+     "chu": "- - - Bằng plastic"
+    },
+    {
+     "id": "bieu:96159022",
+     "chu": "- - - Bằng sắt hoặc thép"
+    },
+    {
+     "id": "bieu:96159023",
+     "chu": "- - - Bằng nhôm"
+    },
+    {
+     "id": "bieu:96159029",
+     "chu": "- - - Loại khác"
+    },
+    {
+     "id": "bieu:9615909",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:96159091",
+     "chu": "- - - Bằng nhôm"
+    },
+    {
+     "id": "bieu:96159092",
+     "chu": "- - - Bằng sắt hoặc thép"
+    },
+    {
+     "id": "bieu:96159093",
+     "chu": "- - - Bằng plastic"
+    },
+    {
+     "id": "bieu:96159099",
+     "chu": "- - - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t42:0015",
+   "ten": "Túi đeo vai",
+   "moTa": "Túi đeo vai ; chất liệu: Vật liệu dệt ; công dụng: Dùng cho nam",
+   "chot": {
+    "ma": "42022220",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:4202",
+      "trich": [
+       {
+        "id": "bieu:4202",
+        "cau": "túi du lịch, túi đựng đồ ăn hoặc đồ uống có phủ lớp cách, túi đựng đồ vệ sinh cá nhân, ba lô, túi xách tay, túi đi chợ, xắc cốt, ví, túi đựng bản đồ, hộp đựng thuốc lá điếu, hộp đựng thuốc lá sợi, túi đựng dụng cụ, túi thể thao, túi đựng chai rượu, hộp đựng đồ trang sức, hộp đựng phấn, hộp đựng dao kéo và các loại đồ chứa tương tự",
+        "nut": "bieu:4202",
+        "tu": 191,
+        "den": 523,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:420222",
+      "trich": [
+       {
+        "id": "bieu:420222",
+        "cau": "- - Mặt ngoài bằng tấm plastic hoặc vật liệu dệt",
+        "nut": "bieu:420222",
+        "tu": 0,
+        "den": 48,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:42022220",
+      "trich": [
+       {
+        "id": "bieu:42022220",
+        "cau": "- - - Mặt ngoài bằng vật liệu dệt",
+        "nut": "bieu:42022220",
+        "tu": 0,
+        "den": 33,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-max",
+     "B": "gemini-4-hydrogen-max",
+     "khop": true,
+     "cach": "TRONG_TAI",
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:4202",
+    "bac6": "6:4202",
+    "bac8": "8:420222"
+   },
+   "dong6": [
+    {
+     "id": "bieu:420211",
+     "chu": "- - Mặt ngoài bằng da thuộc hoặc da thuộc tổng hợp:"
+    },
+    {
+     "id": "bieu:420212",
+     "chu": "- - Mặt ngoài bằng plastic hoặc vật liệu dệt:"
+    },
+    {
+     "id": "bieu:420219",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:420221",
+     "chu": "- - Mặt ngoài bằng da thuộc hoặc da thuộc tổng hợp"
+    },
+    {
+     "id": "bieu:420222",
+     "chu": "- - Mặt ngoài bằng tấm plastic hoặc vật liệu dệt:"
+    },
+    {
+     "id": "bieu:420229",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:420231",
+     "chu": "- - Mặt ngoài bằng da thuộc hoặc da thuộc tổng hợp"
+    },
+    {
+     "id": "bieu:420232",
+     "chu": "- - Mặt ngoài bằng tấm plastic hoặc vật liệu dệt"
+    },
+    {
+     "id": "bieu:420239",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:420291",
+     "chu": "- - Mặt ngoài bằng da thuộc hoặc da thuộc tổng hợp:"
+    },
+    {
+     "id": "bieu:420292",
+     "chu": "- - Mặt ngoài bằng tấm plastic hoặc vật liệu dệt:"
+    },
+    {
+     "id": "bieu:420299",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:42022210",
+     "chu": "- - - Mặt ngoài bằng tấm plastic"
+    },
+    {
+     "id": "bieu:42022220",
+     "chu": "- - - Mặt ngoài bằng vật liệu dệt"
+    }
+   ]
+  },
+  {
+   "id": "t20:0018",
+   "ten": "Hạt dẻ cười rang muối bao 1kg hũ PET",
+   "moTa": "Hạt dẻ cười rang muối bao 1kg hũ PET",
+   "chot": {
+    "ma": "20081991",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:2008",
+      "trich": [
+       {
+        "id": "bieu:2008",
+        "cau": "Quả, quả hạch (nuts) và các phần ăn được khác của cây, đã chế biến hoặc bảo quản bằng cách khác, đã hoặc chưa pha thêm đường hoặc chất tạo ngọt khác hoặc rượu, chưa được chi tiết hoặc ghi ở nơi khác",
+        "nut": "bieu:2008",
+        "tu": 0,
+        "den": 198,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:200819",
+      "trich": [
+       {
+        "id": "bieu:200819",
+        "cau": "- - Loại khác, kể cả các hỗn hợp",
+        "nut": "bieu:200819",
+        "tu": 0,
+        "den": 32,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:20081991",
+      "trich": [
+       {
+        "id": "bieu:20081991",
+        "cau": "- - - - Đã rang",
+        "nut": "bieu:20081991",
+        "tu": 0,
+        "den": 15,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-high",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:2008",
+    "bac6": "6:2008",
+    "bac8": "8:200819"
+   },
+   "dong6": [
+    {
+     "id": "bieu:200811",
+     "chu": "- - Lạc:"
+    },
+    {
+     "id": "bieu:200819",
+     "chu": "- - Loại khác, kể cả các hỗn hợp:"
+    },
+    {
+     "id": "bieu:200820",
+     "chu": "- Dứa:"
+    },
+    {
+     "id": "bieu:200830",
+     "chu": "- Quả thuộc chi cam quýt:"
+    },
+    {
+     "id": "bieu:200840",
+     "chu": "- Lê"
+    },
+    {
+     "id": "bieu:200850",
+     "chu": "- Mơ"
+    },
+    {
+     "id": "bieu:200860",
+     "chu": "- Anh đào (Cherries):"
+    },
+    {
+     "id": "bieu:200870",
+     "chu": "- Đào, kể cả quả xuân đào:"
+    },
+    {
+     "id": "bieu:200880",
+     "chu": "- Dâu tây"
+    },
+    {
+     "id": "bieu:200891",
+     "chu": "- - Lõi cây cọ"
+    },
+    {
+     "id": "bieu:200893",
+     "chu": "- - Quả nam việt quất (Vaccinium macrocarpon, Vaccinium oxycoccos); quả lingonberries (Vaccinium Vitis-idaea):"
+    },
+    {
+     "id": "bieu:200897",
+     "chu": "- - Dạng hỗn hợp:"
+    },
+    {
+     "id": "bieu:200899",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:20081910",
+     "chu": "- - - Hạt điều"
+    },
+    {
+     "id": "bieu:2008199",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "id": "bieu:20081991",
+     "chu": "- - - - Đã rang"
+    },
+    {
+     "id": "bieu:20081999",
+     "chu": "- - - - Loại khác"
+    }
+   ],
+   "caCai": true
+  },
+  {
+   "id": "t20:0021",
+   "ten": "Hạt mắc ca rang muối loại A hũ 680g",
+   "moTa": "Hạt mắc ca rang muối loại A hũ 680g",
+   "chot": {
+    "ma": "20081991",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:2008",
+      "trich": [
+       {
+        "id": "bieu:2008",
+        "cau": "Quả, quả hạch (nuts) và các phần ăn được khác của cây, đã chế biến hoặc bảo quản bằng cách khác, đã hoặc chưa pha thêm đường hoặc chất tạo ngọt khác hoặc rượu, chưa được chi tiết hoặc ghi ở nơi khác",
+        "nut": "bieu:2008",
+        "tu": 0,
+        "den": 198,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:200819",
+      "trich": [
+       {
+        "id": "bieu:200819",
+        "cau": "- - Loại khác, kể cả các hỗn hợp",
+        "nut": "bieu:200819",
+        "tu": 0,
+        "den": 32,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:20081991",
+      "trich": [
+       {
+        "id": "bieu:20081991",
+        "cau": "- - - - Đã rang",
+        "nut": "bieu:20081991",
+        "tu": 0,
+        "den": 15,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-hydrogen-high",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:2008",
+    "bac6": "6:2008",
+    "bac8": "8:200819"
+   },
+   "dong6": [
+    {
+     "id": "bieu:200811",
+     "chu": "- - Lạc:"
+    },
+    {
+     "id": "bieu:200819",
+     "chu": "- - Loại khác, kể cả các hỗn hợp:"
+    },
+    {
+     "id": "bieu:200820",
+     "chu": "- Dứa:"
+    },
+    {
+     "id": "bieu:200830",
+     "chu": "- Quả thuộc chi cam quýt:"
+    },
+    {
+     "id": "bieu:200840",
+     "chu": "- Lê"
+    },
+    {
+     "id": "bieu:200850",
+     "chu": "- Mơ"
+    },
+    {
+     "id": "bieu:200860",
+     "chu": "- Anh đào (Cherries):"
+    },
+    {
+     "id": "bieu:200870",
+     "chu": "- Đào, kể cả quả xuân đào:"
+    },
+    {
+     "id": "bieu:200880",
+     "chu": "- Dâu tây"
+    },
+    {
+     "id": "bieu:200891",
+     "chu": "- - Lõi cây cọ"
+    },
+    {
+     "id": "bieu:200893",
+     "chu": "- - Quả nam việt quất (Vaccinium macrocarpon, Vaccinium oxycoccos); quả lingonberries (Vaccinium Vitis-idaea):"
+    },
+    {
+     "id": "bieu:200897",
+     "chu": "- - Dạng hỗn hợp:"
+    },
+    {
+     "id": "bieu:200899",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:20081910",
+     "chu": "- - - Hạt điều"
+    },
+    {
+     "id": "bieu:2008199",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "id": "bieu:20081991",
+     "chu": "- - - - Đã rang"
+    },
+    {
+     "id": "bieu:20081999",
+     "chu": "- - - - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t02:0013",
+   "ten": "Chim cút (quail) thịt sống 45-50 ngày",
+   "moTa": null,
+   "chot": {
+    "ma": "01063900",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0106",
+      "trich": [
+       {
+        "id": "bieu:0106",
+        "cau": "Động vật sống khác",
+        "nut": "bieu:0106",
+        "tu": 0,
+        "den": 18,
+        "moHinh": "A"
+       },
+       {
+        "id": "nhom:0106:ct:10",
+        "cau": "(3) Loại khác (ví dụ: gà gô, gà lôi, chim cút, chim dẽ gà, chim dẽ giun, chim bồ câu, gà gô trắng, chim sẻ rừng, vịt trời, ngỗng trời, chim hoét (thrushes), chim két, chim chiền chiện, chim họ sẻ, chim sẻ ngô, chim ruồi, công, thiên nga và những loại chim khác chưa được chi tiết trong nhóm 01.05)",
+        "nut": "nhom:0106:ct:10",
+        "tu": 0,
+        "den": 297,
+        "moHinh": "B"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:010639",
+      "trich": [
+       {
+        "id": "bieu:010639",
+        "cau": "- - Loại khác",
+        "nut": "bieu:010639",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:01063900",
+      "trich": [
+       {
+        "id": "bieu:01063900",
+        "cau": "- - Loại khác",
+        "nut": "bieu:01063900",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false,
+     "cach": "DONG_THUAN_TRONG_TAI_XAC_NHAN"
+    }
+   },
+   "goi": {
+    "bac4": "4:0106",
+    "bac6": "6:0106",
+    "bac8": "8:010639"
+   },
+   "dong6": [
+    {
+     "id": "bieu:010611",
+     "chu": "- - Bộ động vật linh trưởng"
+    },
+    {
+     "id": "bieu:010612",
+     "chu": "- - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia):"
+    },
+    {
+     "id": "bieu:010613",
+     "chu": "- - Lạc đà và họ lạc đà (Camelidae)"
+    },
+    {
+     "id": "bieu:010614",
+     "chu": "- - Thỏ (Rabbits và hares)"
+    },
+    {
+     "id": "bieu:010619",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:010620",
+     "chu": "- Loài bò sát (kể cả rắn và rùa)"
+    },
+    {
+     "id": "bieu:010631",
+     "chu": "- - Chim săn mồi"
+    },
+    {
+     "id": "bieu:010632",
+     "chu": "- - Vẹt (kể cả vẹt lớn châu Mỹ (parrots), vẹt nhỏ đuôi dài (parakeets), vẹt đuôi dài và vẹt có mào)"
+    },
+    {
+     "id": "bieu:010633",
+     "chu": "- - Đà điểu; đà điểu châu Úc (Dromaius novaehollandiae)"
+    },
+    {
+     "id": "bieu:010639",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:010641",
+     "chu": "- - Các loại ong"
+    },
+    {
+     "id": "bieu:010649",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:010690",
+     "chu": "- Loại khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:01063900",
+     "chu": "- - Loại khác"
+    }
+   ]
+  }
+ ],
+ "goi": {
+  "4:9018": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:9018",
+     "chu": "Thiết bị và dụng cụ dùng cho ngành y, phẫu thuật, nha khoa hoặc thú y, kể cả thiết bị ghi biểu đồ nhấp nháy, thiết bị điện y học khác và thiết bị kiểm tra thị lực"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 28,
+     "muc": [
+      {
+       "id": "nhom:6804:ct:21",
+       "nguyenVan": "(c) Đầu mũi khoan, mài dùng trong nha khoa (nhóm 90.18).\n***"
+      }
+     ],
+     "conLai": 27
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 10,
+    "NHAC_TOI": 30,
+    "DUOC_NHAC": 41,
+    "CHU_GIAI_NHOM": 106,
+    "CHU_GIAI_PHAN_NHOM": 3,
+    "SEN": 1,
+    "WCO": 5,
+    "PHAN_BIET": 12,
+    "PHAN_BIET_NGHIA": 18
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:90",
+     "nhom": [
+      "bieu:9018"
+     ],
+     "cau": {
+      "chuong:90:cg:1": "1. Chương này không bao gồm:",
+      "chuong:90:cg:1:a": "(a) Các mặt hàng sử dụng trong máy, thiết bị hoặc cho các mục đích kỹ thuật khác, bằng cao su lưu hoá trừ cao su cứng (nhóm 40.16), bằng da thuộc hoặc da tổng hợp (nhóm 42.05) hoặc bằng vật liệu dệt (nhóm 59.11);",
+      "chuong:90:cg:1:b": "(b) Băng, đai hoặc các sản phẩm trợ giúp khác bằng vật liệu dệt, có tính đàn hồi được dùng làm dụng cụ để nâng hoặc giữ bộ phận cơ thể (ví dụ, đai nâng dùng cho phụ nữ có thai, băng nâng ngực, băng giữ bụng, băng nẹp khớp hoặc cơ) (Phần XI);",
+      "chuong:90:cg:1:c": "(c) Hàng hóa chịu lửa của nhóm 69.03; đồ gốm sứ dùng trong phòng thí nghiệm, cho ngành hoá chất hoặc các mục đích kỹ thuật khác, thuộc nhóm 69.09;",
+      "chuong:90:cg:1:d": "(d) Gương thủy tinh, chưa gia công quang học, thuộc nhóm 70.09, hoặc gương bằng kim loại cơ bản hoặc gương bằng kim loại quý, không phải là bộ phận quang học (nhóm 83.06 hoặc Chương 71);",
+      "chuong:90:cg:1:e": "(e) Hàng hóa thuộc nhóm 70.07, 70.08, 70.11, 70.14, 70.15 hoặc 70.17;",
+      "chuong:90:cg:1:f": "(f) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV) hoặc các loại hàng hóa tương tự bằng plastic (Chương 39); tuy nhiên, các mặt hàng được thiết kế đặc biệt để sử dụng riêng cho cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y được xếp vào nhóm 90.21;",
+      "chuong:90:cg:1:g": "(g) Bơm có gắn các thiết bị đo lường, thuộc nhóm 84.13; máy đếm hoặc máy kiểm tra hoạt động bằng nguyên lý cân, hoặc cân thăng bằng (nhóm 84.23); máy nâng hoặc hạ (từ nhóm 84.25 đến 84.28); các loại máy cắt xén giấy hoặc bìa (nhóm 84.41); bộ phận điều chỉnh hoặc dụng cụ lắp trên máy công cụ hoặc máy cắt bằng tia nước, thuộc nhóm 84.66, bao gồm các bộ phận có lắp các dụng cụ quang học để đọc thang đo (ví dụ, đầu chia độ \"quang học\") nhưng thực tế chúng không phải là dụng cụ quang học (ví dụ, kính thiên văn thẳng); máy tính (nhóm 84.70); van hoặc các thiết bị khác thuộc nhóm 84.81; máy và các thiết bị (kể cả các thiết bị dùng để chiếu hoặc vẽ mạch điện lên vật liệu bán dẫn có độ nhạy) thuộc nhóm 84.86;",
+      "chuong:90:cg:1:h": "(h) Đèn pha hoặc đèn rọi loại dùng cho xe đạp hoặc xe có động cơ (nhóm 85.12); đèn điện xách tay thuộc nhóm 85.13; máy ghi âm, máy tái tạo âm thanh hoặc máy ghi lại âm thanh dùng trong điện ảnh (nhóm 85.19); đầu từ ghi âm (nhóm 85.22); camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh (nhóm 85.25); thiết bị ra đa, các thiết bị dẫn đường bằng sóng vô tuyến hoặc các thiết bị điều khiển từ xa bằng sóng vô tuyến (nhóm 85.26); đầu nối sợi quang, bó hoặc cáp sợi quang (nhóm 85.36); các thiết bị điều khiển số thuộc nhóm 85.37; đèn pha gắn kín của nhóm 85.39; cáp sợi quang thuộc nhóm 85.44;",
+      "chuong:90:cg:1:ij": "(ij) Đèn pha hoặc đèn rọi thuộc nhóm 94.05;",
+      "chuong:90:cg:1:k": "(k) Các mặt hàng thuộc Chương 95;",
+      "chuong:90:cg:1:l": "(l) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự của nhóm 96.20",
+      "chuong:90:cg:1:n": "(n) Suốt chỉ, ống hoặc các loại lõi tương tự (được phân loại theo vật liệu cấu thành của chúng, ví dụ, nhóm 39.23 hoặc Phần XV).",
+      "chuong:90:cg:2": "2. Theo Chú giải 1 ở trên, các bộ phận và phụ kiện cho các máy, thiết bị, dụng cụ hoặc các mặt hàng của Chương này được phân loại theo các nguyên tắc sau:",
+      "chuong:90:cg:2:a": "(a) Các bộ phận và phụ kiện là hàng hóa thuộc nhóm bất kỳ trong Chương này hoặc Chương 84, 85 hoặc 91 (trừ các nhóm 84.87, 85.48 hoặc 90.33) trong mọi trường hợp được phân loại vào các nhóm riêng của chúng;"
+     }
+    },
+    {
+     "goc": "nhom:9018",
+     "nhom": [
+      "bieu:9018"
+     ],
+     "cau": {
+      "nhom:9018:ct:3": "(a) Chỉ catgut và những sản phẩm vô trùng khác để khâu vết mổ, tảo nong và nút tảo nong vô trùng (nhóm 30.06).",
+      "nhom:9018:ct:4": "(b) Chất thử chẩn đoán hoặc chất thử thí nghiệm thuộc nhóm 38.22",
+      "nhom:9018:ct:5": "(c) Các sản phẩm vệ sinh hoặc y tế thuộc nhóm 40.14.",
+      "nhom:9018:ct:6": "(d) Đồ thủy tinh dùng cho phòng thí nghiệm, cho vệ sinh hoặc dược phẩm thuộc nhóm 70.17.",
+      "nhom:9018:ct:7": "(e) Các dụng cụ vệ sinh bằng kim loại cơ bản (cụ thể là các nhóm 73.24, 74.18 và 76.15).",
+      "nhom:9018:ct:8": "(f) Các dụng cụ và bộ dụng cụ sửa móng tay hay móng chân (nhóm 82.14)",
+      "nhom:9018:ct:9": "(g) Các loại xe dành cho người tàn tật (nhóm 87.13)",
+      "nhom:9018:ct:10": "(h) Kính đeo, kính bảo hộ và các loại tương tự, kính hiệu chỉnh, kính bảo vệ mắt hoặc loại khác (nhóm 90.04).",
+      "nhom:9018:ct:11": "(ij) Máy ảnh (nhóm 90.06) trừ khi được gắn liền với thiết bị hoặc dụng cụ thuộc nhóm này.",
+      "nhom:9018:ct:12": "(k) Kính hiển vi, v.v... thuộc nhóm 90.11 hay 90.12.",
+      "nhom:9018:ct:13": "(l) Bàn tính đĩa dùng để đo lường chức năng phổi, chỉ số cơ thể, ... thuộc nhóm 90.17.",
+      "nhom:9018:ct:14": "(m) Các dụng cụ trị liệu bằng vận động, trị liệu bằng oxy, ôzôn, hô hấp nhân tạo, trị liệu bằng xông khí, thiết bị xoa bóp,... thuộc nhóm 90.19.",
+      "nhom:9018:ct:15": "(n) Các dụng cụ chỉnh hình, lắp bộ phận giả hay chỉnh lại những chỗ giập, gẫy cho người, kể cả cho súc vật (nhóm 90.21).",
+      "nhom:9018:ct:16": "(o) Các máy chụp X quang,... (có hoặc không phục vụ trong y học) thuộc nhóm 90.22.",
+      "nhom:9018:ct:17": "(p) Nhiệt kế trong y tế (nhóm 90.25).",
+      "nhom:9018:ct:18": "(q) Các dụng cụ và máy móc sử dụng trong phòng xét nghiệm máu, dịch tế bào, nước tiểu, v.v... dù các cuộc kiểm tra đó là để chẩn đoán bệnh hay không chẩn đoán bệnh (thường thuộc nhóm 90.27).",
+      "nhom:9018:ct:19": "(r) Đồ nội thất trong ngành y hoặc giải phẫu, kể cả thú y (bàn mổ, bàn khám, giường bệnh), ghế nha khoa không gắn với các dụng cụ nha khoa trong nhóm này,... (nhóm 94.02).",
+      "nhom:9018:ct:55": "(3) Các dụng cụ thử mắt, bao gồm cả máy đo thị lực, máy soi màng lưới, máy soi bóng con người, máy đo độ lác, máy đo giác mạc, kính soi mành sừng, hộp mắt kính các loại để lắp vào các gọng chuyên dụng để kiểm tra khoảng cách giữa các đồng tử, gọng để lắp các mắt kính này, thước đo thị lực, bảng kiểm tra thị lực. Tuy nhiên, các thước tỷ lệ và bảng thị lực, để nhận biết mầu sắc, in trên giấy, bìa hay plastic bị loại trừ (Chương 49).",
+      "nhom:9018:ct:57": "(D) Dụng cụ khoa tai, ví dụ dụng cụ soi tai. Tuy nhiên, các máy âm thoa, có hoặc không dùng trong y tế bị loại trừ (nhóm 92.09).",
+      "nhom:9018:ct:65": "Thuộc nhóm này còn có những vật đựng bằng plastic vô trùng được gắn kín, đã rút hết không khí ra nhưng còn chứa một lượng nhỏ chất chống đông, có một ống lấy máu cùng với kim chích máu, để sử dụng cho việc lấy máu, bảo quản và tiếp máu. Tuy nhiên, các chai thủy tinh chuyên dùng để bảo quản máu bị loại trừ (nhóm 70.10).",
+      "nhom:9018:ct:68": "(O) Đèn soi trong: đèn soi dạ dày, đèn soi ngực, đèn soi cổ tử cung, kính soi phế quản, ống soi bọng đái, kính soi ống đái, kính soi đáy mắt, dụng cụ soi tim, nội soi đại tràng, ống soi thận, ống soi thanh quản v.v... Nhiều loại trong số này có một ống đủ lớn để thực hiện phẫu thuật bằng thiết bị điều khiển từ xa. Tuy nhiên, các loại đèn nội soi không sử dụng trong y tế bị loại trừ (nhóm 90.13).",
+      "nhom:9018:ct:71": "(R) Đèn được thiết kế đặc biệt để chẩn đoán bệnh, lấy mẫu thử, chiếu xạ,... Đèn chiếu có dạng bút bị loại trừ (nhóm 85.13) và đèn mà không xác định được rõ ràng dùng trong y tế hoặc phẫu thuật (nhóm 94.05).",
+      "nhom:9018:ct:91": "Tuy nhiên, nhóm này không tính những ghế của nha sĩ mà không gắn theo các dụng cụ nha khoa thuộc nhóm này; các ghế đó thuộc nhóm 94.02 dù có hoặc không được lắp thiết bị như dụng cụ chiếu sáng.",
+      "nhom:9018:ct:92": "Cũng nên lưu ý rằng một số thiết bị chữa răng trong đoạn (ii) ở trên, được trình bày riêng lẻ không thuộc nhóm này mà được phân loại lần lượt trong nhóm của chúng, chẳng hạn trường hợp các máy nén (nhóm 84.14) và các máy chụp X quang... (nhóm 90.22). Nhóm 90.22 cũng gồm các máy chụp tia X quang... được thiết kế để lắp trên một giá đỡ riêng hoặc gắn trên tường dùng trong các phòng nha khoa. Các máy thấu nhiệt ở dạng riêng lẻ được phân loại cùng với các dụng cụ điện y tế của nhóm này (xem Phần (IV) dưới đây).",
+      "nhom:9018:ct:93": "Cần lưu ý rằng xi-măng và các chất hàn răng khác thuộc nhóm 30.06; các chế phẩm gọi là “xi nha khoa” (hoặc hợp chất gắn răng) được trình bày thành bộ, đóng gói để bán lẻ hay thành từng vỉ, hình móng ngựa, thành từng thanh hoặc dưới các dạng tương tự cũng như các hợp chất khác cho sử dụng trong nha khoa mà cơ bản là thạch cao (từ cao vôi hay sulphate canxi), thuộc nhóm 34.07.",
+      "nhom:9018:ct:104": "Nhóm này loại trừ: Kính soi giun xoắn (dụng cụ quang học để kiểm tra thịt lợn) (nhóm 90.11), các dụng cụ chỉnh hình cho súc vật (nhóm 90.21), bàn mổ hay khám cho súc vật (nhóm 94.02, xem các Chú giải chi tiết tương ứng).",
+      "nhom:9018:ct:105": "Những dụng cụ thuộc các loại sử dụng chung cho các bác sỹ thú y và thợ rèn thì được phân loại ở Chương 82 (như dao gọt móng, kéo cắt vuốt hay móng guốc, kìm, kẹp, búa...); Chương 82 cũng bao gồm những dụng cụ dùng để đánh dấu gia súc (kẹp, dụng cụ đặt lỗ, sắt đốt móng guốc, v.v...) hay để cắt lông.",
+      "nhom:9018:ct:109": "Nhóm này cũng bao gồm các máy móc điện y, dùng để phòng ngừa, trị bệnh hoặc chẩn đoán, trừ những máy X quang .v.v... thuộc nhóm 90.22.",
+      "nhom:9018:ct:133": "Nhóm này cũng không bao gồm thiết bị nghe trước khi sinh không dùng cho mục đích y tế thuộc nhóm 85.18 (xem Chú giải chi tiết nhóm này)."
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "chuong:90:cg:1:f"
+     ],
+     "cau": {
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và",
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:90:cg:1",
+     "tu": [
+      "chuong:90:cg:2"
+     ],
+     "cau": {
+      "chuong:90:cg:1:m": "(m) Dụng cụ đo dung tích, được phân loại theo vật liệu cấu thành chúng; hoặc"
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:71",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:90:cg:1:d"
+     ],
+     "cau": {
+      "chuong:71:cg:3": "3. Chương này không bao gồm:",
+      "chuong:71:cg:3:l": "(l) Các sản phẩm thuộc Chương 90, 91 hoặc 92 (dụng cụ khoa học, đồng hồ thời gian và đồng hồ cá nhân, nhạc cụ);"
+     }
+    },
+    {
+     "den": "chuong:39",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:90:cg:1:f#1"
+     ],
+     "cau": {
+      "chuong:39:cg:2": "2. Chương này không bao gồm:",
+      "chuong:39:cg:2:u": "(u) Các mặt hàng thuộc Chương 90 (ví dụ, các bộ phận quang học, gọng kính đeo, dụng cụ vẽ);"
+     }
+    },
+    {
+     "den": "phan:XV",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:90:cg:1:f#1",
+      "chuong:90:cg:1:n"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:h": "(h) Dụng cụ hoặc thiết bị phụ tùng thuộc Phần XVIII, kể cả dây cót của đồng hồ cá nhân hoặc đồng hồ thời gian khác;"
+     }
+    },
+    {
+     "den": "chuong:95",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:90:cg:1:k"
+     ],
+     "cau": {
+      "chuong:95:cg:1": "1. Chương này không bao gồm:",
+      "chuong:95:cg:1:r": "(r) Kính đeo, kính bảo hộ hoặc các loại kính tương tự, dùng cho thể thao hoặc cho các trò chơi ngoài trời (nhóm 90.04);"
+     }
+    },
+    {
+     "den": "chuong:85",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:90:cg:2:a"
+     ],
+     "cau": {
+      "chuong:85:cg:1": "1. Chương này không bao gồm:",
+      "chuong:85:cg:1:d#1": "(d) Thiết bị hút chân không sử dụng trong lĩnh vực y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.18); "
+     }
+    }
+   ],
+   "kichThuoc": 17601
+  },
+  "6:9018": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 9018",
+   "nut": "bieu:9018",
+   "duongDan": [
+    "bieu:90",
+    "bieu:9018"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:90181",
+     "chu": "- Thiết bị điện chẩn đoán (kể cả thiết bị kiểm tra thăm dò chức năng hoặc kiểm tra thông số sinh lý):",
+     "en": "Electro-diagnostic apparatus (including apparatus for functional exploratory examination or for checking physiological parameters):",
+     "dieuKien": [
+      "Thiết bị có phải là thiết bị điện chẩn đoán (kể cả thiết bị kiểm tra thăm dò chức năng hoặc kiểm tra thông số sinh lý) k… [mô tả: nhom:9018:ct:107#1, nhom:9018:ct:111#1]"
+     ]
+    },
+    {
+     "id": "bieu:901820",
+     "chu": "- Thiết bị tia cực tím hoặc tia hồng ngoại",
+     "en": "Medical, surgical instruments and appliances; ultra-violet or infra-red ray apparatus",
+     "dieuKien": [
+      "Thiết bị y tế có phải là thiết bị tia cực tím hoặc tia hồng ngoại (máy liệu pháp quang hóa dùng đèn hoặc điện trở/panô h… [mô tả: nhom:9018:ct:130#1, nhom:9018:ct:130#2]"
+     ]
+    },
+    {
+     "id": "bieu:90183",
+     "chu": "- Bơm tiêm, kim tiêm, ống thông, ống dẫn lưu và loại tương tự:",
+     "en": "Syringes, needles, catheters, cannulae and the like:",
+     "dieuKien": [
+      "Dụng cụ có phải là bơm tiêm, kim tiêm, ống thông, ống dẫn lưu hoặc loại tương tự không? [mô tả: nhom:9018:ct:27#1, nhom:9018:ct:31#1]"
+     ]
+    },
+    {
+     "id": "bieu:90184",
+     "chu": "- Các thiết bị và dụng cụ khác, dùng trong nha khoa:",
+     "en": "Other instruments and appliances, used in dental sciences:",
+     "dieuKien": [
+      "Thiết bị hoặc dụng cụ có dùng trong nha khoa không? [mô tả: nhom:9018:ct:72#1, nhom:9018:ct:73#1]",
+      "Thiết bị nha khoa có không phải là thiết bị điện chẩn đoán (9018.1) không? [mô tả: nhom:9018:ct:111#1]",
+      "Thiết bị nha khoa có không phải là thiết bị tia cực tím hoặc tia hồng ngoại (9018.20) không? [mô tả: nhom:9018:ct:130#1]",
+      "Dụng cụ nha khoa có không phải là bơm tiêm, kim tiêm, ống thông, ống dẫn lưu hoặc loại tương tự (9018.3) không? [mô tả: nhom:9018:ct:42#1]"
+     ]
+    },
+    {
+     "id": "bieu:901850",
+     "chu": "- Thiết bị và dụng cụ nhãn khoa khác",
+     "en": "Ophthalmic instruments and appliances",
+     "dieuKien": [
+      "Thiết bị hoặc dụng cụ có dùng trong nhãn khoa (phẫu thuật mắt, chẩn đoán mắt, thử thị lực) không? [mô tả: nhom:9018:ct:52#1, nhom:9018:ct:53#1]",
+      "Thiết bị nhãn khoa có không phải là thiết bị điện chẩn đoán (9018.1) không? [mô tả: nhom:9018:ct:111#1]",
+      "Thiết bị nhãn khoa có không phải là thiết bị tia cực tím hoặc tia hồng ngoại (9018.20) không? [mô tả: nhom:9018:ct:130#1]",
+      "Dụng cụ nhãn khoa có không phải là bơm tiêm, kim tiêm, ống thông, ống dẫn lưu hoặc loại tương tự (9018.3) không? [mô tả: nhom:9018:ct:42#1]",
+      "Thiết bị nhãn khoa có không phải là thiết bị dùng trong nha khoa (9018.4) không? [mô tả: nhom:9018:ct:72#1]"
+     ]
+    },
+    {
+     "id": "bieu:901890",
+     "chu": "- Thiết bị và dụng cụ khác:",
+     "en": "Medical, surgical or dental instruments and appliances; n.e.c. in heading no. 9018",
+     "dieuKien": [
+      "Hàng hóa là thiết bị/dụng cụ hoàn chỉnh (hoặc bộ phận/phụ kiện chuyên dùng) thuộc phần còn lại 9018.90 chưa được chi tiế… [mô tả: nhom:9018:ct:1#1, nhom:9018:ct:135#1]",
+      "Thiết bị có không phải là thiết bị điện chẩn đoán (9018.1) không? [mô tả: nhom:9018:ct:111#1]",
+      "Thiết bị có không phải là thiết bị tia cực tím hoặc tia hồng ngoại (9018.20) không? [mô tả: nhom:9018:ct:130#1]",
+      "Dụng cụ có không phải là bơm tiêm, kim tiêm, ống thông, ống dẫn lưu hoặc loại tương tự (9018.3) không? [mô tả: nhom:9018:ct:42#1]",
+      "Thiết bị có không phải là thiết bị và dụng cụ khác dùng trong nha khoa (9018.4) không? [mô tả: nhom:9018:ct:72#1]",
+      "Thiết bị có không phải là thiết bị và dụng cụ nhãn khoa khác (9018.50) không? [mô tả: nhom:9018:ct:52#1]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 26,
+    "LOAI_TRU_RA": 18,
+    "LOAI_TRU_VAO": 28,
+    "NHAC_TOI": 35,
+    "DUOC_NHAC": 41,
+    "CHU_GIAI_NHOM": 135,
+    "CHU_GIAI_PHAN_NHOM": 3,
+    "SEN": 1,
+    "WCO": 5,
+    "PHAN_BIET": 27,
+    "PHAN_BIET_NGHIA": 24
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "mh:9018:01",
+     "van": "Thiết bị sử dụng tia cực tím hoặc tia hồng ngoại cho mục đích CHẨN ĐOÁN bệnh (như chiếu sáng đặc biệt phát hiện bệnh về da nêu tại nhom:9018:ct:130#1) thuộc 901…",
+     "luat": [
+      "bieu:90181#1",
+      "bieu:901820#1",
+      "nhom:9018:ct:130#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Thiết bị hoạt động thuần túy bằng phát bức xạ tia cực tím/tia hồng ngoại (như đèn chiếu UV/IR phát hiện bệnh về da hoặc máy liệu pháp quang hóa thuộc 9018.20.00) hay là hệ thống máy điện chẩn đoán đo …"
+    }
+   ],
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:90181",
+      "bieu:901820"
+     ],
+     "theo": "chuong:90:kq:26#1",
+     "chu": "Thông thường, máy móc đa chức năng được phân loại theo chức năng chính của máy đó."
+    },
+    {
+     "cap": [
+      "bieu:90181",
+      "bieu:90183"
+     ],
+     "theo": "chuong:90:kq:26#1",
+     "chu": "Thông thường, máy móc đa chức năng được phân loại theo chức năng chính của máy đó."
+    },
+    {
+     "cap": [
+      "bieu:901820",
+      "bieu:90183"
+     ],
+     "theo": "chuong:90:kq:26#1",
+     "chu": "Thông thường, máy móc đa chức năng được phân loại theo chức năng chính của máy đó."
+    },
+    {
+     "cap": [
+      "bieu:90181",
+      "bieu:90184"
+     ],
+     "theo": "bieu:90184#1",
+     "chu": "- Các thiết bị và dụng cụ khác, dùng trong nha khoa:"
+    },
+    {
+     "cap": [
+      "bieu:901820",
+      "bieu:90184"
+     ],
+     "theo": "bieu:90184#1",
+     "chu": "- Các thiết bị và dụng cụ khác, dùng trong nha khoa:"
+    },
+    {
+     "cap": [
+      "bieu:90183",
+      "bieu:90184"
+     ],
+     "theo": "bieu:90184#1",
+     "chu": "- Các thiết bị và dụng cụ khác, dùng trong nha khoa:"
+    },
+    {
+     "cap": [
+      "bieu:90181",
+      "bieu:901850"
+     ],
+     "theo": "bieu:901850#1",
+     "chu": "- Thiết bị và dụng cụ nhãn khoa khác"
+    },
+    {
+     "cap": [
+      "bieu:901820",
+      "bieu:901850"
+     ],
+     "theo": "bieu:901850#1",
+     "chu": "- Thiết bị và dụng cụ nhãn khoa khác"
+    },
+    {
+     "cap": [
+      "bieu:90183",
+      "bieu:901850"
+     ],
+     "theo": "bieu:901850#1",
+     "chu": "- Thiết bị và dụng cụ nhãn khoa khác"
+    },
+    {
+     "cap": [
+      "bieu:90184",
+      "bieu:901850"
+     ],
+     "theo": "bieu:901850#1",
+     "chu": "- Thiết bị và dụng cụ nhãn khoa khác"
+    },
+    {
+     "cap": [
+      "bieu:90181",
+      "bieu:901890"
+     ],
+     "theo": "bieu:901890#1",
+     "chu": "- Thiết bị và dụng cụ khác:"
+    },
+    {
+     "cap": [
+      "bieu:901820",
+      "bieu:901890"
+     ],
+     "theo": "bieu:901890#1",
+     "chu": "- Thiết bị và dụng cụ khác:"
+    },
+    {
+     "cap": [
+      "bieu:90183",
+      "bieu:901890"
+     ],
+     "theo": "bieu:901890#1",
+     "chu": "- Thiết bị và dụng cụ khác:"
+    },
+    {
+     "cap": [
+      "bieu:90184",
+      "bieu:901890"
+     ],
+     "theo": "bieu:901890#1",
+     "chu": "- Thiết bị và dụng cụ khác:"
+    },
+    {
+     "cap": [
+      "bieu:901850",
+      "bieu:901890"
+     ],
+     "theo": "bieu:901890#1",
+     "chu": "- Thiết bị và dụng cụ khác:"
+    }
+   ],
+   "kichThuoc": 8027
+  },
+  "8:901819": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 901819",
+   "nut": "bieu:901819",
+   "duongDan": [
+    "bieu:90",
+    "bieu:9018",
+    "bieu:90181",
+    "bieu:901819"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:90181900",
+     "chu": "- - Loại khác",
+     "en": "Medical, surgical instruments and appliances; electro-diagnostic apparatus (including apparatus for functional exploratory examination or for checking physiological parameters), n.e.c. in item no. 9018.1"
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 18,
+     "muc": [
+      {
+       "id": "nhom:9018:ct:3",
+       "cauDau": "(a) Chỉ catgut và những sản phẩm vô trùng khác để khâu vết mổ, tảo nong và nút tảo nong vô trùng (nhóm 30.06)."
+      },
+      {
+       "id": "nhom:9018:ct:4",
+       "cauDau": "(b) Chất thử chẩn đoán hoặc chất thử thí nghiệm thuộc nhóm 38.22"
+      },
+      {
+       "id": "nhom:9018:ct:5",
+       "cauDau": "(c) Các sản phẩm vệ sinh hoặc y tế thuộc nhóm 40.14."
+      },
+      {
+       "id": "nhom:9018:ct:6",
+       "cauDau": "(d) Đồ thủy tinh dùng cho phòng thí nghiệm, cho vệ sinh hoặc dược phẩm thuộc nhóm 70.17."
+      },
+      {
+       "id": "nhom:9018:ct:7",
+       "cauDau": "(e) Các dụng cụ vệ sinh bằng kim loại cơ bản (cụ thể là các nhóm 73.24, 74.18 và 76.15)."
+      },
+      {
+       "id": "nhom:9018:ct:8",
+       "cauDau": "(f) Các dụng cụ và bộ dụng cụ sửa móng tay hay móng chân (nhóm 82.14)"
+      },
+      {
+       "id": "nhom:9018:ct:9",
+       "cauDau": "(g) Các loại xe dành cho người tàn tật (nhóm 87.13)"
+      },
+      {
+       "id": "nhom:9018:ct:10",
+       "cauDau": "(h) Kính đeo, kính bảo hộ và các loại tương tự, kính hiệu chỉnh, kính bảo vệ mắt hoặc loại khác (nhóm 90.04)."
+      },
+      {
+       "id": "nhom:9018:ct:11",
+       "cauDau": "(ij) Máy ảnh (nhóm 90.06) trừ khi được gắn liền với thiết bị hoặc dụng cụ thuộc nhóm này."
+      },
+      {
+       "id": "nhom:9018:ct:12",
+       "cauDau": "(k) Kính hiển vi, v.v..."
+      },
+      {
+       "id": "nhom:9018:ct:13",
+       "cauDau": "(l) Bàn tính đĩa dùng để đo lường chức năng phổi, chỉ số cơ thể, ..."
+      },
+      {
+       "id": "nhom:9018:ct:14",
+       "cauDau": "(m) Các dụng cụ trị liệu bằng vận động, trị liệu bằng oxy, ôzôn, hô hấp nhân tạo, trị liệu bằng xông khí, thiết bị xoa …"
+      },
+      {
+       "id": "nhom:9018:ct:15",
+       "cauDau": "(n) Các dụng cụ chỉnh hình, lắp bộ phận giả hay chỉnh lại những chỗ giập, gẫy cho người, kể cả cho súc vật (nhóm 90.21)."
+      },
+      {
+       "id": "nhom:9018:ct:16",
+       "cauDau": "(o) Các máy chụp X quang,..."
+      },
+      {
+       "id": "nhom:9018:ct:17",
+       "cauDau": "(p) Nhiệt kế trong y tế (nhóm 90.25)."
+      },
+      {
+       "id": "nhom:9018:ct:19",
+       "cauDau": "(r) Đồ nội thất trong ngành y hoặc giải phẫu, kể cả thú y (bàn mổ, bàn khám, giường bệnh), ghế nha khoa không gắn với c…"
+      },
+      {
+       "id": "nhom:9018:ct:92",
+       "cauDau": "Cũng nên lưu ý rằng một số thiết bị chữa răng trong đoạn (ii) ở trên, được trình bày riêng lẻ không thuộc nhóm này mà đ…"
+      },
+      {
+       "id": "nhom:9018:ct:133",
+       "cauDau": "Nhóm này cũng không bao gồm thiết bị nghe trước khi sinh không dùng cho mục đích y tế thuộc nhóm 85.18 (xem Chú giải ch…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 28,
+     "muc": [
+      {
+       "id": "nhom:6804:ct:21",
+       "cauDau": "(c) Đầu mũi khoan, mài dùng trong nha khoa (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:7017:ct:7",
+       "cauDau": "(b) Các dụng cụ và thiết bị thủy tinh thuộc Chương 90, ví dụ, bơm tiêm dưới da;"
+      },
+      {
+       "id": "chuong:82:kq:18",
+       "cauDau": "(a) Các dụng cụ, kéo và các bộ dụng cụ cắt khác thuộc loại được sử dụng như các thiết bị hoặc dụng cụ dùng cho ngành y,…"
+      },
+      {
+       "id": "nhom:8421:ct:74",
+       "cauDau": "(d) Máy chạy (thẩm tách) thận nhân tạo (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:8424:ct:24",
+       "cauDau": "(c) Các dụng cụ dùng trong y tế thuộc nhóm 90.18."
+      },
+      {
+       "id": "nhom:8424:ct:49",
+       "cauDau": "(l) Máy khoan nha khoa loại tia áp lực (nhóm 90.18) và các thiết bị trị liệu xon khí (nhóm 90.19)."
+      },
+      {
+       "id": "nhom:8467:ct:41",
+       "cauDau": "(h) Thiết bị cơ điện cầm tay dùng cho mục đích y tế hoặc nha khoa (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:8505:ct:21",
+       "cauDau": "(đ) Các nam châm điện được thiết kế để sử dụng cho bác sĩ mắt hoặc bác sĩ phẫu thuật (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:8508:ct:5",
+       "cauDau": "Nhóm này cũng loại trừ các thiết bị chân không loại được sử dụng trong y tế, phẫu thuật, nha khoa và thú y khác (nhóm 9…"
+      },
+      {
+       "id": "nhom:8513:ct:10",
+       "cauDau": "(6) Đèn kiểm tra có công dụng chung, gắn cố định với một dải băng đầu (nó thường bao gồm một dải cong bằng kim loại)."
+      },
+      {
+       "id": "chuong:85:cg:1:d",
+       "cauDau": "(d) Thiết bị hút chân không sử dụng trong lĩnh vực y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.18);"
+      },
+      {
+       "id": "nhom:9002:ct:1",
+       "cauDau": "Trừ thấu kính để chữa bệnh về mắt (khi đã lắp ráp tạo ra kính mắt, kính cầm tay hoặc các mặt hàng tương tự thuộc nhóm 9…"
+      },
+      {
+       "id": "nhom:9011:ct:22",
+       "cauDau": "(b) Các \"kính hiển vi\" kiểu ống nhòm dùng trong nhãn khoa (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:9013:ct:11",
+       "cauDau": "(iv) Thiết bị laser đặc dụng trong y tế (ví dụ trong các phẫu thuật về mắt) (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:9013:ct:17",
+       "cauDau": "(6) Ống nội soi sợi quang học dùng trong công nghiệp."
+      },
+      {
+       "id": "nhom:9019:ct:34",
+       "cauDau": "Nhóm này không bao gồm khoang có áp suất cao hoặc khoang giảm áp (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:9019:ct:21",
+       "cauDau": "Tuy nhiên, cần chú ý rằng nhóm này không bao gồm những thiết bị thuộc loại thông thường dùng cho chẩn đoán trong y tế đ…"
+      },
+      {
+       "id": "nhom:9020:ct:10",
+       "cauDau": "(c) Mặt nạ để tiến hành gây mê (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:9022:ct:44",
+       "cauDau": "(e) Các thiết bị y tế sử dụng tia cực tím hay hồng ngoại (thiết bị trị liệu quang hoá) (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:9030:ct:15",
+       "cauDau": "(a) Những dụng cụ gồm công tơ nhấp nháy có các thông số đã được chuyển thành tín hiệu tương tự nhằm phục vụ cho mục đíc…"
+      },
+      {
+       "id": "nhom:9031:ct:7",
+       "cauDau": "(e) Dụng cụ và thiết bị y học, giải phẫu, v.v..."
+      },
+      {
+       "id": "chuong:94:cg:1:ij",
+       "cauDau": "(ij) Ghế nha khoa có gắn kèm các dụng cụ chữa răng thuộc nhóm 90.18 hoặc ống nhổ dùng trong nha khoa (nhóm 90.18);"
+      },
+      {
+       "id": "nhom:9402:ct:18",
+       "cauDau": "Máy súc miệng kèm ống nhổ của nha sĩ (có hoặc không được đặt trên bệ hay giá đỡ), và ghế nha khoa có lắp dụng cụ nha kh…"
+      },
+      {
+       "id": "nhom:9403:ct:21",
+       "cauDau": "(m) Ống nhổ cho phòng răng của nha sĩ (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:9405:ct:39",
+       "cauDau": "(l) Các đèn để chẩn đoán, thăm dò, phát xạ, vv dùng trong y tế (nhóm 90.18)."
+      },
+      {
+       "id": "nhom:9506:ct:31",
+       "cauDau": "(l) Thiết bị y tế bằng điện và các thiết bị và dụng cụ khác của nhóm 90.18."
+      },
+      {
+       "id": "nhom:9603:ct:44",
+       "cauDau": "(e) Bàn chải chuyên dụng dùng trong nha khoa hoặc y tế, giải phẫu, hoặc thú y (bàn chải soi họng, bàn chải được thiết k…"
+      },
+      {
+       "id": "nhom:9003:ct:4",
+       "cauDau": "Nhóm này cũng không bao gồm các gọng kính và bộ phận của gọng kính, đôi khi cũng gọi là “kính mắt” nhưng không thuộc nh…"
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET",
+     "tong": 27,
+     "muc": [
+      {
+       "id": "nhom:9018:ct:18",
+       "cauDau": "(q) Các dụng cụ và máy móc sử dụng trong phòng xét nghiệm máu, dịch tế bào, nước tiểu, v.v..."
+      }
+     ],
+     "conLai": 26
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 26,
+    "NHAC_TOI": 3,
+    "DUOC_NHAC": 1,
+    "CHU_GIAI_NHOM": 135,
+    "PHAN_BIET_NGHIA": 24
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng.",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "kichThuoc": 8154
+  },
+  "4:8714": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:8714",
+     "chu": "Bộ phận và phụ kiện của xe thuộc các nhóm từ 87.11 đến 87.13"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "chuong:87:kq:21",
+       "nguyenVan": "(b) Đồ chơi có bánh xe được thiết kế để trẻ em lái và xe đạp đồ chơi (trừ xe đạp trẻ em) (nhóm 95.03)"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 5,
+     "muc": [
+      {
+       "id": "nhom:7304:ct:29",
+       "nguyenVan": "(f) Các ống, ống dẫn và các thanh dạng rỗng được làm thành những sản phẩm đặc thù có thể nhận dạng, ví dụ như những sản phẩm được làm để sử dụng trong các kết cấu (nhóm 73.08), những thanh dạng ống của lò sưởi cho thiết bị sưởi ấm trung tâm (nhóm 73.22), các ống xả cho động cơ đốt trong kiểu pit tông (nhóm 84.09), các bộ phận máy móc khác (Phần XVI), bình xả (hộp giảm thanh) và ống xả của xe cộ thuộc chương 87 (ví dụ, nhóm 87.08 hoặc 87.14), trục bàn đạp và khung xe đạp (nhóm 87.14).\n***"
+      },
+      {
+       "id": "nhom:7306:ct:16",
+       "nguyenVan": "(f) Các ống, ống dẫn và các thanh dạng rỗng được làm thành các sản phẩm đặc thù để nhận dạng, ví như những sản phẩm được làm để sử dụng trong các kết cấu (nhóm 73.08), những mặt cắt dạng ống của lò sưởi cho thiết bị sưởi ấm trung tâm (nhóm 73.22), các ống xả cho động cơ đốt trong kiểu pittông (nhóm 84.09), các bộ phận máy móc khác (Phần XVI), bình xả (hộp giảm thanh) và ống xả của xe cộ thuộc Chương 87 (ví dụ: nhóm 87.08 hoặc 87.14) trục bàn đạp và khung xe đạp (nhóm 87.14).\n***"
+      },
+      {
+       "id": "nhom:7307:ct:14",
+       "nguyenVan": "(g) Các chi tiết nối để lắp ráp khung xe đạp hoặc khung mô tô (nhóm 87.14)."
+      },
+      {
+       "id": "nhom:9401:ct:8",
+       "nguyenVan": "(c) Các mặt hàng của nhóm 87.14 (ví dụ: yên xe)."
+      },
+      {
+       "id": "chuong:94:cg:1:h",
+       "nguyenVan": "(h) Các mặt hàng thuộc nhóm 87.14;"
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 28,
+     "muc": [
+      {
+       "id": "nhom:8714:ct:1",
+       "nguyenVan": "Nhóm này gồm các bộ phận và phụ kiện dùng cho xe môtô (kể cả xe máy gắn bàn đạp), cho các xe đạp có động cơ phụ trợ, xe môtô thùng, xe đạp không có động cơ, hoặc xe chuyên chở người tàn tật, miễn là chúng phải đáp ứng cả hai điều kiện sau:"
+      },
+      {
+       "id": "nhom:8714:ct:2",
+       "nguyenVan": "(i) Chúng phải được xác định phù hợp để chỉ dùng hoặc chủ yếu dùng cho các loại xe trên."
+      },
+      {
+       "id": "nhom:8714:ct:3",
+       "nguyenVan": "và (ii) Chúng phải không bị loại trừ bởi các qui định của Chú giải XVII (xem chú giải tổng quát tương ứng)."
+      },
+      {
+       "id": "nhom:8714:ct:4",
+       "nguyenVan": "Các bộ phận và phụ kiện trong nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:8714:ct:5",
+       "nguyenVan": "(1) Thân xe và các bộ phận của chúng dùng cho các xe ba bánh chở hàng, môtô thùng hoặc xe cho người tàn tật (mui, cửa, sàn, v.v...)"
+      },
+      {
+       "id": "nhom:8714:ct:6",
+       "nguyenVan": "(2) Khung gầm và khung xe, và các bộ phận của chúng."
+      },
+      {
+       "id": "nhom:8714:ct:7",
+       "nguyenVan": "(3) Cụm bánh răng, hộp số, bộ ly hợp và thiết bị truyền động khác, và các bộ phận của chúng, dùng cho xe môtô."
+      },
+      {
+       "id": "nhom:8714:ct:8",
+       "nguyenVan": "(4) Bánh xe và bộ phận của chúng (moay-ơ (đùm bạc đạn), vành, nan hoa, v.v...)"
+      },
+      {
+       "id": "nhom:8714:ct:9",
+       "nguyenVan": "(5) Líp đĩa xích xe (Free-wheel sprocket-wheels)."
+      },
+      {
+       "id": "nhom:8714:ct:10",
+       "nguyenVan": "(6) Cơ cấu dẫn hướng (derailleurs), và cơ cấu chuyển tốc độ khác (gear mechanisms) và bộ phận của chúng."
+      },
+      {
+       "id": "nhom:8714:ct:11",
+       "nguyenVan": "(7) Bộ bàn đạp và bộ phận của chúng (đĩa, đùi, trục, v.v...), các bàn đạp và bộ phận của nó (trục,v.v...); các bánh tỳ (cố định bàn đạp với chân đạp)."
+      },
+      {
+       "id": "nhom:8714:ct:12",
+       "nguyenVan": "(8) Cần đạp khởi động, các cần và khớp điều khiển khác."
+      },
+      {
+       "id": "nhom:8714:ct:13",
+       "nguyenVan": "(9) Phanh các loại (phanh đòn, phanh dầu, phanh trống, phanh trục, phanh lắp trong moay-ơ (đùm bạc đạn), phanh đĩa,...) và bộ phận của chúng (như cần, giá đỡ, tang phanh, guốc phanh dùng cho phanh đùm, đòn gánh đối với phanh đòn)."
+      },
+      {
+       "id": "nhom:8714:ct:14",
+       "nguyenVan": "(10) Ghi đông, khớp nối ghi đông và tay cầm (bằng lie, bằng plastic, v.v...)"
+      },
+      {
+       "id": "nhom:8714:ct:15",
+       "nguyenVan": "(11) Yên xe và cọc yên (seat-posts); vỏ yên."
+      }
+     ],
+     "conLai": 13
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 93,
+    "CHU_GIAI_CHUONG": 26,
+    "NHAC_TOI": 4,
+    "DUOC_NHAC": 6,
+    "CHU_GIAI_PHAN_NHOM": 3,
+    "SEN": 14,
+    "WCO": 1,
+    "PHAN_BIET_NGHIA": 7
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "phan:XVII",
+     "nhom": [
+      "bieu:8714"
+     ],
+     "cau": {
+      "phan:XVII:cg:1": "1. Phần này không bao gồm các mặt hàng thuộc các nhóm 95.03 hoặc 95.08, hoặc xe trượt băng, xe trượt tuyết hoặc loại tương tự thuộc nhóm 95.06.",
+      "phan:XVII:cg:2": "2. Khái niệm \"bộ phận\" và \"bộ phận và phụ kiện\" không áp dụng cho các sản phẩm sau đây, dù chúng có hoặc không được nhận biết như những bộ phận dùng cho hàng hoá thuộc Phần này:",
+      "phan:XVII:cg:2:a": "(a) Tấm đệm, vòng đệm hoặc loại tương tự bằng vật liệu bất kỳ (được phân loại theo vật liệu cấu thành hoặc được xếp vào nhóm 84.84) hoặc các sản phẩm khác bằng cao su lưu hoá trừ cao su cứng (nhóm 40.16);",
+      "phan:XVII:cg:2:b": "(b) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVII:cg:2:c": "(c) Các mặt hàng thuộc Chương 82 (dụng cụ các loại);",
+      "phan:XVII:cg:2:d": "(d) Các mặt hàng thuộc nhóm 83.06;",
+      "phan:XVII:cg:2:e": "(e) Máy móc hoặc thiết bị thuộc nhóm 84.01 đến 84.79, hoặc các bộ phận của chúng, trừ các bộ tản nhiệt dùng cho các mặt hàng thuộc Phần này; các mặt hàng thuộc nhóm 84.81 hoặc 84.82 hoặc, các mặt hàng thuộc nhóm 84.83 với điều kiện là chúng cấu thành các bộ phận bên trong của động cơ hoặc mô tơ;",
+      "phan:XVII:cg:2:f": "(f) Máy điện hoặc thiết bị điện (Chương 85);",
+      "phan:XVII:cg:2:g": "(g) Các mặt hàng thuộc Chương 90;",
+      "phan:XVII:cg:2:h": "(h) Các mặt hàng thuộc Chương 91;",
+      "phan:XVII:cg:2:ij": "(ij) Vũ khí (Chương 93);",
+      "phan:XVII:cg:2:k": "(k) Đèn (luminaires) và bộ đèn và các bộ phận của chúng thuộc nhóm 94.05; hoặc",
+      "phan:XVII:cg:2:l": "(l) Bàn chải loại được sử dụng như là bộ phận của các phương tiện (nhóm 96.03)."
+     }
+    },
+    {
+     "goc": "chuong:87",
+     "nhom": [
+      "bieu:8714"
+     ],
+     "cau": {
+      "chuong:87:cg:4": "4. Nhóm 87.12 bao gồm tất cả xe đạp trẻ em các loại. Các loại xe trẻ em khác được xếp trong nhóm 95.03."
+     }
+    },
+    {
+     "goc": "nhom:8714",
+     "nhom": [
+      "bieu:8714"
+     ],
+     "cau": {
+      "nhom:8714:ct:21": "(17) Các bộ phận bảo vệ quần áo, (trừ các lưới thuộc nhóm 56.08), chắn xích; bàn để chân và bộ phận bảo vệ cẳng chân."
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "phan:XVII:cg:2:b"
+     ],
+     "cau": {
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và",
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:39",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVII:cg:2:b"
+     ],
+     "cau": {
+      "chuong:39:cg:2": "2. Chương này không bao gồm:",
+      "chuong:39:cg:2:t": "(t) Phụ tùng phương tiện bay hoặc xe thuộc Phần XVII;"
+     }
+    },
+    {
+     "den": "phan:XV",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVII:cg:2:b"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:g": "(g) Đường ray đường sắt hoặc đường ray tàu điện đã được lắp ráp (nhóm 86.08) hoặc các sản phẩm khác thuộc Phần XVII (xe, tàu và thuyền, phương tiện bay);"
+     }
+    },
+    {
+     "den": "chuong:93",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVII:cg:2:ij"
+     ],
+     "cau": {
+      "chuong:93:cg:1": "1. Chương này không bao gồm:",
+      "chuong:93:cg:1:c": "(c) Xe chiến đấu bọc thép (nhóm 87.10);"
+     }
+    }
+   ],
+   "kichThuoc": 11979
+  },
+  "6:8714": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 8714",
+   "nut": "bieu:8714",
+   "duongDan": [
+    "bieu:87",
+    "bieu:8714"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:871410",
+     "chu": "- Của mô tô (kể cả xe gắn máy có bàn đạp (moped)):",
+     "en": "Motorcycles (including mopeds); parts and accessories",
+     "dieuKien": [
+      "Bộ phận hoặc phụ kiện có dùng (chỉ dùng hoặc chủ yếu dùng) cho mô tô (kể cả xe gắn máy có bàn đạp (moped)) không? [mô tả: nhom:8714:ct:1#1]"
+     ]
+    },
+    {
+     "id": "bieu:871420",
+     "chu": "- Của xe dành cho người tàn tật:",
+     "en": "Carriages for disabled persons; parts and accessories thereof",
+     "dieuKien": [
+      "Bộ phận hoặc phụ kiện có dùng (chỉ dùng hoặc chủ yếu dùng) cho xe dành cho người tàn tật thuộc nhóm 87.13 không? [mô tả: nhom:8714:ct:1#1, nhom:8714:ct:28#1]"
+     ]
+    },
+    {
+     "id": "bieu:87149",
+     "chu": "- Loại khác:",
+     "en": "Other:"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "phan:XVII:cg:2:a",
+       "cauDau": "(a) Tấm đệm, vòng đệm hoặc loại tương tự bằng vật liệu bất kỳ (được phân loại theo vật liệu cấu thành hoặc được xếp vào…"
+      },
+      {
+       "id": "nhom:8714:ct:21",
+       "cauDau": "(17) Các bộ phận bảo vệ quần áo, (trừ các lưới thuộc nhóm 56.08), chắn xích;"
+      },
+      {
+       "id": "chuong:87:kq:21",
+       "cauDau": "(b) Đồ chơi có bánh xe được thiết kế để trẻ em lái và xe đạp đồ chơi (trừ xe đạp trẻ em) (nhóm 95.03)"
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 106,
+    "CHU_GIAI_CHUONG": 27,
+    "LOAI_TRU_VAO": 5,
+    "NHAC_TOI": 4,
+    "DUOC_NHAC": 6,
+    "CHU_GIAI_NHOM": 29,
+    "CHU_GIAI_PHAN_NHOM": 3,
+    "SEN": 14,
+    "WCO": 1,
+    "PHAN_BIET_NGHIA": 9
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "mh:8714:01",
+     "van": "Bộ phận/phụ kiện dùng chung được cho cả xe mô tô (87.11) và ô tô (87.03) — hoặc dùng chung giữa mô tô (8714.10) và xe đạp (8714.9) — xác định \"công dụng chủ yếu\" theo Chú giải 3 Phần XVII như thế nào?",
+     "luat": {
+      "phan:XVII:cg:3#2": "Một loại bộ phận hoặc phụ kiện đáp ứng mô tả trong hai hoặc nhiều nhóm thuộc các Chương này phải phân loại vào nhóm tương ứng với công dụng chủ yếu của loại bộ …",
+      "phan:XVII:kq:69#1": "Một số bộ phận và phụ kiện phù hợp sử dụng cho nhiều hơn một loại phương tiện (ô tô, phương tiện bay, xe mô tô, v.v); ",
+      "phan:XVII:kq:69#2": "ví dụ về các mặt hàng như vậy gồm phanh, hệ thống lái, bánh xe, trục xe, v.v. Các bộ phận và phụ kiện như vậy được phân loại và nhóm liên quan đến bộ phận và ph…",
+      "bieu:8708#1": "Bộ phận và phụ kiện của xe có động cơ thuộc các nhóm từ 87.01 đến 87.05",
+      "bieu:8714#1": "(dòng trong luaChon)"
+     },
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "cachChot": "Xác định loại phương tiện mà bộ phận/phụ kiện được thiết kế để sử dụng chủ yếu (xe thuộc nhóm 87.01–87.05 thì về 87.08; mô tô/moped thì về 8714.10; xe người tàn tật thì về 8714.20; xe đạp hoặc xe khác thuộc 87.11–87.12 thì về 8714.9).",
+     "hoiKhach": "Theo thiết kế kỹ thuật và tài liệu nhà sản xuất, bộ phận/phụ kiện này được sử dụng duy nhất hoặc chủ yếu cho loại phương tiện nào (xe cơ giới 87.01–87.05 thuộc 87.08, mô tô/moped 8714.10, xe người tàn tật 8714.20 hay xe đạp/xe khác 8714.9)?"
+    },
+    {
+     "id": "mh:8714:03",
+     "van": "Bộ phận và phụ kiện của xe đạp có gắn động cơ phụ trợ (như xe đạp điện 8711.60) và của thùng xe có bánh side-cars (8711.90.40) xếp vào 8714.10 (\"Của mô tô (kể cả moped)\") hay 8714.9 (\"Loại khác\")?",
+     "luat": {
+      "bieu:8714#1": "(dòng trong luaChon)",
+      "bieu:871410#1": "(dòng trong luaChon)",
+      "bieu:87149#1": "(dòng trong luaChon)",
+      "nhom:8714:ct:1#1": "Nhóm này gồm các bộ phận và phụ kiện dùng cho xe môtô (kể cả xe máy gắn bàn đạp), cho các xe đạp có động cơ phụ trợ, xe môtô thùng, xe đạp không có động cơ, hoặ…",
+      "nhom:8714:ct:5#1": "(1) Thân xe và các bộ phận của chúng dùng cho các xe ba bánh chở hàng, môtô thùng hoặc xe cho người tàn tật (mui, cửa, sàn, v.v...)"
+     },
+     "ketLuan": "CHỐT",
+     "cachChot": "Bộ phận và phụ kiện chỉ dùng hoặc chủ yếu dùng cho xe đạp có gắn động cơ phụ trợ hoặc thùng xe có bánh (side-cars) xếp vào nhánh 8714.9 (- Loại khác); chỉ khi có công dụng chủ yếu dùng cho mô tô (kể cả moped) mới xếp vào 8714.10."
+    },
+    {
+     "id": "mh:8714:06",
+     "van": "Bộ phận kết hợp cao su lưu hóa với kim loại (như má phanh xe đạp có lõi/ốc kim loại gắn khối cao su, hoặc bàn đạp/chắn bùn kết hợp cao su và khung kim loại/nhựa) thuộc 87.14 hay bị loại trừ sang 40.16?",
+     "luat": {
+      "phan:XVII:cg:2:a#1": "(a) Tấm đệm, vòng đệm hoặc loại tương tự bằng vật liệu bất kỳ (được phân loại theo vật liệu cấu thành hoặc được xếp vào nhóm 84.84) hoặc các sản phẩm khác bằng …",
+      "nhom:4016:ct:12#1": "(10) Cao su đặt trên khung gầm, tấm chùi bùn đất và bọc bàn đạp cho xe mô tô, má phanh, tấm chắn bùn và khối bàn đạp cho xe đạp và các bộ phận và phụ tùng khác …",
+      "nhom:8714:ct:11#1": "(7) Bộ bàn đạp và bộ phận của chúng (đĩa, đùi, trục, v.v...), các bàn đạp và bộ phận của nó (trục,v.v...); ",
+      "nhom:8714:ct:13#1": "(9) Phanh các loại (phanh đòn, phanh dầu, phanh trống, phanh trục, phanh lắp trong moay-ơ (đùm bạc đạn), phanh đĩa,...) và bộ phận của chúng (như cần, giá đỡ, t…"
+     },
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "cachChot": "Nếu mặt hàng là chi tiết bằng cao su lưu hóa trừ cao su cứng (bọc bàn đạp, khối bàn đạp cao su, má phanh cao su, tấm chắn bùn cao su) thì loại trừ sang nhóm 40.16; nếu là bàn đạp cơ khí, guốc phanh, giá đỡ hoặc bộ phận kim loại/tổng hợp không phải sản phẩm cao su lưu hóa của nhóm 40.16 thì xếp vào n…",
+     "hoiKhach": "Mặt hàng có cấu tạo là chi tiết bằng cao su lưu hóa trừ cao su cứng (như bọc bàn đạp, khối cao su má phanh, tấm chắn bùn cao su thuộc 40.16) hay là cụm bộ phận cơ khí hoàn chỉnh có khung/trục/giá đỡ kim loại (87.14)?"
+    }
+   ],
+   "nguonDieuKien": {
+    "nhom:8714:ct:1#1": "Nhóm này gồm các bộ phận và phụ kiện dùng cho xe môtô (kể cả xe máy gắn bàn đạp), cho các xe đạp có động cơ phụ trợ, xe môtô thùng, xe đạp không có động cơ, hoặc xe chuyên chở người tàn tật, miễn là chúng phải đáp ứng cả…",
+    "nhom:8714:ct:28#1": "(24) Các cần kéo đẩy và tay quay để dẫn động xe, đệm tựa và giá điều chỉnh đệm tựa, bàn để chân và để đùi, các thanh tì tay, v.v... ở xe lăn dùng cho người tàn tật."
+   },
+   "kichThuoc": 8173
+  },
+  "8:871496": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 871496",
+   "nut": "bieu:871496",
+   "duongDan": [
+    "bieu:87",
+    "bieu:8714",
+    "bieu:87149",
+    "bieu:871496"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:87149610",
+     "chu": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20 (SEN)",
+     "dieuKien": [
+      "Pê đan, đùi đĩa hoặc bộ phận của chúng này có chỉ dùng cho xe đạp trẻ em thuộc phân nhóm 8712.00.20 không? [mô tả: sen:87149610:1#1, sen:87149610:1#4]"
+     ]
+    },
+    {
+     "id": "bieu:87149690",
+     "chu": "- - - Loại khác"
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "phan:XVII:cg:2:a",
+       "cauDau": "(a) Tấm đệm, vòng đệm hoặc loại tương tự bằng vật liệu bất kỳ (được phân loại theo vật liệu cấu thành hoặc được xếp vào…"
+      },
+      {
+       "id": "nhom:8714:ct:21",
+       "cauDau": "(17) Các bộ phận bảo vệ quần áo, (trừ các lưới thuộc nhóm 56.08), chắn xích;"
+      },
+      {
+       "id": "chuong:87:kq:21",
+       "cauDau": "(b) Đồ chơi có bánh xe được thiết kế để trẻ em lái và xe đạp đồ chơi (trừ xe đạp trẻ em) (nhóm 95.03)"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 5,
+     "muc": [
+      {
+       "id": "nhom:7304:ct:29",
+       "cauDau": "(f) Các ống, ống dẫn và các thanh dạng rỗng được làm thành những sản phẩm đặc thù có thể nhận dạng, ví dụ như những sản…"
+      },
+      {
+       "id": "nhom:7306:ct:16",
+       "cauDau": "(f) Các ống, ống dẫn và các thanh dạng rỗng được làm thành các sản phẩm đặc thù để nhận dạng, ví như những sản phẩm đượ…"
+      },
+      {
+       "id": "nhom:7307:ct:14",
+       "cauDau": "(g) Các chi tiết nối để lắp ráp khung xe đạp hoặc khung mô tô (nhóm 87.14)."
+      },
+      {
+       "id": "nhom:9401:ct:8",
+       "cauDau": "(c) Các mặt hàng của nhóm 87.14 (ví dụ:"
+      },
+      {
+       "id": "chuong:94:cg:1:h",
+       "cauDau": "(h) Các mặt hàng thuộc nhóm 87.14;"
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 29,
+     "muc": [
+      {
+       "id": "nhom:8714:ct:1",
+       "cauDau": "Nhóm này gồm các bộ phận và phụ kiện dùng cho xe môtô (kể cả xe máy gắn bàn đạp), cho các xe đạp có động cơ phụ trợ, xe…"
+      },
+      {
+       "id": "nhom:8714:ct:2",
+       "cauDau": "(i) Chúng phải được xác định phù hợp để chỉ dùng hoặc chủ yếu dùng cho các loại xe trên."
+      },
+      {
+       "id": "nhom:8714:ct:3",
+       "cauDau": "và (ii) Chúng phải không bị loại trừ bởi các qui định của Chú giải XVII (xem chú giải tổng quát tương ứng)."
+      },
+      {
+       "id": "nhom:8714:ct:4",
+       "cauDau": "Các bộ phận và phụ kiện trong nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:8714:ct:5",
+       "cauDau": "(1) Thân xe và các bộ phận của chúng dùng cho các xe ba bánh chở hàng, môtô thùng hoặc xe cho người tàn tật (mui, cửa, …"
+      },
+      {
+       "id": "nhom:8714:ct:6",
+       "cauDau": "(2) Khung gầm và khung xe, và các bộ phận của chúng."
+      },
+      {
+       "id": "nhom:8714:ct:7",
+       "cauDau": "(3) Cụm bánh răng, hộp số, bộ ly hợp và thiết bị truyền động khác, và các bộ phận của chúng, dùng cho xe môtô."
+      },
+      {
+       "id": "nhom:8714:ct:8",
+       "cauDau": "(4) Bánh xe và bộ phận của chúng (moay-ơ (đùm bạc đạn), vành, nan hoa, v.v...)"
+      },
+      {
+       "id": "nhom:8714:ct:9",
+       "cauDau": "(5) Líp đĩa xích xe (Free-wheel sprocket-wheels)."
+      },
+      {
+       "id": "nhom:8714:ct:10",
+       "cauDau": "(6) Cơ cấu dẫn hướng (derailleurs), và cơ cấu chuyển tốc độ khác (gear mechanisms) và bộ phận của chúng."
+      },
+      {
+       "id": "nhom:8714:ct:11",
+       "cauDau": "(7) Bộ bàn đạp và bộ phận của chúng (đĩa, đùi, trục, v.v...), các bàn đạp và bộ phận của nó (trục,v.v...);"
+      },
+      {
+       "id": "nhom:8714:ct:12",
+       "cauDau": "(8) Cần đạp khởi động, các cần và khớp điều khiển khác."
+      },
+      {
+       "id": "nhom:8714:ct:13",
+       "cauDau": "(9) Phanh các loại (phanh đòn, phanh dầu, phanh trống, phanh trục, phanh lắp trong moay-ơ (đùm bạc đạn), phanh đĩa,...)…"
+      },
+      {
+       "id": "nhom:8714:ct:14",
+       "cauDau": "(10) Ghi đông, khớp nối ghi đông và tay cầm (bằng lie, bằng plastic, v.v...)"
+      },
+      {
+       "id": "nhom:8714:ct:15",
+       "cauDau": "(11) Yên xe và cọc yên (seat-posts);"
+      },
+      {
+       "id": "nhom:8714:ct:16",
+       "cauDau": "(12) Càng xe, bao gồm cả càng xe kiểu ống lồng và các bộ phận của nó (mũ, lưỡi, càng xe, v.v...)"
+      },
+      {
+       "id": "nhom:8714:ct:17",
+       "cauDau": "(13) Các ống tuýp và các rắc co cho khung."
+      },
+      {
+       "id": "nhom:8714:ct:18",
+       "cauDau": "(14) Các giảm sóc thủy lực và các bộ phận của chúng."
+      },
+      {
+       "id": "nhom:8714:ct:19",
+       "cauDau": "(15) Các chắn bùn và giá đỡ của nó (cần chống, thanh kẹp, v.v...)"
+      },
+      {
+       "id": "nhom:8714:ct:20",
+       "cauDau": "(16) Tấm phản quang (có khung)."
+      },
+      {
+       "id": "nhom:8714:ct:22",
+       "cauDau": "(18) Các chân chống xe môtô."
+      },
+      {
+       "id": "nhom:8714:ct:23",
+       "cauDau": "(19) Các mui che cho xe scooter, các nắp che bánh xe dự phòng của xe scooter."
+      },
+      {
+       "id": "nhom:8714:ct:24",
+       "cauDau": "(20) Các ống giảm âm(tiêu âm) và các bộ phận."
+      },
+      {
+       "id": "nhom:8714:ct:25",
+       "cauDau": "(21) Các bình chứa nhiên liệu."
+      },
+      {
+       "id": "nhom:8714:ct:26",
+       "cauDau": "(22) Các kính chắn gió."
+      },
+      {
+       "id": "nhom:8714:ct:27",
+       "cauDau": "(23) Các giá đỡ hàng, giá lắp đèn, và giá treo bi đông nước."
+      },
+      {
+       "id": "nhom:8714:ct:28",
+       "cauDau": "(24) Các cần kéo đẩy và tay quay để dẫn động xe, đệm tựa và giá điều chỉnh đệm tựa, bàn để chân và để đùi, các thanh tì…"
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "CHU_GIAI_PHAN_NHOM",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:87:cgpn:1",
+       "cauDau": "1. Phân nhóm 8708.22 bao gồm:"
+      },
+      {
+       "id": "chuong:87:cgpn:1:a",
+       "cauDau": "(a) - kính chắn gió phía trước (kính chắn gió), kính cửa phía sau và các kính cửa khác, có khung;"
+      },
+      {
+       "id": "chuong:87:cgpn:1:b",
+       "cauDau": "(b) - kính chắn gió phía trước (kính chắn gió), kính cửa phía sau và các kính cửa khác, có hoặc không có khung, có gắn …"
+      }
+     ]
+    },
+    {
+     "buoc": "SEN",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "sen:chuong:87:1",
+       "cauDau": "DẠNG CKD Theo mục đích của Chương 87, thuật ngữ \"Dạng CKD” dùng để chỉ các phương tiện hoàn chỉnh hoặc về cơ bản hoàn c…"
+      },
+      {
+       "id": "sen:chuong:87:2",
+       "cauDau": "KHỐI LƯỢNG TOÀN BỘ THEO THIẾT KẾ G.v.w (khối lượng toàn bộ theo thiết kế) là trọng lượng toàn bộ khi xe chạy trên đường…"
+      },
+      {
+       "id": "sen:87149610:1",
+       "cauDau": "8712.00.20 8714.91.10 8714.92.10 8714.93.10 8714.94.10 8714.95.10 8714.96.10 8714.99.11 8714.99.12 Theo mục đích của AH…"
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 106,
+    "CHU_GIAI_CHUONG": 27,
+    "PHAN_BIET_NGHIA": 9
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "nguonDieuKien": {
+    "sen:87149610:1#1": "8712.00.20 8714.91.10 8714.92.10 8714.93.10 8714.94.10 8714.95.10 8714.96.10 8714.99.11 8714.99.12\nTheo mục đích của AHTN 8712.00.20, khái niệm \"xe đạp thiết kế dành cho trẻ em\" chỉ đề cập đến xe đạp:\n● có độ dài tối đa …",
+    "sen:87149610:1#4": "Các bộ phận và phụ kiện có thể được sử dụng cho cả xe đạp dành cho người lớn và xe đạp dành cho trẻ em được phân loại như các bộ phận hoặc phụ kiện cho xe đạp dành cho người lớn.\n(Nguồn: Ma-lai-xi-a)"
+   },
+   "kichThuoc": 8139
+  },
+  "4:9615": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:9615",
+     "chu": "Lược, trâm cài tóc và loại tương tự; ghim cài tóc, cặp uốn tóc, kẹp uốn tóc, lô cuộn tóc và loại tương tự, trừ các loại thuộc nhóm 85.16, và bộ phận của chúng"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "nhom:7113:ct:14",
+       "nguyenVan": "(h) Các mặt hàng thuộc Chương 96, trừ các hàng thuộc các nhóm 96.01 đến 96.06 hoặc 96.15, ví dụ: bút máy, bút máy ngòi ống, quản bút mực, quản bút chì, và các loại quản bút tương tự (ngoài ra còn các bộ phận và các phụ tùng của chúng); bật lửa, tẩu thuốc, đót xì gà hoặc đót thuốc lá, và bộ phận của chúng); bình xịt dầu thơm hoặc các loại bình xịt tương tự có đặc tính sử dụng cho các mục đích vệ sinh, và các đầu xịt của nó."
+      },
+      {
+       "id": "nhom:7319:ct:26",
+       "nguyenVan": "(c) Trâm cài tóc; cặp tóc; ghim uốn tóc, dụng cụ kẹp cuốn tóc, ống cuốn tóc và các sản phẩm tương tự (nhóm 85.16 hoặc 96.15)"
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:9615:ct:1",
+       "nguyenVan": "Nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:9615:ct:2",
+       "nguyenVan": "(1) Lược vệ sinh các loại, kể cả lược chải cho động vật."
+      },
+      {
+       "id": "nhom:9615:ct:3",
+       "nguyenVan": "(2) Lược chải tóc các loại, cho trang điểm cá nhân hoặc để giữ tóc theo nếp."
+      },
+      {
+       "id": "nhom:9615:ct:4",
+       "nguyenVan": "(3) Trâm cài tóc và các loại tương tự để tóc theo nếp hoặc để trang điểm."
+      },
+      {
+       "id": "nhom:9615:ct:5",
+       "nguyenVan": "Những loại lược này thường bằng nhựa, ngà, xương, sừng, mai rùa, kim loại, v.v.."
+      },
+      {
+       "id": "nhom:9615:ct:6",
+       "nguyenVan": "(4) Kẹp tóc."
+      },
+      {
+       "id": "nhom:9615:ct:8",
+       "nguyenVan": "Các sản phẩm này thường bằng kim loại cơ bản hoặc bằng plastic."
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 8,
+    "NHAC_TOI": 3,
+    "DUOC_NHAC": 8,
+    "PHAN_BIET_NGHIA": 4
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:96",
+     "nhom": [
+      "bieu:9615"
+     ],
+     "cau": {
+      "chuong:96:cg:1": "1. Chương này không bao gồm:",
+      "chuong:96:cg:1:a": "(a) Bút chì dùng để trang điểm (Chương 33);",
+      "chuong:96:cg:1:b": "(b) Các mặt hàng thuộc Chương 66 (ví dụ, các bộ phận của ô hoặc gậy chống);",
+      "chuong:96:cg:1:c": "(c) Đồ trang sức làm bằng chất liệu khác (nhóm 71.17);",
+      "chuong:96:cg:1:d": "(d) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "chuong:96:cg:1:e": "(e) Dao kéo hoặc các mặt hàng khác thuộc Chương 82 có cán hoặc các bộ phận khác được khảm hoặc đúc; tuy nhiên, cán hoặc các bộ phận khác được khảm hoặc đúc của các mặt hàng này được trình bày riêng lẻ thuộc nhóm 96.01 hoặc 96.02;",
+      "chuong:96:cg:1:f": "(f) Các mặt hàng thuộc Chương 90 (ví dụ, gọng kính đeo (nhóm 90.03), bút vẽ toán học (nhóm 90.17), bàn chải chuyên dùng trong nha khoa hoặc y tế, phẫu thuật hoặc thú y (nhóm 90.18));",
+      "chuong:96:cg:1:g": "(g) Các mặt hàng thuộc Chương 91 (ví dụ, vỏ đồng hồ cá nhân hoặc vỏ đồng hồ thời gian);",
+      "chuong:96:cg:1:h": "(h) Nhạc cụ hoặc bộ phận hoặc phụ kiện của chúng (Chương 92);",
+      "chuong:96:cg:1:ij": "(ij) Các mặt hàng thuộc Chương 93 (vũ khí và bộ phận của chúng);",
+      "chuong:96:cg:1:k": "(k) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất, đèn (luminaires) và bộ đèn);",
+      "chuong:96:cg:1:l": "(l) Các sản phẩm thuộc Chương 95 (đồ chơi, trò chơi, dụng cụ, thiết bị thể thao); hoặc",
+      "chuong:96:cg:1:m": "(m) Tác phẩm nghệ thuật, đồ sưu tầm hoặc đồ cổ (Chương 97)."
+     }
+    },
+    {
+     "goc": "nhom:9615",
+     "nhom": [
+      "bieu:9615"
+     ],
+     "cau": {
+      "nhom:9615:ct:7": "(5) Kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc và các loại tương tự, trừ loại thuộc nhóm 85.16, đã hoặc chưa bọc hoặc lót bằng vật liệu dệt, cao su hoặc bằng các vật liệu khác.",
+      "nhom:9615:ct:9": "Những sản phẩm này xếp vào Chương 71 nếu chứa kim loại quí hoặc kim loại mạ kim loại quí, chứa ngọc trai tự nhiên hoặc nuôi cấy, đá quí hoặc bán quí (tự nhiên, tổng hợp hoặc tái tạo), trừ loại có hàm lượng các chất trên quá nhỏ.",
+      "nhom:9615:ct:10": "Nhóm này loại trừ băng buộc đầu bằng chất liệu dệt (Phần XI)"
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "chuong:96:cg:1:d"
+     ],
+     "cau": {
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và",
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:39",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:d"
+     ],
+     "cau": {
+      "chuong:39:cg:2": "2. Chương này không bao gồm:",
+      "chuong:39:cg:2:z": "(z) Các mặt hàng thuộc Chương 96 (ví dụ, bàn chải, khuy, khóa kéo, lược, ống tẩu hút thuốc lá, đót thuốc lá hoặc các loại tương tự, bộ phận bình chân không hoặc các loại tương tự, bút, bút chì bấm, và chân đế loại một chân (monopods), hai chân (bipods), ba chân (tripods) và các sản phẩm tương tự)."
+     }
+    },
+    {
+     "den": "phan:XV",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:d"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:m#1": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các sản phẩm tương tự hoặc các sản phẩm khác thuộc Chương 96 (các mặt hàng khác); "
+     }
+    },
+    {
+     "den": "chuong:90",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:f"
+     ],
+     "cau": {
+      "chuong:90:cg:1": "1. Chương này không bao gồm:",
+      "chuong:90:cg:1:l": "(l) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự của nhóm 96.20"
+     }
+    },
+    {
+     "den": "chuong:92",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:h"
+     ],
+     "cau": {
+      "chuong:92:cg:1": "1. Chương này không bao gồm:",
+      "chuong:92:cg:1:d#1": "(d) Chổi để làm sạch nhạc cụ (nhóm 96.03); ",
+      "chuong:92:cg:1:d#2": "hoặc chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự (nhóm 96.20); "
+     }
+    },
+    {
+     "den": "chuong:94",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:k"
+     ],
+     "cau": {
+      "chuong:94:cg:1": "1. Chương này không bao gồm:",
+      "chuong:94:cg:1:m": "(m) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự (nhóm 96.20)."
+     }
+    },
+    {
+     "den": "chuong:95",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:l#1"
+     ],
+     "cau": {
+      "chuong:95:cg:1": "1. Chương này không bao gồm:",
+      "chuong:95:cg:1:v": "(v) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự (nhóm 96.20);"
+     }
+    }
+   ],
+   "kichThuoc": 10628
+  },
+  "6:9615": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 9615",
+   "nut": "bieu:9615",
+   "duongDan": [
+    "bieu:96",
+    "bieu:9615"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:96151",
+     "chu": "- Lược, trâm cài tóc và loại tương tự:",
+     "dieuKien": [
+      "Sản phẩm có phải là lược hoặc trâm cài tóc và loại tương tự (ở dạng hoàn chỉnh hoặc chưa hoàn thiện đã có đặc trưng cơ b… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:961590",
+     "chu": "- Loại khác:",
+     "en": "Hairpins, curling pins, curling grips, hair curlers and the like (not those of heading no. 8516) and parts thereof"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:9615:ct:7",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "nhom:7113:ct:14",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:7319:ct:26",
+       "cauDau": ""
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 21,
+    "NHAC_TOI": 3,
+    "DUOC_NHAC": 8,
+    "CHU_GIAI_NHOM": 10,
+    "PHAN_BIET_NGHIA": 6
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "mh:9615:04",
+     "van": "Mặt hàng ở trạng thái linh kiện/phôi (ví dụ: thân lược chưa cắt răng, gọng kẹp rời, vỏ lô cuốn, lò xo/móc cài rời, thanh cao su cứng) thuộc nhánh 'Bộ phận' (bieu:9615902), thuộc nhánh sản phẩm hoàn chỉnh theo Quy tắc 2(a), bị loại sang bộ phận công dụng chung …",
+     "luat": {
+      "bieu:9615#1": "(dòng trong luaChon)",
+      "bieu:96151#1": "(dòng trong luaChon)",
+      "bieu:9615902#1": "- - Bộ phận:",
+      "gir:2:a#1": "(a) Một mặt hàng được phân loại vào một nhóm hàng thì mặt hàng đó ở dạng chưa hoàn chỉnh hoặc chưa hoàn thiện cũng thuộc nhóm đó, nếu đã có đặc trưng cơ bản của…",
+      "gir:2:a:ct:2#2": "Thuật ngữ “phôi” nghĩa là một mặt hàng, chưa sử dụng trực tiếp ngay được, có hình dạng hoặc phác thảo gần giống với mặt hàng hoặc bộ phận đã hoàn chỉnh và những…"
+     },
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "cachChot": "(1) Nếu là bán thành phẩm dạng thanh/tấm/ống chưa có hình dạng phác thảo gần giống sản phẩm/bộ phận hoàn chỉnh -> phân loại theo chất liệu (ví dụ cao su cứng thuộc nhóm 40.17); (2) Nếu là bộ phận công dụng chung theo Chú giải 2 Phần XV (như lò xo, đinh tán, móc cài, hạt trang kim nhóm 83.08 bằng kim…",
+     "hoiKhach": "Chi tiết nhập khẩu đang ở trạng thái nào: (1) thanh/tấm vật liệu thô chưa tạo hình sản phẩm, (2) chi tiết lắp ghép thông dụng (lò xo, đinh tán, móc cài, hạt trang kim), (3) phôi/bộ linh kiện đồng bộ đã có hình dáng và đặc trưng cơ bản của lược/trâm/ghim/lô uốn tóc hoàn chỉnh, hay (4) một bộ phận rời…"
+    },
+    {
+     "id": "mh:9615:05",
+     "van": "Lược, trâm cài tóc hoặc ghim cài tóc có chứa kim loại quý, kim loại dát phủ/mạ kim loại quý, ngọc trai thiên nhiên/nuôi cấy hoặc đá quý/bán quý ở mức độ nào thì được coi là vượt quá 'thành phần phụ' ('hàm lượng rất nhỏ' / 'hàm lượng các chất trên quá nhỏ') để …",
+     "luat": {
+      "chuong:96:cg:4#2": "Tuy nhiên, các nhóm từ 96.01 đến 96.06 và 96.15 kể cả các mặt hàng có chứa ngọc trai thiên nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc …",
+      "chuong:96:kq:3#2": "Tuy nhiên, các mặt hàng mô tả trong nhóm 96.01 đến 96.06 và 96.15 có thể chứa các chất liệu này chỉ với hàm lượng rất nhỏ.",
+      "nhom:9615:ct:9#1": "Những sản phẩm này xếp vào Chương 71 nếu chứa kim loại quí hoặc kim loại mạ kim loại quí, chứa ngọc trai tự nhiên hoặc nuôi cấy, đá quí hoặc bán quí (tự nhiên, …",
+      "nhom:7113:ct:14#1": "(h) Các mặt hàng thuộc Chương 96, trừ các hàng thuộc các nhóm 96.01 đến 96.06 hoặc 96.15, ví dụ: bút máy, bút máy ngòi ống, quản bút mực, quản bút chì, và các l…",
+      "nhom:7116:ct:1#1": "Nhóm này bao gồm tất cả các sản phẩm (trừ những sản phẩm bị loại trừ theo Chú giải 2(B) và 3 của chương này), toàn bộ ngọc trai tự nhiên hoặc nhân tạo, đá quý h…"
+     },
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "cachChot": "Nếu sản phẩm chỉ đính hạt giả ngọc/đá giả (nhựa, thủy tinh) hoặc chứa kim loại quý/kim loại dát phủ kim loại quý/ngọc trai/đá quý, đá bán quý ở mức thành phần phụ (hàm lượng rất nhỏ như chữ lồng, đai viền phụ) thì giữ tại bieu:9615; nếu chứa các chất liệu quý trên vượt quá mức thành phần phụ thì phâ…",
+     "hoiKhach": "Các chi tiết kim loại màu vàng/bạc, ngọc trai hoặc đá gắn trên lược/trâm/ghim cài tóc là vật liệu thông thường (nhựa, thủy tinh, kim loại cơ bản) hay là kim loại quý/dát phủ kim loại quý, ngọc trai thật, đá quý/đá bán quý; và nếu là chất liệu quý thật thì chúng chỉ là chi tiết viền/điểm xuyết rất nh…"
+    },
+    {
+     "id": "mh:9615:06",
+     "van": "Đối với lô cuộn tóc hoặc lược đi kèm bộ phận dùng điện (như bộ lô cuốn tóc gồm các lô nhựa/nhôm đóng gói cùng hộp gia nhiệt điện, hoặc lược rung/phát ion dùng p…",
+     "luat": [
+      "bieu:9615#1",
+      "nhom:9615:ct:7#1",
+      "bieu:8516#1",
+      "gir:3:b#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Sản phẩm lược, kẹp hoặc lô uốn tóc này có tích hợp bộ phận đốt nóng bằng điện (nhiệt điện) hoặc đóng gói thành bộ bán lẻ kèm thiết bị điện (như đế gia nhiệt điện, máy sấy, tông đơ điện) không, hay chỉ…"
+    },
+    {
+     "id": "mh:9615:07",
+     "van": "Lược hoặc trâm cài tóc làm từ nhiều vật liệu (ví dụ kết hợp cao su cứng và plastic giữa 9615.11.20 và 9615.11.30; hoặc kết hợp plastic/cao su cứng với kim loại/…",
+     "luat": [
+      "bieu:961511#1",
+      "bieu:96151120#1",
+      "bieu:96151130#1",
+      "gir:2:b#3",
+      "gir:3:b#1",
+      "gir:3:c#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Lược hoặc trâm cài tóc này được cấu tạo từ những vật liệu nào, bộ phận chính (răng lược, thân lược, thanh cài) làm bằng chất liệu gì, và tỷ lệ trọng lượng/trị giá của từng vật liệu ra sao?"
+    },
+    {
+     "id": "mh:9615:08",
+     "van": "Đối với vật phẩm cài trang trí đa năng (vừa dùng cài tóc vừa cài áo) hoặc phụ kiện kim loại/plastic/cao su mềm đi kèm, ranh giới phân loại giữa nhóm 96.15 với n…",
+     "luat": [
+      "chuong:96:cg:1:c#1",
+      "chuong:71:cg:11#1",
+      "chuong:96:cg:1:d#1",
+      "bieu:8308#1",
+      "nhom:4016:ct:1#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Mặt hàng cụ thể có cấu tạo là gì: (1) trâm/ghim/lược thiết kế để cài hoặc giữ tóc, (2) ghim cài áo/đồ trang sức cá nhân đeo trên người hoặc trang phục, (3) hạt trang kim/móc cài/đinh tán rời bằng kim …"
+    }
+   ],
+   "kichThuoc": 8125
+  },
+  "8:961590": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 961590",
+   "nut": "bieu:961590",
+   "duongDan": [
+    "bieu:96",
+    "bieu:9615",
+    "bieu:961590"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:9615901",
+     "chu": "- - Ghim cài tóc trang trí:",
+     "en": "Decorative hair pins:",
+     "dieuKien": [
+      "Sản phẩm thuộc nhánh Loại khác 9615.90 này có phải là ghim cài tóc trang trí (không thuộc nhánh lược/trâm cài tóc 9615.1… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:9615902",
+     "chu": "- - Bộ phận:",
+     "en": "Parts:",
+     "dieuKien": [
+      "Mặt hàng này có phải là bộ phận của các sản phẩm thuộc nhóm 96.15 (chưa đạt đặc trưng cơ bản của sản phẩm hoàn chỉnh và … [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:9615909",
+     "chu": "- - Loại khác:",
+     "en": "Other:"
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:96:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:e",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:f",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:g",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:h",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:ij",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:k",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:l",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:1:m",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:2:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:2:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:cg:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:96:kq:3",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:9615:ct:7",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "nhom:7113:ct:14",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:7319:ct:26",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 10,
+     "muc": [
+      {
+       "id": "nhom:9615:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9615:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9615:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9615:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9615:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9615:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9615:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9615:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9615:ct:10",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 1
+    },
+    {
+     "buoc": "PHAN_BIET_NGHIA",
+     "tong": 6,
+     "muc": [
+      {
+       "id": "nhom:7117:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:71:cg:11",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:9606:ct:1",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 3
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "mh:9615:09",
+     "van": "Ghim cài tóc trang trí (9615.90.1), bộ phận (9615.90.2) hoặc kẹp/lô uốn tóc thuộc Loại khác (9615.90.9) cấu tạo kết hợp nhiều vật liệu (như thân plastic + lò xo thép, lõi nhôm + vỏ bọc vải dệt/cao su/plastic, hoặc hợp kim kim loại cơ bản khác ngoài nhôm và sắt…",
+     "luat": {
+      "nhom:9615:ct:7#1": "(5) Kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc và các loại tương tự, trừ loại thuộc nhóm 85.16, đã hoặc chưa bọc hoặc lót bằng vật liệu dệt, cao su hoặc bằng các vậ…",
+      "nhom:9615:ct:8#1": "Các sản phẩm này thường bằng kim loại cơ bản hoặc bằng plastic.",
+      "gir:2:b#3": "Việc phân loại những hàng hóa làm bằng hai loại nguyên liệu hay hai chất trở lên phải tuân theo Quy tắc 3.",
+      "gir:3:b#1": "(b) Những hàng hóa hỗn hợp bao gồm nhiều nguyên liệu khác nhau hoặc những hàng hóa được làm từ nhiều bộ phận cấu thành khác nhau, và những hàng hóa ở dạng bộ để…",
+      "gir:3:c#1": "(c) Khi hàng hóa không thể phân loại theo Quy tắc 3 (a) hoặc 3(b) nêu trên thì phân loại vào nhóm cuối cùng theo thứ tự đánh số trong số các nhóm tương đương đư…"
+     },
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "cachChot": "Áp dụng Quy tắc 6 kết hợp Quy tắc 3(b): xác định vật liệu tạo đặc tính cơ bản (theo vai trò chịu lực/cài/cuốn chính, tỷ trọng khối lượng, kích thước, trị giá). Nếu vật liệu tạo đặc tính cơ bản là nhôm, sắt/thép hoặc plastic thì xếp vào dòng tương ứng; nếu là vật liệu khác (như đồng, hợp kim kẽm, cao…",
+     "hoiKhach": "Sản phẩm/bộ phận này được cấu tạo từ những vật liệu nào, phần khung/thân chính chịu lực hoặc thực hiện chức năng cài/cuốn làm bằng chất liệu gì (nhôm, sắt/thép, plastic hay vật liệu khác), và tỷ lệ khối lượng/trị giá của từng vật liệu là bao nhiêu?"
+    }
+   ],
+   "kichThuoc": 5566
+  },
+  "4:9615,8516": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:9615",
+     "chu": "Lược, trâm cài tóc và loại tương tự; ghim cài tóc, cặp uốn tóc, kẹp uốn tóc, lô cuộn tóc và loại tương tự, trừ các loại thuộc nhóm 85.16, và bộ phận của chúng"
+    },
+    {
+     "id": "bieu:8516",
+     "chu": "Dụng cụ điện đun nước nóng tức thời hoặc đun nước nóng có dự trữ và đun nước nóng kiểu nhúng; dụng cụ điện làm nóng không gian và làm nóng đất; dụng cụ nhiệt điện làm tóc (ví dụ, máy sấy tóc, máy uốn tóc, dụng cụ kẹp uốn tóc) và máy sấy làm khô tay; bàn là điện; dụng cụ nhiệt điện gia dụng khác; các loại điện trở đốt nóng bằng điện, trừ loại thuộc nhóm 85.45",
+     "en": "Other electro-thermic appliances:"
+    }
+   ],
+   "phanBiet": [
+    {
+     "id": "C5:9615>8516:56f6950e25fd",
+     "cap": "8516-9615",
+     "noiDung": "Kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc và các loại tương tự thuộc nhóm 85.16",
+     "trich": "Kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc và các loại tương tự, trừ loại thuộc nhóm 85.16"
+    },
+    {
+     "id": "C16:9615>8516:f7f22746a468",
+     "cap": "8516-9615",
+     "noiDung": "dụng cụ uốn tóc hoạt động bằng nhiệt điện hay cơ học thường: là dụng cụ nhiệt điện làm tóc thuộc nhóm 85.16 → 8516; là kẹp uốn tóc hoặc cuộn uốn tóc không dùng nhiệt điện → 9615",
+     "trich": "(5) Kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc và các loại tương tự, trừ loại thuộc nhóm 85.16"
+    }
+   ],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 14,
+    "CHU_GIAI_CHUONG": 48,
+    "LOAI_TRU_RA": 1,
+    "LOAI_TRU_VAO": 17,
+    "NHAC_TOI": 14,
+    "DUOC_NHAC": 53,
+    "CHU_GIAI_NHOM": 66,
+    "CHU_GIAI_PHAN_NHOM": 5,
+    "SEN": 1,
+    "WCO": 6,
+    "PHAN_BIET": 9,
+    "PHAN_BIET_NGHIA": 16
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:96",
+     "nhom": [
+      "bieu:9615"
+     ],
+     "cau": {
+      "chuong:96:cg:1": "1. Chương này không bao gồm:",
+      "chuong:96:cg:1:a": "(a) Bút chì dùng để trang điểm (Chương 33);",
+      "chuong:96:cg:1:b": "(b) Các mặt hàng thuộc Chương 66 (ví dụ, các bộ phận của ô hoặc gậy chống);",
+      "chuong:96:cg:1:c": "(c) Đồ trang sức làm bằng chất liệu khác (nhóm 71.17);",
+      "chuong:96:cg:1:d": "(d) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "chuong:96:cg:1:e": "(e) Dao kéo hoặc các mặt hàng khác thuộc Chương 82 có cán hoặc các bộ phận khác được khảm hoặc đúc; tuy nhiên, cán hoặc các bộ phận khác được khảm hoặc đúc của các mặt hàng này được trình bày riêng lẻ thuộc nhóm 96.01 hoặc 96.02;",
+      "chuong:96:cg:1:f": "(f) Các mặt hàng thuộc Chương 90 (ví dụ, gọng kính đeo (nhóm 90.03), bút vẽ toán học (nhóm 90.17), bàn chải chuyên dùng trong nha khoa hoặc y tế, phẫu thuật hoặc thú y (nhóm 90.18));",
+      "chuong:96:cg:1:g": "(g) Các mặt hàng thuộc Chương 91 (ví dụ, vỏ đồng hồ cá nhân hoặc vỏ đồng hồ thời gian);",
+      "chuong:96:cg:1:h": "(h) Nhạc cụ hoặc bộ phận hoặc phụ kiện của chúng (Chương 92);",
+      "chuong:96:cg:1:ij": "(ij) Các mặt hàng thuộc Chương 93 (vũ khí và bộ phận của chúng);",
+      "chuong:96:cg:1:k": "(k) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất, đèn (luminaires) và bộ đèn);",
+      "chuong:96:cg:1:l": "(l) Các sản phẩm thuộc Chương 95 (đồ chơi, trò chơi, dụng cụ, thiết bị thể thao); hoặc",
+      "chuong:96:cg:1:m": "(m) Tác phẩm nghệ thuật, đồ sưu tầm hoặc đồ cổ (Chương 97)."
+     }
+    },
+    {
+     "goc": "nhom:9615",
+     "nhom": [
+      "bieu:9615"
+     ],
+     "cau": {
+      "nhom:9615:ct:7": "(5) Kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc và các loại tương tự, trừ loại thuộc nhóm 85.16, đã hoặc chưa bọc hoặc lót bằng vật liệu dệt, cao su hoặc bằng các vật liệu khác.",
+      "nhom:9615:ct:9": "Những sản phẩm này xếp vào Chương 71 nếu chứa kim loại quí hoặc kim loại mạ kim loại quí, chứa ngọc trai tự nhiên hoặc nuôi cấy, đá quí hoặc bán quí (tự nhiên, tổng hợp hoặc tái tạo), trừ loại có hàm lượng các chất trên quá nhỏ.",
+      "nhom:9615:ct:10": "Nhóm này loại trừ băng buộc đầu bằng chất liệu dệt (Phần XI)"
+     }
+    },
+    {
+     "goc": "phan:XVI",
+     "nhom": [
+      "bieu:8516"
+     ],
+     "cau": {
+      "phan:XVI:cg:1": "1. Phần này không bao gồm:",
+      "phan:XVI:cg:1:a": "(a) Băng truyền hoặc băng tải hoặc dây đai, bằng plastic thuộc Chương 39, hoặc bằng cao su lưu hóa (nhóm 40.10), hoặc các sản phẩm khác sử dụng cho máy móc hoặc thiết bị cơ khí hoặc thiết bị điện hoặc sản phẩm sử dụng cho mục đích kỹ thuật khác, bằng cao su lưu hóa trừ loại cao su cứng (nhóm 40.16);",
+      "phan:XVI:cg:1:b": "(b) Các sản phẩm bằng da thuộc hoặc bằng da thuộc tổng hợp (nhóm 42.05) hoặc bằng da lông (nhóm 43.03), sử dụng trong các máy móc hoặc thiết bị cơ khí hoặc các mục đích kỹ thuật khác;",
+      "phan:XVI:cg:1:c": "(c) Ống chỉ, trục cuốn, ống lõi sợi con, lõi ống sợi, lõi ống côn, lõi guồng hoặc các loại lõi tương tự, bằng vật liệu bất kỳ (ví dụ, Chương 39, 40, 44 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:d": "(d) Thẻ đục lỗ dùng cho máy Jacquard hoặc các máy tương tự (ví dụ, Chương 39 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:e": "(e) Băng truyền hoặc băng tải hoặc dây curoa bằng vật liệu dệt (nhóm 59.10) hoặc các sản phẩm khác bằng vật liệu dệt dùng cho các mục đích kỹ thuật (nhóm 59.11);",
+      "phan:XVI:cg:1:f": "(f) Đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) thuộc các nhóm 71.02 đến 71.04, hoặc các sản phẩm làm toàn bộ bằng loại đá này thuộc nhóm 71.16, trừ đá saphia và kim cương đã được gia công nhưng chưa gắn để làm đầu kim đĩa hát (nhóm 85.22);",
+      "phan:XVI:cg:1:g": "(g) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVI:cg:1:h": "(h) Ống khoan (nhóm 73.04);",
+      "phan:XVI:cg:1:ij": "(ij) Đai liên tục bằng dây hoặc dải kim loại (Phần XV);",
+      "phan:XVI:cg:1:k": "(k) Các sản phẩm thuộc Chương 82 hoặc 83;",
+      "phan:XVI:cg:1:l": "(l) Các sản phẩm thuộc Phần XVII;",
+      "phan:XVI:cg:1:m": "(m) Các sản phẩm thuộc Chương 90;",
+      "phan:XVI:cg:1:n": "(n) Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91;",
+      "phan:XVI:cg:1:o": "(o) Các dụng cụ có thể thay đổi thuộc nhóm 82.07 hoặc bàn chải sử dụng như các bộ phận của máy (nhóm 96.03); những dụng cụ có thể thay đổi tương tự được phân loại theo vật liệu cấu thành bộ phận làm việc của chúng (ví dụ, trong Chương 40, 42, 43, 45 hoặc Chương 59 hoặc nhóm 68.04 hoặc 69.09);",
+      "phan:XVI:cg:1:p": "(p) Các sản phẩm thuộc Chương 95; hoặc",
+      "phan:XVI:cg:1:q": "(q) Ruy băng máy chữ hoặc ruy băng tương tự, đã hoặc chưa cuộn vào lõi hoặc nằm trong vỏ (được phân loại theo vật liệu cấu thành, hoặc trong nhóm 96.12 nếu chúng đã nạp mực hoặc được chuẩn bị khác để dùng cho in ấn), hoặc chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự, thuộc nhóm 96.20."
+     }
+    },
+    {
+     "goc": "chuong:85",
+     "nhom": [
+      "bieu:8516"
+     ],
+     "cau": {
+      "chuong:85:cg:1": "1. Chương này không bao gồm:",
+      "chuong:85:cg:1:b": "(b) Các sản phẩm thủy tinh thuộc nhóm 70.11;",
+      "chuong:85:cg:1:c": "(c) Máy và thiết bị của nhóm 84.86;",
+      "chuong:85:cg:1:d": "(d) Thiết bị hút chân không sử dụng trong lĩnh vực y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.18); hoặc",
+      "chuong:85:cg:1:e": "(e) Đồ nội thất được gia nhiệt bằng điện thuộc Chương 94.",
+      "chuong:85:cg:4": "4. Nhóm 85.09 chỉ gồm những máy cơ điện loại thông thường được sử dụng cho mục đích gia dụng sau đây:",
+      "chuong:85:cg:4:ket": "Tuy nhiên, nhóm này không bao gồm quạt hoặc nắp chụp hút tuần hoàn gió hoặc thông gió có kèm theo quạt, có hoặc không lắp bộ phận lọc (nhóm 84.14), máy làm khô quần áo bằng ly tâm (nhóm 84.21), máy rửa bát đĩa (nhóm 84.22), máy giặt gia đình (nhóm 84.50), các loại máy cán hoặc máy là khác (nhóm 84.20 hoặc 84.51), máy khâu (nhóm 84.52), kéo điện (nhóm 84.67) hoặc các dụng cụ nhiệt điện (nhóm 85.16)."
+     }
+    },
+    {
+     "goc": "nhom:8516",
+     "nhom": [
+      "bieu:8516"
+     ],
+     "cau": {
+      "nhom:8516:ct:9": "Các thiết bị bao gồm thiết bị làm nóng kiểu nhúng gắn cố định trong một thùng, bể hoặc các vật chứa khác được phân loại trong nhóm 84.19 trừ khi chúng được thiết kế chỉ làm nóng nước hoặc dùng trong gia đình, trong trường hợp này chúng vẫn được phân loại trong nhóm này. Thiết bị làm nóng nước bằng năng lượng mặt trời được phân loại ở nhóm 84.19.",
+      "nhom:8516:ct:11": "Nồi đun nước nóng trung tâm dùng điện được phân loại trong nhóm 84.03.",
+      "nhom:8516:ct:22": "Nồi đun nóng trung tâm hoạt động bằng điện được xếp vào nhóm 84.03.",
+      "nhom:8516:ct:56": "(b) Máy cán là (nhóm 84.20), máy là quần áo hoặc máy ép là khác (nhóm 84.51).",
+      "nhom:8516:ct:57": "(c) Máy pha cà phê dùng cho quầy hàng, máy ủ sữa hoặc trà, chảo rán và chảo chao dầu mỡ, ví dụ, trong các cửa hàng bán đồ rán, và các thiết bị nhiệt điện khác mà không thường được sử dụng trong gia đình (nhóm 84.19…).",
+      "nhom:8516:ct:58": "(d) Lò nung, nóng vi sóng công nghiệp và các thiết bị tương tự (ví dụ lò nướng vi sóng loại thiết kế sử dụng trong nhà hàng) (nhóm 85.14).",
+      "nhom:8516:ct:59": "(e) Thiết bị điện tử dùng cho thuốc lá điện tử và các thiết bị điện hóa hơi cá nhân tương tự (nhóm 85.43).",
+      "nhom:8516:ct:60": "(f) Đồ nội thất (ví dụ tủ chén bát, xe đẩy phục vụ), đã gắn với thiết bị nhiệt điện (Chương 94).",
+      "nhom:8516:ct:61": "(f) Bật lửa châm thuốc lá, bật lửa châm ga và các loại tương tự (nhóm 96.13).",
+      "nhom:8516:ct:63": "Ngoại trừ các loại làm từ cacbon (nhóm 85.45), tất cả các điện trở làm nóng được phân loại vào đây không phụ thuộc vào các máy móc hoặc thiết bị mà nó sẽ được sử dụng ở trong."
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "chuong:96:cg:1:d",
+      "phan:XVI:cg:1:g"
+     ],
+     "cau": {
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và",
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:39",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:d",
+      "phan:XVI:cg:1:a",
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:d",
+      "phan:XVI:cg:1:g"
+     ],
+     "cau": {
+      "chuong:39:cg:2": "2. Chương này không bao gồm:",
+      "chuong:39:cg:2:z": "(z) Các mặt hàng thuộc Chương 96 (ví dụ, bàn chải, khuy, khóa kéo, lược, ống tẩu hút thuốc lá, đót thuốc lá hoặc các loại tương tự, bộ phận bình chân không hoặc các loại tương tự, bút, bút chì bấm, và chân đế loại một chân (monopods), hai chân (bipods), ba chân (tripods) và các sản phẩm tương tự)."
+     }
+    },
+    {
+     "den": "phan:XV",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:d",
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:d",
+      "phan:XVI:cg:1:g",
+      "phan:XVI:cg:1:ij"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:m#1": "(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút, chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các sản phẩm tương tự hoặc các sản phẩm khác thuộc Chương 96 (các mặt hàng khác); "
+     }
+    },
+    {
+     "den": "chuong:90",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:f",
+      "phan:XVI:cg:1:m"
+     ],
+     "cau": {
+      "chuong:90:cg:1": "1. Chương này không bao gồm:",
+      "chuong:90:cg:1:l": "(l) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự của nhóm 96.20"
+     }
+    },
+    {
+     "den": "chuong:92",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:h"
+     ],
+     "cau": {
+      "chuong:92:cg:1": "1. Chương này không bao gồm:",
+      "chuong:92:cg:1:d#1": "(d) Chổi để làm sạch nhạc cụ (nhóm 96.03); ",
+      "chuong:92:cg:1:d#2": "hoặc chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự (nhóm 96.20); "
+     }
+    },
+    {
+     "den": "chuong:94",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:k",
+      "chuong:85:cg:1:e"
+     ],
+     "cau": {
+      "chuong:94:cg:1": "1. Chương này không bao gồm:",
+      "chuong:94:cg:1:m": "(m) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự (nhóm 96.20)."
+     }
+    },
+    {
+     "den": "chuong:95",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:96:cg:1:l#1",
+      "phan:XVI:cg:1:p#1"
+     ],
+     "cau": {
+      "chuong:95:cg:1": "1. Chương này không bao gồm:",
+      "chuong:95:cg:1:v": "(v) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự (nhóm 96.20);"
+     }
+    },
+    {
+     "den": "chuong:40",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:o#2"
+     ],
+     "cau": {
+      "chuong:40:cg:2": "2. Chương này không bao gồm:",
+      "chuong:40:cg:2:d": "(d) Dụng cụ điện hoặc cơ khí hoặc các bộ phận của chúng thuộc Phần XVI (kể cả đồ điện các loại), làm bằng cao su cứng;"
+     }
+    },
+    {
+     "den": "chuong:44",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:c"
+     ],
+     "cau": {
+      "chuong:44:cg:1": "1. Chương này không bao gồm:",
+      "chuong:44:cg:1:l": "(l) Các mặt hàng thuộc Phần XVI hoặc Phần XVII (ví dụ, các bộ phận của máy móc, hòm, vỏ, hộp dùng cho máy móc và thiết bị và đồ dùng của thợ đóng xe);"
+     }
+    }
+   ],
+   "chuGiaiDichConLai": [
+    "phan:XVII"
+   ],
+   "kichThuoc": 17917
+  },
+  "4:4202": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:4202",
+     "chu": "Hòm, vali, xắc đựng đồ nữ trang, cặp tài liệu, cặp sách, túi, cặp đeo vai cho học sinh, bao kính, bao ống nhòm, hộp camera, hộp nhạc cụ, bao súng, bao súng ngắn và các loại đồ chứa tương tự; túi du lịch, túi đựng đồ ăn hoặc đồ uống có phủ lớp cách, túi đựng đồ vệ sinh cá nhân, ba lô, túi xách tay, túi đi chợ, xắc cốt, ví, túi đựng bản đồ, hộp đựng thuốc lá điếu, hộp đựng thuốc lá sợi, túi đựng dụng cụ, túi thể thao, túi đựng chai rượu, hộp đựng đồ trang sức, hộp đựng phấn, hộp đựng dao kéo và các loại đồ chứa tương tự bằng da thuộc hoặc da thuộc tổng hợp, bằng tấm plastic, bằng vật liệu dệt, bằng sợi lưu hóa hoặc bằng bìa, hoặc được phủ toàn bộ hoặc chủ yếu bằng các vật liệu trên hoặc bằng giấy"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 17,
+     "muc": [
+      {
+       "id": "nhom:3923:ct:9",
+       "nguyenVan": "Nhóm này không bao gồm, không kể những cái khác, các sản phẩm gia dụng như thùng đựng rác và thùng rác di động (kể cả loại để sử dụng bên ngoài), và các cốc được sử dụng như đồ dùng trên bàn ăn hay sản phẩm vệ sinh và không có đặc tính của vật chứa đựng để đóng gói hay vận chuyển hàng hóa, đôi khi có hoặc không được sử dụng cho các mục đích trên (nhóm 39.24), các vật chứa đựng thuộc nhóm 42.02 và túi, bao đựng hàng loại lớn có thể gấp, mở linh hoạt của nhóm 63.05."
+      },
+      {
+       "id": "nhom:4303:ct:9",
+       "nguyenVan": "(a) Các mặt hàng thuộc phần đầu của nhóm 42.02."
+      },
+      {
+       "id": "nhom:4415:ct:12",
+       "nguyenVan": "(a) Các mặt hàng thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:4420:ct:10",
+       "nguyenVan": "(a) Hộp đựng nhạc cụ hay đựng súng, bằng gỗ, và bao, hòm, hộp và các đồ chứa tương tự được bọc da thuộc hay da thuộc tổng hợp, giấy hay bìa, sợi lưu hoá, tấm plastic, hay các vật liệu dệt (nhóm 42.02)."
+      },
+      {
+       "id": "nhom:4819:ct:13",
+       "nguyenVan": "(a) Các mặt hàng của nhóm 42.02 (mặt hàng du lịch...)"
+      },
+      {
+       "id": "chuong:48:cg:2:h",
+       "nguyenVan": "(h) Các sản phẩm thuộc nhóm 42.02 (ví dụ, hàng du lịch);"
+      },
+      {
+       "id": "nhom:6306:ct:12",
+       "nguyenVan": "(a) Ba lô các loại và đồ đựng các túi, bao tương tự (nhóm 42.02)."
+      },
+      {
+       "id": "nhom:6307:ct:34",
+       "nguyenVan": "(b) Đồ dùng du lịch (vali, ba lô,...), túi mua hàng, túi vệ sinh,... và tất cả các loại túi tương tự thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:7018:ct:16",
+       "nguyenVan": "(b) Túi xách và các sản phẩm tương tự bằng da hoặc hàng dệt, được trang trí bằng các hạt/bi thủy tinh, thủy tinh giả ngọc trai hoặc thủy tinh giả đá quý hay đá bán quý (nhóm 42.02)."
+      }
+     ],
+     "conLai": 8
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 6,
+    "NHAC_TOI": 10,
+    "DUOC_NHAC": 30,
+    "CHU_GIAI_NHOM": 9,
+    "CHU_GIAI_PHAN_NHOM": 7,
+    "SEN": 2,
+    "WCO": 6,
+    "PHAN_BIET": 6,
+    "PHAN_BIET_NGHIA": 10
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:42",
+     "nhom": [
+      "bieu:4202"
+     ],
+     "cau": {
+      "chuong:42:cg:2": "2. Chương này không bao gồm:",
+      "chuong:42:cg:2:a": "(a) Chỉ catgut vô trùng dùng trong phẫu thuật hoặc các vật liệu khâu vô trùng tương tự dùng trong phẫu thuật (nhóm 30.06);",
+      "chuong:42:cg:2:b": "(b) Hàng may mặc hoặc đồ phụ trợ quần áo (trừ găng tay, găng hở ngón và găng bao tay), được lót bằng da lông hoặc da lông nhân tạo hoặc gắn da lông hoặc da lông nhân tạo ở mặt ngoài trừ đồ trang trí thuần túy (nhóm 43.03 hoặc 43.04);",
+      "chuong:42:cg:2:c": "(c) Các loại lưới hoàn chỉnh (nhóm 56.08);",
+      "chuong:42:cg:2:d": "(d) Các mặt hàng thuộc Chương 64;",
+      "chuong:42:cg:2:e": "(e) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc Chương 65;",
+      "chuong:42:cg:2:f": "(f) Roi da, roi điều khiển súc vật hoặc các mặt hàng khác thuộc nhóm 66.02;",
+      "chuong:42:cg:2:g": "(g) Khuy măng sét, vòng tay hoặc các đồ trang sức làm bằng chất liệu khác (nhóm 71.17);",
+      "chuong:42:cg:2:h": "(h) Các đồ gắn trang trí cho bộ đồ yên cương, như bàn đạp ở yên cương ngựa, hàm thiếc ngựa, yếm ngựa và khóa yên ngựa, được trình bày riêng (thường thuộc Phần XV);",
+      "chuong:42:cg:2:ij": "(ij) Dây da, da để làm trống hoặc loại tương tự, hoặc các bộ phận khác của nhạc cụ (nhóm 92.09);",
+      "chuong:42:cg:2:k": "(k) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất, đèn (luminaires) và bộ đèn);",
+      "chuong:42:cg:2:l": "(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ, thiết bị thể thao); hoặc",
+      "chuong:42:cg:2:m": "(m) Khuy các loại, khuy bấm, khóa bấm, khuy tán bấm, lõi khuy (loại khuy bọc) hoặc bộ phận khác của các mặt hàng này, khuy chưa hoàn chỉnh, thuộc nhóm 96.06.",
+      "chuong:42:cg:3": "3.",
+      "chuong:42:cg:3:A": "(A) Ngoài các quy định của Chú giải 2 nói trên, nhóm 42.02 không bao gồm:",
+      "chuong:42:cg:3:A:a": "(a) Túi làm bằng các tấm plastic, đã hoặc chưa in, có tay cầm, không được thiết kế để sử dụng lâu dài (nhóm 39.23);",
+      "chuong:42:cg:3:A:b": "(b) Sản phẩm bằng vật liệu tết bện (nhóm 46.02).",
+      "chuong:42:cg:3:B": "(B) Các sản phẩm của nhóm 42.02 và 42.03 có các bộ phận làm bằng kim loại quý hoặc kim loại mạ kim loại quý, ngọc trai tự nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) cũng được phân loại vào nhóm này ngay cả khi các bộ phận như vậy không chỉ ghép nối hoặc trang trí đơn giản, miễn là chúng không làm cho sản phẩm có thêm đặc tính khác. Trong trường hợp, các bộ phận đó tạo ra đặc tính cho sản phẩm thì sản phẩm đó được xếp vào Chương 71.",
+      "chuong:42:cg:4": "4. Theo mục đích của nhóm 42.03, không kể những đề cập khác, thuật ngữ “hàng may mặc và đồ phụ trợ quần áo” áp dụng đối với các loại găng tay, găng hở ngón và găng bao tay (kể cả các loại găng dùng trong thể thao và bảo hộ), tạp dề và các loại quần áo bảo hộ khác, thắt lưng, dây đeo quần, dây đeo súng và đai da cổ tay, nhưng trừ dây đeo đồng hồ (nhóm 91.13)."
+     }
+    },
+    {
+     "goc": "nhom:4202",
+     "nhom": [
+      "bieu:4202"
+     ],
+     "cau": {
+      "nhom:4202:ct:10": "(a) Túi dùng để mua hàng, kể cả túi có hai lớp bên ngoài bằng plastics kẹp giữa lớp bên trong bằng plastic xốp, không được thiết kế để sử dụng lâu dài, như mô tả tại Chú giải 3 (A) (a) của Chương này (nhóm 39.23).",
+      "nhom:4202:ct:11": "(b) Các mặt hàng bằng vật liệu tết bện (nhóm 46.02)",
+      "nhom:4202:ct:12": "(c) Các mặt hàng, cho dù có đặc tính của vật chứa đựng, không giống với các mặt hàng đã được liệt kê trong nhóm này, ví dụ, bìa sách và bìa báo, bìa hồ sơ (file-covers), bìa tài liệu (document-jackets), tập giấy thấm, khung ảnh, hộp kẹo, lọ đựng thuốc lá sợi (tobacco jars), gạt tàn, bình thót cổ làm bằng gốm, thuỷ tinh... và toàn bộ hoặc chủ yếu bọc bằng da thuộc, tấm plastic... Những mặt hàng như vậy thuộc nhóm 42.05 nếu làm bằng (hoặc được bọc với) da thuộc hoặc da thuộc tổng hợp, và thuộc các Chương khác nếu làm bằng (hoặc được bọc với) các vật liệu khác.",
+      "nhom:4202:ct:13": "(d) Các mặt hàng bằng lưới (nhóm 56.08).",
+      "nhom:4202:ct:14": "(e) Đồ trang sức làm bằng chất liệu khác (nhóm 71.17).",
+      "nhom:4202:ct:15": "(f) Hộp hoặc thùng dụng cụ, chưa được định dạng đặc biệt hoặc phần bên trong chưa phù hợp để chứa dụng cụ đặc biệt có hoặc không có các phụ kiện của chúng (thường thuộc nhóm 39.26 hoặc 73.26).",
+      "nhom:4202:ct:16": "(g) Bao hoặc vỏ kiếm, lưỡi lê, dao găm hoặc vũ khí tương tự (nhóm 93.07).",
+      "nhom:4202:ct:17": "(h) Các mặt hàng thuộc Chương 95 (ví dụ, đồ chơi, trò chơi, dụng cụ, thiết bị thể thao)."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:95",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:42:cg:2:l#1"
+     ],
+     "cau": {
+      "chuong:95:cg:1": "1. Chương này không bao gồm:",
+      "chuong:95:cg:1:c": "(c) Sợi, monofilament, dây bện hoặc dây cước hoặc các loại dây tương tự dùng cho đánh bắt thuỷ sản, đã cắt thành từng đoạn nhưng chưa làm thành dây câu, thuộc Chương 39, nhóm 42.06 hoặc Phần XI;",
+      "chuong:95:cg:1:d": "(d) Túi thể thao hoặc bao bì khác thuộc nhóm 42.02, 43.03 hoặc 43.04;"
+     }
+    },
+    {
+     "den": "chuong:71",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:42:cg:3:B#2"
+     ],
+     "cau": {
+      "chuong:71:cg:3": "3. Chương này không bao gồm:",
+      "chuong:71:cg:3:e": "(e) Các sản phẩm thuộc nhóm 42.02 hoặc 42.03 ghi trong Chú giải 3 (B) của Chương 42;"
+     }
+    }
+   ],
+   "kichThuoc": 11267
+  },
+  "6:4202": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 4202",
+   "nut": "bieu:4202",
+   "duongDan": [
+    "bieu:42",
+    "bieu:4202"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:42021",
+     "chu": "- Hòm, vali, xắc đựng đồ nữ trang, cặp tài liệu, cặp sách, túi, cặp đeo vai cho học sinh và các loại đồ chứa tương tự:",
+     "en": "Trunks, suit-cases, vanity-cases, executive-cases, brief-cases, school satchels and similar containers:",
+     "dieuKien": [
+      "Đồ chứa có phải là hòm, vali, xắc đựng đồ nữ trang, cặp tài liệu, cặp sách, túi, cặp đeo vai cho học sinh và các loại đồ… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:42022",
+     "chu": "- Túi xách tay, có hoặc không có quai đeo vai, kể cả loại không có tay cầm:",
+     "en": "Handbags, whether or not with shoulder strap, including those without handle:",
+     "dieuKien": [
+      "Đồ chứa có phải là túi xách tay (có hoặc không có quai đeo vai, kể cả loại không có tay cầm) không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:42023",
+     "chu": "- Các đồ vật thuộc loại thường mang theo trong túi hoặc trong túi xách tay:",
+     "en": "Articles of a kind normally carried in the pocket or in the handbag:",
+     "dieuKien": [
+      "Đồ chứa có phải là các đồ vật thuộc loại thường mang theo trong túi hoặc trong túi xách tay (như hộp đựng kính, ví, bóp,… [mô tả: pn:420231:ct:2#1]"
+     ]
+    },
+    {
+     "id": "bieu:42029",
+     "chu": "- Loại khác:",
+     "en": "Other:",
+     "dieuKien": [
+      "Đồ chứa thuộc nhóm 42.02 có phải loại khác ngoài các nhánh 4202.1, 4202.2 và 4202.3 không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "chuong:42:cg:3:A:a",
+       "cauDau": "(a) Túi làm bằng các tấm plastic, đã hoặc chưa in, có tay cầm, không được thiết kế để sử dụng lâu dài (nhóm 39.23);"
+      },
+      {
+       "id": "chuong:42:cg:3:A:b",
+       "cauDau": "(b) Sản phẩm bằng vật liệu tết bện (nhóm 46.02)."
+      },
+      {
+       "id": "nhom:4202:ct:13",
+       "cauDau": "(d) Các mặt hàng bằng lưới (nhóm 56.08)."
+      },
+      {
+       "id": "nhom:4202:ct:14",
+       "cauDau": "(e) Đồ trang sức làm bằng chất liệu khác (nhóm 71.17)."
+      },
+      {
+       "id": "nhom:4202:ct:16",
+       "cauDau": "(g) Bao hoặc vỏ kiếm, lưỡi lê, dao găm hoặc vũ khí tương tự (nhóm 93.07)."
+      },
+      {
+       "id": "chuong:42:cg:2:m",
+       "cauDau": "(m) Khuy các loại, khuy bấm, khóa bấm, khuy tán bấm, lõi khuy (loại khuy bọc) hoặc bộ phận khác của các mặt hàng này, k…"
+      },
+      {
+       "id": "nhom:4202:ct:10",
+       "cauDau": "(a) Túi dùng để mua hàng, kể cả túi có hai lớp bên ngoài bằng plastics kẹp giữa lớp bên trong bằng plastic xốp, không đ…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 17,
+     "muc": [
+      {
+       "id": "nhom:3923:ct:9",
+       "cauDau": "Nhóm này không bao gồm, không kể những cái khác, các sản phẩm gia dụng như thùng đựng rác và thùng rác di động (kể cả l…"
+      },
+      {
+       "id": "nhom:4303:ct:9",
+       "cauDau": "(a) Các mặt hàng thuộc phần đầu của nhóm 42.02."
+      },
+      {
+       "id": "nhom:4415:ct:12",
+       "cauDau": "(a) Các mặt hàng thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:4420:ct:10",
+       "cauDau": "(a) Hộp đựng nhạc cụ hay đựng súng, bằng gỗ, và bao, hòm, hộp và các đồ chứa tương tự được bọc da thuộc hay da thuộc tổ…"
+      },
+      {
+       "id": "nhom:4819:ct:13",
+       "cauDau": "(a) Các mặt hàng của nhóm 42.02 (mặt hàng du lịch...)"
+      },
+      {
+       "id": "chuong:48:cg:2:h",
+       "cauDau": "(h) Các sản phẩm thuộc nhóm 42.02 (ví dụ, hàng du lịch);"
+      },
+      {
+       "id": "nhom:6306:ct:12",
+       "cauDau": "(a) Ba lô các loại và đồ đựng các túi, bao tương tự (nhóm 42.02)."
+      },
+      {
+       "id": "nhom:6307:ct:34",
+       "cauDau": "(b) Đồ dùng du lịch (vali, ba lô,...), túi mua hàng, túi vệ sinh,..."
+      },
+      {
+       "id": "nhom:7018:ct:16",
+       "cauDau": "(b) Túi xách và các sản phẩm tương tự bằng da hoặc hàng dệt, được trang trí bằng các hạt/bi thủy tinh, thủy tinh giả ng…"
+      },
+      {
+       "id": "nhom:7113:ct:7",
+       "cauDau": "(a) Các sản phẩm thuộc nhóm 42.02 hoặc 42.03 được nhắc đến trong Chú giải 3 (B) của Chương 42."
+      },
+      {
+       "id": "nhom:7310:ct:6",
+       "cauDau": "(a) Các sản phẩm thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:7326:ct:9",
+       "cauDau": "(a) Các sản phẩm thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:9305:ct:12",
+       "cauDau": "(b) Bao súng (nhóm 42.02)."
+      },
+      {
+       "id": "nhom:9403:ct:10",
+       "cauDau": "(a) Rương, hòm du lịch và những đồ tương tự, không có đặc điểm của đồ nội thất (nhóm 42.02)."
+      },
+      {
+       "id": "chuong:95:cg:1:d",
+       "cauDau": "(d) Túi thể thao hoặc bao bì khác thuộc nhóm 42.02, 43.03 hoặc 43.04;"
+      },
+      {
+       "id": "nhom:9506:ct:22",
+       "cauDau": "(b) Túi thể thao và túi khác của nhóm 42.02, 43.03 hoặc 43.04."
+      },
+      {
+       "id": "nhom:9507:ct:9",
+       "cauDau": "(c) Túi thể thao và các loại bao bì khác (ví dụ hộp cần câu và túi thi đấu) của nhóm 42.02, 43.03 hoặc 43.04."
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_PHAN_NHOM",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "pn:420211:ct:1",
+       "cauDau": "Các phân nhóm 4202.11, 4202.21, 4202.31 và 4202.91 Theo mục đích của các phân nhóm này, khái niệm \"với mặt ngoài bằng d…"
+      },
+      {
+       "id": "pn:420221:ct:1",
+       "cauDau": "Các phân nhóm 4202.11, 4202.21, 4202.31 và 4202.91 Theo mục đích của các phân nhóm này, khái niệm \"với mặt ngoài bằng d…"
+      },
+      {
+       "id": "pn:420231:ct:1",
+       "cauDau": "Các phân nhóm 4202.11, 4202.21, 4202.31 và 4202.91 Theo mục đích của các phân nhóm này, khái niệm \"với mặt ngoài bằng d…"
+      },
+      {
+       "id": "pn:420231:ct:2",
+       "cauDau": "Các phân nhóm 4202.31, 4202.32 và 4202.39 Các phân nhóm này bao gồm những mặt hàng thuộc loại thường được đóng trong ba…"
+      },
+      {
+       "id": "pn:420232:ct:1",
+       "cauDau": "Các phân nhóm 4202.31, 4202.32 và 4202.39 Các phân nhóm này bao gồm những mặt hàng thuộc loại thường được đóng trong ba…"
+      },
+      {
+       "id": "pn:420239:ct:1",
+       "cauDau": "Các phân nhóm 4202.31, 4202.32 và 4202.39 Các phân nhóm này bao gồm những mặt hàng thuộc loại thường được đóng trong ba…"
+      },
+      {
+       "id": "pn:420291:ct:1",
+       "cauDau": "Các phân nhóm 4202.11, 4202.21, 4202.31 và 4202.91 Theo mục đích của các phân nhóm này, khái niệm \"với mặt ngoài bằng d…"
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET",
+     "tong": 9,
+     "muc": [
+      {
+       "id": "nhom:9307:ct:7",
+       "cauDau": "(b) Dao dùng đi săn, dao đi cắm trại và các loại dao khác (nhóm 82.11), hoặc vỏ của chúng (thường thuộc nhóm 42.02)."
+      }
+     ],
+     "conLai": 8
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_CHUONG": 25,
+    "NHAC_TOI": 14,
+    "DUOC_NHAC": 32,
+    "CHU_GIAI_NHOM": 17,
+    "SEN": 2,
+    "WCO": 6,
+    "PHAN_BIET_NGHIA": 14
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "nguonDieuKien": {
+    "pn:420231:ct:2#1": "Các phân nhóm 4202.31, 4202.32 và 4202.39\nCác phân nhóm này bao gồm những mặt hàng thuộc loại thường được đóng trong bao hoặc trong túi và bao gồm hộp đựng kính, ví, bóp, bóp đựng khoá, hộp đựng thuốc lá điếu, hộp đựng x…"
+   },
+   "kichThuoc": 8043
+  },
+  "8:420222": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 420222",
+   "nut": "bieu:420222",
+   "duongDan": [
+    "bieu:42",
+    "bieu:4202",
+    "bieu:42022",
+    "bieu:420222"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:42022210",
+     "chu": "- - - Mặt ngoài bằng tấm plastic",
+     "dieuKien": [
+      "Túi xách tay có mặt ngoài bằng tấm plastic không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:42022220",
+     "chu": "- - - Mặt ngoài bằng vật liệu dệt",
+     "dieuKien": [
+      "Túi xách tay có mặt ngoài bằng vật liệu dệt không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 25,
+     "muc": [
+      {
+       "id": "chuong:42:cg:1",
+       "cauDau": "1. Theo mục đích của chương này, thuật ngữ \"da thuộc\" gồm cả da thuộc dầu (bao gồm cả da thuộc dầu kết hợp), da láng, d…"
+      }
+     ],
+     "conLai": 24
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "chuong:42:cg:3:A:a",
+       "cauDau": "(a) Túi làm bằng các tấm plastic, đã hoặc chưa in, có tay cầm, không được thiết kế để sử dụng lâu dài (nhóm 39.23);"
+      },
+      {
+       "id": "chuong:42:cg:3:A:b",
+       "cauDau": "(b) Sản phẩm bằng vật liệu tết bện (nhóm 46.02)."
+      },
+      {
+       "id": "nhom:4202:ct:13",
+       "cauDau": "(d) Các mặt hàng bằng lưới (nhóm 56.08)."
+      },
+      {
+       "id": "nhom:4202:ct:14",
+       "cauDau": "(e) Đồ trang sức làm bằng chất liệu khác (nhóm 71.17)."
+      },
+      {
+       "id": "nhom:4202:ct:16",
+       "cauDau": "(g) Bao hoặc vỏ kiếm, lưỡi lê, dao găm hoặc vũ khí tương tự (nhóm 93.07)."
+      },
+      {
+       "id": "chuong:42:cg:2:m",
+       "cauDau": "(m) Khuy các loại, khuy bấm, khóa bấm, khuy tán bấm, lõi khuy (loại khuy bọc) hoặc bộ phận khác của các mặt hàng này, k…"
+      },
+      {
+       "id": "nhom:4202:ct:10",
+       "cauDau": "(a) Túi dùng để mua hàng, kể cả túi có hai lớp bên ngoài bằng plastics kẹp giữa lớp bên trong bằng plastic xốp, không đ…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 17,
+     "muc": [
+      {
+       "id": "nhom:3923:ct:9",
+       "cauDau": "Nhóm này không bao gồm, không kể những cái khác, các sản phẩm gia dụng như thùng đựng rác và thùng rác di động (kể cả l…"
+      },
+      {
+       "id": "nhom:4303:ct:9",
+       "cauDau": "(a) Các mặt hàng thuộc phần đầu của nhóm 42.02."
+      },
+      {
+       "id": "nhom:4415:ct:12",
+       "cauDau": "(a) Các mặt hàng thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:4420:ct:10",
+       "cauDau": "(a) Hộp đựng nhạc cụ hay đựng súng, bằng gỗ, và bao, hòm, hộp và các đồ chứa tương tự được bọc da thuộc hay da thuộc tổ…"
+      },
+      {
+       "id": "nhom:4819:ct:13",
+       "cauDau": "(a) Các mặt hàng của nhóm 42.02 (mặt hàng du lịch...)"
+      },
+      {
+       "id": "chuong:48:cg:2:h",
+       "cauDau": "(h) Các sản phẩm thuộc nhóm 42.02 (ví dụ, hàng du lịch);"
+      },
+      {
+       "id": "nhom:6306:ct:12",
+       "cauDau": "(a) Ba lô các loại và đồ đựng các túi, bao tương tự (nhóm 42.02)."
+      },
+      {
+       "id": "nhom:6307:ct:34",
+       "cauDau": "(b) Đồ dùng du lịch (vali, ba lô,...), túi mua hàng, túi vệ sinh,..."
+      },
+      {
+       "id": "nhom:7018:ct:16",
+       "cauDau": "(b) Túi xách và các sản phẩm tương tự bằng da hoặc hàng dệt, được trang trí bằng các hạt/bi thủy tinh, thủy tinh giả ng…"
+      },
+      {
+       "id": "nhom:7113:ct:7",
+       "cauDau": "(a) Các sản phẩm thuộc nhóm 42.02 hoặc 42.03 được nhắc đến trong Chú giải 3 (B) của Chương 42."
+      },
+      {
+       "id": "nhom:7310:ct:6",
+       "cauDau": "(a) Các sản phẩm thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:7326:ct:9",
+       "cauDau": "(a) Các sản phẩm thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:9305:ct:12",
+       "cauDau": "(b) Bao súng (nhóm 42.02)."
+      },
+      {
+       "id": "nhom:9403:ct:10",
+       "cauDau": "(a) Rương, hòm du lịch và những đồ tương tự, không có đặc điểm của đồ nội thất (nhóm 42.02)."
+      },
+      {
+       "id": "chuong:95:cg:1:d",
+       "cauDau": "(d) Túi thể thao hoặc bao bì khác thuộc nhóm 42.02, 43.03 hoặc 43.04;"
+      },
+      {
+       "id": "nhom:9506:ct:22",
+       "cauDau": "(b) Túi thể thao và túi khác của nhóm 42.02, 43.03 hoặc 43.04."
+      },
+      {
+       "id": "nhom:9507:ct:9",
+       "cauDau": "(c) Túi thể thao và các loại bao bì khác (ví dụ hộp cần câu và túi thi đấu) của nhóm 42.02, 43.03 hoặc 43.04."
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 17,
+     "muc": [
+      {
+       "id": "nhom:4202:ct:1",
+       "cauDau": "Nhóm này chỉ bao gồm các mặt hàng đã được nêu tên cụ thể trong đó và các loại đồ chứa tương tự."
+      },
+      {
+       "id": "nhom:4202:ct:2",
+       "cauDau": "Các loại đồ chứa này có thể thuộc loại cứng hoặc có lớp nền cứng, hoặc mềm và không có lớp nền."
+      },
+      {
+       "id": "nhom:4202:ct:3",
+       "cauDau": "Theo các Chú giải 2 và 3 của Chương này, các mặt hàng trong phần thứ nhất của nhóm có thể làm bằng bất kỳ vật liệu nào."
+      },
+      {
+       "id": "nhom:4202:ct:4",
+       "cauDau": "Tuy nhiên, các mặt hàng nằm trong phần thứ hai của nhóm này chỉ bằng những vật liệu được quy định rõ trong đó hoặc toàn…"
+      },
+      {
+       "id": "nhom:4202:ct:5",
+       "cauDau": "Các mặt hàng thuộc nhóm này có thể có các bộ phận bằng kim loại quý hoặc kim loại dát phủ kim loại quý, bằng ngọc trai …"
+      },
+      {
+       "id": "nhom:4202:ct:6",
+       "cauDau": "Khái niệm \"túi thể thao\" bao gồm các mặt hàng như túi đựng đồ chơi golf, túi đựng dụng cụ thể dục dụng cụ, túi đựng vợt…"
+      },
+      {
+       "id": "nhom:4202:ct:7",
+       "cauDau": "Khái niệm \"hộp trang sức\" không chỉ bao gồm các loại hộp được thiết kế đặc biệt dùng chứa đồ kim hoàn, mà còn bao gồm c…"
+      },
+      {
+       "id": "nhom:4202:ct:8",
+       "cauDau": "Khái niệm \"túi đựng đồ ăn hoặc đồ uống có phủ lớp cách\" bao gồm các túi chứa đựng có lớp cách có thể tái sử dụng nhằm d…"
+      },
+      {
+       "id": "nhom:4202:ct:9",
+       "cauDau": "Nhóm này không bao gồm:"
+      },
+      {
+       "id": "nhom:4202:ct:11",
+       "cauDau": "(b) Các mặt hàng bằng vật liệu tết bện (nhóm 46.02)"
+      },
+      {
+       "id": "nhom:4202:ct:12",
+       "cauDau": "(c) Các mặt hàng, cho dù có đặc tính của vật chứa đựng, không giống với các mặt hàng đã được liệt kê trong nhóm này, ví…"
+      },
+      {
+       "id": "nhom:4202:ct:15",
+       "cauDau": "(f) Hộp hoặc thùng dụng cụ, chưa được định dạng đặc biệt hoặc phần bên trong chưa phù hợp để chứa dụng cụ đặc biệt có h…"
+      },
+      {
+       "id": "nhom:4202:ct:17",
+       "cauDau": "(h) Các mặt hàng thuộc Chương 95 (ví dụ, đồ chơi, trò chơi, dụng cụ, thiết bị thể thao)."
+      }
+     ],
+     "conLai": 4
+    },
+    {
+     "buoc": "PHAN_BIET",
+     "tong": 9,
+     "muc": [
+      {
+       "id": "nhom:9307:ct:7",
+       "cauDau": "(b) Dao dùng đi săn, dao đi cắm trại và các loại dao khác (nhóm 82.11), hoặc vỏ của chúng (thường thuộc nhóm 42.02)."
+      }
+     ],
+     "conLai": 8
+    },
+    {
+     "buoc": "PHAN_BIET_NGHIA",
+     "tong": 14,
+     "muc": [
+      {
+       "id": "nhom:3926:ct:13",
+       "cauDau": "(10) Các hộp hoặc valy đựng đồ nghề, không tạo hình đặc biệt hoặc ở bên trong thích hợp để đựng các đồ nghề chuyên dụng…"
+      },
+      {
+       "id": "nhom:6307:ct:8",
+       "cauDau": "6) Túi đựng áo quần (tủ đựng quần áo di động) trừ các sản phẩm thuộc nhóm 42.02."
+      },
+      {
+       "id": "nhom:7612:ct:4",
+       "cauDau": "(a) Hàng hóa thuộc nhóm 42.02"
+      }
+     ],
+     "conLai": 11
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "kichThuoc": 8129
+  },
+  "4:2008": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:2008",
+     "chu": "Quả, quả hạch (nuts) và các phần ăn được khác của cây, đã chế biến hoặc bảo quản bằng cách khác, đã hoặc chưa pha thêm đường hoặc chất tạo ngọt khác hoặc rượu, chưa được chi tiết hoặc ghi ở nơi khác",
+     "en": "Nuts, ground-nuts and other seeds, whether or not mixed together:"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:2008:ct:8",
+       "nguyenVan": "(6) Các loại quả đã nấu chín. Tuy nhiên, các loại quả đã được hấp chín hoặc luộc chín trong nước và được làm đông lạnh vẫn thuộc nhóm 08.11."
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "nhom:0802:ct:6",
+       "nguyenVan": "(c) Lạc (nhóm 12.02), lạc rang hoặc bơ lạc (nhóm 20.08)."
+      },
+      {
+       "id": "nhom:0910:ct:2",
+       "nguyenVan": "(a) Gừng (kể cả gừng tươi, được tạm thời bảo quản trong muối, không thích hợp để sử dụng ngay); loại trừ gừng bảo quản trong xirô (nhóm 20.08)."
+      },
+      {
+       "id": "nhom:2106:ct:35",
+       "nguyenVan": "(a) Các chế phẩm được chế biến từ quả, quả hạch (nut) hoặc các phần ăn được của cây thuộc nhóm 20.08, với điều kiện là đặc tính cơ bản của các chế phẩm được tạo bởi quả, quả hạch (nut) hoặc các phần ăn được của cây khác (nhóm 20.08)."
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 13,
+     "muc": [
+      {
+       "id": "nhom:2008:ct:1",
+       "nguyenVan": "Nhóm này bao gồm các loại quả, quả hạch (nut) và các phần ăn được khác của cây, nguyên trái, cắt miếng hoặc nghiền nát, được chế biến hoặc bảo quản khác với các cách đã được nêu rõ trong các Chương khác hoặc trong các nhóm trước thuộc Chương này."
+      },
+      {
+       "id": "nhom:2008:ct:2",
+       "nguyenVan": "Nhóm này có thể kể đến:"
+      },
+      {
+       "id": "nhom:2008:ct:3",
+       "nguyenVan": "(1) Quả hạnh nhân, lạc, quả cau (hoặc trầu) và các loại quả hạch khác, được rang khô, chiên dầu ăn hoặc mỡ, có hoặc không chứa hoặc phủ dầu thực vật, muối, hương vị, hương liệu hoặc một số phụ gia khác."
+      },
+      {
+       "id": "nhom:2008:ct:4",
+       "nguyenVan": "(2) Bơ lạc, có dạng bột nhão thu được từ lạc rang nghiền nát, có hoặc không thêm muối hoặc dầu ăn."
+      },
+      {
+       "id": "nhom:2008:ct:5",
+       "nguyenVan": "(3) Quả (kể cả vỏ quả và hạt) được bảo quản trong nước, trong xirô, trong các chất hóa học hoặc trong rượu."
+      },
+      {
+       "id": "nhom:2008:ct:6",
+       "nguyenVan": "(4) Phần thịt quả, đã được tiệt trùng, đã hoặc chưa nấu chín."
+      },
+      {
+       "id": "nhom:2008:ct:9",
+       "nguyenVan": "(7) Thân, rễ và các phần ăn được khác của cây (thí dụ: gừng, bạch chỉ, củ từ, khoai lang, ngọn hoa hublon, lá nho, lõi cọ) được bảo quản bằng xirô hoặc chế biến hoặc bảo quản bằng cách khác."
+      },
+      {
+       "id": "nhom:2008:ct:10",
+       "nguyenVan": "(8) Me quả ngâm xirô đường."
+      },
+      {
+       "id": "nhom:2008:ct:11",
+       "nguyenVan": "(9) Quả, quả hạch (nut), vỏ quả và các phần ăn được khác của cây (trừ các loại rau), được bảo quản bằng đường và ngâm vào xirô (ví dụ: hạt dẻ phủ đường, hoặc gừng), bất kể được đóng gói thế nào."
+      },
+      {
+       "id": "nhom:2008:ct:12",
+       "nguyenVan": "(10) Quả được bảo quản bằng phương pháp khử nước thẩm thấu. Khái niệm \"phương pháp khử nước thẩm thấu” đề cập đến quá trình mà các miếng của quả được ngâm trong xirô đường cô đặc đến mức mà hầu hết nước và đường tự nhiên của quả được thay thế bằng đường từ xirô. Quả sau đó có thể được thổi khô để giảm bớt độ ẩm."
+      },
+      {
+       "id": "nhom:2008:ct:13",
+       "nguyenVan": "Các sản phẩm của nhóm này có thể được tạo ngọt bằng các chất tạo ngọt tổng hợp (ví dụ: sorbitol) thay thế cho đường. Các chất khác (ví dụ, tinh bột) có thể được thêm vào các sản phẩm của nhóm này, miễn là nó không thay đổi đặc tính chính của quả, quả hạch (nut), hoặc những phần ăn được của cây."
+      },
+      {
+       "id": "nhom:2008:ct:14",
+       "nguyenVan": "Các sản phẩm của nhóm này thường được đóng gói trong hộp, bình hoặc bao bì kín khí hoặc đóng thùng tô nô, thùng rượu (barrels) hoặc các loại đồ chứa tương tự."
+      }
+     ],
+     "conLai": 1
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 1,
+    "CHU_GIAI_CHUONG": 20,
+    "NHAC_TOI": 10,
+    "DUOC_NHAC": 6,
+    "CHU_GIAI_PHAN_NHOM": 3,
+    "WCO": 7,
+    "PHAN_BIET": 3
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:20",
+     "nhom": [
+      "bieu:2008"
+     ],
+     "cau": {
+      "chuong:20:cg:1": "1. Chương này không bao gồm:",
+      "chuong:20:cg:1:a": "(a) Các loại rau, quả hoặc quả hạch (nuts), được chế biến hoặc bảo quản theo quy trình đã ghi trong Chương 7, 8 hoặc 11;",
+      "chuong:20:cg:1:b": "(b) Chất béo và dầu thực vật (Chương 15);",
+      "chuong:20:cg:1:c": "(c) Các chế phẩm thực phẩm chứa trên 20% tính theo khối lượng là xúc xích, thịt, các phụ phẩm dạng thịt sau giết mổ, tiết, côn trùng, cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, hoặc hỗn hợp bất kỳ của các loại trên (Chương 16);",
+      "chuong:20:cg:1:d": "(d) Các loại bánh và sản phẩm khác thuộc nhóm 19.05; hoặc",
+      "chuong:20:cg:1:e": "(e) Các chế phẩm thực phẩm tổng hợp đồng nhất thuộc nhóm 21.04.",
+      "chuong:20:cg:2": "2. Các nhóm 20.07 và 20.08 không áp dụng cho các loại thạch trái cây, bột nhão từ quả, các loại quả hạnh bọc đường hoặc các sản phẩm tương tự chế biến dưới dạng kẹo đường (nhóm 17.04) hoặc kẹo sôcôla (nhóm 18.06)."
+     }
+    },
+    {
+     "goc": "nhom:2008",
+     "nhom": [
+      "bieu:2008"
+     ],
+     "cau": {
+      "nhom:2008:ct:7": "(5) Quả nguyên trái như đào (kể cả xuân đào), mơ, cam (đã hoặc chưa bóc vỏ, bỏ hạt), nghiền nát và đã tiệt trùng, có hoặc không thêm nước hoặc xirô đường nhưng với tỷ lệ chưa đủ để sản phẩm có thể sử dụng ngay như đồ uống. Các sản phẩm này khi có thêm lượng nước và xirô đường vừa đủ để sử dụng ngay như đồ uống được phân loại vào nhóm 22.02.",
+      "nhom:2008:ct:15": "Nhóm này không bao gồm các sản phẩm là các hỗn hợp của cây hoặc các phần của cây (kể cả hạt hoặc quả) của các loài khác nhau hoặc bao gồm cây hoặc các phần của cây (kể cả hạt và quả) của một loại hoặc của các loại khác nhau trộn với các chất khác như chiết xuất của một loại hoặc nhiều loại thực vật, không ăn trực tiếp mà được sử dụng để chế trà thảo dược hoặc thuốc hãm thảo dược (ví dụ, nhóm 08.13, 09.09 hoặc 21.06).",
+      "nhom:2008:ct:16": "Nhóm này không bao gồm trái cây, quả hạch (nut) hoặc các phần ăn được khác của cây được chế biến thành kẹo đường (kể cả những loại làm từ mật ong tự nhiên), thuộc nhóm 17.04.",
+      "nhom:2008:ct:17": "Nhóm này cũng không bao gồm hỗn hợp của cây, các phần của cây, hạt hoặc quả (nguyên trái, cắt miếng, nghiền hoặc làm thành bột) của các loại thuộc các Chương khác (ví dụ: chương 7, 9, 11, 12), không được dùng ngay, nhưng là loại dùng trực tiếp để tạo hương vị cho đồ uống hoặc để chế biến các chiết xuất dùng trong sản xuất đồ uống (Chương 9 hoặc nhóm 21.06)."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:11",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "chuong:20:cg:1:a"
+     ],
+     "cau": {
+      "chuong:11:cg:1": "1. Chương này không bao gồm:",
+      "chuong:11:cg:1:d": "(d) Các loại rau, đã chế biến hoặc bảo quản, thuộc nhóm 20.01, 20.04 hoặc 20.05;"
+     }
+    }
+   ],
+   "kichThuoc": 9981
+  },
+  "6:2008": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 2008",
+   "nut": "bieu:2008",
+   "duongDan": [
+    "bieu:20",
+    "bieu:2008"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:20081",
+     "chu": "- Quả hạch (nuts), lạc và hạt khác, đã hoặc chưa pha trộn với nhau:",
+     "dieuKien": [
+      "Sản phẩm có phải chỉ gồm quả hạch (nuts), lạc hoặc các loại hạt ăn được khác (đơn loại hoặc đã pha trộn lẫn với nhau thu… [mô tả: nhom:2008:ct:3#1, nhom:2008:ct:4#1]"
+     ]
+    },
+    {
+     "id": "bieu:200820",
+     "chu": "- Dứa:",
+     "en": "Fruit; pineapples, prepared or preserved in ways n.e.c. in heading no. 2007, whether or not containing added sugar, other sweetening matter or spirit",
+     "dieuKien": [
+      "Sản phẩm có phải chỉ gồm quả hạch (nuts), lạc hoặc các loại hạt ăn được khác (đơn loại hoặc đã pha trộn lẫn với nhau thu… [nghĩa thường, luật không định nghĩa]",
+      "Sản phẩm có ở dạng hỗn hợp (gồm từ hai loại quả, quả hạch hoặc phần ăn được của cây trở lên pha trộn với nhau) không? [nghĩa thường, luật không định nghĩa]",
+      "Sản phẩm quả hoặc bộ phận cây ăn được chế biến này được làm từ nguyên liệu nào? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:200830",
+     "chu": "- Quả thuộc chi cam quýt:",
+     "en": "Fruit; citrus, prepared or preserved in ways n.e.c. in heading no. 2007, whether or not containing added sugar, other sweetening matter or spirit",
+     "dieuKien": [
+      "Sản phẩm có phải chỉ gồm quả hạch (nuts), lạc hoặc các loại hạt ăn được khác (đơn loại hoặc đã pha trộn lẫn với nhau thu… [nghĩa thường, luật không định nghĩa]",
+      "Sản phẩm quả hoặc bộ phận cây ăn được chế biến này được làm từ nguyên liệu nào? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:200840",
+     "chu": "- Lê",
+     "en": "Fruit; pears, prepared or preserved in ways n.e.c. in heading no. 2007, whether or not containing added sugar, other sweetening matter or spirit"
+    },
+    {
+     "id": "bieu:200850",
+     "chu": "- Mơ",
+     "en": "Fruit; apricots, prepared or preserved in ways n.e.c. in heading no. 2007, whether or not containing added sugar, other sweetening matter or spirit"
+    },
+    {
+     "id": "bieu:200860",
+     "chu": "- Anh đào (Cherries):",
+     "en": "Fruit; cherries, prepared or preserved in ways n.e.c. in heading no. 2007, whether or not containing added sugar, other sweetening matter or spirit"
+    },
+    {
+     "id": "bieu:200870",
+     "chu": "- Đào, kể cả quả xuân đào:",
+     "en": "Fruit; peaches, including nectarines, prepared or preserved in ways n.e.c. in heading no. 2007 and 2008, whether or not containing added sugar, other sweetening matter or spirit"
+    },
+    {
+     "id": "bieu:200880",
+     "chu": "- Dâu tây",
+     "en": "Fruit; strawberries, prepared or preserved in ways n.e.c. in heading no. 2007, whether or not containing added sugar, other sweetening matter or spirit"
+    },
+    {
+     "id": "bieu:20089",
+     "chu": "- Loại khác, kể cả dạng hỗn hợp trừ loại thuộc phân nhóm 2008.19:",
+     "en": "Other, including mixtures other than those of subheading 2008.19:"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 1,
+    "CHU_GIAI_CHUONG": 27,
+    "LOAI_TRU_RA": 5,
+    "LOAI_TRU_VAO": 3,
+    "NHAC_TOI": 10,
+    "DUOC_NHAC": 7,
+    "CHU_GIAI_NHOM": 17,
+    "CHU_GIAI_PHAN_NHOM": 3,
+    "WCO": 7,
+    "PHAN_BIET": 5
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "dmh:2008:3",
+     "van": "Khoai lang và củ từ (thuộc nhóm 07.14 khi tươi/khô) khi được bảo quản bằng xirô hoặc chế biến cách khác không đông lạnh, ngoài giấm và ngoài nhóm 20.06 thì phân…",
+     "luat": [
+      "chuong:20:cg:3#1",
+      "chuong:20:kq:9#1",
+      "nhom:2008:ct:9#1",
+      "bieu:200891#1",
+      "bieu:20089930#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Khoai lang hoặc củ từ này được chế biến/bảo quản cụ thể bằng cách nào (ngâm xirô đường/chất tạo ngọt, hay hấp/luộc/chiên/đóng hộp không ngâm xirô), thành phần dịch ngâm và mục đích sử dụng thương phẩm…"
+    },
+    {
+     "id": "dmh:2008:4",
+     "van": "Thịt quả nghiền nát tiệt trùng (fruit purée/pulp) có xử lý nhiệt thanh trùng/tiệt trùng phân ranh thế nào giữa nhóm 20.07 (\"thu được từ quá trình đun nấu\" theo …",
+     "luat": [
+      "chuong:20:cg:5#1",
+      "nhom:2008:ct:6#1",
+      "nhom:2008:ct:7#1",
+      "nhom:2008:ct:7#2"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Quy trình gia nhiệt của thịt quả nghiền chỉ nhằm chần/thanh trùng/tiệt trùng giữ ẩm tự nhiên hay có cô đặc giảm nước để làm tăng độ dẻo (kèm độ Brix trước và sau xử lý)? Sản phẩm có pha thêm nước/xirô…"
+    }
+   ],
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:20081",
+      "bieu:20089"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    },
+    {
+     "cap": [
+      "bieu:200820",
+      "bieu:20089"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    },
+    {
+     "cap": [
+      "bieu:200830",
+      "bieu:20089"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    },
+    {
+     "cap": [
+      "bieu:200840",
+      "bieu:20089"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    },
+    {
+     "cap": [
+      "bieu:200850",
+      "bieu:20089"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    },
+    {
+     "cap": [
+      "bieu:200860",
+      "bieu:20089"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    },
+    {
+     "cap": [
+      "bieu:200870",
+      "bieu:20089"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    },
+    {
+     "cap": [
+      "bieu:200880",
+      "bieu:20089"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    }
+   ],
+   "kichThuoc": 8166
+  },
+  "8:200819": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 200819",
+   "nut": "bieu:200819",
+   "duongDan": [
+    "bieu:20",
+    "bieu:2008",
+    "bieu:20081",
+    "bieu:200819"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:20081910",
+     "chu": "- - - Hạt điều",
+     "en": "Nuts and other seeds; whether or not containing added sugar, other sweetening matter or spirit (excluding ground-nuts except in mixtures)",
+     "dieuKien": [
+      "Sản phẩm thuộc phân nhóm 2008.19 có phải là hạt điều đơn loại (không pha trộn với các loại quả hạch hoặc hạt khác) không… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:2008199",
+     "chu": "- - - Loại khác:",
+     "en": "Other:"
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "phan:IV:cg:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 27,
+     "muc": [
+      {
+       "id": "chuong:20:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:1:e",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cg:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:12",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:13",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:14",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:15",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:kq:16",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 5,
+     "muc": [
+      {
+       "id": "nhom:2008:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:16",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:7",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:17",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:15",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "nhom:0802:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0910:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2106:ct:35",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "DUOC_NHAC",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "bieu:20089",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 17,
+     "muc": [
+      {
+       "id": "nhom:2008:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:10",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:11",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:12",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:13",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:2008:ct:14",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 5
+    },
+    {
+     "buoc": "CHU_GIAI_PHAN_NHOM",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:20:cgpn:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cgpn:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:20:cgpn:3",
+       "cauDau": ""
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "PHAN_BIET": 5
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:20081910",
+      "bieu:2008199"
+     ],
+     "theo": "gir:6#1",
+     "chu": "QUY TẮC 6 Để đảm bảo tính pháp lý, việc phân loại hàng hóa vào các phân nhóm của một nhóm phải được xác định phù hợp theo nội dung của từng phân nhóm và các chú giải phân nhóm có l…"
+    }
+   ],
+   "kichThuoc": 4279
+  },
+  "4:0106": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:0106",
+     "chu": "Động vật sống khác"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0105:ct:1",
+       "nguyenVan": "Nhóm này chỉ bao gồm các loại chim nuôi còn sống được chỉ rõ trong nhóm. Gà thuộc các loài Gallus domesticus gồm gà giò và gà trống thiến. Nhóm này không bao gồm các loại chim sống khác (vd, gà gô, gà lôi, chim bồ câu, vịt trời, ngỗng trời) (nhóm 01.06).\n***"
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 12,
+     "muc": [
+      {
+       "id": "nhom:0106:ct:1",
+       "nguyenVan": "Nhóm này có thể kể ra các động vật nuôi hoặc hoang sau:"
+      },
+      {
+       "id": "nhom:0106:ct:2",
+       "nguyenVan": "(A) Động vật có vú:"
+      },
+      {
+       "id": "nhom:0106:ct:3",
+       "nguyenVan": "(1) Bộ động vật linh trưởng"
+      },
+      {
+       "id": "nhom:0106:ct:4",
+       "nguyenVan": "(2) Cá voi, cá nục heo và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)"
+      },
+      {
+       "id": "nhom:0106:ct:5",
+       "nguyenVan": "(3) Loại khác (ví dụ: tuần lộc, mèo, chó, sư tử, hổ, gấu, voi, lạc đà (bao gồm lạc đà một bướu), ngựa vằn, thỏ, thỏ rừng, hươu nai, linh dương (trừ những động vật thuộc phân họ Bovinae), sơn dương, cáo, chồn vizon (mink) và những loại thú nuôi lấy lông khác)."
+      },
+      {
+       "id": "nhom:0106:ct:6",
+       "nguyenVan": "(B) Loài bò sát (bao gồm cả rắn và rùa)."
+      },
+      {
+       "id": "nhom:0106:ct:7",
+       "nguyenVan": "(C) Các loại chim:"
+      },
+      {
+       "id": "nhom:0106:ct:8",
+       "nguyenVan": "(1) Chim săn mồi."
+      },
+      {
+       "id": "nhom:0106:ct:9",
+       "nguyenVan": "(2) Vẹt (kể cả vẹt lớn châu Mỹ (parrots), vẹt nhỏ đuôi dài (parakeets), vẹt đuôi dài và vẹt có mào)."
+      },
+      {
+       "id": "nhom:0106:ct:10",
+       "nguyenVan": "(3) Loại khác (ví dụ: gà gô, gà lôi, chim cút, chim dẽ gà, chim dẽ giun, chim bồ câu, gà gô trắng, chim sẻ rừng, vịt trời, ngỗng trời, chim hoét (thrushes), chim két, chim chiền chiện, chim họ sẻ, chim sẻ ngô, chim ruồi, công, thiên nga và những loại chim khác chưa được chi tiết trong nhóm 01.05)."
+      },
+      {
+       "id": "nhom:0106:ct:11",
+       "nguyenVan": "(D) Côn trùng, ví dụ các loại ong (có hay không ở trong các thùng hoặc lồng hoặc tổ ong lưu động)."
+      },
+      {
+       "id": "nhom:0106:ct:12",
+       "nguyenVan": "(E) Loại khác, ví dụ các loại ếch."
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 2,
+    "CHU_GIAI_CHUONG": 6,
+    "NHAC_TOI": 2,
+    "DUOC_NHAC": 6
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:01",
+     "nhom": [
+      "bieu:0106"
+     ],
+     "cau": {
+      "chuong:01:cg:1": "1. Chương này bao gồm tất cả các loại động vật sống trừ:",
+      "chuong:01:cg:1:a": "(a) Cá và động vật giáp xác, động vật thân mềm và động vật thuỷ sinh không xương sống khác, thuộc nhóm 03.01, 03.06, 03.07 hoặc 03.08;",
+      "chuong:01:cg:1:b": "(b) Vi sinh vật nuôi cấy và các sản phẩm khác thuộc nhóm 30.02; và",
+      "chuong:01:cg:1:c": "(c) Động vật thuộc nhóm 95.08."
+     }
+    },
+    {
+     "goc": "nhom:0106",
+     "nhom": [
+      "bieu:0106"
+     ],
+     "cau": {
+      "nhom:0106:ct:13": "Nhóm này không bao gồm bầy thú thuộc rạp xiếc, bầy thú hoặc động vật làm trò lưu động tương tự khác (nhóm 95.08)."
+     }
+    }
+   ],
+   "kichThuoc": 5236
+  },
+  "6:0106": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 0106",
+   "nut": "bieu:0106",
+   "duongDan": [
+    "bieu:01",
+    "bieu:0106"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:01061",
+     "chu": "- Động vật có vú:",
+     "en": "Mammals:",
+     "dieuKien": [
+      "Động vật sống thuộc nhóm 0106 này có phải động vật có vú (kể cả động vật có vú sống ở biển theo Chú giải 1(a) Chương 03)… [định nghĩa: chuong:03:cg:1:a#1]"
+     ]
+    },
+    {
+     "id": "bieu:010620",
+     "chu": "- Loài bò sát (kể cả rắn và rùa)",
+     "en": "Reptiles; live (including snakes and turtles)",
+     "dieuKien": [
+      "Động vật sống thuộc nhóm 0106 này có thuộc loài bò sát (kể cả rắn và rùa) không? [mô tả: nhom:0106:ct:6#1]"
+     ]
+    },
+    {
+     "id": "bieu:01063",
+     "chu": "- Các loại chim:",
+     "en": "Birds:",
+     "dieuKien": [
+      "Động vật sống thuộc nhóm 0106 này có phải chim sống (chưa được chi tiết trong nhóm 01.05) không? [mô tả: nhom:0106:ct:10#1]"
+     ]
+    },
+    {
+     "id": "bieu:01064",
+     "chu": "- Côn trùng:",
+     "en": "Insects:",
+     "dieuKien": [
+      "Động vật sống thuộc nhóm 0106 này có phải côn trùng sống (có hay không đựng trong thùng/lồng/tổ lưu động) không? [mô tả: nhom:0106:ct:11#1]"
+     ]
+    },
+    {
+     "id": "bieu:010690",
+     "chu": "- Loại khác",
+     "en": "Animals; live, n.e.c. in chapter 01, other than mammals, reptiles, birds and insects"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 10,
+     "muc": [
+      {
+       "id": "chuong:01:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:6",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:01:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:13",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0105:ct:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "NHAC_TOI",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "bieu:0105",
+       "cauDau": ""
+      },
+      {
+       "id": "bieu:9508",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "DUOC_NHAC",
+     "tong": 6,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0208:ct:1",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 1
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 13,
+     "muc": [
+      {
+       "id": "nhom:0106:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:7",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:10",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:11",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:12",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 1
+    }
+   ],
+   "phaiDocConLai": {
+    "PHAN_BIET": 2
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "nguonDieuKien": {
+    "chuong:03:cg:1:a#1": "(a) Động vật có vú thuộc nhóm 01.06;",
+    "nhom:0106:ct:6#1": "(B) Loài bò sát (bao gồm cả rắn và rùa).",
+    "nhom:0106:ct:10#1": "(3) Loại khác (ví dụ: gà gô, gà lôi, chim cút, chim dẽ gà, chim dẽ giun, chim bồ câu, gà gô trắng, chim sẻ rừng, vịt trời, ngỗng trời, chim hoét (thrushes), chim két, chim chiền chiện, chim họ sẻ, chim sẻ ngô, chim ruồi,…",
+    "nhom:0106:ct:11#1": "(D) Côn trùng, ví dụ các loại ong (có hay không ở trong các thùng hoặc lồng hoặc tổ ong lưu động)."
+   },
+   "kichThuoc": 4564
+  },
+  "8:010639": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 010639",
+   "nut": "bieu:010639",
+   "duongDan": [
+    "bieu:01",
+    "bieu:0106",
+    "bieu:01063",
+    "bieu:010639"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:01063900",
+     "chu": "- - Loại khác",
+     "en": "Birds; live, other than birds of prey, Psittaciformes, ostriches and emus (Dromaius novaehollandiae)"
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 10,
+     "muc": [
+      {
+       "id": "chuong:01:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:kq:6",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:01:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:01:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:13",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0105:ct:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "DUOC_NHAC",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0208:ct:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 13,
+     "muc": [
+      {
+       "id": "nhom:0106:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:7",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:10",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:11",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0106:ct:12",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 1
+    }
+   ],
+   "phaiDocConLai": {
+    "PHAN_BIET": 2
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng.",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "kichThuoc": 2131
+  }
+ }
+}

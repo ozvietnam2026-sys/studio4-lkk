@@ -1,0 +1,346 @@
+{
+ "nhom": "2922",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "292211",
+   "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxyMonoetanolaminHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292211",
+   "trich": "292211 Amino-alcohols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof, monoethanolamine and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2922.11: monoetanolamin hoặc muối của nó (ete và este của monoetanolamin xếp sang 2922.19)."
+   }
+  },
+  {
+   "hs6": "292212",
+   "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxyDietanolaminHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292212",
+   "trich": "292212 Amino-alcohols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof, diethanolamine and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Diethanolammonium perfluorooctane sulphonate vốn là một muối của dietanolamin nhưng đã được tách đích danh sang phân nhóm 2922.16; cần loại trừ 2922.16 khỏi fact của 2922.12 để tránh trùng tiêu chí anh em.",
+    "sua": {
+     "hs6": "292212",
+     "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxyDietanolaminHoacMuoiCuaNoTruDiethanolammoniumPerfluorooctaneSulphonateThuoc292216",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292212",
+     "trich": "292212 Amino-alcohols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof, diethanolamine and its salts"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: diethanolammonium perfluorooctane sulphonate là muối của dietanolamin được định danh riêng tại 2922.16 nên cần loại trừ khỏi 2922.12; trích dẫn wco.292212 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292214",
+   "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxyDextropropoxypheneInnHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292214",
+   "trich": "292214 Amino-alcohols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof; dextropropoxyphene (INN) and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2922.14: dextropropoxyphene (INN) hoặc muối của nó, khớp biểu thuế 29221400."
+   }
+  },
+  {
+   "hs6": "292215",
+   "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxyTriethanolamine",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292215",
+   "trich": "292215 Amino-alcohols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof, triethanolamine",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2922.15: chỉ bao gồm đích danh triethanolamine (muối, ete và este của triethanolamine xếp sang 2922.19)."
+   }
+  },
+  {
+   "hs6": "292216",
+   "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxyDiethanolammoniumPerfluorooctaneSulphonate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292216",
+   "trich": "292216 Amino-alcohols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof, Diethanolammonium perfluorooctane sulphonate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh hợp chất diethanolammonium perfluorooctane sulphonate của phân nhóm 2922.16, khớp biểu thuế 29221600."
+   }
+  },
+  {
+   "hs6": "292217",
+   "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxyMethyldiethanolamineHoacEthyldiethanolamine",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292217",
+   "trich": "292217 Amino-alcohols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof, Methyldiethanolamine and ethyldiethanolamine",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2922.17: methyldiethanolamine hoặc ethyldiethanolamine (muối, ete và este của chúng xếp sang 2922.19)."
+   }
+  },
+  {
+   "hs6": "292218",
+   "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxy2NNDiisopropylaminoethanol",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292218",
+   "trich": "292218 Amino-alcohols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof, 2-(N,N- Diisopropylamino)ethanol",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh 2-(N,N-diisopropylamino)ethanol của phân nhóm 2922.18 (muối, ete và este của nó xếp sang 2922.19)."
+   }
+  },
+  {
+   "hs6": "292219",
+   "fact": "laAminoRuouKhongChuaNhieuHonMotLoaiChucOxyHoacEteHoacEsteHoacMuoiCuaChungKhongThuoc292211Den292218",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292219",
+   "trich": "292219 Amino-alcohols, other than those containing more than one kind of oxygen function, their ethers and esters; salts thereof, n.e.c. in item no. 2922.1",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhánh 2922.1: amino-rượu không chứa quá một loại chức oxy, ete, este hoặc muối của chúng không thuộc 2922.11 đến 2922.18."
+   }
+  },
+  {
+   "hs6": "292221",
+   "fact": "laAminoNaphtholHoacAminoPhenolKhongChuaNhieuHonMotLoaiChucOxyAxitAminohydroxynaphthalensulphonicHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292221",
+   "trich": "292221 Amino-naphthols and other amino-phenols, other than those containing more than one kind of oxygen function; their ethers and esters; salts thereof, aminohydroxynaphthalenesulphonic acids and their salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2922.21: axit aminohydroxynaphthalensulphonic hoặc muối của chúng, khớp biểu thuế 29222100."
+   }
+  },
+  {
+   "hs6": "292229",
+   "fact": "laAminoNaphtholHoacAminoPhenolKhongChuaNhieuHonMotLoaiChucOxyHoacEteHoacEsteHoacMuoiCuaChungKhongThuocPhanNhom292221",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292229",
+   "trich": "292229 Amino-naphthols and other amino-phenols, other than those containing more than one kind of oxygen function, their ethers and esters; salts thereof n.e.c. in item no. 2922.2",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhánh 2922.2: amino-naphthol, amino-phenol khác (không quá một loại chức oxy), ete, este hoặc muối của chúng ngoài 2922.21."
+   }
+  },
+  {
+   "hs6": "292231",
+   "fact": "laAminoAldehytAminoXetonHoacAminoQuinonKhongChuaNhieuHonMotLoaiChucOxyAmfepramoneInnMethadoneInnHoacNormethadoneInnHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29223100",
+   "trich": "29223100 - - Amfepramone (INN), methadone (INN) và normethadone (INN); muối của chúng",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn dòng thuế 29223100: amfepramone (INN), methadone (INN) hoặc normethadone (INN) hoặc muối của chúng."
+   }
+  },
+  {
+   "hs6": "292239",
+   "fact": "laAminoAldehytAminoXetonHoacAminoQuinonKhongChuaNhieuHonMotLoaiChucOxyHoacMuoiCuaChungKhongPhaiAmfepramoneInnMethadoneInnHoacNormethadoneInnHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292239",
+   "trich": "292239 Amino-aldehydes, amino-ketones and amino-quinones; other than those containing more than one kind of oxygen function; salts thereof, excluding amfepramone (INN), methadone (INN), and normethadone (INN) and salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhánh 2922.3: amino-aldehyt, amino-xeton, amino-quinon (không quá một loại chức oxy) hoặc muối của chúng ngoài 2922.31."
+   }
+  },
+  {
+   "hs6": "292241",
+   "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyLysinHoacEsteHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292241",
+   "trich": "292241 Amino-acids, other than those containing more than one kind of oxygen function, and their esters; lysine and its esters; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2922.41 (khớp 29224100): lysin, este của lysin hoặc muối của chúng."
+   }
+  },
+  {
+   "hs6": "292242",
+   "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyAxitGlutamicHoacEsteHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292242",
+   "trich": "292242 Amino-acids, other than those containing more than one kind of oxygen function, and their esters; glutamic acid and its esters; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Chuỗi wco.292242 chép thừa 'and its esters': danh mục HS và toàn bộ 3 dòng 8 số 29224210 (Axit glutamic), 29224220 (MSG), 29224290 (Muối khác) chỉ bao gồm axit glutamic và muối của nó; các este của axit glutamic phải sang 2922.49.",
+    "sua": {
+     "hs6": "292242",
+     "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyAxitGlutamicHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29224210",
+     "trich": "29224210 - - - Axit glutamic"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: các dòng 8 số thuộc 2922.42 (29224210, 29224220, 29224290) chỉ bao gồm axit glutamic và muối của nó, không bao gồm este; trích dẫn tax.29224210 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292243",
+   "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyAxitAnthranilicHoacEsteHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292243",
+   "trich": "292243 Amino-acids, other than those containing more than one kind of oxygen function, and their esters; anthranilic acid and its esters; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29224300 ('- - Axit anthranilic và muối của nó'), phân nhóm 2922.43 chỉ gồm axit anthranilic hoặc muối của nó, không bao gồm este (như metyl anthranilat thuộc 2922.49); nguồn wco.292243 ghi thừa 'and its esters'.",
+    "sua": {
+     "hs6": "292243",
+     "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyAxitAnthranilicHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29224300",
+     "trich": "29224300 - - Axit anthranilic và muối của nó"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo dòng thuế 29224300, phân nhóm 2922.43 chỉ gồm axit anthranilic và muối của nó, không gồm este; trích dẫn tax.29224300 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292244",
+   "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyTilidineInnHoacEsteHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292244",
+   "trich": "292244 Amino-acids, other than those containing more than one kind of oxygen function, and their esters; tilidine (INN) and its esters; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29224400 ('- - Tilidine (INN) và muối của nó'), phân nhóm 2922.44 chỉ gồm tilidine (INN) hoặc muối của nó; nguồn wco.292244 ghi thừa 'and its esters'.",
+    "sua": {
+     "hs6": "292244",
+     "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyTilidineInnHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29224400",
+     "trich": "29224400 - - Tilidine (INN) và muối của nó"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo dòng thuế 29224400, phân nhóm 2922.44 chỉ gồm tilidine (INN) và muối của nó, không gồm este; trích dẫn tax.29224400 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292249",
+   "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyHoacEsteHoacMuoiCuaChungKhongPhaiLysinAxitGlutamicAxitAnthranilicHoacTilidineHoacEsteHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292249",
+   "trich": "292249 Amino-acids, other than those containing more than one kind of oxygen function, their esters; salts thereof, excluding lysine, glutamic acid, anthranalic acid and tilidine, their esters and salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ loại trừ cả este của axit glutamic và este của axit anthranilic (như metyl anthranilat) khiến các este này không khớp phân nhóm nào khi 2922.42 và 2922.43 chỉ gồm axit và muối; cần đổi sang loại trừ các phân nhóm 2922.41–2922.44 theo tax.29224900.",
+    "sua": {
+     "hs6": "292249",
+     "fact": "laAminoAxitKhongChuaNhieuHonMotLoaiChucOxyHoacEsteHoacMuoiCuaChungKhongThuoc292241Den292244",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29224900",
+     "trich": "29224900 - - Loại khác"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: loại trừ theo phạm vi các phân nhóm 2922.41–2922.44 giúp bao quát đúng cả các este của axit glutamic, axit anthranilic và tilidine thuộc 2922.49; trích dẫn tax.29224900 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292250",
+   "fact": "laAminoRuouPhenolHoacAminoAxitPhenolHoacHopChatAminoKhacCoChucOxy",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292250",
+   "trich": "292250 Amino-alcohol-phenols, amino-acid-phenols and other amino-compounds with oxygen function",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Cụm 'HoacHopChatAminoKhacCoChucOxy' chưa loại trừ các phân nhóm 2922.11–2922.49 (vốn đều là hợp chất amino có chức oxy) và còn thiếu muối, este, dẫn xuất của chúng theo Chú giải 5 Chương 29 và dòng 29225010.",
+    "sua": {
+     "hs6": "292250",
+     "fact": "laAminoRuouPhenolAminoAxitPhenolHoacHopChatAminoCoChucOxyKhacHoacMuoiEsteDanXuatCuaChungKhongThuoc292211Den292249",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292250",
+     "trich": "292250 Amino-alcohol-phenols, amino-acid-phenols and other amino-compounds with oxygen function"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: bổ sung muối, este, dẫn xuất và loại trừ các phân nhóm 2922.11–2922.49 giúp tiêu chí 2922.50 không chồng lấn với các phân nhóm đứng trước; trích dẫn wco.292250 đúng nguyên văn."
+   }
+  }
+ ],
+ "khongTimThay": [],
+ "thieuPhanBien": []
+}

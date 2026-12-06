@@ -1,0 +1,58 @@
+{
+  "nhom": "1901",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Bột để làm custard, món tráng miệng, kem hoặc chế phẩm tương tự nhưng không phải là chế phẩm làm từ bột mịn, bột thô, tinh bột, chiết xuất malt hoặc hàng hóa thuộc các nhóm từ 04.01 đến 04.04",
+      "sangNhom": "2106",
+      "nguon": "ch19.chuong",
+      "trich": "(d) Các loại bột để làm custard, các món tráng miệng, kem hoặc các chế phẩm tương tự nhưng không phải là các chế phẩm được làm từ bột mịn, bột thô, tinh bột, chiết xuất malt hoặc các hàng hóa thuộc các nhóm từ 04.01 đến 04.04 (thường thuộc nhóm 21.06)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt có chứa từ 40% trở lên tính theo trọng lượng là cacao đã loại trừ toàn bộ chất béo không?",
+      "neuCo": "1806",
+      "neuKhong": "1901",
+      "nguon": "nhom1901.nhom",
+      "trich": "(II) Các chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc chiết xuất malt không chứa cacao hoặc chứa dưới 40% trọng lượng là cacao đã khử toàn bột chất béo, chưa được chi tiết hoặc ghi ở nơi khác."
+    },
+    {
+      "hoi": "Bột để làm custard, món tráng miệng, kem hoặc chế phẩm tương tự có được làm từ bột mịn, bột thô, tinh bột, chiết xuất malt hoặc các hàng hóa thuộc các nhóm từ 04.01 đến 04.04 không?",
+      "neuCo": "1901",
+      "neuKhong": "2106",
+      "nguon": "ch19.chuong",
+      "trich": "(d) Các loại bột để làm custard, các món tráng miệng, kem hoặc các chế phẩm tương tự nhưng không phải là các chế phẩm được làm từ bột mịn, bột thô, tinh bột, chiết xuất malt hoặc các hàng hóa thuộc các nhóm từ 04.01 đến 04.04 (thường thuộc nhóm 21.06)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "190110",
+      "fact": "laChePhamThucPhamTuBotTamBotThoTinhBotChietXuatMaltHoacSanPhamNhom0401Den0404ThichHopChoTreSoSinhHoacTreNhoDongGoiDeBanLe",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.190110",
+      "trich": "190110 Food preparations; of flour, meal, starch, malt extract or milk products, suitable for infants or young children, put up for retail sale"
+    },
+    {
+      "hs6": "190120",
+      "fact": "laHonHopVaBotNhaoDeCheBienBanhMiBanhNgotBanhQuyVaCacLoaiBanhKhacThuocNhom1905",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.190120",
+      "trich": "190120 Food preparations; mixes and doughs for the preparation of bread, pastry, cakes, biscuits and other bakers' wares"
+    },
+    {
+      "hs6": "190190",
+      "fact": "laChietXuatMaltHoacChePhamThucPhamThuocNhom1901KhongThuocPhanNhom190110Va190120",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.190190",
+      "trich": "190190 Food preparations; of flour, meal, starch, malt extract or milk products, for uses n.e.c. in heading no. 1901"
+    }
+  ],
+  "khongTimThay": []
+}

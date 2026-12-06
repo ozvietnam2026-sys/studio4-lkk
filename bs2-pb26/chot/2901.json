@@ -1,0 +1,122 @@
+{
+  "nhom": "2901",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "290110",
+      "fact": "laHydrocarbonMachHoBaoHoa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290110",
+      "trich": "290110 Acyclic hydrocarbons; saturated",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hydrocarbon mạch hở bão hòa (mạch hở no, công thức CnH2n+2 thuộc phạm vi nhóm 29.01) tách chính xác phân nhóm 2901.10 khỏi nhánh chưa no 2901.2x theo nguyên văn wco.290110."
+      }
+    },
+    {
+      "hs6": "290121",
+      "fact": "laHydrocarbonMachHoKhongBaoHoaEtylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290121",
+      "trich": "290121 Acyclic hydrocarbons; unsaturated, ethylene",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hydrocarbon mạch hở chưa no là etylen (ethene, C2H4 đạt chuẩn tinh khiết của nhóm 29.01) tách đúng phân nhóm 2901.21 theo nguyên văn wco.290121."
+      }
+    },
+    {
+      "hs6": "290122",
+      "fact": "laHydrocarbonMachHoKhongBaoHoaPropenPropylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290122",
+      "trich": "290122 Acyclic hydrocarbons; unsaturated, propene (propylene)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hydrocarbon mạch hở chưa no là propen (propylen, C3H6 đạt chuẩn tinh khiết của nhóm 29.01) tách đúng phân nhóm 2901.22 theo nguyên văn wco.290122."
+      }
+    },
+    {
+      "hs6": "290123",
+      "fact": "laHydrocarbonMachHoKhongBaoHoaButenButylenVaCacDongPhanCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290123",
+      "trich": "290123 Acyclic hydrocarbons; unsaturated, butene (butylene) and isomers thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải 1(a)-(b) Chương 29, mỗi lô hàng thuộc 2901.23 là một hợp chất riêng biệt (but-1-en, cis/trans-but-2-en hoặc isobutylen) hoặc hỗn hợp đồng phân lập thể, còn hỗn hợp đồng phân cấu tạo mạch hở bị loại sang Chương 27; dùng liên từ Va buộc mặt hàng đồng thời là tất cả các đồng phân nên cần đổi sang Hoac.",
+        "sua": {
+          "hs6": "290123",
+          "fact": "laHydrocarbonMachHoKhongBaoHoaButenButylenHoacDongPhanCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290123",
+          "trich": "290123 Acyclic hydrocarbons; unsaturated, butene (butylene) and isomers thereof"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac để mỗi hợp chất buten (butylen) hoặc đồng phân riêng biệt thỏa điều kiện phân nhóm 2901.23; phần sửa trích đúng nguyên văn wco.290123."
+      }
+    },
+    {
+      "hs6": "290124",
+      "fact": "laHydrocarbonMachHoKhongBaoHoaButa13DienVaIsopren",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290124",
+      "trich": "290124 Acyclic hydrocarbons; unsaturated, buta-1,3-diene and isoprene",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Buta-1,3-dien (C4H6) và isopren (2-metylbuta-1,3-dien, C5H8) là hai hợp chất xác định về mặt hóa học riêng biệt theo Chú giải 1(a) Chương 29 (nếu trộn lẫn sẽ bị loại khỏi Chương 29); tên fact dùng Va là bất khả thi về hóa học nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "290124",
+          "fact": "laHydrocarbonMachHoKhongBaoHoaButa13DienHoacIsopren",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.290124",
+          "trich": "290124 Acyclic hydrocarbons; unsaturated, buta-1,3-diene and isoprene"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa hai hợp chất riêng biệt buta-1,3-dien hoặc isopren thuộc phân nhóm 2901.24; phần sửa trích đúng nguyên văn wco.290124."
+      }
+    },
+    {
+      "hs6": "290129",
+      "fact": "laHydrocarbonMachHoKhongBaoHoaChuaChiTietONoiKhacTrongNhom2901",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290129",
+      "trich": "290129 Acyclic hydrocarbons; unsaturated, n.e.c. in heading no. 2901",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù hydrocarbon mạch hở chưa no chưa được chi tiết ở nơi khác trong nhóm 29.01 (như axetylen, penten, hexen, buta-1,2-dien) khớp chính xác phân nhóm 2901.29 theo nguyên văn wco.290129."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

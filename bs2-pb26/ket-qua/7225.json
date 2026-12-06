@@ -1,0 +1,194 @@
+{
+  "nhom": "7225",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "722511",
+      "fact": "loaiSanPhamCanPhangThepHopKimKhac7225",
+      "op": "=",
+      "value": "silicon_electrical_steel_grain_oriented",
+      "hoi": "Có phải sản phẩm cán phẳng bằng thép hợp kim khác, chiều rộng từ 600 mm trở lên, bằng thép silic kỹ thuật điện, có các hạt kết tinh có định hướng (of silicon-electrical steel, grain-oriented - phân nhóm 7225.11) không?",
+      "nguon": "wco.722511",
+      "trich": "722511 Steel, alloy; flat-rolled, width 600mm or more, of silicon-electrical steel, grain-oriented",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7225.11' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho sản phẩm cán phẳng rộng từ 600 mm trở lên bằng thép silic kỹ thuật điện (theo Chú giải phân nhóm 1(c) Chương 72) có các hạt kết tinh có định hướng.",
+        "sua": {
+          "hs6": "722511",
+          "fact": "laSanPhamCanPhangThepSilicKyThuatDienRongTu600MmTroLenCoCacHatKetTinhCoDinhHuong",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.722511",
+          "trich": "722511 Steel, alloy; flat-rolled, width 600mm or more, of silicon-electrical steel, grain-oriented"
+        }
+      }
+    },
+    {
+      "hs6": "722519",
+      "fact": "loaiSanPhamCanPhangThepHopKimKhac7225",
+      "op": "=",
+      "value": "silicon_electrical_steel_other_than_grain_oriented",
+      "hoi": "Có phải sản phẩm cán phẳng bằng thép hợp kim khác, chiều rộng từ 600 mm trở lên, bằng thép silic kỹ thuật điện, loại khác trừ loại có hạt kết tinh có định hướng (of silicon-electrical steel, (other than grain-oriented) - phân nhóm 7225.19) không?",
+      "nguon": "wco.722519",
+      "trich": "722519 Steel, alloy; flat-rolled, width 600mm or more, of silicon-electrical steel, (other than grain-oriented)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7225.19' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho sản phẩm cán phẳng rộng từ 600 mm trở lên bằng thép silic kỹ thuật điện (Chú giải phân nhóm 1(c) Chương 72) không phải loại có hạt kết tinh có định hướng.",
+        "sua": {
+          "hs6": "722519",
+          "fact": "laSanPhamCanPhangThepSilicKyThuatDienRongTu600MmTroLenKhongPhaiLoaiCoHatKetTinhCoDinhHuong",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.722519",
+          "trich": "722519 Steel, alloy; flat-rolled, width 600mm or more, of silicon-electrical steel, (other than grain-oriented)"
+        }
+      }
+    },
+    {
+      "hs6": "722530",
+      "fact": "loaiSanPhamCanPhangThepHopKimKhac7225",
+      "op": "=",
+      "value": "other_hot_rolled_in_coils",
+      "hoi": "Có phải sản phẩm cán phẳng bằng thép hợp kim khác, chiều rộng từ 600 mm trở lên, chưa được gia công quá mức cán nóng, ở dạng cuộn (flat-rolled, width 600mm or more, hot-rolled, in coils - phân nhóm 7225.30) không?",
+      "nguon": "wco.722530",
+      "trich": "722530 Steel, alloy; flat-rolled, width 600mm or more, hot-rolled, in coils",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7225.30' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu đủ điều kiện không phải thép silic kỹ thuật điện (7225.11–7225.19), chưa gia công quá mức cán nóng (theo Chú giải phân nhóm 7225.30 và 7225.40 trong nhom7225.nhom), ở dạng cuộn.",
+        "sua": {
+          "hs6": "722530",
+          "fact": "laSanPhamCanPhangThepHopKimKhacKhongPhaiThepSilicKyThuatDienRongTu600MmTroLenChuaGiaCongQuaMucCanNongODangCuon",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.722530",
+          "trich": "722530 Steel, alloy; flat-rolled, width 600mm or more, hot-rolled, in coils"
+        }
+      }
+    },
+    {
+      "hs6": "722540",
+      "fact": "loaiSanPhamCanPhangThepHopKimKhac7225",
+      "op": "=",
+      "value": "other_hot_rolled_not_in_coils",
+      "hoi": "Có phải sản phẩm cán phẳng bằng thép hợp kim khác, chiều rộng từ 600 mm trở lên, chưa được gia công quá mức cán nóng, không ở dạng cuộn (flat-rolled, width 600mm or more, hot-rolled, not in coils - phân nhóm 7225.40) không?",
+      "nguon": "wco.722540",
+      "trich": "722540 Steel, alloy; flat-rolled, width 600mm or more, hot-rolled, not in coils",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7225.40' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu đủ điều kiện không phải thép silic kỹ thuật điện, chưa gia công quá mức cán nóng (theo Chú giải phân nhóm trong nhom7225.nhom), không ở dạng cuộn.",
+        "sua": {
+          "hs6": "722540",
+          "fact": "laSanPhamCanPhangThepHopKimKhacKhongPhaiThepSilicKyThuatDienRongTu600MmTroLenChuaGiaCongQuaMucCanNongKhongODangCuon",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.722540",
+          "trich": "722540 Steel, alloy; flat-rolled, width 600mm or more, hot-rolled, not in coils"
+        }
+      }
+    },
+    {
+      "hs6": "722550",
+      "fact": "loaiSanPhamCanPhangThepHopKimKhac7225",
+      "op": "=",
+      "value": "other_cold_rolled",
+      "hoi": "Có phải sản phẩm cán phẳng bằng thép hợp kim khác, chiều rộng từ 600 mm trở lên, chưa được gia công quá mức cán nguội (flat-rolled, width 600mm or more, cold-rolled - phân nhóm 7225.50) không?",
+      "nguon": "wco.722550",
+      "trich": "722550 Steel, alloy; flat-rolled, width 600mm or more, cold-rolled",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7225.50' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu đủ điều kiện không phải thép silic kỹ thuật điện, chưa gia công quá mức cán nguội (theo Chú giải phân nhóm 7225.50 trong nhom7225.nhom).",
+        "sua": {
+          "hs6": "722550",
+          "fact": "laSanPhamCanPhangThepHopKimKhacKhongPhaiThepSilicKyThuatDienRongTu600MmTroLenChuaGiaCongQuaMucCanNguoi",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.722550",
+          "trich": "722550 Steel, alloy; flat-rolled, width 600mm or more, cold-rolled"
+        }
+      }
+    },
+    {
+      "hs6": "722591",
+      "fact": "loaiSanPhamCanPhangThepHopKimKhac7225",
+      "op": "=",
+      "value": "other_electrolytically_plated_or_coated_with_zinc",
+      "hoi": "Có phải sản phẩm cán phẳng bằng thép hợp kim khác, chiều rộng từ 600 mm trở lên, loại khác trong nhóm 72.25, được mạ hoặc tráng kẽm bằng phương pháp điện phân (n.e.c. in heading no. 7225, electrolytically plated or coated with zinc - phân nhóm 7225.91) không?",
+      "nguon": "wco.722591",
+      "trich": "722591 Steel, alloy; flat-rolled, width 600mm or more, n.e.c. in heading no. 7225, electrolytically plated or coated with zinc",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7225.91' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu rõ không thuộc 7225.11–7225.50 (không phải thép silic kỹ thuật điện) và được mạ hoặc tráng kẽm bằng phương pháp điện phân.",
+        "sua": {
+          "hs6": "722591",
+          "fact": "laSanPhamCanPhangThepHopKimKhacRongTu600MmTroLenKhongThuoc722511Den722550DuocMaHoacTrangKemBangPhuongPhapDienPhan",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.722591",
+          "trich": "722591 Steel, alloy; flat-rolled, width 600mm or more, n.e.c. in heading no. 7225, electrolytically plated or coated with zinc"
+        }
+      }
+    },
+    {
+      "hs6": "722592",
+      "fact": "loaiSanPhamCanPhangThepHopKimKhac7225",
+      "op": "=",
+      "value": "other_plated_or_coated_with_zinc_other_than_electrolytically",
+      "hoi": "Có phải sản phẩm cán phẳng bằng thép hợp kim khác, chiều rộng từ 600 mm trở lên, loại khác trong nhóm 72.25, được mạ hoặc tráng kẽm bằng phương pháp khác trừ phương pháp điện phân (n.e.c. in heading no. 7225, plated or coated with zinc (other than electrolytically) - phân nhóm 7225.92) không?",
+      "nguon": "wco.722592",
+      "trich": "722592 Steel, alloy; flat-rolled, width 600mm or more, n.e.c. in heading no. 7225, plated or coated with zinc (other than electrolytically)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7225.92' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole nêu rõ không thuộc 7225.11–7225.50 và được mạ hoặc tráng kẽm bằng phương pháp khác (không phải điện phân).",
+        "sua": {
+          "hs6": "722592",
+          "fact": "laSanPhamCanPhangThepHopKimKhacRongTu600MmTroLenKhongThuoc722511Den722550DuocMaHoacTrangKemBangPhuongPhapKhacKhongPhaiDienPhan",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.722592",
+          "trich": "722592 Steel, alloy; flat-rolled, width 600mm or more, n.e.c. in heading no. 7225, plated or coated with zinc (other than electrolytically)"
+        }
+      }
+    },
+    {
+      "hs6": "722599",
+      "fact": "loaiSanPhamCanPhangThepHopKimKhac7225",
+      "op": "=",
+      "value": "other_nec_in_7225_other_than_plated_or_coated_with_zinc",
+      "hoi": "Có phải sản phẩm cán phẳng bằng thép hợp kim khác, chiều rộng từ 600 mm trở lên, loại khác chưa được chi tiết ở nơi khác trong nhóm 72.25, trừ loại được mạ hoặc tráng kẽm (n.e.c. in heading no. 7225, (other than plated or coated with zinc) - phân nhóm 7225.99) không?",
+      "nguon": "wco.722599",
+      "trich": "722599 Steel, alloy; flat-rolled, width 600mm or more, n.e.c. in heading no. 7225, (other than plated or coated with zinc)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7225.99' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole làm rõ phần bù các sản phẩm cán phẳng thép hợp kim khác rộng từ 600 mm trở lên không thuộc 7225.11–7225.92 (đã gia công quá mức cán nóng/cán nguội hoặc phủ, mạ, tráng ngoài kẽm hoặc clad).",
+        "sua": {
+          "hs6": "722599",
+          "fact": "laSanPhamCanPhangThepHopKimKhacRongTu600MmTroLenLoaiKhacKhongThuoc722511Den722592",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.722599",
+          "trich": "722599 Steel, alloy; flat-rolled, width 600mm or more, n.e.c. in heading no. 7225, (other than plated or coated with zinc)"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

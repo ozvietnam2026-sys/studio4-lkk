@@ -1,0 +1,61 @@
+{
+  "nhom": "7215",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "721510",
+      "fact": "laThanhVaQueKhacBangThepKhongHopKimDeCatGotChuaGiaCongQuaMucTaoHinhNguoiHoacHoanThienNguoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721510",
+      "trich": "721510 Iron or non-alloy steel; bars and rods, of free-cutting steel, cold-formed or cold-finished, n.e.c. in chapter 72",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng khuôn tieuChi6 theo AGENTS.md; trích dẫn nguyên văn wco.721510 và lồng ghép đầy đủ điều kiện chưa gia công quá mức tạo hình nguội hoặc hoàn thiện nguội theo Chú giải phân nhóm 7215.10, 7215.50 trong nhom7215.nhom."
+      }
+    },
+    {
+      "hs6": "721550",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimKhongPhaiThepDeCatGotChuaGiaCongQuaMucTaoHinhNguoiHoacHoanThienNguoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721550",
+      "trich": "721550 Iron or non-alloy steel; bars and rods, n.e.c. in chapter 72, cold-formed or cold-finished, (not free-cutting)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng khuôn tieuChi6 theo AGENTS.md; trích dẫn nguyên văn wco.721550, phân biệt rõ loại không phải thép dễ cắt gọt và chưa gia công quá mức tạo hình nguội hoặc hoàn thiện nguội theo Chú giải phân nhóm trong nhom7215.nhom."
+      }
+    },
+    {
+      "hs6": "721590",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimThuocNhom7215KhongThuoc721510Va721550",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721590",
+      "trich": "721590 Iron or non-alloy steel; bars and rods, n.e.c. in chapter 72, n.e.c. in heading no. 7215",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "fact cũ dùng tự quy chiếu 'ThuocNhom7215' và chưa làm rõ bản chất phần bù 7215.90 theo nhom7215.nhom mục (2) và Chú giải phân nhóm 7215.10, 7215.50: bao gồm thanh và que khác đã chịu gia công quá mức cán/kéo/rèn nóng của 72.14 hoặc quá mức tạo hình nguội/hoàn thiện nguội của 7215.10–7215.50 (như khoan, mạ, tráng, phủ); chuẩn hóa fact tường minh.",
+        "sua": {
+          "hs6": "721590",
+          "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimDaGiaCongQuaMucCanNongRenHoacTaoHinhNguoiNhuKhoanMaTrangPhuKhongThuoc721510Va721550",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721590",
+          "trich": "721590 Iron or non-alloy steel; bars and rods, n.e.c. in chapter 72, n.e.c. in heading no. 7215"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

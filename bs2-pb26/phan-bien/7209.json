@@ -1,0 +1,240 @@
+{
+  "nhom": "7209",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "nhomNay": "7209",
+      "nhomKia": "7208",
+      "tieuChi": "phuongPhapCanNongHayCanNguoi",
+      "hoi": "Sản phẩm là sản phẩm được cán nóng thuộc nhóm 72.08 hay là sản phẩm cán nguội thuộc nhóm 72.09?",
+      "neuCo": "7208",
+      "neuKhong": "7209",
+      "nguon": "nhom7209.nhom",
+      "trich": "Các tiêu chuẩn về sự khác biệt giữa các sản phẩm cán nguội thuộc nhóm này và các sản phẩm được cán nóng thuộc các nhóm 72.08 được trình bày trong Chú giải chung cho Chương này",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Ba lỗi ở phanBiet[0]: (1) dư các trường nhomNay, nhomKia, tieuChi ngoài khuôn AGENTS.md; (2) câu hỏi đặt dạng lựa chọn 'A thuộc nhóm 72.08 hay B thuộc nhóm 72.09?' khiến đáp án Có/Không vô nghĩa và lộ sẵn cả hai mã nhóm 4 số; (3) chưa nêu tiêu chí kỹ thuật phân biệt cán nóng với cán nguội tại phần (IV)(B) của ch72.chuong (cán nguội là biến dạng nguội dưới nhiệt độ kết tinh lại làm giảm đáng kể mặt cắt ngang; còn cán nóng chỉ qua cán nguội rất nhẹ là lớp bề mặt không giảm đáng kể độ dày vẫn thuộc 72.08). Sửa lại thành câu hỏi Có/Không chuẩn khuôn.",
+        "sua": {
+          "hoi": "Sản phẩm cán phẳng sắt hoặc thép không hợp kim (chiều rộng từ 600 mm trở lên, chưa phủ, mạ hoặc tráng) chỉ được cán nóng (kể cả trường hợp chỉ qua cán nguội rất nhẹ là lớp bề mặt không làm giảm đáng kể độ dày), chưa qua cán nguội làm biến dạng nguội giảm đáng kể mặt cắt ngang phải không?",
+          "neuCo": "7208",
+          "neuKhong": "7209",
+          "nguon": "nhom7209.nhom",
+          "trich": "Các tiêu chuẩn về sự khác biệt giữa các sản phẩm cán nguội thuộc nhóm này và các sản phẩm được cán nóng thuộc các nhóm 72.08 được trình bày trong Chú giải chung cho Chương này"
+        }
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "720915",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "in_coils_thickness_3mm_or_more",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, ở dạng cuộn, chiều dày từ 3 mm trở lên (in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of 3mm or more - phân nhóm 7209.15) không?",
+      "nguon": "wco.720915",
+      "trich": "720915 Iron or non-alloy steel; in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of 3mm or more",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.15, dùng chuỗi tiếng Anh) và thiếu điều kiện pháp lý cốt lõi 'chưa được gia công quá mức cán nguội' theo Chú giải phân nhóm 7209.15..7209.28 trong nhom7209.nhom (nếu đã gia công quá mức cán nguội như làm lượn sóng 72099010, đục lỗ, vát cạnh thì thuộc 7209.90); chuẩn hóa về fact Boole đầy đủ điều kiện.",
+        "sua": {
+          "hs6": "720915",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmDangCuonChuaGiaCongQuaMucCanNguoiDayTu3MmTroLen",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720915",
+          "trich": "720915 Iron or non-alloy steel; in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of 3mm or more"
+        }
+      }
+    },
+    {
+      "hs6": "720916",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "in_coils_thickness_exceeding_1mm_less_than_3mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, ở dạng cuộn, chiều dày trên 1 mm nhưng dưới 3 mm (in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness exceeding 1mm but less than 3mm - phân nhóm 7209.16) không?",
+      "nguon": "wco.720916",
+      "trich": "720916 Iron or non-alloy steel; in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness exceeding 1mm but less than 3mm",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.16, dùng chuỗi tiếng Anh) và thiếu điều kiện 'chưa được gia công quá mức cán nguội' theo Chú giải phân nhóm trong nhom7209.nhom để phân biệt với 7209.90; chuẩn hóa về fact Boole đầy đủ điều kiện.",
+        "sua": {
+          "hs6": "720916",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmDangCuonChuaGiaCongQuaMucCanNguoiDayTren1MmDenDuoi3Mm",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720916",
+          "trich": "720916 Iron or non-alloy steel; in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness exceeding 1mm but less than 3mm"
+        }
+      }
+    },
+    {
+      "hs6": "720917",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "in_coils_thickness_0_5mm_to_1mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, ở dạng cuộn, chiều dày từ 0,5 mm trở lên nhưng không quá 1 mm (in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of 0.5mm or more but not exceeding 1mm - phân nhóm 7209.17) không?",
+      "nguon": "wco.720917",
+      "trich": "720917 Iron or non-alloy steel; in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of 0.5mm or more but not exceeding 1mm",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.17, dùng chuỗi tiếng Anh) và thiếu điều kiện 'chưa được gia công quá mức cán nguội' theo Chú giải phân nhóm trong nhom7209.nhom để phân biệt với 7209.90; chuẩn hóa về fact Boole đầy đủ điều kiện.",
+        "sua": {
+          "hs6": "720917",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmDangCuonChuaGiaCongQuaMucCanNguoiDayTu0_5MmDen1Mm",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720917",
+          "trich": "720917 Iron or non-alloy steel; in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of 0.5mm or more but not exceeding 1mm"
+        }
+      }
+    },
+    {
+      "hs6": "720918",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "in_coils_thickness_less_than_0_5mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, ở dạng cuộn, chiều dày dưới 0,5 mm (in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of less than 0.5mm - phân nhóm 7209.18) không?",
+      "nguon": "wco.720918",
+      "trich": "720918 Iron or non-alloy steel; in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of less than 0.5mm",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.18, dùng chuỗi tiếng Anh) và thiếu điều kiện 'chưa được gia công quá mức cán nguội' theo Chú giải phân nhóm trong nhom7209.nhom để phân biệt với 7209.90; chuẩn hóa về fact Boole đầy đủ điều kiện.",
+        "sua": {
+          "hs6": "720918",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmDangCuonChuaGiaCongQuaMucCanNguoiDayDuoi0_5Mm",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720918",
+          "trich": "720918 Iron or non-alloy steel; in coils, flat-rolled, width 600mm or more, cold-rolled, of a thickness of less than 0.5mm"
+        }
+      }
+    },
+    {
+      "hs6": "720925",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "not_in_coils_thickness_3mm_or_more",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, không ở dạng cuộn, chiều dày từ 3 mm trở lên ((not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of 3mm or more - phân nhóm 7209.25) không?",
+      "nguon": "wco.720925",
+      "trich": "720925 Iron or non-alloy steel; (not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of 3mm or more",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.25, dùng chuỗi tiếng Anh) và thiếu điều kiện 'chưa được gia công quá mức cán nguội' theo Chú giải phân nhóm trong nhom7209.nhom để phân biệt với 7209.90; chuẩn hóa về fact Boole đầy đủ điều kiện.",
+        "sua": {
+          "hs6": "720925",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmKhongODangCuonChuaGiaCongQuaMucCanNguoiDayTu3MmTroLen",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720925",
+          "trich": "720925 Iron or non-alloy steel; (not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of 3mm or more"
+        }
+      }
+    },
+    {
+      "hs6": "720926",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "not_in_coils_thickness_exceeding_1mm_less_than_3mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, không ở dạng cuộn, chiều dày trên 1 mm nhưng dưới 3 mm ((not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness exceeding 1mm but less than 3mm - phân nhóm 7209.26) không?",
+      "nguon": "wco.720926",
+      "trich": "720926 Iron or non-alloy steel; (not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness exceeding 1mm but less than 3mm",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.26, dùng chuỗi tiếng Anh) và thiếu điều kiện 'chưa được gia công quá mức cán nguội' theo Chú giải phân nhóm trong nhom7209.nhom để phân biệt với 7209.90; chuẩn hóa về fact Boole đầy đủ điều kiện.",
+        "sua": {
+          "hs6": "720926",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmKhongODangCuonChuaGiaCongQuaMucCanNguoiDayTren1MmDenDuoi3Mm",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720926",
+          "trich": "720926 Iron or non-alloy steel; (not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness exceeding 1mm but less than 3mm"
+        }
+      }
+    },
+    {
+      "hs6": "720927",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "not_in_coils_thickness_0_5mm_to_1mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, không ở dạng cuộn, chiều dày từ 0,5 mm trở lên nhưng không quá 1 mm ((not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of 0.5mm or more but not exceeding 1mm - phân nhóm 7209.27) không?",
+      "nguon": "wco.720927",
+      "trich": "720927 Iron or non-alloy steel; (not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of 0.5mm or more but not exceeding 1mm",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.27, dùng chuỗi tiếng Anh) và thiếu điều kiện 'chưa được gia công quá mức cán nguội' theo Chú giải phân nhóm trong nhom7209.nhom để phân biệt với 7209.90; chuẩn hóa về fact Boole đầy đủ điều kiện.",
+        "sua": {
+          "hs6": "720927",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmKhongODangCuonChuaGiaCongQuaMucCanNguoiDayTu0_5MmDen1Mm",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720927",
+          "trich": "720927 Iron or non-alloy steel; (not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of 0.5mm or more but not exceeding 1mm"
+        }
+      }
+    },
+    {
+      "hs6": "720928",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "not_in_coils_thickness_less_than_0_5mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, không ở dạng cuộn, chiều dày dưới 0,5 mm ((not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of less than 0.5mm - phân nhóm 7209.28) không?",
+      "nguon": "wco.720928",
+      "trich": "720928 Iron or non-alloy steel; (not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of less than 0.5mm",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.28, dùng chuỗi tiếng Anh) và thiếu điều kiện 'chưa được gia công quá mức cán nguội' theo Chú giải phân nhóm trong nhom7209.nhom để phân biệt với 7209.90; chuẩn hóa về fact Boole đầy đủ điều kiện.",
+        "sua": {
+          "hs6": "720928",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmKhongODangCuonChuaGiaCongQuaMucCanNguoiDayDuoi0_5Mm",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720928",
+          "trich": "720928 Iron or non-alloy steel; (not in coils), flat-rolled, width 600mm or more, cold-rolled, of a thickness of less than 0.5mm"
+        }
+      }
+    },
+    {
+      "hs6": "720990",
+      "fact": "loaiSanPhamCanPhangCanNguoi7209",
+      "op": "=",
+      "value": "other_flat_rolled_cold_rolled_600mm_or_more",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nguội, loại khác chưa được chi tiết ở nơi khác trong nhóm 72.09 (flat-rolled, width 600mm or more, cold-rolled, n.e.c. in heading no. 7209 - phân nhóm 7209.90) không?",
+      "nguon": "wco.720990",
+      "trich": "720990 Iron or non-alloy steel; flat-rolled, width 600mm or more, cold-rolled, n.e.c. in heading no. 7209",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7209.90, dùng chuỗi tiếng Anh) và chưa làm rõ bản chất phần bù 7209.90 là sản phẩm cán phẳng cán nguội chiều rộng từ 600 mm trở lên chưa phủ/mạ/tráng nhưng đã được gia công quá mức cán nguội ngoài 7209.15–7209.28 (như làm lượn sóng 72099010, đục lỗ, vát cạnh, cắt hình khác chữ nhật/vuông); chuẩn hóa về fact Boole tường minh.",
+        "sua": {
+          "hs6": "720990",
+          "fact": "laSanPhamCanPhangSatThepKhongHopKimRongTu600MmCanNguoiDaGiaCongQuaMucCanNguoiKhongThuoc720915Den720928",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720990",
+          "trich": "720990 Iron or non-alloy steel; flat-rolled, width 600mm or more, cold-rolled, n.e.c. in heading no. 7209"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

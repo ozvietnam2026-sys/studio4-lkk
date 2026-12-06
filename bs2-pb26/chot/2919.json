@@ -1,0 +1,66 @@
+{
+  "nhom": "2919",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291910",
+      "fact": "laEstePhosphoricMuoiVaDanXuatCuaChungTris23DibromopropylPhosphat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291910",
+      "trich": "291910 Esters; phosphoric, and their salts, including lactophosphates, their halogenated, sulphonated, nitrated or nitrosated derivatives; tris(2,3-dibromopropyl) phosphate",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Phân nhóm 2919.10 (tax.29191000) chỉ định danh riêng hợp chất tris(2,3-dibromopropyl) phosphat (một este phosphoric trung tính đã brom hóa, không tạo muối và có phân nhóm Loại khác 2919.90 bên cạnh theo Chú giải phân nhóm 1 Chương 29); tên fact ghép cả 'MuoiVaDanXuatCuaChung' kèm liên từ Va là sai phạm vi.",
+        "sua": {
+          "hs6": "291910",
+          "fact": "laTris23DibromopropylPhosphat",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291910",
+          "trich": "291910 Esters; phosphoric, and their salts, including lactophosphates, their halogenated, sulphonated, nitrated or nitrosated derivatives; tris(2,3-dibromopropyl) phosphate"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291910 và giới hạn đúng hợp chất tris(2,3-dibromopropyl) phosphat theo tax.29191000 và Chú giải phân nhóm 1 Chương 29."
+      }
+    },
+    {
+      "hs6": "291990",
+      "fact": "laEstePhosphoricMuoiVaDanXuatCuaChungNgoaiTris23DibromopropylPhosphat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291990",
+      "trich": "291990 Esters; phosphoric, and their salts, including lactophosphates, their halogenated, sulphonated, nitrated or nitrosated derivatives; other than tris(2,3-dibromopropyl) phosphate",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact cũ dùng Va thay vì Hoac, bỏ sót lactophosphat (ngoại lệ của Chú giải 1 Chương 29 được nêu trực tiếp tại wco.291990 và nhom2919.nhom mục (8)), đồng thời viết 'DanXuatCuaChung' quá rộng thay vì giới hạn ở dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa.",
+        "sua": {
+          "hs6": "291990",
+          "fact": "laEstePhosphoricHoacMuoiCuaChungKeCaLactophosphatHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaNgoaiTris23DibromopropylPhosphat",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291990",
+          "trich": "291990 Esters; phosphoric, and their salts, including lactophosphates, their halogenated, sulphonated, nitrated or nitrosated derivatives; other than tris(2,3-dibromopropyl) phosphate"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291990, dùng liên từ Hoac, bổ sung lactophosphat và giới hạn đúng phạm vi dẫn xuất của nhóm 29.19."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

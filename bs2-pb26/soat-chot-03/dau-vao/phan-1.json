@@ -1,0 +1,4397 @@
+{
+ "chuong": "03",
+ "phan": 1,
+ "nguoiDoc1": "gemini-4-argon",
+ "nguoiDoc2": "gemini-4-carbon",
+ "soMuc": 8,
+ "muc": [
+  {
+   "id": "t03:0004",
+   "ten": "Cá nục (round scad) đông lạnh nguyên con",
+   "moTa": "Cá nục (round scad) đông lạnh nguyên con",
+   "chot": {
+    "ma": "03035990",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0303",
+      "trich": [
+       {
+        "id": "bieu:0303",
+        "cau": "Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá khác thuộc nhóm 03.04",
+        "nut": "bieu:0303",
+        "tu": 0,
+        "den": 80,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:030359",
+      "trich": [
+       {
+        "id": "bieu:030359",
+        "cau": "- - Loại khác",
+        "nut": "bieu:030359",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:03035990",
+      "trich": [
+       {
+        "id": "bieu:03035990",
+        "cau": "- - - Loại khác",
+        "nut": "bieu:03035990",
+        "tu": 0,
+        "den": 15,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:0303",
+    "bac6": "6:0303",
+    "bac8": "8:030359"
+   },
+   "dong6": [
+    {
+     "id": "bieu:030311",
+     "chu": "- - Cá hồi đỏ (Oncorhynchus nerka)"
+    },
+    {
+     "id": "bieu:030312",
+     "chu": "- - Cá hồi Thái Bình Dương khác (Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus)"
+    },
+    {
+     "id": "bieu:030313",
+     "chu": "- - Cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030314",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030319",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030323",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030324",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030325",
+     "chu": "- - Cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.)"
+    },
+    {
+     "id": "bieu:030326",
+     "chu": "- - Cá chình (Anguilla spp.)"
+    },
+    {
+     "id": "bieu:030329",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030331",
+     "chu": "- - Cá bơn lưỡi ngựa (Halibut) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)"
+    },
+    {
+     "id": "bieu:030332",
+     "chu": "- - Cá bơn sao (Pleuronectes platessa)"
+    },
+    {
+     "id": "bieu:030333",
+     "chu": "- - Cá bơn sole (Solea spp.)"
+    },
+    {
+     "id": "bieu:030334",
+     "chu": "- - Cá bơn turbot (Psetta maxima)"
+    },
+    {
+     "id": "bieu:030339",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030341",
+     "chu": "- - Cá ngừ vây dài (Thunnus alalunga)"
+    },
+    {
+     "id": "bieu:030342",
+     "chu": "- - Cá ngừ vây vàng (Thunnus albacares)"
+    },
+    {
+     "id": "bieu:030343",
+     "chu": "- - Cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"
+    },
+    {
+     "id": "bieu:030344",
+     "chu": "- - Cá ngừ mắt to (Thunnus obesus)"
+    },
+    {
+     "id": "bieu:030345",
+     "chu": "- - Cá ngừ vây xanh Đại Tây Dương và Thái Bình Dương (Thunnus thynnus, Thunnus orientalis):"
+    },
+    {
+     "id": "bieu:030346",
+     "chu": "- - Cá ngừ vây xanh phương Nam (Thunnus maccoyii)"
+    },
+    {
+     "id": "bieu:030349",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030351",
+     "chu": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"
+    },
+    {
+     "id": "bieu:030353",
+     "chu": "- - Cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus)"
+    },
+    {
+     "id": "bieu:030354",
+     "chu": "- - Cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus):"
+    },
+    {
+     "id": "bieu:030355",
+     "chu": "- - Cá nục gai và cá sòng (Trachurus spp.)"
+    },
+    {
+     "id": "bieu:030356",
+     "chu": "- - Cá giò (Rachycentron canadum)"
+    },
+    {
+     "id": "bieu:030357",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030359",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030363",
+     "chu": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"
+    },
+    {
+     "id": "bieu:030364",
+     "chu": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"
+    },
+    {
+     "id": "bieu:030365",
+     "chu": "- - Cá tuyết đen (Pollachius virens)"
+    },
+    {
+     "id": "bieu:030366",
+     "chu": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"
+    },
+    {
+     "id": "bieu:030367",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030368",
+     "chu": "- - Cá tuyết lam (Micromesistius poutassou, Micromesistius australis)"
+    },
+    {
+     "id": "bieu:030369",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030381",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030382",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030383",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030384",
+     "chu": "- - Cá vược (hoặc cá vược Châu Âu) (Dicentrarchus spp.)"
+    },
+    {
+     "id": "bieu:030389",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030391",
+     "chu": "- - Gan, sẹ và bọc trứng cá"
+    },
+    {
+     "id": "bieu:030392",
+     "chu": "- - Vây cá mập"
+    },
+    {
+     "id": "bieu:030399",
+     "chu": "- - Loại khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:03035910",
+     "chu": "- - - Cá bạc má (Rastrelliger kanagurta); cá bạc má đảo (Rastrelliger faughni)"
+    },
+    {
+     "id": "bieu:03035920",
+     "chu": "- - - Cá chim trắng (Pampus spp.)"
+    },
+    {
+     "id": "bieu:03035990",
+     "chu": "- - - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t03:0007",
+   "ten": "Cá mú đông lạnh nguyên con 500g-1kg",
+   "moTa": "Cá mú đông lạnh nguyên con 500g-1kg",
+   "chot": {
+    "ma": "03038911",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0303",
+      "trich": [
+       {
+        "id": "bieu:0303",
+        "cau": "Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá khác thuộc nhóm 03.04",
+        "nut": "bieu:0303",
+        "tu": 0,
+        "den": 80,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:030389",
+      "trich": [
+       {
+        "id": "bieu:030389",
+        "cau": "- - Loại khác",
+        "nut": "bieu:030389",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:03038911",
+      "trich": [
+       {
+        "id": "bieu:03038911",
+        "cau": "- - - - Cá mú",
+        "nut": "bieu:03038911",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:0303",
+    "bac6": "6:0303",
+    "bac8": "8:030389"
+   },
+   "dong6": [
+    {
+     "id": "bieu:030311",
+     "chu": "- - Cá hồi đỏ (Oncorhynchus nerka)"
+    },
+    {
+     "id": "bieu:030312",
+     "chu": "- - Cá hồi Thái Bình Dương khác (Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus)"
+    },
+    {
+     "id": "bieu:030313",
+     "chu": "- - Cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030314",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030319",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030323",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030324",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030325",
+     "chu": "- - Cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.)"
+    },
+    {
+     "id": "bieu:030326",
+     "chu": "- - Cá chình (Anguilla spp.)"
+    },
+    {
+     "id": "bieu:030329",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030331",
+     "chu": "- - Cá bơn lưỡi ngựa (Halibut) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)"
+    },
+    {
+     "id": "bieu:030332",
+     "chu": "- - Cá bơn sao (Pleuronectes platessa)"
+    },
+    {
+     "id": "bieu:030333",
+     "chu": "- - Cá bơn sole (Solea spp.)"
+    },
+    {
+     "id": "bieu:030334",
+     "chu": "- - Cá bơn turbot (Psetta maxima)"
+    },
+    {
+     "id": "bieu:030339",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030341",
+     "chu": "- - Cá ngừ vây dài (Thunnus alalunga)"
+    },
+    {
+     "id": "bieu:030342",
+     "chu": "- - Cá ngừ vây vàng (Thunnus albacares)"
+    },
+    {
+     "id": "bieu:030343",
+     "chu": "- - Cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"
+    },
+    {
+     "id": "bieu:030344",
+     "chu": "- - Cá ngừ mắt to (Thunnus obesus)"
+    },
+    {
+     "id": "bieu:030345",
+     "chu": "- - Cá ngừ vây xanh Đại Tây Dương và Thái Bình Dương (Thunnus thynnus, Thunnus orientalis):"
+    },
+    {
+     "id": "bieu:030346",
+     "chu": "- - Cá ngừ vây xanh phương Nam (Thunnus maccoyii)"
+    },
+    {
+     "id": "bieu:030349",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030351",
+     "chu": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"
+    },
+    {
+     "id": "bieu:030353",
+     "chu": "- - Cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus)"
+    },
+    {
+     "id": "bieu:030354",
+     "chu": "- - Cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus):"
+    },
+    {
+     "id": "bieu:030355",
+     "chu": "- - Cá nục gai và cá sòng (Trachurus spp.)"
+    },
+    {
+     "id": "bieu:030356",
+     "chu": "- - Cá giò (Rachycentron canadum)"
+    },
+    {
+     "id": "bieu:030357",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030359",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030363",
+     "chu": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"
+    },
+    {
+     "id": "bieu:030364",
+     "chu": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"
+    },
+    {
+     "id": "bieu:030365",
+     "chu": "- - Cá tuyết đen (Pollachius virens)"
+    },
+    {
+     "id": "bieu:030366",
+     "chu": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"
+    },
+    {
+     "id": "bieu:030367",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030368",
+     "chu": "- - Cá tuyết lam (Micromesistius poutassou, Micromesistius australis)"
+    },
+    {
+     "id": "bieu:030369",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030381",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030382",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030383",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030384",
+     "chu": "- - Cá vược (hoặc cá vược Châu Âu) (Dicentrarchus spp.)"
+    },
+    {
+     "id": "bieu:030389",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030391",
+     "chu": "- - Gan, sẹ và bọc trứng cá"
+    },
+    {
+     "id": "bieu:030392",
+     "chu": "- - Vây cá mập"
+    },
+    {
+     "id": "bieu:030399",
+     "chu": "- - Loại khác"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:0303891",
+     "chu": "- - - Cá biển:"
+    },
+    {
+     "id": "bieu:03038911",
+     "chu": "- - - - Cá mú"
+    },
+    {
+     "id": "bieu:03038913",
+     "chu": "- - - - Cá mối hoa (Trachinocephalus myops)"
+    },
+    {
+     "id": "bieu:03038914",
+     "chu": "- - - - Cá hố savalai (Lepturacanthus savala), cá đù Belanger (Johnius belangerii), cá đù Reeve (Chrysochir aureus) và cá đù mắt to (Pennahia anea)"
+    },
+    {
+     "id": "bieu:03038915",
+     "chu": "- - - - Cá nhụ Ấn Độ (Polynemus indicus)"
+    },
+    {
+     "id": "bieu:03038916",
+     "chu": "- - - - Cá sòng gió (Megalaspis cordyla), cá hiên chấm (Drepane punctata) và cá nhồng lớn (Sphyraena barracuda)"
+    },
+    {
+     "id": "bieu:03038917",
+     "chu": "- - - - Cá chim đen (Parastromatus niger)"
+    },
+    {
+     "id": "bieu:03038918",
+     "chu": "- - - - Cá hồng bạc (Lutjanus argentimaculatus)"
+    },
+    {
+     "id": "bieu:03038919",
+     "chu": "- - - - Loại khác"
+    },
+    {
+     "id": "bieu:0303892",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "id": "bieu:03038922",
+     "chu": "- - - - Cá đòng đong đầm lầy (Puntius chola)"
+    },
+    {
+     "id": "bieu:03038923",
+     "chu": "- - - - Cá măng biển (Chanos chanos) (SEN)"
+    },
+    {
+     "id": "bieu:03038924",
+     "chu": "- - - - Cá sạo bạc (Pomadasys argenteus)"
+    },
+    {
+     "id": "bieu:03038927",
+     "chu": "- - - - Cá mòi Hilsa (Tenualosa ilisha)"
+    },
+    {
+     "id": "bieu:03038928",
+     "chu": "- - - - Cá leo (Wallago attu) và cá tra dầu (Sperata seenghala)"
+    },
+    {
+     "id": "bieu:03038929",
+     "chu": "- - - - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t03:0000",
+   "ten": "Cá tra fillet đông lạnh (IQF) 150-200g/piece VN",
+   "moTa": "Cá tra fillet đông lạnh (IQF) 150-200g/piece VN",
+   "chot": {
+    "ma": "03046200",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0304",
+      "trich": [
+       {
+        "id": "bieu:0304",
+        "cau": "Phi-lê cá và các loại thịt cá khác (đã hoặc chưa xay, nghiền, băm), tươi, ướp lạnh hoặc đông lạnh",
+        "nut": "bieu:0304",
+        "tu": 0,
+        "den": 97,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:030462",
+      "trich": [
+       {
+        "id": "bieu:030462",
+        "cau": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)",
+        "nut": "bieu:030462",
+        "tu": 0,
+        "den": 75,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:03046200",
+      "trich": [
+       {
+        "id": "bieu:03046200",
+        "cau": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)",
+        "nut": "bieu:03046200",
+        "tu": 0,
+        "den": 75,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false,
+     "cach": "DONG_THUAN_TRONG_TAI_XAC_NHAN"
+    }
+   },
+   "goi": {
+    "bac4": "4:0304",
+    "bac6": "6:0304",
+    "bac8": "8:030462"
+   },
+   "dong6": [
+    {
+     "id": "bieu:030431",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030432",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030433",
+     "chu": "- - Cá rô sông Nile (Lates niloticus)"
+    },
+    {
+     "id": "bieu:030439",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030441",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030442",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030443",
+     "chu": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"
+    },
+    {
+     "id": "bieu:030444",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"
+    },
+    {
+     "id": "bieu:030445",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030446",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030447",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030448",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030449",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030451",
+     "chu": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"
+    },
+    {
+     "id": "bieu:030452",
+     "chu": "- - Cá hồi"
+    },
+    {
+     "id": "bieu:030453",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"
+    },
+    {
+     "id": "bieu:030454",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030455",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030456",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030457",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030459",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030461",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030462",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030463",
+     "chu": "- - Cá rô sông Nile (Lates niloticus)"
+    },
+    {
+     "id": "bieu:030469",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030471",
+     "chu": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"
+    },
+    {
+     "id": "bieu:030472",
+     "chu": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"
+    },
+    {
+     "id": "bieu:030473",
+     "chu": "- - Cá tuyết đen (Pollachius virens)"
+    },
+    {
+     "id": "bieu:030474",
+     "chu": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"
+    },
+    {
+     "id": "bieu:030475",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030479",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030481",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030482",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030483",
+     "chu": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"
+    },
+    {
+     "id": "bieu:030484",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030485",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030486",
+     "chu": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"
+    },
+    {
+     "id": "bieu:030487",
+     "chu": "- - Cá ngừ đại dương (thuộc giống Thunus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"
+    },
+    {
+     "id": "bieu:030488",
+     "chu": "- - Cá nhám góc, cá mập khác, cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030489",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030491",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030492",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030493",
+     "chu": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"
+    },
+    {
+     "id": "bieu:030494",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030495",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030496",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030497",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030499",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:03046200",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    }
+   ]
+  },
+  {
+   "id": "t03:0001",
+   "ten": "Cá basa fillet đông lạnh (skin-on) 1kg block",
+   "moTa": "Cá basa fillet đông lạnh (skin-on) 1kg block",
+   "chot": {
+    "ma": "03046200",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0304",
+      "trich": [
+       {
+        "id": "bieu:0304",
+        "cau": "Phi-lê cá và các loại thịt cá khác (đã hoặc chưa xay, nghiền, băm), tươi, ướp lạnh hoặc đông lạnh",
+        "nut": "bieu:0304",
+        "tu": 0,
+        "den": 97,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:030462",
+      "trich": [
+       {
+        "id": "bieu:030462",
+        "cau": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)",
+        "nut": "bieu:030462",
+        "tu": 0,
+        "den": 75,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:03046200",
+      "trich": [
+       {
+        "id": "bieu:03046200",
+        "cau": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)",
+        "nut": "bieu:03046200",
+        "tu": 0,
+        "den": 75,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false,
+     "cach": "DONG_THUAN_TRONG_TAI_XAC_NHAN"
+    }
+   },
+   "goi": {
+    "bac4": "4:0304",
+    "bac6": "6:0304",
+    "bac8": "8:030462"
+   },
+   "dong6": [
+    {
+     "id": "bieu:030431",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030432",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030433",
+     "chu": "- - Cá rô sông Nile (Lates niloticus)"
+    },
+    {
+     "id": "bieu:030439",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030441",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030442",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030443",
+     "chu": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"
+    },
+    {
+     "id": "bieu:030444",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"
+    },
+    {
+     "id": "bieu:030445",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030446",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030447",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030448",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030449",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030451",
+     "chu": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"
+    },
+    {
+     "id": "bieu:030452",
+     "chu": "- - Cá hồi"
+    },
+    {
+     "id": "bieu:030453",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"
+    },
+    {
+     "id": "bieu:030454",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030455",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030456",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030457",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030459",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030461",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030462",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030463",
+     "chu": "- - Cá rô sông Nile (Lates niloticus)"
+    },
+    {
+     "id": "bieu:030469",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030471",
+     "chu": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"
+    },
+    {
+     "id": "bieu:030472",
+     "chu": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"
+    },
+    {
+     "id": "bieu:030473",
+     "chu": "- - Cá tuyết đen (Pollachius virens)"
+    },
+    {
+     "id": "bieu:030474",
+     "chu": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"
+    },
+    {
+     "id": "bieu:030475",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030479",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030481",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030482",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030483",
+     "chu": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"
+    },
+    {
+     "id": "bieu:030484",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030485",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030486",
+     "chu": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"
+    },
+    {
+     "id": "bieu:030487",
+     "chu": "- - Cá ngừ đại dương (thuộc giống Thunus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"
+    },
+    {
+     "id": "bieu:030488",
+     "chu": "- - Cá nhám góc, cá mập khác, cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030489",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030491",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030492",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030493",
+     "chu": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"
+    },
+    {
+     "id": "bieu:030494",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030495",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030496",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030497",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030499",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:03046200",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    }
+   ]
+  },
+  {
+   "id": "t03:0009",
+   "ten": "Cá hồi (salmon) Atlantic fillet tươi sơ chế đông lạnh",
+   "moTa": "Cá hồi (salmon) Atlantic fillet tươi sơ chế đông lạnh",
+   "chot": {
+    "ma": "03048100",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0304",
+      "trich": [
+       {
+        "id": "bieu:0304",
+        "cau": "Phi-lê cá và các loại thịt cá khác (đã hoặc chưa xay, nghiền, băm), tươi, ướp lạnh hoặc đông lạnh",
+        "nut": "bieu:0304",
+        "tu": 0,
+        "den": 97,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:030481",
+      "trich": [
+       {
+        "id": "bieu:030481",
+        "cau": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)",
+        "nut": "bieu:030481",
+        "tu": 0,
+        "den": 257,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:03048100",
+      "trich": [
+       {
+        "id": "bieu:03048100",
+        "cau": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)",
+        "nut": "bieu:03048100",
+        "tu": 0,
+        "den": 257,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false,
+     "cach": "DONG_THUAN_TRONG_TAI_XAC_NHAN"
+    }
+   },
+   "goi": {
+    "bac4": "4:0304",
+    "bac6": "6:0304",
+    "bac8": "8:030481"
+   },
+   "dong6": [
+    {
+     "id": "bieu:030431",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030432",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030433",
+     "chu": "- - Cá rô sông Nile (Lates niloticus)"
+    },
+    {
+     "id": "bieu:030439",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030441",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030442",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030443",
+     "chu": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"
+    },
+    {
+     "id": "bieu:030444",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"
+    },
+    {
+     "id": "bieu:030445",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030446",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030447",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030448",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030449",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030451",
+     "chu": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"
+    },
+    {
+     "id": "bieu:030452",
+     "chu": "- - Cá hồi"
+    },
+    {
+     "id": "bieu:030453",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"
+    },
+    {
+     "id": "bieu:030454",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030455",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030456",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030457",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030459",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030461",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030462",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030463",
+     "chu": "- - Cá rô sông Nile (Lates niloticus)"
+    },
+    {
+     "id": "bieu:030469",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030471",
+     "chu": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"
+    },
+    {
+     "id": "bieu:030472",
+     "chu": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"
+    },
+    {
+     "id": "bieu:030473",
+     "chu": "- - Cá tuyết đen (Pollachius virens)"
+    },
+    {
+     "id": "bieu:030474",
+     "chu": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"
+    },
+    {
+     "id": "bieu:030475",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030479",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030481",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030482",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030483",
+     "chu": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"
+    },
+    {
+     "id": "bieu:030484",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030485",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030486",
+     "chu": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"
+    },
+    {
+     "id": "bieu:030487",
+     "chu": "- - Cá ngừ đại dương (thuộc giống Thunus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"
+    },
+    {
+     "id": "bieu:030488",
+     "chu": "- - Cá nhám góc, cá mập khác, cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030489",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030491",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030492",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030493",
+     "chu": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"
+    },
+    {
+     "id": "bieu:030494",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030495",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030496",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030497",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030499",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:03048100",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    }
+   ]
+  },
+  {
+   "id": "t03:0008",
+   "ten": "Cá bớp (cobia) đông lạnh fillet 200-300g",
+   "moTa": "Cá bớp (cobia) đông lạnh fillet 200-300g",
+   "chot": {
+    "ma": "03048990",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0304",
+      "trich": [
+       {
+        "id": "bieu:0304",
+        "cau": "Phi-lê cá và các loại thịt cá khác (đã hoặc chưa xay, nghiền, băm), tươi, ướp lạnh hoặc đông lạnh",
+        "nut": "bieu:0304",
+        "tu": 0,
+        "den": 97,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:030489",
+      "trich": [
+       {
+        "id": "bieu:030489",
+        "cau": "- - Loại khác",
+        "nut": "bieu:030489",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:03048990",
+      "trich": [
+       {
+        "id": "bieu:03048990",
+        "cau": "- - - Loại khác",
+        "nut": "bieu:03048990",
+        "tu": 0,
+        "den": 15,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false,
+     "cach": "DONG_THUAN_TRONG_TAI_XAC_NHAN"
+    }
+   },
+   "goi": {
+    "bac4": "4:0304",
+    "bac6": "6:0304",
+    "bac8": "8:030489"
+   },
+   "dong6": [
+    {
+     "id": "bieu:030431",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030432",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030433",
+     "chu": "- - Cá rô sông Nile (Lates niloticus)"
+    },
+    {
+     "id": "bieu:030439",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030441",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030442",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030443",
+     "chu": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"
+    },
+    {
+     "id": "bieu:030444",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"
+    },
+    {
+     "id": "bieu:030445",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030446",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030447",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030448",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030449",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030451",
+     "chu": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"
+    },
+    {
+     "id": "bieu:030452",
+     "chu": "- - Cá hồi"
+    },
+    {
+     "id": "bieu:030453",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae"
+    },
+    {
+     "id": "bieu:030454",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030455",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030456",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030457",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030459",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030461",
+     "chu": "- - Cá rô phi (Oreochromis spp.) (SEN)"
+    },
+    {
+     "id": "bieu:030462",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)"
+    },
+    {
+     "id": "bieu:030463",
+     "chu": "- - Cá rô sông Nile (Lates niloticus)"
+    },
+    {
+     "id": "bieu:030469",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030471",
+     "chu": "- - Cá tuyết (Gadus morhua, Gadus ogac, Gadus macrocephalus)"
+    },
+    {
+     "id": "bieu:030472",
+     "chu": "- - Cá tuyết chấm đen (Melanogrammus aeglefinus)"
+    },
+    {
+     "id": "bieu:030473",
+     "chu": "- - Cá tuyết đen (Pollachius virens)"
+    },
+    {
+     "id": "bieu:030474",
+     "chu": "- - Cá tuyết hake (Merluccius spp., Urophycis spp.)"
+    },
+    {
+     "id": "bieu:030475",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030479",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030481",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)"
+    },
+    {
+     "id": "bieu:030482",
+     "chu": "- - Cá hồi chấm (trout) (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache và Oncorhynchus chrysogaster)"
+    },
+    {
+     "id": "bieu:030483",
+     "chu": "- - Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae)"
+    },
+    {
+     "id": "bieu:030484",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030485",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030486",
+     "chu": "- - Cá trích nước lạnh (Clupea harengus, Clupea pallasii)"
+    },
+    {
+     "id": "bieu:030487",
+     "chu": "- - Cá ngừ đại dương (thuộc giống Thunus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis)"
+    },
+    {
+     "id": "bieu:030488",
+     "chu": "- - Cá nhám góc, cá mập khác, cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030489",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030491",
+     "chu": "- - Cá kiếm (Xiphias gladius)"
+    },
+    {
+     "id": "bieu:030492",
+     "chu": "- - Cá răng cưa (Dissostichus spp.)"
+    },
+    {
+     "id": "bieu:030493",
+     "chu": "- - Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.)"
+    },
+    {
+     "id": "bieu:030494",
+     "chu": "- - Cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030495",
+     "chu": "- - Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ cá Minh Thái (Alaska Pollock) (Theragra chalcogramma)"
+    },
+    {
+     "id": "bieu:030496",
+     "chu": "- - Cá nhám góc và cá mập khác"
+    },
+    {
+     "id": "bieu:030497",
+     "chu": "- - Cá đuối (Rajidae)"
+    },
+    {
+     "id": "bieu:030499",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:03048910",
+     "chu": "- - - Cá nục heo cờ (Coryphaena hippurus) (SEN)"
+    },
+    {
+     "id": "bieu:03048990",
+     "chu": "- - - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t03:0017",
+   "ten": "Cua đồng (rice field crab) tươi 100-150g",
+   "moTa": "Cua đồng (rice field crab) tươi 100-150g",
+   "chot": {
+    "ma": "03063392",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0306",
+      "trich": [
+       {
+        "id": "bieu:0306",
+        "cau": "Động vật giáp xác, đã hoặc chưa bóc mai, vỏ, sống, tươi, ướp lạnh, đông lạnh, khô, muối hoặc ngâm nước muối; động vật giáp xác hun khói, đã hoặc chưa bóc mai, vỏ, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói; động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước, đã hoặc chưa ướp lạnh, đông lạnh, khô, muối, hoặc ngâm nước muối",
+        "nut": "bieu:0306",
+        "tu": 0,
+        "den": 361,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:030633",
+      "trich": [
+       {
+        "id": "bieu:030633",
+        "cau": "- - Cua, ghẹ",
+        "nut": "bieu:030633",
+        "tu": 0,
+        "den": 12,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:03063392",
+      "trich": [
+       {
+        "id": "bieu:03063392",
+        "cau": "- - - - Tươi hoặc ướp lạnh",
+        "nut": "bieu:03063392",
+        "tu": 0,
+        "den": 26,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:0306",
+    "bac6": "6:0306",
+    "bac8": "8:030633"
+   },
+   "dong6": [
+    {
+     "id": "bieu:030611",
+     "chu": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"
+    },
+    {
+     "id": "bieu:030612",
+     "chu": "- - Tôm hùm (Homarus spp.):"
+    },
+    {
+     "id": "bieu:030614",
+     "chu": "- - Cua, ghẹ:"
+    },
+    {
+     "id": "bieu:030615",
+     "chu": "- - Tôm hùm Na Uy (Nephrops norvegicus)"
+    },
+    {
+     "id": "bieu:030616",
+     "chu": "- - Tôm shrimps và tôm prawn nước lạnh (Pandalus spp., Crangon crangon)"
+    },
+    {
+     "id": "bieu:030617",
+     "chu": "- - Tôm shrimps và tôm prawn khác:"
+    },
+    {
+     "id": "bieu:030619",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030631",
+     "chu": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"
+    },
+    {
+     "id": "bieu:030632",
+     "chu": "- - Tôm hùm (Homarus spp.):"
+    },
+    {
+     "id": "bieu:030633",
+     "chu": "- - Cua, ghẹ:"
+    },
+    {
+     "id": "bieu:030634",
+     "chu": "- - Tôm hùm Na Uy (Nephrops norvegicus)"
+    },
+    {
+     "id": "bieu:030635",
+     "chu": "- - Tôm shrimps và tôm prawn nước lạnh (Pandalus spp., Crangon crangon):"
+    },
+    {
+     "id": "bieu:030636",
+     "chu": "- - Tôm shrimps và tôm prawn khác:"
+    },
+    {
+     "id": "bieu:030639",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030691",
+     "chu": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"
+    },
+    {
+     "id": "bieu:030692",
+     "chu": "- - Tôm hùm (Homarus spp.):"
+    },
+    {
+     "id": "bieu:030693",
+     "chu": "- - Cua, ghẹ:"
+    },
+    {
+     "id": "bieu:030694",
+     "chu": "- - Tôm hùm Na Uy (Nephrops norvegicus):"
+    },
+    {
+     "id": "bieu:030695",
+     "chu": "- - Tôm shrimps và tôm prawn:"
+    },
+    {
+     "id": "bieu:030699",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:0306331",
+     "chu": "- - - Ghẹ xanh/ghẹ xanh Đại Tây Dương (Callinectes spp.) và cua tuyết (thuộc họ Oregoniidae):"
+    },
+    {
+     "id": "bieu:03063311",
+     "chu": "- - - - Sống"
+    },
+    {
+     "id": "bieu:03063312",
+     "chu": "- - - - Tươi hoặc ướp lạnh"
+    },
+    {
+     "id": "bieu:0306339",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "id": "bieu:03063391",
+     "chu": "- - - - Sống"
+    },
+    {
+     "id": "bieu:03063392",
+     "chu": "- - - - Tươi hoặc ướp lạnh"
+    }
+   ]
+  },
+  {
+   "id": "t03:0016",
+   "ten": "Tôm đất (banana shrimp) tươi 50-60 con/kg",
+   "moTa": "Tôm đất (banana shrimp) tươi 50-60 con/kg",
+   "chot": {
+    "ma": "03063639",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:0306",
+      "trich": [
+       {
+        "id": "bieu:0306",
+        "cau": "Động vật giáp xác, đã hoặc chưa bóc mai, vỏ, sống, tươi, ướp lạnh, đông lạnh, khô, muối hoặc ngâm nước muối; động vật giáp xác hun khói, đã hoặc chưa bóc mai, vỏ, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói; động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước, đã hoặc chưa ướp lạnh, đông lạnh, khô, muối, hoặc ngâm nước muối",
+        "nut": "bieu:0306",
+        "tu": 0,
+        "den": 361,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:030636",
+      "trich": [
+       {
+        "id": "bieu:030636",
+        "cau": "- - Tôm shrimps và tôm prawn khác",
+        "nut": "bieu:030636",
+        "tu": 0,
+        "den": 33,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:03063639",
+      "trich": [
+       {
+        "id": "bieu:03063639",
+        "cau": "- - - - Loại khác",
+        "nut": "bieu:03063639",
+        "tu": 0,
+        "den": 17,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-hydrogen-high",
+     "B": "gemini-4-hydrogen-tiered-xhigh",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "caCai": true,
+   "goi": {
+    "bac4": "4:0306",
+    "bac6": "6:0306",
+    "bac8": "8:030636"
+   },
+   "dong6": [
+    {
+     "id": "bieu:030611",
+     "chu": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"
+    },
+    {
+     "id": "bieu:030612",
+     "chu": "- - Tôm hùm (Homarus spp.):"
+    },
+    {
+     "id": "bieu:030614",
+     "chu": "- - Cua, ghẹ:"
+    },
+    {
+     "id": "bieu:030615",
+     "chu": "- - Tôm hùm Na Uy (Nephrops norvegicus)"
+    },
+    {
+     "id": "bieu:030616",
+     "chu": "- - Tôm shrimps và tôm prawn nước lạnh (Pandalus spp., Crangon crangon)"
+    },
+    {
+     "id": "bieu:030617",
+     "chu": "- - Tôm shrimps và tôm prawn khác:"
+    },
+    {
+     "id": "bieu:030619",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:030631",
+     "chu": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"
+    },
+    {
+     "id": "bieu:030632",
+     "chu": "- - Tôm hùm (Homarus spp.):"
+    },
+    {
+     "id": "bieu:030633",
+     "chu": "- - Cua, ghẹ:"
+    },
+    {
+     "id": "bieu:030634",
+     "chu": "- - Tôm hùm Na Uy (Nephrops norvegicus)"
+    },
+    {
+     "id": "bieu:030635",
+     "chu": "- - Tôm shrimps và tôm prawn nước lạnh (Pandalus spp., Crangon crangon):"
+    },
+    {
+     "id": "bieu:030636",
+     "chu": "- - Tôm shrimps và tôm prawn khác:"
+    },
+    {
+     "id": "bieu:030639",
+     "chu": "- - Loại khác:"
+    },
+    {
+     "id": "bieu:030691",
+     "chu": "- - Tôm hùm đá và các loại tôm biển khác (Palinurus spp., Panulirus spp., Jasus spp.):"
+    },
+    {
+     "id": "bieu:030692",
+     "chu": "- - Tôm hùm (Homarus spp.):"
+    },
+    {
+     "id": "bieu:030693",
+     "chu": "- - Cua, ghẹ:"
+    },
+    {
+     "id": "bieu:030694",
+     "chu": "- - Tôm hùm Na Uy (Nephrops norvegicus):"
+    },
+    {
+     "id": "bieu:030695",
+     "chu": "- - Tôm shrimps và tôm prawn:"
+    },
+    {
+     "id": "bieu:030699",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:0306361",
+     "chu": "- - - Để nhân giống:"
+    },
+    {
+     "id": "bieu:03063611",
+     "chu": "- - - - Tôm sú (Penaeus monodon) (SEN)"
+    },
+    {
+     "id": "bieu:03063612",
+     "chu": "- - - - Tôm thẻ chân trắng (Litopenaeus vannamei) (SEN)"
+    },
+    {
+     "id": "bieu:03063613",
+     "chu": "- - - - Tôm càng xanh (Macrobrachium rosenbergii) (SEN)"
+    },
+    {
+     "id": "bieu:03063619",
+     "chu": "- - - - Loại khác (SEN)"
+    },
+    {
+     "id": "bieu:0306362",
+     "chu": "- - - Loại khác, sống:"
+    },
+    {
+     "id": "bieu:03063621",
+     "chu": "- - - - Tôm sú (Penaeus monodon)"
+    },
+    {
+     "id": "bieu:03063622",
+     "chu": "- - - - Tôm thẻ chân trắng (Litopenaeus vannamei)"
+    },
+    {
+     "id": "bieu:03063623",
+     "chu": "- - - - Tôm càng xanh (Macrobrachium rosenbergii)"
+    },
+    {
+     "id": "bieu:03063629",
+     "chu": "- - - - Loại khác"
+    },
+    {
+     "id": "bieu:0306363",
+     "chu": "- - - Tươi hoặc ướp lạnh:"
+    },
+    {
+     "id": "bieu:03063631",
+     "chu": "- - - - Tôm sú (Penaeus monodon)"
+    },
+    {
+     "id": "bieu:03063632",
+     "chu": "- - - - Tôm thẻ chân trắng (Litopenaeus vannamei)"
+    },
+    {
+     "id": "bieu:03063633",
+     "chu": "- - - - Tôm càng xanh (Macrobrachium rosenbergii)"
+    },
+    {
+     "id": "bieu:03063639",
+     "chu": "- - - - Loại khác"
+    }
+   ]
+  }
+ ],
+ "goi": {
+  "4:0303": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:0303",
+     "chu": "Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá khác thuộc nhóm 03.04"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "chuong:03:kq:13",
+       "nguyenVan": "(c) Phế liệu của cá và trứng cá không làm thực phẩm (ví dụ: trứng cá tuyết muối dùng làm mồi câu) (nhóm 05.11)."
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "nguyenVan": "(d) Bột mịn, bột thô và viên làm từ cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, không thích hợp dùng làm thức ăn cho người (nhóm 23.01)."
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0303:ct:1",
+       "nguyenVan": "Nội dung Chú giải nhóm 03.02 áp dụng, một cách tương tự, cho các sản phẩm của nhóm này với những sửa đổi chi tiết thích hợp.\n***"
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 2,
+    "CHU_GIAI_CHUONG": 16,
+    "NHAC_TOI": 2,
+    "DUOC_NHAC": 2,
+    "CHU_GIAI_PHAN_NHOM": 1,
+    "SEN": 4,
+    "WCO": 2
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:03",
+     "nhom": [
+      "bieu:0303"
+     ],
+     "cau": {
+      "chuong:03:cg:1": "1. Chương này không bao gồm:",
+      "chuong:03:cg:1:a": "(a) Động vật có vú thuộc nhóm 01.06;",
+      "chuong:03:cg:1:b": "(b) Thịt của động vật có vú thuộc nhóm 01.06 (nhóm 02.08 hoặc 02.10);",
+      "chuong:03:cg:1:c": "(c) Cá (kể cả gan, sẹ và bọc trứng cá) hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, đã chết và không thích hợp dùng làm thức ăn cho người hoặc vì lý do chủng loại hoặc vì trạng thái của chúng (Chương 5); các loại bột mịn, bột thô hoặc viên làm từ cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, không thích hợp dùng làm thức ăn cho người (nhóm 23.01); hoặc",
+      "chuong:03:cg:1:d": "(d) Trứng cá tầm muối hoặc các sản phẩm thay thế trứng cá tầm muối từ trứng cá (nhóm 16.04)."
+     }
+    }
+   ],
+   "kichThuoc": 3998
+  },
+  "6:0303": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 0303",
+   "nut": "bieu:0303",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0303"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:03031",
+     "chu": "- Cá hồi, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:",
+     "en": "Salmonidae, excluding edible fish offal of subheadings 0303.91 to 0303.99:",
+     "dieuKien": [
+      "Cá hoặc phụ phẩm cá đông lạnh có đúng là \"Cá hồi, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 030… [nghĩa thường, luật không định nghĩa]",
+      "Sản phẩm có phải là phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99 không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03032",
+     "chu": "- Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá lóc hoặc cá chuối) (Channa spp.), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:",
+     "en": "Tilapias (Oreochromis spp.), catfish (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), carp (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), eels (Anguilla spp.), Nile perch (Lates niloticus) and snakeheads (Channa spp.), excluding edible fish offal of subheadings 0303.91 to 0303.99:",
+     "dieuKien": [
+      "Cá hoặc phụ phẩm cá đông lạnh có đúng là \"Cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Claria… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03033",
+     "chu": "- Cá bơn (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae và Citharidae), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:",
+     "en": "Flat fish (Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae and Citharidae), excluding edible fish offal of subheadings 0303.91 to 0303.99:"
+    },
+    {
+     "id": "bieu:03034",
+     "chu": "- Cá ngừ đại dương (thuộc giống Thunus), cá ngừ vằn (cá ngừ sọc dưa) (Katsuwonus pelamis), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:",
+     "en": "Tunas (of the genus Thunnus), skipjack tuna (stripe-bellied bonito) (Katsuwonus pelamis), excluding edible fish offal of subheadings 0303.91 to 0303.99:"
+    },
+    {
+     "id": "bieu:03035",
+     "chu": "- Cá trích nước lạnh (Clupea harengus, Clupea pallasii), cá cơm (cá trỏng) (Engraulis spp.), cá trích dầu (Sardina pilchardus, Sardinops spp.), cá trích xương (Sardinella spp.), cá trích kê hoặc cá trích cơm (Sprattus sprattus), cá nục hoa (Scomber scombrus, Scomber australasicus, Scomber japonicus), cá bạc má (Rastrelliger spp.), cá thu (Scomberomorus spp.), cá nục gai và cá sòng (Trachurus spp.), cá khế jacks, cá khế crevalles (Caranx spp.), cá giò (Rachycentron canadum), cá chim trắng (Pampus spp.), cá thu đao (Cololabis saira), cá nục (Decapterus spp.), cá trứng (Mallotus villosus), cá kiếm (Xiphias gladius), cá ngừ chấm (Euthynnus affinis), cá ngừ ba chấm (Sarda spp.), cá cờ marlin, cá cờ lá (sailfishes), cá cờ spearfish (Istiophoridae), trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:",
+     "en": "Herrings (Clupea harengus, Clupea pallasii), anchovies (Engraulis spp.), sardines (Sardina pilchardus, Sardinops spp.), sardinella (Sardinella spp.), brisling or sprats (Sprattus sprattus), mackerel (Scomber scombrus, Scomber australasicus, Scomber japonicus), Indian mackerels (Rastrelliger spp.), seerfishes (Scomberomorus spp.), jack and horse mackerel (Trachurus spp.), jacks, crevalles (Caranx spp.), cobia (Rachycentron canadum), silver pomfrets (Pampus spp.), Pacific saury (Cololabis saira), scads (Decapterus spp.), capelin (Mallotus villosus), swordfish (Xiphias gladius), Kawakawa (Euthynnus affinis), bonitos (Sarda spp.), marlins, sailfishes, spearfish (Istiophoridae), excluding edible fish offal of subheadings 0303.91 to 0303.99:"
+    },
+    {
+     "id": "bieu:03036",
+     "chu": "- Cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:",
+     "en": "Fish of the families Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae and Muraenolepididae, excluding edible fish offal of subheadings 0303.91 to 0303.99:"
+    },
+    {
+     "id": "bieu:03038",
+     "chu": "- Loại cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:",
+     "en": "Other fish, excluding edible fish offal of subheadings 0303.91 to 0303.99:"
+    },
+    {
+     "id": "bieu:03039",
+     "chu": "- Gan, sẹ và bọc trứng cá, vây, đầu, đuôi, bong bóng và các phụ phẩm ăn được sau giết mổ khác của cá:",
+     "en": "Livers, roes, milt, fish fins, heads, tails, maws and other edible fish offal:"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 2,
+    "CHU_GIAI_CHUONG": 21,
+    "LOAI_TRU_RA": 3,
+    "NHAC_TOI": 2,
+    "DUOC_NHAC": 2,
+    "CHU_GIAI_NHOM": 1,
+    "CHU_GIAI_PHAN_NHOM": 1,
+    "SEN": 4,
+    "WCO": 2
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:03038",
+      "bieu:03031"
+     ],
+     "theo": "bieu:03038#1",
+     "chu": "- Loại cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"
+    },
+    {
+     "cap": [
+      "bieu:03038",
+      "bieu:03032"
+     ],
+     "theo": "bieu:03038#1",
+     "chu": "- Loại cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"
+    },
+    {
+     "cap": [
+      "bieu:03038",
+      "bieu:03033"
+     ],
+     "theo": "bieu:03038#1",
+     "chu": "- Loại cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"
+    },
+    {
+     "cap": [
+      "bieu:03038",
+      "bieu:03034"
+     ],
+     "theo": "bieu:03038#1",
+     "chu": "- Loại cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"
+    },
+    {
+     "cap": [
+      "bieu:03038",
+      "bieu:03035"
+     ],
+     "theo": "bieu:03038#1",
+     "chu": "- Loại cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"
+    },
+    {
+     "cap": [
+      "bieu:03038",
+      "bieu:03036"
+     ],
+     "theo": "bieu:03038#1",
+     "chu": "- Loại cá khác, trừ các phụ phẩm ăn được sau giết mổ của cá thuộc các phân nhóm từ 0303.91 đến 0303.99:"
+    }
+   ],
+   "dieuKienConLai": 17,
+   "kichThuoc": 8128
+  },
+  "8:030359": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 030359",
+   "nut": "bieu:030359",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0303",
+    "bieu:03035",
+    "bieu:030359"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:03035910",
+     "chu": "- - - Cá bạc má (Rastrelliger kanagurta); cá bạc má đảo (Rastrelliger faughni)",
+     "dieuKien": [
+      "Cá hoặc phụ phẩm cá đông lạnh có đúng là \"Cá bạc má (Rastrelliger kanagurta); cá bạc má đảo (Rastrelliger faughni)\" khôn… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03035920",
+     "chu": "- - - Cá chim trắng (Pampus spp.)",
+     "dieuKien": [
+      "Cá hoặc phụ phẩm cá đông lạnh có đúng là \"Cá chim trắng (Pampus spp.)\" không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03035990",
+     "chu": "- - - Loại khác",
+     "dieuKien": [
+      "Sản phẩm có thuộc nhánh \"Cá bạc má (Rastrelliger kanagurta); cá bạc má đảo (Rastrelliger faughni)\" (03035910) không? [nghĩa thường, luật không định nghĩa]",
+      "Sản phẩm có thuộc nhánh \"Cá chim trắng (Pampus spp.)\" (03035920) không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 3
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0303:ct:1",
+       "cauDau": ""
+      }
+     ]
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:03035990",
+      "bieu:03035910"
+     ],
+     "theo": "bieu:03035990#1",
+     "chu": "- - - Loại khác"
+    },
+    {
+     "cap": [
+      "bieu:03035990",
+      "bieu:03035920"
+     ],
+     "theo": "bieu:03035990#1",
+     "chu": "- - - Loại khác"
+    }
+   ],
+   "kichThuoc": 3447
+  },
+  "8:030389": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 030389",
+   "nut": "bieu:030389",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0303",
+    "bieu:03038",
+    "bieu:030389"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:0303891",
+     "chu": "- - - Cá biển:",
+     "en": "Marine fish:",
+     "dieuKien": [
+      "Cá hoặc phụ phẩm cá đông lạnh có đúng là \"Cá biển\" không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:0303892",
+     "chu": "- - - Loại khác:",
+     "en": "Other:",
+     "dieuKien": [
+      "Sản phẩm có thuộc nhánh \"Cá biển\" (0303891) không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 3
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0303:ct:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:03038923:1",
+       "cauDau": ""
+      }
+     ]
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:0303892",
+      "bieu:0303891"
+     ],
+     "theo": "bieu:0303892#1",
+     "chu": "- - - Loại khác:"
+    }
+   ],
+   "kichThuoc": 2863
+  },
+  "4:0304": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:0304",
+     "chu": "Phi-lê cá và các loại thịt cá khác (đã hoặc chưa xay, nghiền, băm), tươi, ướp lạnh hoặc đông lạnh"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "chuong:03:kq:13",
+       "nguyenVan": "(c) Phế liệu của cá và trứng cá không làm thực phẩm (ví dụ: trứng cá tuyết muối dùng làm mồi câu) (nhóm 05.11)."
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "nguyenVan": "(d) Bột mịn, bột thô và viên làm từ cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, không thích hợp dùng làm thức ăn cho người (nhóm 23.01)."
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0302:ct:1",
+       "nguyenVan": "Nhóm này gồm cá, tươi hoặc ướp lạnh, có thể nguyên con, bỏ đầu, moi ruột hoặc cắt khúc còn xương hoặc sụn. Tuy nhiên, nhóm này không bao gồm phi-lê cá và thịt cá khác thuộc nhóm 03.04. Cá có thể được đóng gói với muối hoặc đá hoặc tưới nước muối để bảo quản tạm thời trong lúc vận chuyển."
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 10,
+     "muc": [
+      {
+       "id": "nhom:0304:ct:1",
+       "nguyenVan": "Nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:0304:ct:2",
+       "nguyenVan": "(1) Phi-lê cá."
+      },
+      {
+       "id": "nhom:0304:ct:3",
+       "nguyenVan": "Theo mục đích của nhóm này thuật ngữ phi-lê cá có nghĩa là những dải thịt được cắt dọc hai bên theo xương sống của con cá và tạo thành bên phải hoặc bên trái của con cá đến mức mà đầu, ruột, vây (lưng, hậu môn, đuôi, bụng, ngực) và xương (cột sống hoặc xương lưng chính, xương bụng hoặc sườn, xương mang hoặc xương bàn đạp...) đã được loại bỏ ra và hai bên không dính nhau, ví dụ như không còn dính ở phần lưng hoặc bụng."
+      },
+      {
+       "id": "nhom:0304:ct:4",
+       "nguyenVan": "Da cá vẫn còn trên miếng phi-lê không ảnh hưởng đến việc phân loại các sản phẩm này vì cũng có khi phải để lại da cho miếng phi-lê chắc hoặc dễ thái lát sau này. Tương tự, việc phân loại cũng không bị ảnh hưởng nếu miếng phi-lê còn có xương dăm hoặc xương rất nhỏ chưa được loại bỏ hết."
+      },
+      {
+       "id": "nhom:0304:ct:5",
+       "nguyenVan": "Phi-lê cá cắt thành miếng nhỏ cũng được phân loại như phi-lê trong nhóm này."
+      },
+      {
+       "id": "nhom:0304:ct:7",
+       "nguyenVan": "(2) Tất cả các loại thịt cá khác (đã hoặc chưa xay, nghiền) tức là thịt cá mà đã được loại bỏ xương. Như trong trường hợp phi-lê cá, sự có mặt của xương rất nhỏ có thể chưa được loại bỏ hoàn toàn cũng không thay đổi việc phân loại thịt cá.\n***"
+      },
+      {
+       "id": "nhom:0304:ct:8",
+       "nguyenVan": "Nhóm này bao gồm phi-lê cá và tất cả thịt cá khác (đã hoặc chưa xay, nghiền) chỉ ở các dạng sau:"
+      },
+      {
+       "id": "nhom:0304:ct:9",
+       "nguyenVan": "(i) Tươi hoặc ướp lạnh, có hoặc không đóng gói với muối hoặc đá lạnh hoặc tưới nước muối để bảo quản tạm thời trong khi vận chuyển."
+      },
+      {
+       "id": "nhom:0304:ct:10",
+       "nguyenVan": "(ii) Đông lạnh, thường dưới dạng khối đông lạnh."
+      },
+      {
+       "id": "nhom:0304:ct:11",
+       "nguyenVan": "Phi-lê cá và thịt cá khác (đã hoặc chưa xay, nghiền) được ướp với ít đường hoặc được đóng gói với ít lá nguyệt quế thơm cũng thuộc nhóm này."
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 2,
+    "CHU_GIAI_CHUONG": 16,
+    "NHAC_TOI": 1,
+    "DUOC_NHAC": 5,
+    "SEN": 2
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:03",
+     "nhom": [
+      "bieu:0304"
+     ],
+     "cau": {
+      "chuong:03:cg:1": "1. Chương này không bao gồm:",
+      "chuong:03:cg:1:a": "(a) Động vật có vú thuộc nhóm 01.06;",
+      "chuong:03:cg:1:b": "(b) Thịt của động vật có vú thuộc nhóm 01.06 (nhóm 02.08 hoặc 02.10);",
+      "chuong:03:cg:1:c": "(c) Cá (kể cả gan, sẹ và bọc trứng cá) hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, đã chết và không thích hợp dùng làm thức ăn cho người hoặc vì lý do chủng loại hoặc vì trạng thái của chúng (Chương 5); các loại bột mịn, bột thô hoặc viên làm từ cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, không thích hợp dùng làm thức ăn cho người (nhóm 23.01); hoặc",
+      "chuong:03:cg:1:d": "(d) Trứng cá tầm muối hoặc các sản phẩm thay thế trứng cá tầm muối từ trứng cá (nhóm 16.04)."
+     }
+    },
+    {
+     "goc": "nhom:0304",
+     "nhom": [
+      "bieu:0304"
+     ],
+     "cau": {
+      "nhom:0304:ct:6": "Phi-lê cá đã chín, và phi-lê chỉ bao bột hoặc bao vụn bánh mì, có hoặc không đông lạnh, được phân loại vào nhóm 16.04."
+     }
+    }
+   ],
+   "kichThuoc": 6836
+  },
+  "6:0304": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 0304",
+   "nut": "bieu:0304",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0304"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:03043",
+     "chu": "- Phi-lê cá tươi hoặc ướp lạnh của cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.):",
+     "en": "Fresh or chilled fillets of tilapias (Oreochromis spp.), catfish (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), carp (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), eels (Anguilla spp.), Nile perch (Lates niloticus) and snakeheads (Channa spp.):",
+     "dieuKien": [
+      "Sản phẩm phi-lê hoặc thịt cá có đúng là \"Phi-lê cá tươi hoặc ướp lạnh của cá rô phi (Oreochromis spp.), cá da trơn (Pang… [định nghĩa: nhom:0304:ct:3#1]"
+     ]
+    },
+    {
+     "id": "bieu:03044",
+     "chu": "- Phi-lê cá tươi hoặc ướp lạnh của các loại cá khác:",
+     "en": "Fresh or chilled fillets of other fish:",
+     "dieuKien": [
+      "Sản phẩm có phải là phi-lê cá ở trạng thái tươi hoặc ướp lạnh không? [định nghĩa: nhom:0304:ct:3#1]",
+      "Phi-lê cá có thuộc nhóm loài nêu tại nhánh \"Phi-lê cá tươi hoặc ướp lạnh của cá rô phi (Oreochromis spp.), cá da trơn (P… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03045",
+     "chu": "- Loại khác, tươi hoặc ướp lạnh:",
+     "en": "Other, fresh or chilled:",
+     "dieuKien": [
+      "Sản phẩm có phải là thịt cá khác (không phải phi-lê cá) ở trạng thái tươi hoặc ướp lạnh không? [định nghĩa: nhom:0304:ct:7#1]",
+      "Sản phẩm có thuộc nhánh \"Phi-lê cá tươi hoặc ướp lạnh của cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silu… [nghĩa thường, luật không định nghĩa]",
+      "Sản phẩm có thuộc nhánh \"Phi-lê cá tươi hoặc ướp lạnh của các loại cá khác\" (03044) không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03046",
+     "chu": "- Phi-lê đông lạnh của cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), cá chép (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), cá chình (Anguilla spp.), cá rô sông Nile (Lates niloticus) và cá quả (cá chuối hoặc cá lóc) (Channa spp.):",
+     "en": "Frozen fillets of tilapias (Oreochromis spp.), catfish (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), carp (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp.), eels (Anguilla spp.), Nile perch (Lates niloticus) and snakeheads (Channa spp.):",
+     "dieuKien": [
+      "Sản phẩm phi-lê hoặc thịt cá có đúng là \"Phi-lê đông lạnh của cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp., … [định nghĩa: nhom:0304:ct:3#1]"
+     ]
+    },
+    {
+     "id": "bieu:03047",
+     "chu": "- Phi-lê đông lạnh của cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae và Muraenolepididae:",
+     "en": "Frozen fillets of fish of the families Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae and Muraenolepididae:",
+     "dieuKien": [
+      "Sản phẩm phi-lê hoặc thịt cá có đúng là \"Phi-lê đông lạnh của cá thuộc các họ Bregmacerotidae, Euclichthyidae, Gadidae, … [định nghĩa: nhom:0304:ct:3#1]"
+     ]
+    },
+    {
+     "id": "bieu:03048",
+     "chu": "- Phi-lê đông lạnh của các loại cá khác:",
+     "en": "Frozen fillets of other fish:",
+     "dieuKien": [
+      "Sản phẩm có phải là phi-lê cá ở trạng thái đông lạnh không? [định nghĩa: nhom:0304:ct:3#1]",
+      "Phi-lê cá có thuộc nhóm loài nêu tại nhánh \"Phi-lê đông lạnh của cá rô phi (Oreochromis spp.), cá da trơn (Pangasius spp… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03049",
+     "chu": "- Loại khác, đông lạnh:"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 2,
+    "CHU_GIAI_CHUONG": 21,
+    "LOAI_TRU_VAO": 1,
+    "NHAC_TOI": 1,
+    "DUOC_NHAC": 5,
+    "CHU_GIAI_NHOM": 11,
+    "SEN": 2
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "dmh:0304:1",
+     "van": "Chú giải nhóm 03.04 quy định phi-lê cá cắt thành miếng nhỏ vẫn phân loại như phi-lê (0304.3/4/6/7/8), trong khi thịt cá khác đã loại bỏ xương (đã hoặc chưa xay,…",
+     "luat": [
+      "nhom:0304:ct:3#1",
+      "nhom:0304:ct:5#1",
+      "nhom:0304:ct:7#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Sản phẩm là miếng thịt cắt trực tiếp từ dải phi-lê nguyên vẹn (giữ nguyên thớ thịt phi-lê tự nhiên) hay là mảnh vụn lọc xương, thịt xay/nghiền hoặc khối thịt ép lại rồi cắt miếng?"
+    },
+    {
+     "id": "dmh:0304:3",
+     "van": "Chú giải nhóm 03.04 yêu cầu phi-lê phải có hai bên không dính nhau (lưng hoặc bụng) và đã loại bỏ xương chính, chỉ chấp nhận còn xương dăm hoặc xương rất nhỏ ch…",
+     "luat": [
+      "nhom:0304:ct:3#1",
+      "nhom:0304:ct:4#1",
+      "nhom:0304:ct:4#2",
+      "nhom:0304:ct:7#2"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Hai bên miếng thịt cá đã tách rời hoàn toàn hay còn dính da/thịt ở lưng hoặc bụng (dạng xẻ bướm), và đã rút sạch xương sống/xương sườn chưa hay vẫn còn xương sườn (kích cỡ xương còn lại thế nào)?"
+    }
+   ],
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:03044",
+      "bieu:03043"
+     ],
+     "theo": "bieu:03044#1",
+     "chu": "- Phi-lê cá tươi hoặc ướp lạnh của các loại cá khác:"
+    },
+    {
+     "cap": [
+      "bieu:03045",
+      "bieu:03043"
+     ],
+     "theo": "bieu:03045#1",
+     "chu": "- Loại khác, tươi hoặc ướp lạnh:"
+    },
+    {
+     "cap": [
+      "bieu:03045",
+      "bieu:03044"
+     ],
+     "theo": "bieu:03045#1",
+     "chu": "- Loại khác, tươi hoặc ướp lạnh:"
+    },
+    {
+     "cap": [
+      "bieu:03048",
+      "bieu:03046"
+     ],
+     "theo": "bieu:03048#1",
+     "chu": "- Phi-lê đông lạnh của các loại cá khác:"
+    },
+    {
+     "cap": [
+      "bieu:03048",
+      "bieu:03047"
+     ],
+     "theo": "bieu:03048#1",
+     "chu": "- Phi-lê đông lạnh của các loại cá khác:"
+    },
+    {
+     "cap": [
+      "bieu:03049",
+      "bieu:03046"
+     ],
+     "theo": "bieu:03049#1",
+     "chu": "- Loại khác, đông lạnh:"
+    },
+    {
+     "cap": [
+      "bieu:03049",
+      "bieu:03047"
+     ],
+     "theo": "bieu:03049#1",
+     "chu": "- Loại khác, đông lạnh:"
+    },
+    {
+     "cap": [
+      "bieu:03049",
+      "bieu:03048"
+     ],
+     "theo": "bieu:03049#1",
+     "chu": "- Loại khác, đông lạnh:"
+    }
+   ],
+   "dieuKienConLai": 5,
+   "kichThuoc": 8174
+  },
+  "8:030462": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 030462",
+   "nut": "bieu:030462",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0304",
+    "bieu:03046",
+    "bieu:030462"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:03046200",
+     "chu": "- - Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)",
+     "en": "Fish fillets; frozen, catfish (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)",
+     "dieuKien": [
+      "Sản phẩm phi-lê hoặc thịt cá có đúng là \"Cá da trơn (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)\" không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0302:ct:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 11,
+     "muc": [
+      {
+       "id": "nhom:0304:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:7",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:10",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:11",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 1
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "kichThuoc": 3146
+  },
+  "8:030481": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 030481",
+   "nut": "bieu:030481",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0304",
+    "bieu:03048",
+    "bieu:030481"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:03048100",
+     "chu": "- - Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou và Oncorhynchus rhodurus), cá hồi Đại Tây Dương (Salmo salar) và cá hồi sông Đa-nuýp (Hucho hucho)",
+     "en": "Fish fillets; frozen, salmon, Pacific (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou, Oncorhynchus rhodurus), Atlantic (Salmo salar), and Danube (Hucho hucho)",
+     "dieuKien": [
+      "Sản phẩm phi-lê hoặc thịt cá có đúng là \"Cá hồi Thái Bình Dương (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchu… [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0302:ct:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 11,
+     "muc": [
+      {
+       "id": "nhom:0304:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:7",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:10",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:11",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 1
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "kichThuoc": 3509
+  },
+  "8:030489": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 030489",
+   "nut": "bieu:030489",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0304",
+    "bieu:03048",
+    "bieu:030489"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:03048910",
+     "chu": "- - - Cá nục heo cờ (Coryphaena hippurus) (SEN)",
+     "dieuKien": [
+      "Sản phẩm phi-lê hoặc thịt cá có đúng là \"Cá nục heo cờ (Coryphaena hippurus) (SEN)\" không? [định nghĩa: sen:03048910:1#1]"
+     ]
+    },
+    {
+     "id": "bieu:03048990",
+     "chu": "- - - Loại khác",
+     "dieuKien": [
+      "Sản phẩm có thuộc nhánh \"Cá nục heo cờ (Coryphaena hippurus) (SEN)\" (03048910) không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "nhom:0302:ct:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 11,
+     "muc": [
+      {
+       "id": "nhom:0304:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:7",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:10",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0304:ct:11",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 1
+    },
+    {
+     "buoc": "SEN",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "sen:03048910:1",
+       "cauDau": ""
+      }
+     ]
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:03048990",
+      "bieu:03048910"
+     ],
+     "theo": "bieu:03048990#1",
+     "chu": "- - - Loại khác"
+    }
+   ],
+   "nguonDieuKien": {
+    "sen:03048910:1#1": "0304.89.10\nCÁ NỤC HEO CỜ (CORYPHAENA HIPPURUS)\nGiới: Animalia\nLớp: Actinopterygii\nBộ: Perciformes\nHọ: Coryphaenidae\nChi: Coryphaena\nLoài: Coryphaena hippurus\nHình dạng của phi lê cá nục heo cờ được xác định bằng đường má…"
+   },
+   "kichThuoc": 3685
+  },
+  "4:0306": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:0306",
+     "chu": "Động vật giáp xác, đã hoặc chưa bóc mai, vỏ, sống, tươi, ướp lạnh, đông lạnh, khô, muối hoặc ngâm nước muối; động vật giáp xác hun khói, đã hoặc chưa bóc mai, vỏ, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói; động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước, đã hoặc chưa ướp lạnh, đông lạnh, khô, muối, hoặc ngâm nước muối"
+    }
+   ],
+   "phanBiet": [],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 1,
+     "muc": [
+      {
+       "id": "chuong:03:kq:14",
+       "nguyenVan": "(d) Bột mịn, bột thô và viên làm từ cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, không thích hợp dùng làm thức ăn cho người (nhóm 23.01)."
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "chuong:01:cg:1:a",
+       "nguyenVan": "(a) Cá và động vật giáp xác, động vật thân mềm và động vật thuỷ sinh không xương sống khác, thuộc nhóm 03.01, 03.06, 03.07 hoặc 03.08;"
+      },
+      {
+       "id": "nhom:1605:ct:3",
+       "nguyenVan": "Tuy nhiên, nhóm này loại trừ các loài giáp xác, còn nguyên vỏ, đã được hấp chín hoặc luộc chín trong nước (có hoặc không thêm một lượng nhỏ chất bảo quản hóa học tạm thời) (nhóm 03.06) và động vật thân mềm trước khi vận chuyển hoặc đông lạnh (nhóm 03.07)."
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 7,
+     "muc": [
+      {
+       "id": "nhom:0306:ct:1",
+       "nguyenVan": "Nhóm này gồm:"
+      },
+      {
+       "id": "nhom:0306:ct:2",
+       "nguyenVan": "(1) Động vật giáp xác, đã hoặc chưa bóc mai, vỏ, sống, tươi, ướp lạnh, đông lạnh, làm khô, muối hoặc ngâm nước muối."
+      },
+      {
+       "id": "nhom:0306:ct:3",
+       "nguyenVan": "(2) Động vật giáp xác hun khói, đã hoặc chưa bóc mai, vỏ, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói."
+      },
+      {
+       "id": "nhom:0306:ct:4",
+       "nguyenVan": "(3) Động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước (có hoặc không bổ sung một lượng nhỏ hoá chất bảo quản tạm thời); chúng cũng có thể được ướp lạnh, đông lạnh, làm khô, muối hoặc ngâm nước muối."
+      },
+      {
+       "id": "nhom:0306:ct:5",
+       "nguyenVan": "Những loại động vật giáp xác chính là tôm hùm, tôm biển (sea crawfish), tôm hùm nước ngọt (crayfish), cua, ghẹ, tôm shrimp và tôm prawn."
+      },
+      {
+       "id": "nhom:0306:ct:6",
+       "nguyenVan": "Nhóm này cũng bao gồm các bộ phận của động vật giáp xác (ví dụ: đuôi của tôm hùm hay tôm hùm nước ngọt, càng cua, ghẹ), với điều kiện những bộ phận đó đã bóc mai, vỏ và được chế biến như cách đã nêu ở mục (1) trên."
+      },
+      {
+       "id": "nhom:0306:ct:7",
+       "nguyenVan": "Nhóm này không bao gồm:"
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:cg:3",
+       "nguyenVan": "3. Các nhóm từ 03.05 đến 03.08 không bao gồm bột mịn, bột thô và viên, thích hợp dùng làm thức ăn cho người (nhóm 03.09)."
+      }
+     ],
+     "conLai": 2
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 2,
+    "CHU_GIAI_CHUONG": 16,
+    "NHAC_TOI": 2,
+    "DUOC_NHAC": 6,
+    "SEN": 5
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "chuong:03",
+     "nhom": [
+      "bieu:0306"
+     ],
+     "cau": {
+      "chuong:03:cg:1": "1. Chương này không bao gồm:",
+      "chuong:03:cg:1:a": "(a) Động vật có vú thuộc nhóm 01.06;",
+      "chuong:03:cg:1:b": "(b) Thịt của động vật có vú thuộc nhóm 01.06 (nhóm 02.08 hoặc 02.10);",
+      "chuong:03:cg:1:c": "(c) Cá (kể cả gan, sẹ và bọc trứng cá) hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, đã chết và không thích hợp dùng làm thức ăn cho người hoặc vì lý do chủng loại hoặc vì trạng thái của chúng (Chương 5); các loại bột mịn, bột thô hoặc viên làm từ cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, không thích hợp dùng làm thức ăn cho người (nhóm 23.01); hoặc",
+      "chuong:03:cg:1:d": "(d) Trứng cá tầm muối hoặc các sản phẩm thay thế trứng cá tầm muối từ trứng cá (nhóm 16.04)."
+     }
+    },
+    {
+     "goc": "nhom:0306",
+     "nhom": [
+      "bieu:0306"
+     ],
+     "cau": {
+      "nhom:0306:ct:8": "(a) Cầu gai và những động vật thủy sinh không xương sống khác thuộc nhóm 03.08.",
+      "nhom:0306:ct:9": "(b) Động vật giáp xác (kể cả các bộ phận của chúng) được chế biến hoặc bảo quản không theo những cách đã nêu trong nhóm này (ví dụ, những động vật giáp xác đã bóc mai, vỏ được luộc trong nước) (nhóm 16.05)."
+     }
+    }
+   ],
+   "kichThuoc": 6665
+  },
+  "6:0306": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 0306",
+   "nut": "bieu:0306",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0306"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:03061",
+     "chu": "- Đông lạnh:",
+     "en": "Frozen:",
+     "dieuKien": [
+      "Động vật giáp xác thuộc nhóm 03.06 có đúng là \"Đông lạnh\" không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03063",
+     "chu": "- Sống, tươi hoặc ướp lạnh:",
+     "en": "Live, fresh or chilled:",
+     "dieuKien": [
+      "Động vật giáp xác thuộc nhóm 03.06 có đúng là \"Sống, tươi hoặc ướp lạnh\" không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:03069",
+     "chu": "- Loại khác:",
+     "en": "Other:",
+     "dieuKien": [
+      "Sản phẩm có thuộc nhánh \"Đông lạnh\" (03061) không? [nghĩa thường, luật không định nghĩa]",
+      "Sản phẩm có thuộc nhánh \"Sống, tươi hoặc ướp lạnh\" (03063) không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 4
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "nhom:0306:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "chuong:01:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:1605:ct:3",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "NHAC_TOI",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "bieu:0308",
+       "cauDau": ""
+      },
+      {
+       "id": "bieu:1605",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "DUOC_NHAC",
+     "tong": 6,
+     "muc": [
+      {
+       "id": "chuong:03:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:16:kq:5",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 3
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 9,
+     "muc": [
+      {
+       "id": "nhom:0306:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:7",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "SEN",
+     "tong": 5,
+     "muc": [
+      {
+       "id": "sen:03063510:1",
+       "cauDau": ""
+      },
+      {
+       "id": "sen:03063611:1",
+       "cauDau": ""
+      },
+      {
+       "id": "sen:03063612:1",
+       "cauDau": ""
+      },
+      {
+       "id": "sen:03063613:1",
+       "cauDau": ""
+      },
+      {
+       "id": "sen:03063619:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:cg:3",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "dmh:0306:1",
+     "van": "Chú giải nhóm 03.06 (nhom:0306:ct:6#1) nêu các bộ phận của động vật giáp xác (đuôi tôm hùm, càng cua, ghẹ) thuộc nhóm 03.06 'với điều kiện những bộ phận đó đã bóc mai, vỏ và được chế biến như cách đã nêu ở mục (1) trên', nhưng không nêu trực tiếp tình trạng ph…",
+     "luat": {
+      "nhom:0306:ct:4#1": "(3) Động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước (có hoặc không bổ sung một lượng nhỏ hoá chất bảo quản tạm thời); ",
+      "nhom:0306:ct:6#1": "Nhóm này cũng bao gồm các bộ phận của động vật giáp xác (ví dụ: đuôi của tôm hùm hay tôm hùm nước ngọt, càng cua, ghẹ), với điều kiện những bộ phận đó đã bóc ma…",
+      "nhom:0306:ct:9#1": "(b) Động vật giáp xác (kể cả các bộ phận của chúng) được chế biến hoặc bảo quản không theo những cách đã nêu trong nhóm này (ví dụ, những động vật giáp xác đã b…"
+     },
+     "ketLuan": "CHỐT KÈM GIẢ ĐỊNH",
+     "cachChot": ""
+    },
+    {
+     "id": "dmh:0306:2",
+     "van": "Chú giải nhóm 03.06 cho phép động vật giáp xác chưa bóc mai, vỏ hấp/luộc chín trong nước có bổ sung 'một lượng nhỏ hóa chất bảo quản tạm thời' và loại trừ giáp xác 'đã bóc mai, vỏ được luộc trong nước' sang nhóm 16.05, nhưng không nêu ngưỡng định lượng lượng h…",
+     "luat": {
+      "nhom:0306:ct:4#1": "(3) Động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước (có hoặc không bổ sung một lượng nhỏ hoá chất bảo quản tạm thời); ",
+      "nhom:0306:ct:9#1": "(b) Động vật giáp xác (kể cả các bộ phận của chúng) được chế biến hoặc bảo quản không theo những cách đã nêu trong nhóm này (ví dụ, những động vật giáp xác đã b…",
+      "bieu:03061721#1": "- - - - Đã bỏ đầu, còn đuôi"
+     },
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "cachChot": "",
+     "hoiKhach": "Giáp xác/tôm hấp hoặc luộc chín chỉ bỏ đầu (còn nguyên vỏ thân và đuôi) hay đã bóc vỏ phần thân chỉ giữ đốt đuôi; nước nấu có bổ sung chất bảo quản hay gia vị gì với hàm lượng bao nhiêu phần trăm?"
+    }
+   ],
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:03069",
+      "bieu:03061"
+     ],
+     "theo": "bieu:03069#1",
+     "chu": "- Loại khác:"
+    },
+    {
+     "cap": [
+      "bieu:03069",
+      "bieu:03063"
+     ],
+     "theo": "bieu:03069#1",
+     "chu": "- Loại khác:"
+    }
+   ],
+   "kichThuoc": 6501
+  },
+  "8:030633": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 030633",
+   "nut": "bieu:030633",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0306",
+    "bieu:03063",
+    "bieu:030633"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:0306331",
+     "chu": "- - - Ghẹ xanh/ghẹ xanh Đại Tây Dương (Callinectes spp.) và cua tuyết (thuộc họ Oregoniidae):",
+     "en": "Blue crabs (Callinectes spp.) and Snow crabs (crabs of the family Oregoniidae):",
+     "dieuKien": [
+      "Động vật giáp xác thuộc nhóm 03.06 có đúng là \"Ghẹ xanh/ghẹ xanh Đại Tây Dương (Callinectes spp.) và cua tuyết (thuộc họ… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:0306339",
+     "chu": "- - - Loại khác:",
+     "en": "Other:",
+     "dieuKien": [
+      "Sản phẩm có thuộc nhánh \"Ghẹ xanh/ghẹ xanh Đại Tây Dương (Callinectes spp.) và cua tuyết (thuộc họ Oregoniidae)\" (030633… [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "nhom:0306:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "chuong:01:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:1605:ct:3",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 9,
+     "muc": [
+      {
+       "id": "nhom:0306:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:7",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "PHAN_BIET",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:cg:3",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:0306339",
+      "bieu:0306331"
+     ],
+     "theo": "bieu:0306339#1",
+     "chu": "- - - Loại khác:"
+    }
+   ],
+   "kichThuoc": 3580
+  },
+  "8:030636": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 030636",
+   "nut": "bieu:030636",
+   "duongDan": [
+    "bieu:03",
+    "bieu:0306",
+    "bieu:03063",
+    "bieu:030636"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:0306361",
+     "chu": "- - - Để nhân giống:",
+     "en": "Breeding:",
+     "dieuKien": [
+      "Động vật giáp xác thuộc nhóm 03.06 có đúng là \"Để nhân giống\" không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:0306362",
+     "chu": "- - - Loại khác, sống:",
+     "en": "Other, live:",
+     "dieuKien": [
+      "Động vật giáp xác có đúng là \"Loại khác, sống\" (sống (không phải để nhân giống)) không? [nghĩa thường, luật không định nghĩa]",
+      "Sản phẩm có thuộc nhánh \"Để nhân giống\" (0306361) đứng trước không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:0306363",
+     "chu": "- - - Tươi hoặc ướp lạnh:",
+     "en": "Fresh or chilled:",
+     "dieuKien": [
+      "Động vật giáp xác thuộc nhóm 03.06 có đúng là \"Tươi hoặc ướp lạnh\" không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "CHU_GIAI_PHAN",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "phan:I:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "phan:I:cg:2",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_CHUONG",
+     "tong": 21,
+     "muc": [
+      {
+       "id": "chuong:03:cg:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:b",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:c",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:1:d",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:cg:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:1",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:2",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:3",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:4",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:5",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:6",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:7",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:8",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:10",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:11",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:12",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:13",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "nhom:0306:ct:8",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:9",
+       "cauDau": ""
+      },
+      {
+       "id": "chuong:03:kq:14",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 2,
+     "muc": [
+      {
+       "id": "chuong:01:cg:1:a",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:1605:ct:3",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 9,
+     "muc": [
+      {
+       "id": "nhom:0306:ct:1",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:2",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:3",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:4",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:5",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:6",
+       "cauDau": ""
+      },
+      {
+       "id": "nhom:0306:ct:7",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    },
+    {
+     "buoc": "SEN",
+     "tong": 4,
+     "muc": [
+      {
+       "id": "sen:03063611:1",
+       "cauDau": ""
+      },
+      {
+       "id": "sen:03063612:1",
+       "cauDau": ""
+      },
+      {
+       "id": "sen:03063613:1",
+       "cauDau": ""
+      },
+      {
+       "id": "sen:03063619:1",
+       "cauDau": ""
+      }
+     ]
+    },
+    {
+     "buoc": "PHAN_BIET",
+     "tong": 3,
+     "muc": [
+      {
+       "id": "chuong:03:cg:3",
+       "cauDau": ""
+      }
+     ],
+     "conLai": 2
+    }
+   ],
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:0306362",
+      "bieu:0306361"
+     ],
+     "theo": "bieu:0306362#1",
+     "chu": "- - - Loại khác, sống:"
+    }
+   ],
+   "kichThuoc": 3923
+  }
+ }
+}

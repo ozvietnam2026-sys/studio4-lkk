@@ -1,0 +1,51 @@
+{
+ "nhom": "2938",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "293810",
+   "fact": "laGlycositRutositRutinHoacDanXuatCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293810",
+   "trich": "293810 Glycosides; rutoside (rutin) and its derivatives",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.293810, khớp tax.29381000; fact dùng đúng liên từ Hoac cho rutosit (rutin) hoặc các dẫn xuất của nó."
+   }
+  },
+  {
+   "hs6": "293890",
+   "fact": "laGlycositTuNhienHoacTaiTaoTongHopHoacMuoiEteEsteHoacDanXuatKhacCuaChungKhongPhaiRutositHoacDanXuatCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29389000",
+   "trich": "29389000 - Loại khác",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Mô tả wco.293890 bị rút gọn tên nhóm 29.38 khiến fact cũ chỉ nêu glycosit tự nhiên hoặc tái tạo tổng hợp mà bỏ sót các muối, ete, este và dẫn xuất khác của glycosit không phải rutosit (như glycyrrhizates/amoni glycyrrhizat, dẫn xuất tannin nêu trong nhom2938.nhom và ch29.chuong mục (C)), đồng thời dùng 'Va' trong phủ định ('KhongPhaiRutositVaDanXuat'); chuyển sang tax.29389000 và sửa fact bao quát đủ muối, ete, este, dẫn xuất khác với 'Hoac'.",
+    "sua": {
+     "hs6": "293890",
+     "fact": "laGlycositTuNhienHoacTaiTaoTongHopHoacMuoiEteEsteHoacDanXuatKhacCuaChungKhongPhaiRutositHoacDanXuatCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29389000",
+     "trich": "29389000 - Loại khác"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo nội dung nhóm 29.38 (tax.2938, nhom2938.nhom), phân nhóm 2938.90 bao gồm cả các muối, ete, este và dẫn xuất khác của glycosit không phải rutosit hoặc dẫn xuất của rutosit."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

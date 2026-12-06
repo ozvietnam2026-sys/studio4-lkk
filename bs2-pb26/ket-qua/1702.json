@@ -1,0 +1,109 @@
+{
+  "nhom": "1702",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Sản phẩm thu được từ whey và chứa hàm lượng lactoza (biểu thị bằng đường lactoza khan) từ 95% trở xuống tính theo trọng lượng ở thể khô",
+      "sangNhom": "0404",
+      "nguon": "nhom1702.nhom",
+      "trich": "Sản phẩm thu được từ whey và chứa hàm lượng lactoza, được ép thành đường lactoza khan, từ 95% trở xuống, tính theo trọng lượng ở thể khô, bị loại trừ (thường thuộc nhóm 04.04)."
+    },
+    {
+      "dieuKien": "Xirô đường đã được thêm hương liệu hoặc chất màu",
+      "sangNhom": "2106",
+      "nguon": "nhom1702.nhom",
+      "trich": "Phần này gồm các loại xirô của tất cả các loại đường (kể cả xirô lactoza cũng như các dung dịch chứa nước trừ dung dịch chứa nước của đường tinh khiết về mặt hoá học thuộc nhóm 29.40), với điều kiện chưa được thêm hương liệu hoặc chất màu (xem phần Chú giải của nhóm 21.06)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Sản phẩm thu được từ whey có hàm lượng lactoza (biểu thị như đường lactoza khan) trên 95% tính theo trọng lượng chất khô không?",
+      "neuCo": "1702",
+      "neuKhong": "0404",
+      "nguon": "nhom1702.nhom",
+      "trich": "Các sản phẩm này phải chứa hàm lượng lactoza, được ép thành đường lactoza khan, trên 95% tính theo trọng lượng chất khô. Với mục đích tính toán tỉ trọng đường lactoza trong một sản phẩm, khái niệm \"chất khô\" được hiểu là không bao gồm cả nước ở trạng thái tự do và nước kết tinh. Sản phẩm thu được từ whey và chứa hàm lượng lactoza, được ép thành đường lactoza khan, từ 95% trở xuống, tính theo trọng lượng ở thể khô, bị loại trừ (thường thuộc nhóm 04.04)."
+    },
+    {
+      "hoi": "Xirô đường đã được thêm hương liệu hoặc chất màu chưa?",
+      "neuCo": "2106",
+      "neuKhong": "1702",
+      "nguon": "nhom1702.nhom",
+      "trich": "Phần này gồm các loại xirô của tất cả các loại đường (kể cả xirô lactoza cũng như các dung dịch chứa nước trừ dung dịch chứa nước của đường tinh khiết về mặt hoá học thuộc nhóm 29.40), với điều kiện chưa được thêm hương liệu hoặc chất màu (xem phần Chú giải của nhóm 21.06)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "170211",
+      "fact": "laDuongLactozaHoacXiroLactozaChuaHamLuongLactozaKhanTu99PhanTramTroLenTinhTheoKhoiLuongChatKho",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.170211",
+      "trich": "170211 Sugars; lactose and lactose syrup, containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter"
+    },
+    {
+      "hs6": "170219",
+      "fact": "laDuongLactozaHoacXiroLactozaChuaHamLuongLactozaKhanTren95PhanTramNhungDuoi99PhanTramTinhTheoKhoiLuongChatKho",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.170219",
+      "trich": "170219 Sugars; lactose and lactose syrup, containing by weight less than 99% lactose, expressed as anhydrous lactose, calculated on the dry matter"
+    },
+    {
+      "hs6": "170220",
+      "fact": "laDuongTuCayThichMapleHoacXiroTuCayThich",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.17022000",
+      "trich": "17022000 - Đường từ cây thích (maple) và xirô từ cây thích"
+    },
+    {
+      "hs6": "170230",
+      "fact": "laGlucozaHoacXiroGlucozaKhongChuaFructozaHoacChuaHamLuongFructozaDuoi20PhanTramTinhTheoKhoiLuongOTheKho",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.170230",
+      "trich": "170230 Sugars; glucose and glucose syrup, not containing fructose or containing in the dry state less than 20% by weight of fructose, the syrup not containing added flavouring or colouring matter"
+    },
+    {
+      "hs6": "170240",
+      "fact": "laGlucozaHoacXiroGlucozaChuaHamLuongFructozaItNhat20PhanTramNhungDuoi50PhanTramTinhTheoKhoiLuongOTheKhoTruDuongNghichChuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.17024000",
+      "trich": "17024000 - Glucoza và xirô glucoza, chứa hàm lượng fructoza ít nhất là 20% nhưng dưới 50% tính theo khối lượng ở thể khô, trừ đường nghịch chuyển"
+    },
+    {
+      "hs6": "170250",
+      "fact": "laFructozaTinhKhietVeMatHoaHocOTheRan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.170250",
+      "trich": "170250 Sugars; fructose, chemically pure, in solid form"
+    },
+    {
+      "hs6": "170260",
+      "fact": "laFructozaKhacHoacXiroFructozaChuaHamLuongFructozaTren50PhanTramTinhTheoKhoiLuongOTheKhoTruDuongNghichChuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.170260",
+      "trich": "170260 Sugars; fructose, other than chemically pure fructose, and fructose syrup (containing in the dry state more than 50% by weight of fructose), excluding invert sugar"
+    },
+    {
+      "hs6": "170290",
+      "fact": "laDuongKhacKeCaDuongNghichChuyenXiroDuongHonHopXiroDuongChua50PhanTramFructozaOTheKhoMatOngNhanTaoHoacDuongCaramenKhongThuoc170211Den170260",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.170290",
+      "trich": "170290 Sugars; n.e.c. in heading no. 1702, including invert sugar and other sugar and sugar syrup blends containing, in the dry state, 50% by weight of fructose"
+    }
+  ],
+  "khongTimThay": []
+}

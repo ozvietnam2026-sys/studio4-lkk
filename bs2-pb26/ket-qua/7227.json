@@ -1,0 +1,36 @@
+{
+  "nhom": "7227",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "722710",
+      "fact": "loaiThanhQueCanNongDangCuonCuonKhongDeuThepHopKimKhac7227",
+      "op": "=",
+      "value": "of_high_speed_steel",
+      "hoi": "Có phải các dạng thanh và que, được cán nóng, ở dạng cuộn cuốn không đều, bằng thép hợp kim khác là thép gió (of high speed steel - phân nhóm 7227.10) không?",
+      "nguon": "wco.722710",
+      "trich": "722710 Steel, alloy; bars and rods, hot-rolled, in irregularly wound coils, of high speed steel"
+    },
+    {
+      "hs6": "722720",
+      "fact": "loaiThanhQueCanNongDangCuonCuonKhongDeuThepHopKimKhac7227",
+      "op": "=",
+      "value": "of_silico_manganese_steel",
+      "hoi": "Có phải các dạng thanh và que, được cán nóng, ở dạng cuộn cuốn không đều, bằng thép hợp kim khác là thép silic-mangan (of silico-manganese steel - phân nhóm 7227.20) không?",
+      "nguon": "wco.722720",
+      "trich": "722720 Steel, alloy; bars and rods, hot-rolled, in irregularly wound coils, of silico-manganese steel"
+    },
+    {
+      "hs6": "722790",
+      "fact": "loaiThanhQueCanNongDangCuonCuonKhongDeuThepHopKimKhac7227",
+      "op": "=",
+      "value": "other_nec_in_7227",
+      "hoi": "Có phải các dạng thanh và que, được cán nóng, ở dạng cuộn cuốn không đều, bằng thép hợp kim khác chưa được chi tiết ở nơi khác trong nhóm 72.27 (n.e.c. in heading no. 7227 - phân nhóm 7227.90) không?",
+      "nguon": "wco.722790",
+      "trich": "722790 Steel, alloy; bars and rods, hot-rolled, in irregularly wound coils, n.e.c. in heading no. 7227"
+    }
+  ],
+  "khongTimThay": []
+}

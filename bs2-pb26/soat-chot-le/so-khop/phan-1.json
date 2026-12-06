@@ -1,0 +1,22 @@
+{
+ "khop": 6,
+ "lech": 2,
+ "kieu": {
+  "CAN_DIEU_KIEN↔GIU": 1,
+  "lệch bậc 6/8": 1
+ },
+ "dsLech": [
+  {
+   "id": "t90:0172",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  },
+  {
+   "id": "t96:0091",
+   "ban1": "CAN_DIEU_KIEN@8",
+   "ban2": "CAN_DIEU_KIEN@6",
+   "kieu": "lệch bậc 6/8"
+  }
+ ]
+}

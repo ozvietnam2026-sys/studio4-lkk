@@ -1,0 +1,149 @@
+{
+ "nhom": "2925",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "292511",
+   "fact": "laImitSaccharinHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29251100",
+   "trich": "29251100 - - Saccharin và muối của nó",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ ghép tiêu đề cha 'ImitVaDanXuatCuaChung' và dùng 'Va' ở 'SaccharinVaMuoiCuaNo': theo tax.29251100 và Chú giải 1(a), Chú giải phân nhóm 1 Chương 29, phân nhóm 2925.11 chỉ gồm saccharin HOẶC muối của nó (dẫn xuất khác của saccharin sang 2925.19).",
+    "sua": {
+     "hs6": "292511",
+     "fact": "laImitSaccharinHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29251100",
+     "trich": "29251100 - - Saccharin và muối của nó"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo dòng thuế 29251100, phân nhóm 2925.11 chỉ gồm saccharin hoặc muối của nó (không gồm các dẫn xuất khác ngoài muối); trích dẫn tax.29251100 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292512",
+   "fact": "laImitGlutethimideInn",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29251200",
+   "trich": "29251200 - - Glutethimide (INN)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ ghép thừa cụm 'VaDanXuatCuaChung': theo tax.29251200 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2925.12 chỉ bao gồm đích danh glutethimide (INN), còn dẫn xuất và muối của glutethimide xếp sang 2925.19.",
+    "sua": {
+     "hs6": "292512",
+     "fact": "laImitGlutethimideInn",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29251200",
+     "trich": "29251200 - - Glutethimide (INN)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo dòng thuế 29251200 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2925.12 chỉ gồm đích danh glutethimide (INN); trích dẫn tax.29251200 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292519",
+   "fact": "laImitHoacDanXuatHoacMuoiCuaChungKhongPhaiSaccharinHoacMuoiCuaNoHoacGlutethimideInn",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29251900",
+   "trich": "29251900 - - Loại khác",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ dùng 'Va' thay vì 'Hoac', bỏ sót muối của imit (như kali phthalimit thuộc nhánh 2925.1 'Imides and their derivatives; salts thereof') và chưa loại trừ muối của saccharin vốn thuộc 2925.11.",
+    "sua": {
+     "hs6": "292519",
+     "fact": "laImitHoacDanXuatHoacMuoiCuaChungKhongPhaiSaccharinHoacMuoiCuaNoHoacGlutethimideInn",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29251900",
+     "trich": "29251900 - - Loại khác"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: bổ sung muối của imit/dẫn xuất và loại trừ cả muối của saccharin (thuộc 2925.11) phản ánh đúng phần bù 2925.19; trích dẫn tax.29251900 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292521",
+   "fact": "laIminChlordimeformIso",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29252100",
+   "trich": "29252100 - - Chlordimeform (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ ghép thừa 'DanXuatVaMuoiCuaChung': theo tax.29252100 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2925.21 chỉ gồm đích danh chlordimeform (ISO) (muối như chlordimeform hydroclorua và dẫn xuất xếp sang 2925.29).",
+    "sua": {
+     "hs6": "292521",
+     "fact": "laIminChlordimeformIso",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29252100",
+     "trich": "29252100 - - Chlordimeform (ISO)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo dòng thuế 29252100 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2925.21 chỉ gồm đích danh chlordimeform (ISO), còn dẫn xuất và muối thuộc 2925.29; trích dẫn tax.29252100 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292529",
+   "fact": "laIminHoacDanXuatHoacMuoiCuaChungKhongPhaiChlordimeformIso",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292529",
+   "trich": "292529 Imines and their derivatives; salts thereof; other than chlordimeform (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt là imin HOẶC dẫn xuất HOẶC muối của chúng (ngoài chlordimeform ISO), không đồng thời là cả ba nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "292529",
+     "fact": "laIminHoacDanXuatHoacMuoiCuaChungKhongPhaiChlordimeformIso",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292529",
+     "trich": "292529 Imines and their derivatives; salts thereof; other than chlordimeform (ISO)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: đổi Va thành phép tuyển Hoac cho imin, dẫn xuất hoặc muối của chúng ngoài chlordimeform (ISO) đúng Chú giải 1(a) Chương 29; trích dẫn wco.292529 đúng nguyên văn."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

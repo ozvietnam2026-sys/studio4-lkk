@@ -1,0 +1,158 @@
+{
+  "nhom": "1604",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Bột mịn, bột thô, thích hợp dùng làm thức ăn cho người, được chế biến từ cá",
+      "sangNhom": "0309",
+      "nguon": "ch16.chuong",
+      "trich": "(a) Bột mịn và bột thô, thích hợp dùng làm thức ăn cho người, được chế biến từ thịt hoặc các phụ phẩm dạng thịt sau giết mổ (kể cả các sản phẩm từ các động vật biển có vú) (nhóm 02.10) hoặc từ cá (nhóm 03.09) hoặc từ côn trùng (nhóm 04.10)."
+    },
+    {
+      "dieuKien": "Bột mịn, bột thô và viên, không thích hợp dùng làm thức ăn cho người, được chế biến từ cá",
+      "sangNhom": "2301",
+      "nguon": "ch16.chuong",
+      "trich": "(b) Bột mịn, bột thô và viên, không thích hợp dùng làm thức ăn cho người, được chế biến từ côn trùng (nhóm 05.11), từ thịt (kể cả các sản phẩm thịt chế biến từ động vật biển có vú), từ cá hoặc từ động vật giáp xác, động vật thân mềm hoặc động vật thuỷ sinh không xương sống khác (nhóm 23.01)."
+    },
+    {
+      "dieuKien": "Chế phẩm từ cá dùng làm thức ăn chăn nuôi",
+      "sangNhom": "2309",
+      "nguon": "ch16.chuong",
+      "trich": "(c) Các chế phẩm từ thịt, các phụ phẩm dạng thịt sau giết mổ, cá vv... dùng làm thức ăn chăn nuôi (nhóm 23.09)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là nước xốt, chế phẩm làm nước xốt, đồ gia vị hỗn hợp hoặc bột canh hỗn hợp thuộc nhóm 21.03 không?",
+      "neuCo": "2103",
+      "neuKhong": "1604",
+      "nguon": "nhom1604.nhom",
+      "trich": "(d) Nước xốt và các chế phẩm làm nước xốt, đồ gia vị hỗn hợp và bột canh hỗn hợp (nhóm 21.03)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là bột mịn, bột thô thích hợp dùng làm thức ăn cho người được chế biến từ cá thuộc nhóm 03.09 không?",
+      "neuCo": "0309",
+      "neuKhong": "1604",
+      "nguon": "ch16.chuong",
+      "trich": "(a) Bột mịn và bột thô, thích hợp dùng làm thức ăn cho người, được chế biến từ thịt hoặc các phụ phẩm dạng thịt sau giết mổ (kể cả các sản phẩm từ các động vật biển có vú) (nhóm 02.10) hoặc từ cá (nhóm 03.09) hoặc từ côn trùng (nhóm 04.10)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là chế phẩm từ cá dùng làm thức ăn chăn nuôi thuộc nhóm 23.09 không?",
+      "neuCo": "2309",
+      "neuKhong": "1604",
+      "nguon": "ch16.chuong",
+      "trich": "(c) Các chế phẩm từ thịt, các phụ phẩm dạng thịt sau giết mổ, cá vv... dùng làm thức ăn chăn nuôi (nhóm 23.09)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "160411",
+      "fact": "laCaHoiDaCheBienHoacBaoQuanNguyenConHoacCatMiengTruCaXayNhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160411",
+      "trich": "160411 Fish preparations; salmon, prepared or preserved, whole or in pieces (but not minced)"
+    },
+    {
+      "hs6": "160412",
+      "fact": "laCaTrichHerringsDaCheBienHoacBaoQuanNguyenConHoacCatMiengTruCaXayNhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160412",
+      "trich": "160412 Fish preparations; herrings, prepared or preserved, whole or in pieces (but not minced)"
+    },
+    {
+      "hs6": "160413",
+      "fact": "laCaTrichNhoSardinesSardinellaHoacBrislingHoacSpratsDaCheBienHoacBaoQuanNguyenConHoacCatMiengTruCaXayNhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160413",
+      "trich": "160413 Fish preparations; sardines, sardinella and brisling or sprats, prepared or preserved, whole or in pieces (but not minced)"
+    },
+    {
+      "hs6": "160414",
+      "fact": "laCaNguTunasCaNguVanSkipjackTunaHoacCaNguBonitoSardaSppDaCheBienHoacBaoQuanNguyenConHoacCatMiengTruCaXayNhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160414",
+      "trich": "160414 Fish preparations; tunas, skipjack tuna and bonito (Sarda spp.), prepared or preserved, whole or in pieces (but not minced)"
+    },
+    {
+      "hs6": "160415",
+      "fact": "laCaThuMackerelDaCheBienHoacBaoQuanNguyenConHoacCatMiengTruCaXayNhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160415",
+      "trich": "160415 Fish preparations; mackerel, prepared or preserved, whole or in pieces (but not minced)"
+    },
+    {
+      "hs6": "160416",
+      "fact": "laCaComAnchoviesDaCheBienHoacBaoQuanNguyenConHoacCatMiengTruCaXayNhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160416",
+      "trich": "160416 Fish preparations; anchovies, prepared or preserved, whole or in pieces (but not minced)"
+    },
+    {
+      "hs6": "160417",
+      "fact": "laCaChinhLuonEelsDaCheBienHoacBaoQuanNguyenConHoacCatMiengTruCaXayNhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160417",
+      "trich": "160417 Fish preparations; eels, prepared or preserved, whole or in pieces (but not minced)"
+    },
+    {
+      "hs6": "160418",
+      "fact": "laVayCaMapDaCheBienHoacBaoQuanNguyenCaiHoacCatMiengTruXayNhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160418",
+      "trich": "160418 Fish preparations; shark fins, prepared or preserved, whole or in pieces (but not minced)"
+    },
+    {
+      "hs6": "160419",
+      "fact": "laCaDaCheBienHoacBaoQuanNguyenConHoacCatMiengTruCaXayNhuyenKhongThuoc160411Den160418",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160419",
+      "trich": "160419 Fish preparations; fish prepared or preserved, whole or in pieces (but not minced), n.e.c. in heading no. 1604"
+    },
+    {
+      "hs6": "160420",
+      "fact": "laCaXayNhuyenHoacChePhamTuCaDaCheBienHoacBaoQuanKhongPhaiNguyenConHoacCatMieng",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160420",
+      "trich": "160420 Fish preparations; fish minced or in forms n.e.c. in heading no. 1604, prepared or preserved"
+    },
+    {
+      "hs6": "160431",
+      "fact": "laTrungCaTamMuoiCaviar",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160431",
+      "trich": "160431 Fish preparations; caviar"
+    },
+    {
+      "hs6": "160432",
+      "fact": "laSanPhamThayTheTrungCaTamMuoiCheBienTuTrungCa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.160432",
+      "trich": "160432 Fish preparations; caviar substitutes, prepared from fish eggs"
+    }
+  ],
+  "khongTimThay": []
+}

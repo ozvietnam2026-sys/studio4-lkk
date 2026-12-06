@@ -1,0 +1,180 @@
+{
+  "nhom": "2939",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "293911",
+      "fact": "laAlkaloidCuaThuocPhienDanXuatVaMuoiCuaChungThuocPhanNhom293911",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293911",
+      "trich": "293911 Alkaloids; of opium and their derivatives; salts thereof"
+    },
+    {
+      "hs6": "293919",
+      "fact": "laAlkaloidCuaThuocPhienDanXuatVaMuoiCuaChungNgoai293911",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293919",
+      "trich": "293919 Alkaloids; of opium and their derivatives; other than in 2939.11, salts thereof"
+    },
+    {
+      "hs6": "293920",
+      "fact": "laAlkaloidCuaCanhKiNaDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293920",
+      "trich": "293920 Alkaloids; of cinchona and their derivatives; salts thereof"
+    },
+    {
+      "hs6": "293930",
+      "fact": "laAlkaloidCafeinVaCacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293930",
+      "trich": "293930 Alkaloids; caffeine and its salts"
+    },
+    {
+      "hs6": "293941",
+      "fact": "laAlkaloidEphedrineDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293941",
+      "trich": "293941 Alkaloids; of ephedrine and their derivatives; salts thereof"
+    },
+    {
+      "hs6": "293942",
+      "fact": "laAlkaloidCuaEphedrineVaDanXuatPseudoephedrineVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293942",
+      "trich": "293942 Alkaloids; of ephedrine and their derivatives; pseudoephedrine (INN) and its salts"
+    },
+    {
+      "hs6": "293943",
+      "fact": "laAlkaloidCuaEphedrineVaDanXuatCathineVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293943",
+      "trich": "293943 Alkaloids; of ephedrine and their derivatives; cathine (INN) and its salts"
+    },
+    {
+      "hs6": "293944",
+      "fact": "laAlkaloidCuaEphedrineVaDanXuatNorephedrineVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293944",
+      "trich": "293944 Alkaloids; of ephedrine and their derivatives; norephedrine and its salts"
+    },
+    {
+      "hs6": "293945",
+      "fact": "laAlkaloidCuaEphedrineVaDanXuatLevometamfetamineMetamfetamineMetamfetamineRacemateVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293945",
+      "trich": "293945 Alkaloids; of ephedrine and their derivatives; levometamfetamine, metamfetamine (INN), metamefetamine racemate and their salts"
+    },
+    {
+      "hs6": "293949",
+      "fact": "laAlkaloidCuaEphedrineVaDanXuatKhacNgoai293941Den293945",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293949",
+      "trich": "293949 Alkaloids; of ephedrine and their derivatives; other than ephedrine, pseudoephedrine (INN), norephedrine, cathine (INN), levometamfetamine, metamfetamine (INN), metamefetamine racemate and their salts"
+    },
+    {
+      "hs6": "293951",
+      "fact": "laAlkaloidTheophyllineVaAminophyllineVaDanXuatFenetyllineVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293951",
+      "trich": "293951 Alkaloids; theophylline and aminophylline (theophylline-ethylenediamine) and their derivatives; salts thereof, fenetylline (INN) and its salts"
+    },
+    {
+      "hs6": "293959",
+      "fact": "laAlkaloidTheophyllineVaAminophyllineDanXuatVaMuoiCuaChungNgoaiFenetylline",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293959",
+      "trich": "293959 Alkaloids; theophylline and aminophylline (theophylline-ethylenediamine) and their derivatives; salts thereof, other than fenetylline"
+    },
+    {
+      "hs6": "293961",
+      "fact": "laAlkaloidCuaNamLuaMachDenVaDanXuatErgometrineVaCacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293961",
+      "trich": "293961 Alkaloids; of rye ergot and their derivatives, ergometrine (INN) and its salts"
+    },
+    {
+      "hs6": "293962",
+      "fact": "laAlkaloidCuaNamLuaMachDenVaDanXuatErgotamineVaCacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293962",
+      "trich": "293962 Alkaloids; of rye ergot and their derivatives, ergotamine (INN) and its salts"
+    },
+    {
+      "hs6": "293963",
+      "fact": "laAlkaloidCuaNamLuaMachDenVaDanXuatAxitLysergicVaCacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293963",
+      "trich": "293963 Alkaloids; of rye ergot and their derivatives, lysergic acid and its salts"
+    },
+    {
+      "hs6": "293969",
+      "fact": "laAlkaloidCuaNamLuaMachDenDanXuatVaMuoiCuaChungChuaChiTietONoiKhacTrongPhanNhom29396",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293969",
+      "trich": "293969 Alkaloids; of rye ergot and their derivatives, salts thereof, n.e.c. in item no. 2939.6"
+    },
+    {
+      "hs6": "293972",
+      "fact": "laAlkaloidCoNguonGocThucVatCocaineEcgonineMuoiEsteVaDanXuatKhacCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293972",
+      "trich": "293972 Alkaloids; of vegetal origin, cocaine, ecgonine; salts, esters and other derivatives thereof"
+    },
+    {
+      "hs6": "293979",
+      "fact": "laAlkaloidCoNguonGocThucVatNgoaiCocaineVaEcgonineMuoiEsteVaDanXuatKhacChuaChiTietONoiKhacTrongNhom2939",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293979",
+      "trich": "293979 Alkaloids; of vegetal origin, other than cocaine, ecgonine; salts, esters and other derivatives; n.e.c. in heading no. 2939"
+    },
+    {
+      "hs6": "293980",
+      "fact": "laAlkaloidTuNhienHoacTaiTaoBangTongHopMuoiEsteVaDanXuatKhacChuaChiTietONoiKhacTrongNhom2939",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293980",
+      "trich": "293980 Alkaloids; natural or reproduced by synthesis, and their salts, esters and other derivatives n.e.c. in heading no. 2939"
+    }
+  ],
+  "khongTimThay": []
+}

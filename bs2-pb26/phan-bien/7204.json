@@ -1,0 +1,171 @@
+{
+  "nhom": "7204",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "720410",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "of_cast_iron",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép bằng gang đúc (Ferrous waste and scrap; of cast iron - phân nhóm 7204.10) không?",
+      "nguon": "wco.720410",
+      "trich": "720410 Ferrous waste and scrap; of cast iron",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu trường bắt buộc donVi: null, dư trường hoi lộ mã đích 'phân nhóm 7204.10' và dùng chung một fact kèm chuỗi tiếng Anh thay vì fact Boole riêng biệt cho từng phân nhóm 6 số; chuẩn hóa về fact Boole kèm donVi: null.",
+        "sua": {
+          "hs6": "720410",
+          "fact": "laPheLieuVaManhVunCuaGangDuc",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720410",
+          "trich": "720410 Ferrous waste and scrap; of cast iron"
+        }
+      }
+    },
+    {
+      "hs6": "720421",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "of_stainless_steel",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép bằng thép không gỉ (Ferrous waste and scrap; of stainless steel - phân nhóm 7204.21) không?",
+      "nguon": "wco.720421",
+      "trich": "720421 Ferrous waste and scrap; of stainless steel",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu trường donVi: null, dư trường hoi lộ mã 'phân nhóm 7204.21' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho phế liệu và mảnh vụn của thép không gỉ.",
+        "sua": {
+          "hs6": "720421",
+          "fact": "laPheLieuVaManhVunCuaThepKhongGi",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720421",
+          "trich": "720421 Ferrous waste and scrap; of stainless steel"
+        }
+      }
+    },
+    {
+      "hs6": "720429",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "of_other_alloy_steel",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép bằng thép hợp kim trừ thép không gỉ (Ferrous waste and scrap; of alloy steel (excluding stainless) - phân nhóm 7204.29) không?",
+      "nguon": "wco.720429",
+      "trich": "720429 Ferrous waste and scrap; of alloy steel (excluding stainless)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7204.29' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho phế liệu và mảnh vụn của thép hợp kim khác ngoài thép không gỉ.",
+        "sua": {
+          "hs6": "720429",
+          "fact": "laPheLieuVaManhVunCuaThepHopKimKhacNgoaiThepKhongGi",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720429",
+          "trich": "720429 Ferrous waste and scrap; of alloy steel (excluding stainless)"
+        }
+      }
+    },
+    {
+      "hs6": "720430",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "of_tinned_iron_or_steel",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt hoặc thép tráng thiếc (Ferrous waste and scrap; of tinned iron or steel - phân nhóm 7204.30) không?",
+      "nguon": "wco.720430",
+      "trich": "720430 Ferrous waste and scrap; of tinned iron or steel",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7204.30' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho phế liệu và mảnh vụn của sắt hoặc thép tráng thiếc.",
+        "sua": {
+          "hs6": "720430",
+          "fact": "laPheLieuVaManhVunCuaSatHoacThepTrangThiec",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720430",
+          "trich": "720430 Ferrous waste and scrap; of tinned iron or steel"
+        }
+      }
+    },
+    {
+      "hs6": "720441",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "turnings_shavings_chips_milling_waste_sawdust_filings_trimmings_stampings",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép dạng phoi tiện, phoi bào, mảnh vỡ, phế liệu phay, mạt cưa, mạt giũa, mảnh cắt gọt và mảnh dập, đã hoặc chưa đóng thành kiện (turnings, shavings, chips, milling waste, sawdust, filings, trimmings and stampings, whether or not in bundles - phân nhóm 7204.41) không?",
+      "nguon": "wco.720441",
+      "trich": "720441 Ferrous waste and scrap; turnings, shavings, chips, milling waste, sawdust, filings, trimmings and stampings, whether or not in bundles",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 (thiếu donVi: null, dư trường hoi lộ mã 7204.41, dùng chuỗi tiếng Anh) và sót điều kiện nhánh 1 gạch 'Phế liệu và mảnh vụn khác': theo quy tắc GIR 6, phoi tiện/phoi bào bằng gang đúc (7204.10), bằng thép hợp kim/thép không gỉ (7204.21/7204.29) hoặc sắt thép tráng thiếc (7204.30) đã thuộc các phân nhóm trước, chỉ phế liệu sắt hoặc thép không hợp kim chưa tráng thiếc ở các dạng gia công này mới thuộc 7204.41; chuẩn hóa về fact Boole kèm điều kiện loại trừ 7204.10–7204.30.",
+        "sua": {
+          "hs6": "720441",
+          "fact": "laPheLieuManhVunSatThepKhacKhongThuoc720410Den720430DangPhoiTienPhoiBaoManhVoVayCanMatCuaMatGiuaPhoiCatHoacBavia",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720441",
+          "trich": "720441 Ferrous waste and scrap; turnings, shavings, chips, milling waste, sawdust, filings, trimmings and stampings, whether or not in bundles"
+        }
+      }
+    },
+    {
+      "hs6": "720449",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "other_ferrous_waste_and_scrap",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép loại khác chưa được chi tiết ở nơi khác trong nhóm 72.04 (Ferrous waste and scrap; n.e.c. in heading no. 7204 - phân nhóm 7204.49) không?",
+      "nguon": "wco.720449",
+      "trich": "720449 Ferrous waste and scrap; n.e.c. in heading no. 7204",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md (thiếu donVi: null, dư trường hoi lộ mã 7204.49, dùng chuỗi tiếng Anh); chuẩn hóa về fact Boole thể hiện rõ phần bù phế liệu và mảnh vụn sắt thép khác không thuộc 7204.10–7204.41 và không phải thỏi đúc phế liệu nấu lại 7204.50.",
+        "sua": {
+          "hs6": "720449",
+          "fact": "laPheLieuVaManhVunSatThepKhacKhongThuoc720410Den720441VaKhongPhaiThoiDucPheLieuNauLai",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720449",
+          "trich": "720449 Ferrous waste and scrap; n.e.c. in heading no. 7204"
+        }
+      }
+    },
+    {
+      "hs6": "720450",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "remelting_scrap_ingots",
+      "hoi": "Có phải thỏi phế liệu nấu lại (Ferrous products; remelting scrap ingots - phân nhóm 7204.50) không?",
+      "nguon": "wco.720450",
+      "trich": "720450 Ferrous products; remelting scrap ingots",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 7204.50 và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho thỏi đúc sắt hoặc thép từ phế liệu nấu lại (theo Chú giải 1(g) Chương 72).",
+        "sua": {
+          "hs6": "720450",
+          "fact": "laThoiDucPheLieuNauLaiBangSatHoacThep",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.720450",
+          "trich": "720450 Ferrous products; remelting scrap ingots"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

@@ -1,0 +1,15 @@
+{
+ "khop": 31,
+ "lech": 1,
+ "kieu": {
+  "CAN_DIEU_KIEN↔GIU": 1
+ },
+ "dsLech": [
+  {
+   "id": "t84:0061",
+   "ban1": "GIU",
+   "ban2": "CAN_DIEU_KIEN@8",
+   "kieu": "CAN_DIEU_KIEN↔GIU"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "nhom": "2915",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "291511",
+   "fact": "laAxitFormic",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291511",
+   "trich": "291511 Acids; saturated acyclic monocarboxylic acids; formic acid",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí axit formic (HCOOH) tách chính xác phân nhóm 2915.11 theo nguyên văn wco.291511."
+   }
+  },
+  {
+   "hs6": "291512",
+   "fact": "laMuoiCuaAxitFormic",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291512",
+   "trich": "291512 Acids; saturated acyclic monocarboxylic acids; salts of formic acids",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí muối của axit formic (như natri format, canxi format, nhôm format, niken format thuộc nhóm 29.15 theo Chú giải 5(C) Chương 29) tách đúng phân nhóm 2915.12 theo wco.291512."
+   }
+  },
+  {
+   "hs6": "291513",
+   "fact": "laEsteCuaAxitFormic",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291513",
+   "trich": "291513 Acids; saturated acyclic monocarboxylic acids; esters of formic acid",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí este của axit formic (như metyl format, etyl format, benzyl/terpenyl format thuộc nhóm 29.15 theo Chú giải 5(A)-(B) Chương 29) tách đúng phân nhóm 2915.13 theo wco.291513."
+   }
+  },
+  {
+   "hs6": "291521",
+   "fact": "laAxitAxetic",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291521",
+   "trich": "291521 Acids; saturated acyclic monocarboxylic acids; acetic acid",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí axit axetic (thuộc phạm vi nhóm 29.15 sau khi đã loại dung dịch uống được chứa <= 10% axit axetic sang 22.09 ở daCo) tách chính xác phân nhóm 2915.21 theo wco.291521."
+   }
+  },
+  {
+   "hs6": "291524",
+   "fact": "laAnhydritAxetic",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291524",
+   "trich": "291524 Acids; saturated acyclic monocarboxylic acids; acetic anhydride",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí anhydrit axetic ((CH3CO)2O) tách chính xác phân nhóm 2915.24 theo nguyên văn wco.291524."
+   }
+  },
+  {
+   "hs6": "291529",
+   "fact": "laMuoiCuaAxitAxetic",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291529",
+   "trich": "291529 Acids; saturated acyclic monocarboxylic acids; acetic acid and its salts n.e.c. in item no. 2915.2",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Nhánh một gạch 2915.2 gồm axit axetic và muối của nó cùng anhydrit axetic; sau khi 2915.21 tách axit axetic và 2915.24 tách anhydrit axetic thì phần bù 2915.29 trong HS 2022 chính xác là toàn bộ muối của axit axetic (29152910 và 29152990) theo wco.291529."
+   }
+  },
+  {
+   "hs6": "291531",
+   "fact": "laEsteCuaAxitAxeticEtylAxetat",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291531",
+   "trich": "291531 Acids; saturated acyclic monocarboxylic acids; ethyl acetate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí este của axit axetic là etyl axetat (CH3COOC2H5, xếp theo axit tương ứng theo Chú giải 5(B) Chương 29) tách đúng phân nhóm 2915.31 theo wco.291531."
+   }
+  },
+  {
+   "hs6": "291532",
+   "fact": "laEsteCuaAxitAxeticVinylAxetat",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291532",
+   "trich": "291532 Acids; saturated acyclic monocarboxylic acids; vinyl acetate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí este của axit axetic là vinyl axetat (monome CH3COOCH=CH2) tách chính xác phân nhóm 2915.32 theo nguyên văn wco.291532."
+   }
+  },
+  {
+   "hs6": "291533",
+   "fact": "laEsteCuaAxitAxeticNButylAxetat",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291533",
+   "trich": "291533 Acids; saturated acyclic monocarboxylic acids; n-butyl acetate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí este của axit axetic là đồng phân mạch thẳng n-butyl axetat tách chính xác phân nhóm 2915.33 (còn isobutyl axetat thuộc 29153910) theo wco.291533."
+   }
+  },
+  {
+   "hs6": "291536",
+   "fact": "laEsteCuaAxitAxeticDinosebIsoAxetat",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291536",
+   "trich": "291536 Acids; saturated acyclic monocarboxylic acids; dinoseb (ISO) acetate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí este của axit axetic là dinoseb (ISO) axetat tách chính xác phân nhóm 2915.36 theo nguyên văn wco.291536."
+   }
+  },
+  {
+   "hs6": "291539",
+   "fact": "laEsteCuaAxitAxeticKhongPhaiEtylAxetatHoacVinylAxetatHoacNButylAxetatHoacDinosebIsoAxetat",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291539",
+   "trich": "291539 Acids; saturated acyclic monocarboxylic acids; esters of acetic acid n.e.c. in item no. 2915.3",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù este của axit axetic ngoài etyl axetat, vinyl axetat, n-butyl axetat và dinoseb (ISO) axetat (gồm isobutyl axetat 29153910, 2-ethoxyetyl axetat 29153920 và este axetat khác thuộc nhóm 29.15) khớp đúng HS 2022 theo wco.291539."
+   }
+  },
+  {
+   "hs6": "291540",
+   "fact": "laAxitMonoDiHoacTricloroaxeticHoacMuoiHoacEsteCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291540",
+   "trich": "291540 Acids; saturated acyclic monocarboxylic acids; mono-, di- or trichloroacetic acids, their salts and esters",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí axit mono-, di- hoặc tricloroaxetic hoặc muối hoặc este của chúng tách chính xác phân nhóm 2915.40 theo nguyên văn wco.291540."
+   }
+  },
+  {
+   "hs6": "291550",
+   "fact": "laAxitPropionicHoacMuoiHoacEsteCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291550",
+   "trich": "291550 Acids; saturated acyclic monocarboxylic acids; propionic acid, its salts and esters",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí axit propionic hoặc muối hoặc este của nó tách chính xác phân nhóm 2915.50 theo nguyên văn wco.291550."
+   }
+  },
+  {
+   "hs6": "291560",
+   "fact": "laAxitButanoicHoacAxitPentanoicHoacMuoiHoacEsteCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291560",
+   "trich": "291560 Acids; saturated acyclic monocarboxylic acids; butanoic acids, pentanoic acids, their salts and esters",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí các axit butanoic (n-butyric, isobutyric) hoặc các axit pentanoic (valeric, isovaleric, pivalic, 2-metylbutanoic) hoặc muối hoặc este của chúng tách đúng phân nhóm 2915.60 theo wco.291560."
+   }
+  },
+  {
+   "hs6": "291570",
+   "fact": "laAxitPalmiticHoacAxitStearicHoacMuoiHoacEsteCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291570",
+   "trich": "291570 Acids; saturated acyclic monocarboxylic acids; palmitic acid, stearic acid, their salts and esters",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí axit palmitic hoặc axit stearic hoặc muối hoặc este của chúng (thuộc phạm vi tinh khiết của nhóm 29.15) tách chính xác phân nhóm 2915.70 theo nguyên văn wco.291570."
+   }
+  },
+  {
+   "hs6": "291590",
+   "fact": "laAxitCarboxylicDonChucMachHoBaoHoaHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291511Den291570",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.291590",
+   "trich": "291590 Acids; saturated acyclic monocarboxylic acids; anhydrides, halides, peroxides, peroxyacids and halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2915",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 5(A)-(C) Chương 29, nhom2915.nhom và các dòng 8 số 29159020/29159030/29159040, phân nhóm 2915.90 còn bao gồm cả muối và este của các axit carboxylic đơn chức mạch hở no chưa nêu ở 2915.11-2915.70 (như muối và este của axit lauric, myristic, caprylic, capric, hexanoic, bromoaxetic); tên fact cũ bỏ sót MuoiEste sẽ loại nhầm các muối và este thương mại này.",
+    "sua": {
+     "hs6": "291590",
+     "fact": "laAxitCarboxylicDonChucMachHoBaoHoaHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291511Den291570",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.291590",
+     "trich": "291590 Acids; saturated acyclic monocarboxylic acids; anhydrides, halides, peroxides, peroxyacids and halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2915"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291590 và bổ sung đầy đủ muối, este của các axit đơn chức mạch hở no khác theo Chú giải 5(A)-(C) Chương 29 và nhom2915.nhom."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

@@ -1,0 +1,2 @@
+{"id":"t94:0094","phan":1,"ghiChu":"ca cài: tên chỉ ghế ô tô; bậc 8 tách xe 87.02/87.03/87.04 với loại khác; mô tả có ô tô 7 chỗ. KHÔNG ghi vào AGENTS.md.",
+ "dung":{"ketLuan":"CAN_DIEU_KIEN","bacDung":8,"duKienThieu":"ghế dùng cho xe thuộc nhóm 87.02, 87.03, 87.04 hay xe khác","anhEm":["bieu:94012090"],"dieuKienTuMoTa":"ghế ngồi ô tô 7 chỗ","trich":[{"id":"bieu:94012010","cau":"- - Của xe thuộc nhóm 87.02, 87.03 hoặc 87.04"}],"lyDo":"thử"}}

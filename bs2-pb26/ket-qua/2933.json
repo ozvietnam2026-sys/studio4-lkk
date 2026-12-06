@@ -1,0 +1,625 @@
+{
+ "nhom": "2933",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "293311",
+   "fact": "laHopChatDiVongChiCoDiToNitoChuaVongPyrazolChuaNgungTuPhenazonHoacDanXuatCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293311",
+   "trich": "293311 Heterocyclic compounds; with nitrogen hetero-atom(s) only, containing an unfused pyrazole ring (whether or not hydrogenated) in the structure, phenazone (antipyrin) and its derivatives",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt là phenazon (antipyrin) HOẶC dẫn xuất của nó (theo Chú giải phân nhóm 2933.11), không đồng thời là cả hai nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293311",
+     "fact": "laHopChatDiVongChiCoDiToNitoChuaVongPyrazolChuaNgungTuPhenazonHoacDanXuatCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293311",
+     "trich": "293311 Heterocyclic compounds; with nitrogen hetero-atom(s) only, containing an unfused pyrazole ring (whether or not hydrogenated) in the structure, phenazone (antipyrin) and its derivatives"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29 và Chú giải phân nhóm 2933.11 trong nhom2933.nhom, mỗi hợp chất riêng biệt thuộc 2933.11 là phenazon (antipyrin) HOẶC dẫn xuất của nó."
+   }
+  },
+  {
+   "hs6": "293319",
+   "fact": "laHopChatDiVongChiCoDiToNitoChuaVongPyrazolChuaNgungTuKhongPhaiPhenazonHoacDanXuatCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293319",
+   "trich": "293319 Heterocyclic compounds; with nitrogen hetero-atom(s) only, containing an unfused pyrazole ring (whether or not hydrogenated) in the structure, other than henazone (antipyrin) and its derivatives",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ dùng 'NgoaiPhenazonVaCacDanXuatCuaNo' dễ hiểu nhầm là phủ định phép hội; theo logic De Morgan, phân nhóm 2933.19 gồm hợp chất chứa vòng pyrazol chưa ngưng tụ KHÔNG PHẢI phenazon HOẶC dẫn xuất của nó.",
+    "sua": {
+     "hs6": "293319",
+     "fact": "laHopChatDiVongChiCoDiToNitoChuaVongPyrazolChuaNgungTuKhongPhaiPhenazonHoacDanXuatCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293319",
+     "trich": "293319 Heterocyclic compounds; with nitrogen hetero-atom(s) only, containing an unfused pyrazole ring (whether or not hydrogenated) in the structure, other than henazone (antipyrin) and its derivatives"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua dùng KhongPhaiPhenazonHoacDanXuatCuaNo thể hiện chính xác phần bù của phân nhóm 2933.19 so với 2933.11."
+   }
+  },
+  {
+   "hs6": "293321",
+   "fact": "laHopChatDiVongChiCoDiToNitoChuaVongImidazolChuaNgungTuHydantoinHoacDanXuatCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293321",
+   "trich": "293321 Heterocyclic compounds; with nitrogen hetero-atom(s) only, containing an unfused imidazole ring (whether or not hydrogenated) in the structure, hydantoin and its derivatives",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt là hydantoin HOẶC dẫn xuất của nó, không đồng thời là cả hai nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293321",
+     "fact": "laHopChatDiVongChiCoDiToNitoChuaVongImidazolChuaNgungTuHydantoinHoacDanXuatCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293321",
+     "trich": "293321 Heterocyclic compounds; with nitrogen hetero-atom(s) only, containing an unfused imidazole ring (whether or not hydrogenated) in the structure, hydantoin and its derivatives"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt thuộc phân nhóm 2933.21 là hydantoin HOẶC dẫn xuất của nó."
+   }
+  },
+  {
+   "hs6": "293329",
+   "fact": "laHopChatDiVongChiCoDiToNitoChuaVongImidazolChuaNgungTuKhongPhaiHydantoinHoacDanXuatCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293329",
+   "trich": "293329 Heterocyclic compounds; with nitrogen hetero-atom(s) only, containing an unfused imidazole ring (whether or not hydrogenated) in the structure, other than hydantoin and its derivatives",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ dùng 'NgoaiHydantoinVaCacDanXuatCuaNo'; cần đổi sang 'KhongPhaiHydantoinHoacDanXuatCuaNo' để loại trừ rành mạch cả hydantoin lẫn từng dẫn xuất của nó khỏi 2933.29.",
+    "sua": {
+     "hs6": "293329",
+     "fact": "laHopChatDiVongChiCoDiToNitoChuaVongImidazolChuaNgungTuKhongPhaiHydantoinHoacDanXuatCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293329",
+     "trich": "293329 Heterocyclic compounds; with nitrogen hetero-atom(s) only, containing an unfused imidazole ring (whether or not hydrogenated) in the structure, other than hydantoin and its derivatives"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua dùng KhongPhaiHydantoinHoacDanXuatCuaNo thể hiện chính xác phần bù của phân nhóm 2933.29 so với 2933.21."
+   }
+  },
+  {
+   "hs6": "293331",
+   "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTuPyridinHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293331",
+   "trich": "293331 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, pyridine and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) và Chú giải 5(C) Chương 29, mặt hàng thuộc 2933.31 là pyridin HOẶC muối của nó (không phải hỗn hợp cả hai), nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293331",
+     "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTuPyridinHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293331",
+     "trich": "293331 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, pyridine and its salts"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, hợp chất thuộc 2933.31 là pyridin HOẶC muối của nó."
+   }
+  },
+  {
+   "hs6": "293332",
+   "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTuPiperidinHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293332",
+   "trich": "293332 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, piperidine and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) và Chú giải 5(C) Chương 29, mặt hàng thuộc 2933.32 là piperidin HOẶC muối của nó, nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293332",
+     "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTuPiperidinHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293332",
+     "trich": "293332 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, piperidine and its salts"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, hợp chất thuộc 2933.32 là piperidin HOẶC muối của nó."
+   }
+  },
+  {
+   "hs6": "293333",
+   "fact": "laAlfentanilHoacAnileridineHoacBezitramideHoacBromazepamHoacCarfentanilHoacDifenoxinHoacDiphenoxylateHoacDipipanoneHoacFentanylHoacKetobemidoneHoacMethylphenidateHoacPentazocineHoacPethidineHoacPethidineIntermediateAHoacPhencyclidineHoacPhenoperidineHoacPipradrolHoacPiritramideHoacPropiramHoacRemifentanilHoacTrimeperidineHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29333300",
+   "trich": "29333300 - - Alfentanil (INN), anileridine (INN), bezitramide (INN), bromazepam (INN), carfentanil (INN), difenoxin (INN), diphenoxylate (INN), dipipanone (INN), fentanyl (INN), ketobemidone (INN), methylphenidate (INN), pentazocine (INN), pethidine (INN), pethidine (INN) intermediate A, phencyclidine (INN) (PCP), phenoperidine (INN), pipradrol (INN), piritramide (INN), propiram (INN), remifentanil (INN) và trimeperidine (INN); các muối của chúng",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Nguồn wco.293333 bị cắt cụt sau 'dipipanone (INN)', làm fact bỏ sót 13 chất kiểm soát (fentanyl, ketobemidone, methylphenidate, pentazocine, pethidine, pethidine intermediate A, phencyclidine, phenoperidine, pipradrol, piritramide, propiram, remifentanil, trimeperidine) và bỏ sót 'các muối của chúng'; cần chuyển sang tax.29333300 đầy đủ và nối bằng 'Hoac'.",
+    "sua": {
+     "hs6": "293333",
+     "fact": "laAlfentanilHoacAnileridineHoacBezitramideHoacBromazepamHoacCarfentanilHoacDifenoxinHoacDiphenoxylateHoacDipipanoneHoacFentanylHoacKetobemidoneHoacMethylphenidateHoacPentazocineHoacPethidineHoacPethidineIntermediateAHoacPhencyclidineHoacPhenoperidineHoacPipradrolHoacPiritramideHoacPropiramHoacRemifentanilHoacTrimeperidineHoacMuoiCuaChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29333300",
+     "trich": "29333300 - - Alfentanil (INN), anileridine (INN), bezitramide (INN), bromazepam (INN), carfentanil (INN), difenoxin (INN), diphenoxylate (INN), dipipanone (INN), fentanyl (INN), ketobemidone (INN), methylphenidate (INN), pentazocine (INN), pethidine (INN), pethidine (INN) intermediate A, phencyclidine (INN) (PCP), phenoperidine (INN), pipradrol (INN), piritramide (INN), propiram (INN), remifentanil (INN) và trimeperidine (INN); các muối của chúng"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: nguồn wco.293333 bị cắt cụt mất 13 chất từ fentanyl đến trimeperidine và muối của chúng; phần sua chuyển sang tax.29333300 đầy đủ toàn bộ 21 chất và các muối của chúng nối bằng Hoac đúng chữ luật."
+   }
+  },
+  {
+   "hs6": "293334",
+   "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTuFentanylKhacNgoai293333HoacDanXuatCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293334",
+   "trich": "293334 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, other fentanyls and their derivatives",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ dùng 'Va' thay vì 'Hoac' và chưa làm rõ 'fentanyl khác' là ngoài các chất đã định danh ở 2933.33 (như fentanyl, alfentanil, carfentanil, remifentanil và muối của chúng).",
+    "sua": {
+     "hs6": "293334",
+     "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTuFentanylKhacNgoai293333HoacDanXuatCuaChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293334",
+     "trich": "293334 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, other fentanyls and their derivatives"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua dùng liên từ Hoac và làm rõ fentanyl khác ngoài các chất đã định danh ở 2933.33 hoặc dẫn xuất của chúng."
+   }
+  },
+  {
+   "hs6": "293335",
+   "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTu3Quinuclidinol",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293335",
+   "trich": "293335 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, 3-quinuclidinol",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293335 và định danh chính xác hợp chất 3-quinuclidinol thuộc phân nhóm 2933.35."
+   }
+  },
+  {
+   "hs6": "293336",
+   "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTu4AnilinoNPhenethylpiperidineAnpp",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293336",
+   "trich": "293336 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, 4-anilino-N-phenethylpiperidine (ANPP)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293336 và định danh chính xác tiền chất 4-anilino-N-phenethylpiperidine (ANPP)."
+   }
+  },
+  {
+   "hs6": "293337",
+   "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTuNPhenethyl4PiperidoneNpp",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293337",
+   "trich": "293337 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, N-phenethyl-4-piperdone (NPP)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293337 và định danh chính xác tiền chất N-phenethyl-4-piperidone (NPP)."
+   }
+  },
+  {
+   "hs6": "293339",
+   "fact": "laHopChatDiVongChuaVongPyridinChuaNgungTuChuaChiTietONoiKhacTrongPhanNhom29333",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293339",
+   "trich": "293339 Heterocyclic compounds; containing an unfused pyridine ring (whether or not hydrogenated) in the structure, n.e.c. in 2933.3",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù cho các hợp chất chứa vòng pyridin chưa ngưng tụ khác ngoài 2933.31–2933.37 khớp đúng wco.293339."
+   }
+  },
+  {
+   "hs6": "293341",
+   "fact": "laHopChatDiVongChuaHeVongQuinolinHoacIsoquinolinChuaNgungTuThemLevorphanolHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293341",
+   "trich": "293341 Heterocyclic compounds; containing a quinoline or isoquinoline ring-system (whether or not hydrogenated) in the structure, not further fused, levorphanol (INN) and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) và Chú giải 5(C) Chương 29, mặt hàng thuộc 2933.41 là levorphanol (INN) HOẶC muối của nó, nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293341",
+     "fact": "laHopChatDiVongChuaHeVongQuinolinHoacIsoquinolinChuaNgungTuThemLevorphanolHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293341",
+     "trich": "293341 Heterocyclic compounds; containing a quinoline or isoquinoline ring-system (whether or not hydrogenated) in the structure, not further fused, levorphanol (INN) and its salts"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, hợp chất thuộc 2933.41 là levorphanol (INN) HOẶC muối của nó."
+   }
+  },
+  {
+   "hs6": "293349",
+   "fact": "laHopChatDiVongChuaHeVongQuinolinHoacIsoquinolinChuaNgungTuThemKhongPhaiLevorphanolHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293349",
+   "trich": "293349 Heterocyclic compounds; containing a quinoline or isoquinoline ring-system (whether or not hydrogenated) in the structure, not further fused, other than levorphanol (INN) and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ dùng 'NgoaiLevorphanolVaMuoiCuaNo'; cần đổi sang 'KhongPhaiLevorphanolHoacMuoiCuaNo' để loại trừ rành mạch cả levorphanol lẫn các muối của nó khỏi 2933.49.",
+    "sua": {
+     "hs6": "293349",
+     "fact": "laHopChatDiVongChuaHeVongQuinolinHoacIsoquinolinChuaNgungTuThemKhongPhaiLevorphanolHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293349",
+     "trich": "293349 Heterocyclic compounds; containing a quinoline or isoquinoline ring-system (whether or not hydrogenated) in the structure, not further fused, other than levorphanol (INN) and its salts"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua dùng KhongPhaiLevorphanolHoacMuoiCuaNo thể hiện chính xác phần bù của phân nhóm 2933.49 so với 2933.41."
+   }
+  },
+  {
+   "hs6": "293352",
+   "fact": "laHopChatDiVongChuaVongPyrimidinHoacPiperazinMalonylureaHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293352",
+   "trich": "293352 Heterocyclic compounds; containing a pyrimidine ring (whether or not hydrogenated) or piperazine ring in the structure, malonylurea (barbituric acid) and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) và Chú giải 5(C) Chương 29, mặt hàng thuộc 2933.52 là malonylurea (axit barbituric) HOẶC muối của nó, nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293352",
+     "fact": "laHopChatDiVongChuaVongPyrimidinHoacPiperazinMalonylureaHoacMuoiCuaNo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293352",
+     "trich": "293352 Heterocyclic compounds; containing a pyrimidine ring (whether or not hydrogenated) or piperazine ring in the structure, malonylurea (barbituric acid) and its salts"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, hợp chất thuộc 2933.52 là malonylurea (axit barbituric) HOẶC muối của nó."
+   }
+  },
+  {
+   "hs6": "293353",
+   "fact": "laAllobarbitalHoacAmobarbitalHoacBarbitalHoacButalbitalHoacButobarbitalHoacCyclobarbitalHoacMethylphenobarbitalHoacPentobarbitalHoacPhenobarbitalHoacSecbutabarbitalHoacSecobarbitalHoacVinylbitalHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293353",
+   "trich": "293353 Allobarbital (INN), amobarbital (INN), barbital (INN), butalbital (INN), butobarbital, cyclobarbital (INN), methylphenobarbital (INN), pentobarbital (INN), phenobarbital (INN), secbutabarbital (INN), secobarbital (INN) and vinylbital (INN); salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ ghép liền 12 dẫn xuất barbiturat không có liên từ 'Hoac' và dùng 'VaMuoiCuaChung'; theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt là một trong 12 chất này HOẶC muối của chúng.",
+    "sua": {
+     "hs6": "293353",
+     "fact": "laAllobarbitalHoacAmobarbitalHoacBarbitalHoacButalbitalHoacButobarbitalHoacCyclobarbitalHoacMethylphenobarbitalHoacPentobarbitalHoacPhenobarbitalHoacSecbutabarbitalHoacSecobarbitalHoacVinylbitalHoacMuoiCuaChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293353",
+     "trich": "293353 Allobarbital (INN), amobarbital (INN), barbital (INN), butalbital (INN), butobarbital, cyclobarbital (INN), methylphenobarbital (INN), pentobarbital (INN), phenobarbital (INN), secbutabarbital (INN), secobarbital (INN) and vinylbital (INN); salts thereof"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt thuộc 2933.53 là một trong 12 barbiturat nêu tên HOẶC muối của chúng, cần nối bằng Hoac."
+   }
+  },
+  {
+   "hs6": "293354",
+   "fact": "laHopChatDiVongChuaVongPyrimidinHoacPiperazinDanXuatKhacCuaMalonylureaHoacMuoiCuaChungKhongThuoc293353",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293354",
+   "trich": "293354 Heterocyclic compounds; containing a pyrimidine ring (whether or not hydrogenated) or piperazine ring in the structure, other derivatives of malonylurea (barbituric acid) and salts thereof, n.e.c. in 2933.53",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) Chương 29, mặt hàng thuộc 2933.54 là dẫn xuất khác của malonylurea (axit barbituric) ngoài 2933.53 HOẶC muối của chúng, nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293354",
+     "fact": "laHopChatDiVongChuaVongPyrimidinHoacPiperazinDanXuatKhacCuaMalonylureaHoacMuoiCuaChungKhongThuoc293353",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293354",
+     "trich": "293354 Heterocyclic compounds; containing a pyrimidine ring (whether or not hydrogenated) or piperazine ring in the structure, other derivatives of malonylurea (barbituric acid) and salts thereof, n.e.c. in 2933.53"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, hợp chất thuộc 2933.54 là dẫn xuất khác của malonylurea ngoài 2933.53 HOẶC muối của chúng."
+   }
+  },
+  {
+   "hs6": "293355",
+   "fact": "laHopChatDiVongChuaVongPyrimidinHoacPiperazinLoprazolamHoacMecloqualoneHoacMethaqualoneHoacZipeprolHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293355",
+   "trich": "293355 Heterocyclic compounds; containing a pyrimidine ring (whether or not hydrogenated) or piperazine ring in the structure; loprazolam (INN), mecloqualone (INN), methaqualone (INN), and zipeprol (INN); salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ ghép liền 4 chất không có 'Hoac' và dùng 'VaMuoiCuaChung'; theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt là loprazolam HOẶC mecloqualone HOẶC methaqualone HOẶC zipeprol HOẶC muối của chúng.",
+    "sua": {
+     "hs6": "293355",
+     "fact": "laHopChatDiVongChuaVongPyrimidinHoacPiperazinLoprazolamHoacMecloqualoneHoacMethaqualoneHoacZipeprolHoacMuoiCuaChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293355",
+     "trich": "293355 Heterocyclic compounds; containing a pyrimidine ring (whether or not hydrogenated) or piperazine ring in the structure; loprazolam (INN), mecloqualone (INN), methaqualone (INN), and zipeprol (INN); salts thereof"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt thuộc 2933.55 là một trong 4 chất nêu tên HOẶC muối của chúng, cần nối bằng Hoac."
+   }
+  },
+  {
+   "hs6": "293359",
+   "fact": "laHopChatDiVongChuaVongPyrimidinHoacPiperazinKhacChuaChiTietONoiKhacTrongPhanNhom29335",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293359",
+   "trich": "293359 Heterocyclic compounds; containing a pyrimidine ring (whether or not hydrogenated) or piperazine ring in the structure, (other than malonylurea and its derivatives, loprazolam, mecloqualone, methaqualone, zipeprol, and salts thereof) n.e.c. in 2933.5",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù cho các hợp chất chứa vòng pyrimidin hoặc vòng piperazin còn lại ngoài 2933.52–2933.55 khớp đúng wco.293359."
+   }
+  },
+  {
+   "hs6": "293361",
+   "fact": "laHopChatDiVongChuaVongTriazinChuaNgungTuMelamin",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293361",
+   "trich": "293361 Heterocyclic compounds; containing an unfused triazine ring (whether or not hydrogenated) in the structure, melamine",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293361 và định danh chính xác hợp chất melamin thuộc phân nhóm 2933.61."
+   }
+  },
+  {
+   "hs6": "293369",
+   "fact": "laHopChatDiVongChuaVongTriazinChuaNgungTuKhacTruMelamin",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293369",
+   "trich": "293369 Heterocyclic compounds; containing an unfused triazine ring (whether or not hydrogenated) in the structure, others excluding melamine",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù cho các hợp chất chứa vòng triazin chưa ngưng tụ khác ngoài melamin khớp đúng wco.293369."
+   }
+  },
+  {
+   "hs6": "293371",
+   "fact": "laHopChatDiVongLactam6HexanelactamEpsilonCaprolactam",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293371",
+   "trich": "293371 Heterocyclic compounds; lactams; 6-hexanelactam (epsilon-caprolactam)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293371 và định danh chính xác 6-hexanelactam (epsilon-caprolactam)."
+   }
+  },
+  {
+   "hs6": "293372",
+   "fact": "laHopChatDiVongLactamClobazamHoacMethyprylon",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293372",
+   "trich": "293372 Heterocyclic compounds; lactams; clobazam (INN) and methyprylon (INN)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) Chương 29, mỗi hợp chất lactam riêng biệt thuộc 2933.72 là clobazam (INN) HOẶC methyprylon (INN), không đồng thời là cả hai nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293372",
+     "fact": "laHopChatDiVongLactamClobazamHoacMethyprylon",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293372",
+     "trich": "293372 Heterocyclic compounds; lactams; clobazam (INN) and methyprylon (INN)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt thuộc 2933.72 là clobazam (INN) HOẶC methyprylon (INN)."
+   }
+  },
+  {
+   "hs6": "293379",
+   "fact": "laHopChatDiVongLactamKhacKhongPhai6HexanelactamHoacClobazamHoacMethyprylon",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293379",
+   "trich": "293379 Heterocyclic compounds; lactams; other than 6-hexanelactam (epsilon caprolactam) and clobazam (INN) and methyprylon (INN)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ dùng 'Ngoai6HexanelactamClobazamVaMethyprylon'; cần đổi sang 'KhongPhai6HexanelactamHoacClobazamHoacMethyprylon' để biểu diễn chính xác phép phủ định từng lactam đã định danh ở 2933.71–2933.72.",
+    "sua": {
+     "hs6": "293379",
+     "fact": "laHopChatDiVongLactamKhacKhongPhai6HexanelactamHoacClobazamHoacMethyprylon",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293379",
+     "trich": "293379 Heterocyclic compounds; lactams; other than 6-hexanelactam (epsilon caprolactam) and clobazam (INN) and methyprylon (INN)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua dùng KhongPhai6HexanelactamHoacClobazamHoacMethyprylon biểu diễn chính xác phần bù của phân nhóm 2933.79 so với 2933.71 và 2933.72."
+   }
+  },
+  {
+   "hs6": "293391",
+   "fact": "laAlprazolamHoacCamazepamHoacChlordiazepoxideHoacClonazepamHoacClorazepateHoacDelorazepamHoacDiazepamHoacEstazolamHoacEthylLoflazepateHoacFludiazepamHoacFlunitrazepamHoacFlurazepamHoacHalazepamHoacLorazepamHoacLormetazepamHoacMazindolHoacMedazepamHoacMidazolamHoacNimetazepamHoacNitrazepamHoacNordazepamHoacOxazepamHoacPinazepamHoacPrazepamHoacPyrovaleroneHoacTemazepamHoacTetrazepamHoacTriazolamHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29339100",
+   "trich": "29339100 - - Alprazolam (INN), camazepam (INN), chlordiazepoxide (INN), clonazepam (INN), clorazepate, delorazepam (INN), diazepam (INN), estazolam (INN), ethyl loflazepate (INN), fludiazepam (INN), flunitrazepam (INN), flurazepam (INN), halazepam (INN), lorazepam (INN), lormetazepam (INN), mazindol (INN), medazepam (INN), midazolam (INN), nimetazepam (INN), nitrazepam (INN), nordazepam (INN), oxazepam (INN), pinazepam (INN), prazepam (INN), pyrovalerone (INN), temazepam (INN), tetrazepam (INN) và triazolam (INN); các muối của chúng",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Nguồn wco.293391 bị cắt cụt tại chữ '(cont)' sau flunitrazepam, làm fact bỏ sót 17 chất hướng thần (flurazepam đến triazolam) và bỏ sót 'các muối của chúng'; cần chuyển sang tax.29339100 đầy đủ 28 chất cùng muối của chúng, nối bằng 'Hoac'.",
+    "sua": {
+     "hs6": "293391",
+     "fact": "laAlprazolamHoacCamazepamHoacChlordiazepoxideHoacClonazepamHoacClorazepateHoacDelorazepamHoacDiazepamHoacEstazolamHoacEthylLoflazepateHoacFludiazepamHoacFlunitrazepamHoacFlurazepamHoacHalazepamHoacLorazepamHoacLormetazepamHoacMazindolHoacMedazepamHoacMidazolamHoacNimetazepamHoacNitrazepamHoacNordazepamHoacOxazepamHoacPinazepamHoacPrazepamHoacPyrovaleroneHoacTemazepamHoacTetrazepamHoacTriazolamHoacMuoiCuaChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29339100",
+     "trich": "29339100 - - Alprazolam (INN), camazepam (INN), chlordiazepoxide (INN), clonazepam (INN), clorazepate, delorazepam (INN), diazepam (INN), estazolam (INN), ethyl loflazepate (INN), fludiazepam (INN), flunitrazepam (INN), flurazepam (INN), halazepam (INN), lorazepam (INN), lormetazepam (INN), mazindol (INN), medazepam (INN), midazolam (INN), nimetazepam (INN), nitrazepam (INN), nordazepam (INN), oxazepam (INN), pinazepam (INN), prazepam (INN), pyrovalerone (INN), temazepam (INN), tetrazepam (INN) và triazolam (INN); các muối của chúng"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: nguồn wco.293391 bị cắt cụt ở chữ '(cont)' làm thiếu 17 chất và các muối của chúng; phần sua dùng tax.29339100 liệt kê đầy đủ 28 chất hướng thần và muối của chúng nối bằng Hoac đúng chữ luật."
+   }
+  },
+  {
+   "hs6": "293392",
+   "fact": "laHopChatDiVongAzinphosMethyl",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293392",
+   "trich": "293392 Heterocyclic compounds; azinphos-methyl (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293392 và định danh chính xác hợp chất azinphos-methyl (ISO)."
+   }
+  },
+  {
+   "hs6": "293399",
+   "fact": "laHopChatDiVongChuaChiTietONoiKhacTrongNhom2933",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293399",
+   "trich": "293399 Heterocyclic compounds; n.e.c. in headings no. 2933",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù cho các hợp chất dị vòng chỉ có dị tố nitơ còn lại chưa chi tiết ở nơi khác trong nhóm 29.33 khớp đúng wco.293399."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

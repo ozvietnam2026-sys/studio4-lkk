@@ -1,0 +1,72 @@
+{
+  "nhom": "7204",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "720410",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "of_cast_iron",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép bằng gang đúc (Ferrous waste and scrap; of cast iron - phân nhóm 7204.10) không?",
+      "nguon": "wco.720410",
+      "trich": "720410 Ferrous waste and scrap; of cast iron"
+    },
+    {
+      "hs6": "720421",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "of_stainless_steel",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép bằng thép không gỉ (Ferrous waste and scrap; of stainless steel - phân nhóm 7204.21) không?",
+      "nguon": "wco.720421",
+      "trich": "720421 Ferrous waste and scrap; of stainless steel"
+    },
+    {
+      "hs6": "720429",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "of_other_alloy_steel",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép bằng thép hợp kim trừ thép không gỉ (Ferrous waste and scrap; of alloy steel (excluding stainless) - phân nhóm 7204.29) không?",
+      "nguon": "wco.720429",
+      "trich": "720429 Ferrous waste and scrap; of alloy steel (excluding stainless)"
+    },
+    {
+      "hs6": "720430",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "of_tinned_iron_or_steel",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt hoặc thép tráng thiếc (Ferrous waste and scrap; of tinned iron or steel - phân nhóm 7204.30) không?",
+      "nguon": "wco.720430",
+      "trich": "720430 Ferrous waste and scrap; of tinned iron or steel"
+    },
+    {
+      "hs6": "720441",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "turnings_shavings_chips_milling_waste_sawdust_filings_trimmings_stampings",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép dạng phoi tiện, phoi bào, mảnh vỡ, phế liệu phay, mạt cưa, mạt giũa, mảnh cắt gọt và mảnh dập, đã hoặc chưa đóng thành kiện (turnings, shavings, chips, milling waste, sawdust, filings, trimmings and stampings, whether or not in bundles - phân nhóm 7204.41) không?",
+      "nguon": "wco.720441",
+      "trich": "720441 Ferrous waste and scrap; turnings, shavings, chips, milling waste, sawdust, filings, trimmings and stampings, whether or not in bundles"
+    },
+    {
+      "hs6": "720449",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "other_ferrous_waste_and_scrap",
+      "hoi": "Có phải phế liệu và mảnh vụn sắt thép loại khác chưa được chi tiết ở nơi khác trong nhóm 72.04 (Ferrous waste and scrap; n.e.c. in heading no. 7204 - phân nhóm 7204.49) không?",
+      "nguon": "wco.720449",
+      "trich": "720449 Ferrous waste and scrap; n.e.c. in heading no. 7204"
+    },
+    {
+      "hs6": "720450",
+      "fact": "loaiPheLieuSatThep7204",
+      "op": "=",
+      "value": "remelting_scrap_ingots",
+      "hoi": "Có phải thỏi phế liệu nấu lại (Ferrous products; remelting scrap ingots - phân nhóm 7204.50) không?",
+      "nguon": "wco.720450",
+      "trich": "720450 Ferrous products; remelting scrap ingots"
+    }
+  ],
+  "khongTimThay": []
+}

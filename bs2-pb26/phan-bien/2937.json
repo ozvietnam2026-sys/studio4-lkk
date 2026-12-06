@@ -1,0 +1,168 @@
+{
+  "nhom": "2937",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các hỗn hợp hoặc chế phẩm hormon đã được pha trộn có chủ định thuộc nhóm 30.03",
+      "sangNhom": "3003",
+      "nguon": "nhom2937.nhom",
+      "trich": "Các hỗn hợp hoặc chế phẩm đã được pha trộn có chủ định thì bị loại trừ (thường vào nhóm 30.03 hoặc 30.04).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu nguồn dùng từ không tất định 'thường vào nhóm 30.03 hoặc 30.04' (hỗn hợp/chế phẩm pha trộn chủ định không dùng trị/phòng bệnh có thể thuộc 33.04, 38.08, 38.24...) và dieuKien tự cài vòng lặp mã đích 'thuộc nhóm 30.03'; mặt khác câu này đã có trong daCo.phanBiet."
+      }
+    },
+    {
+      "dieuKien": "Các hỗn hợp hoặc chế phẩm hormon đã được pha trộn có chủ định thuộc nhóm 30.04",
+      "sangNhom": "3004",
+      "nguon": "nhom2937.nhom",
+      "trich": "Các hỗn hợp hoặc chế phẩm đã được pha trộn có chủ định thì bị loại trừ (thường vào nhóm 30.03 hoặc 30.04).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu nguồn chỉ nêu 'thường vào nhóm 30.03 hoặc 30.04' không phải quy tắc rẽ nhánh tất định sang 3004 và dieuKien tự gán vòng lặp mã đích 'thuộc nhóm 30.04' không có điều kiện đóng liều/bán lẻ trong câu trích; mặt khác câu này đã có trong daCo.phanBiet."
+      }
+    }
+  ],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "293711",
+      "fact": "laHormonPolypeptitProteinHoacGlycoproteinSomatotropinDanXuatHoacChatCoCauTrucTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293711",
+      "trich": "293711 Polypeptide hormones, protein hormones and glycoprotein hormones, their derivatives and structural analogues; somatotropin, its derivatives and structural analogues",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.293711, khớp tax.29371100 và mục (A)(1) nhom2937.nhom; fact dùng liên từ Hoac phản ánh chính xác somatotropin, các dẫn xuất hoặc các chất có cấu trúc tương tự của nó."
+      }
+    },
+    {
+      "hs6": "293712",
+      "fact": "laHormonPolypeptitProteinHoacGlycoproteinInsulinHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293712",
+      "trich": "293712 Polypeptide hormones, protein hormones and glycoprotein hormones, their derivatives and structural analogues; insulin and its salts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.293712, khớp tax.29371200 và mục (A)(2) nhom2937.nhom; fact giới hạn đúng ở insulin hoặc muối của nó (các chất tương tự/dẫn xuất khác của insulin thuộc 2937.19 theo Chú giải phân nhóm 1 Chương 29)."
+      }
+    },
+    {
+      "hs6": "293719",
+      "fact": "laHormonPolypeptitProteinHoacGlycoproteinDanXuatHoacChatTuongTuKhacKhongThuoc293711Va293712",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293719",
+      "trich": "293719 Polypeptide hormones, protein hormones and glycoprotein hormones, their derivatives and structural analogues; other than somatotropin, (its derivatives and structural anaologues) and insulin and its salts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng 'KhongThuoc293711Va293712' (liên từ Va trong mệnh đề phủ định dễ hiểu nhầm theo logic Boole); sửa thành 'KhongThuoc293711Hoac293712' để loại trừ rạch ròi từng phân nhóm 2937.11 và 2937.12.",
+        "sua": {
+          "hs6": "293719",
+          "fact": "laHormonPolypeptitProteinHoacGlycoproteinDanXuatHoacChatCoCauTrucTuongTuKhacKhongThuoc293711Hoac293712",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.293719",
+          "trich": "293719 Polypeptide hormones, protein hormones and glycoprotein hormones, their derivatives and structural analogues; other than somatotropin, (its derivatives and structural anaologues) and insulin and its salts"
+        }
+      }
+    },
+    {
+      "hs6": "293721",
+      "fact": "laHormonSteroitCortisoneHydrocortisonePrednisoneHoacPrednisolone",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293721",
+      "trich": "293721 Steroidal hormones, their derivatives and structural analogues; cortisone, hydrocortisone, prednisone (dehydrocortisone) and prednisolone (dehydrohydrocortisone)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.293721, khớp tax.29372100; fact dùng liên từ Hoac và giới hạn đúng bốn hợp chất định danh cortisone, hydrocortisone, prednisone hoặc prednisolone (không gộp dẫn xuất theo Chú giải phân nhóm 1 Chương 29 vì có 2937.22 và 2937.29)."
+      }
+    },
+    {
+      "hs6": "293722",
+      "fact": "laDanXuatHalogenHoaCuaHormonCorticosteroit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293722",
+      "trich": "293722 Steroidal hormones, their derivatives and structural analogues; halogenated derivatives of corticosteroidal hormones",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.293722, khớp tax.29372200 và mục (B)(2) nhom2937.nhom; tên fact phản ánh chuẩn xác các dẫn xuất halogen hóa của hormon corticosteroit."
+      }
+    },
+    {
+      "hs6": "293723",
+      "fact": "laHormonSteroitOestrogenHoacProgestogen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293723",
+      "trich": "293723 Steroidal hormones, their derivatives and structural analogues; oestrogens and progestogens",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.293723, khớp tax.29372300 và mục (B)(3) nhom2937.nhom; fact dùng đúng liên từ Hoac cho hai nhóm hormon steroit oestrogen hoặc progestogen."
+      }
+    },
+    {
+      "hs6": "293729",
+      "fact": "laHormonSteroitDanXuatHoacChatTuongTuKhacKhongThuoc293721Den293723",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293729",
+      "trich": "293729 Steroidal hormones, their derivatives and structural analogues; other than cortisone, hydrocortisone, prednisone (dehydrocortisone), prednisolone (dehydrohydrocortisone), halogenated derivatives of corticosteroidal hormones, oestrogen and progestogens",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.293729, khớp tax.29372900 và mục (B)(4) nhom2937.nhom; fact diễn đạt chính xác phần bù các hormon steroit, dẫn xuất hoặc chất có cấu trúc tương tự khác không thuộc 2937.21–2937.23."
+      }
+    },
+    {
+      "hs6": "293750",
+      "fact": "laProstaglandinThromboxanHoacLeukotrienDanXuatHoacChatCoCauTrucTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293750",
+      "trich": "293750 Prostaglandins, thromboxanes and leukotrienes, their derivatives and structural analogues",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.293750, khớp tax.29375000; fact dùng đúng liên từ Hoac bao quát prostaglandin, thromboxan hoặc leukotrien cùng các dẫn xuất và chất có cấu trúc tương tự của chúng."
+      }
+    },
+    {
+      "hs6": "293790",
+      "fact": "laHormonDanXuatHoacChatCoCauTrucTuongTuKhacKhongThuoc293711Den293750",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293790",
+      "trich": "293790 Hormones, prostaglandins, thromboxanes and leukotrienes, natural or reproduced by synthesis; derivatives and structural analogues thereof, including chain modified polypeptides, used primarily as hormones, n.e.c. in heading 2937",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.293790, khớp nhánh 2937.90 (gồm 29379010, 29379020, 29379090); fact diễn đạt chính xác phần bù các hormon, dẫn xuất hoặc chất có cấu trúc tương tự khác không thuộc 2937.11–2937.50."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

@@ -1,0 +1,342 @@
+{
+ "nhom": "2931",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hoá có phải là silicon tetrachloride (SiCl4) thuộc nhóm 28.12?",
+   "neuCo": "2812",
+   "neuKhong": "2931",
+   "nguon": "nhom2931.nhom",
+   "trich": "silicon tetrachloride (SiCl4) trong nhóm 28.12",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Trích dẫn cũ cắt cụt cụm danh từ mất mệnh đề loại trừ ('Nhóm này không bao gồm các hợp chất silicon vô cơ...') và câu hỏi chứa sẵn mã đích 28.12; cần trích trọn câu loại trừ trong nhom2931.nhom và hỏi trực tiếp bản chất chất.",
+    "sua": {
+     "hoi": "Hàng hoá có phải là hợp chất silic vô cơ silicon tetrachloride (SiCl4) không?",
+     "neuCo": "2812",
+     "neuKhong": "2931",
+     "nguon": "nhom2931.nhom",
+     "trich": "Nhóm này không bao gồm các hợp chất silicon vô cơ, thường được phân loại trong Chương 28 (ví dụ, silicon tetrachloride (SiCl4) trong nhóm 28.12 hoặc trichlorosilan (SiHCl3) trong nhóm 28.53)."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích dẫn đầy đủ nguyên văn câu loại trừ trong nhom2931.nhom và bỏ mã nhóm đích (28.12) khỏi câu hỏi hoi."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là trichlorosilan (SiHCl3) thuộc nhóm 28.53?",
+   "neuCo": "2853",
+   "neuKhong": "2931",
+   "nguon": "nhom2931.nhom",
+   "trich": "trichlorosilan (SiHCl3) trong nhóm 28.53",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Trích dẫn cũ cắt cụt cụm danh từ mất động từ loại trừ khỏi nhóm 29.31 và câu hỏi gắn sẵn mã đích 28.53; cần trích nguyên văn cả câu loại trừ hợp chất silicon vô cơ trong nhom2931.nhom.",
+    "sua": {
+     "hoi": "Hàng hoá có phải là hợp chất silic vô cơ trichlorosilan (SiHCl3) không?",
+     "neuCo": "2853",
+     "neuKhong": "2931",
+     "nguon": "nhom2931.nhom",
+     "trich": "Nhóm này không bao gồm các hợp chất silicon vô cơ, thường được phân loại trong Chương 28 (ví dụ, silicon tetrachloride (SiCl4) trong nhóm 28.12 hoặc trichlorosilan (SiHCl3) trong nhóm 28.53)."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích dẫn đầy đủ nguyên văn câu loại trừ trong nhom2931.nhom và bỏ mã nhóm đích (28.53) khỏi câu hỏi hoi."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là hỗn hợp nhất định của hợp chất silic hữu cơ đã được xác định về mặt hóa học riêng biệt, chưa phân loại trong một nhóm nào đó thuộc Danh mục (nhóm 38.24)?",
+   "neuCo": "3824",
+   "neuKhong": "2931",
+   "nguon": "nhom2931.nhom",
+   "trich": "Các hỗn hợp nhất định của hợp chất silic hữu cơ đã được xác định về mặt hóa học riêng biệt, chưa phân loại trong một nhóm nào đó thuộc Danh mục, thường được phân loại vào nhóm 38.24.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "BO",
+    "lyDo": "Câu nguồn dùng chữ 'Các hỗn hợp nhất định... thường được phân loại vào nhóm 38.24' mang tính định hướng không tất định (hỗn hợp đồng phân vẫn ở 29.31 theo Chú giải 1(b) Chương 29, chế phẩm khác có thể vào 38.08/39.10), đồng thời câu hỏi lặp lại điều kiện rỗng 'chưa phân loại trong một nhóm nào đó (nhóm 38.24)'."
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bỏ: câu trích nhom2931.nhom viết 'thường được phân loại vào nhóm 38.24' không phải điều kiện tất định và câu hỏi gài sẵn mã nhóm đích 38.24."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "293110",
+   "fact": "laHopChatHuuCoVoCoChiTetrametylVaChiTetraetyl",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293110",
+   "trich": "293110 Organo-inorganic compounds; tetramethyl lead and tetraethyl lead",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo Chú giải 1(a) Chương 29 và hai dòng 8 số 29311010/29311020, mỗi hợp chất riêng biệt là chì tetrametyl HOẶC chì tetraetyl (hỗn hợp chống kích nổ của chúng thuộc nhóm 38.11), nên cần đổi 'Va' thành 'Hoac'.",
+    "sua": {
+     "hs6": "293110",
+     "fact": "laHopChatHuuCoVoCoChiTetrametylHoacChiTetraetyl",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293110",
+     "trich": "293110 Organo-inorganic compounds; tetramethyl lead and tetraethyl lead"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29 và phân chia 8 số (tax.29311010 Chì tetrametyl, tax.29311020 Chì tetraetyl), phân nhóm 2931.10 áp dụng cho chì tetrametyl HOẶC chì tetraetyl."
+   }
+  },
+  {
+   "hs6": "293120",
+   "fact": "laHopChatHuuCoVoCoHopChatTributyltin",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293120",
+   "trich": "293120 Organo-inorganic compounds; tributyltin compounds",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phản ánh chính xác và nguyên văn phạm vi phân nhóm 2931.20 cho các hợp chất tributyltin."
+   }
+  },
+  {
+   "hs6": "293141",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoaDimethylMethylphosphonate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293141",
+   "trich": "293141 Non-halogenated organo-phosphorous derivatives; dimethyl methylphosphonate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293141 và định danh chính xác hợp chất dimethyl methylphosphonate."
+   }
+  },
+  {
+   "hs6": "293142",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoaDimethylPropylphosphonate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293142",
+   "trich": "293142 Non-halogenated organo-phosphorous derivatives; dimethyl propylphosphonate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293142 và định danh chính xác hợp chất dimethyl propylphosphonate."
+   }
+  },
+  {
+   "hs6": "293143",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoaDiethylEthylphosphonate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293143",
+   "trich": "293143 Non-halogenated organo-phosphorous derivatives; diethyl ethylphosphonate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293143 và định danh chính xác hợp chất diethyl ethylphosphonate."
+   }
+  },
+  {
+   "hs6": "293144",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoaAxitMethylphosphonic",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293144",
+   "trich": "293144 Non-halogenated organo-phosphorous derivatives; methylphosphonic acid",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293144 và định danh chính xác axit methylphosphonic."
+   }
+  },
+  {
+   "hs6": "293145",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoaMuoiCuaAxitMethylphosphonicVaAminoiminomethylUrea11",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293145",
+   "trich": "293145 Non-halogenated organo-phosphorous derivatives; salt of methylphosphonic acid and (aminominomethyl) urea (1:1)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí định danh đúng một muối đơn lẻ tỷ lệ 1:1 giữa axit methylphosphonic và (aminoiminomethyl)urea theo wco.293145 và tax.29314500."
+   }
+  },
+  {
+   "hs6": "293146",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoa246Tripropyl135246Trioxatriphosphinane246Trioxide",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293146",
+   "trich": "293146 Non-halogenated organo-phosphorous derivatives; 2,4,6-tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6-trioxide",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293146 cho hợp chất 2,4,6-tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6-trioxide."
+   }
+  },
+  {
+   "hs6": "293147",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoa5Ethyl2Methyl2Oxido132Dioxaphosphinan5YlMethylMethylMethylphosphonate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293147",
+   "trich": "293147 Non-halogenated organo-phosphorous derivatives; (5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methyl methylphosphonate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293147 và mục (I)(d) trong nhom2931.nhom cho hợp chất của phân nhóm 2931.47."
+   }
+  },
+  {
+   "hs6": "293148",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoa39Dimethyl24810Tetraoxa39Diphosphaspiro55Undecane39Dioxide",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293148",
+   "trich": "293148 Non-halogenated organo-phosphorous derivatives; 3,9-dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293148 cho hợp chất 3,9-dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5]undecane 3,9-dioxide."
+   }
+  },
+  {
+   "hs6": "293149",
+   "fact": "laDanXuatPhosphoHuuCoKhongHalogenHoaKhacChuaChiTietONoiKhacTrongPhanNhom29314",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293149",
+   "trich": "293149 Non-halogenated organo-phosphorous derivatives; other non-halogenated organo-phosphorous derivatives, n.e.c. in item no. 2931.4",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù cho các dẫn xuất phospho-hữu cơ không halogen hóa còn lại ngoài 2931.41–2931.48 khớp đúng wco.293149."
+   }
+  },
+  {
+   "hs6": "293151",
+   "fact": "laDanXuatPhosphoHuuCoHalogenHoaMethylphosphonicDichloride",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293151",
+   "trich": "293151 Halogenated organo-phosphorous derivatives; methylphosphonic dichloride",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293151 cho dẫn xuất phospho-hữu cơ halogen hóa methylphosphonic dichloride."
+   }
+  },
+  {
+   "hs6": "293152",
+   "fact": "laDanXuatPhosphoHuuCoHalogenHoaPropylphosphonicDichloride",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293152",
+   "trich": "293152 Halogenated organo-phosphorous derivatives; propylphosphonic dichloride",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293152 cho dẫn xuất phospho-hữu cơ halogen hóa propylphosphonic dichloride."
+   }
+  },
+  {
+   "hs6": "293153",
+   "fact": "laDanXuatPhosphoHuuCoHalogenHoaO3ChloropropylO4Nitro3TrifluoromethylphenylMethylphosphonothionate",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293153",
+   "trich": "293153 Halogenated organo-phosphorous derivatives; O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293153 cho hợp chất O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate."
+   }
+  },
+  {
+   "hs6": "293154",
+   "fact": "laDanXuatPhosphoHuuCoHalogenHoaTrichlorfon",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293154",
+   "trich": "293154 Halogenated organo-phosphorous derivatives; trichlorfon (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.293154 cho dẫn xuất phospho-hữu cơ halogen hóa trichlorfon (ISO)."
+   }
+  },
+  {
+   "hs6": "293159",
+   "fact": "laDanXuatPhosphoHuuCoHalogenHoaKhacChuaChiTietONoiKhacTrongPhanNhom29315",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293159",
+   "trich": "293159 Halogenated organo-phosphorous derivatives; other halogenated organo-phosphorous derivatives, n.e.c. in item no. 2931.5",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù cho các dẫn xuất phospho-hữu cơ halogen hóa khác ngoài 2931.51–2931.54 khớp đúng wco.293159."
+   }
+  },
+  {
+   "hs6": "293190",
+   "fact": "laHopChatHuuCoVoCoKhacNgoaiChiTetrametylChiTetraetylHopChatTributyltinVaDanXuatPhosphoHuuCoKhac",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.293190",
+   "trich": "293190 Organo-inorganic compounds; other than tetramethyl lead, tetraethyl lead, tributyltin compounds, and other organo-phosphorous derivatives",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Fact cũ dùng 'Va' trong mệnh đề phủ định và dịch 'DanXuatPhosphoHuuCoKhac' gây hiểu nhầm: phân nhóm 2931.90 loại trừ chì tetrametyl HOẶC chì tetraetyl HOẶC hợp chất tributyltin HOẶC mọi dẫn xuất phospho-hữu cơ (2931.4 và 2931.5).",
+    "sua": {
+     "hs6": "293190",
+     "fact": "laHopChatHuuCoVoCoKhacKhongPhaiChiTetrametylHoacChiTetraetylHoacHopChatTributyltinHoacDanXuatPhosphoHuuCo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.293190",
+     "trich": "293190 Organo-inorganic compounds; other than tetramethyl lead, tetraethyl lead, tributyltin compounds, and other organo-phosphorous derivatives"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua dùng phủ định với liên từ Hoac và loại trừ đầy đủ cả các dẫn xuất cơ - phospho (2931.4x, 2931.5x) bên cạnh 2931.10 và 2931.20 đúng cấu trúc phân nhóm của nhóm 29.31."
+   }
+  }
+ ],
+ "khongTimThay": [],
+ "thieuPhanBien": []
+}

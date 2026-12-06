@@ -1,0 +1,79 @@
+{
+  "nhom": "7218",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "721810",
+      "fact": "loaiSanPhamThepKhongGi7218",
+      "op": "=",
+      "value": "ingots_and_other_primary_forms",
+      "hoi": "Có phải thép không gỉ ở dạng thỏi đúc và dạng thô khác (Steel, stainless; ingots and other primary forms - phân nhóm 7218.10) không?",
+      "nguon": "wco.721810",
+      "trich": "721810 Steel, stainless; ingots and other primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu trường bắt buộc donVi: null, dư trường hoi lộ mã đích 'phân nhóm 7218.10' và dùng chung một fact kèm chuỗi tiếng Anh thay vì fact Boole riêng biệt; chuẩn hóa về fact Boole cho thép không gỉ ở dạng thỏi đúc và dạng thô khác (theo Chú giải 1(e) Chương 72).",
+        "sua": {
+          "hs6": "721810",
+          "fact": "laThepKhongGiODangThoiDucVaDangThoKhac",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721810",
+          "trich": "721810 Steel, stainless; ingots and other primary forms"
+        }
+      }
+    },
+    {
+      "hs6": "721891",
+      "fact": "loaiSanPhamThepKhongGi7218",
+      "op": "=",
+      "value": "semi_finished_rectangular_other_than_square_cross_section",
+      "hoi": "Có phải bán thành phẩm bằng thép không gỉ có mặt cắt ngang hình chữ nhật (trừ hình vuông) (Steel, stainless; semi-finished products, of rectangular (other than square) cross-section - phân nhóm 7218.91) không?",
+      "nguon": "wco.721891",
+      "trich": "721891 Steel, stainless; semi-finished products, of rectangular (other than square) cross-section",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7218.91' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole cho bán thành phẩm thép không gỉ (theo Chú giải 1(ij) Chương 72) có mặt cắt ngang hình chữ nhật (trừ hình vuông).",
+        "sua": {
+          "hs6": "721891",
+          "fact": "laBanThanhPhamBangThepKhongGiCoMatCatNgangHinhChuNhatTruHinhVuong",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721891",
+          "trich": "721891 Steel, stainless; semi-finished products, of rectangular (other than square) cross-section"
+        }
+      }
+    },
+    {
+      "hs6": "721899",
+      "fact": "loaiSanPhamThepKhongGi7218",
+      "op": "=",
+      "value": "semi_finished_other_than_of_rectangular_cross_section",
+      "hoi": "Có phải bán thành phẩm bằng thép không gỉ có mặt cắt ngang không phải hình chữ nhật (Steel, stainless; semi-finished products, other than of rectangular cross-section - phân nhóm 7218.99) không?",
+      "nguon": "wco.721899",
+      "trich": "721899 Steel, stainless; semi-finished products, other than of rectangular cross-section",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Sai khuôn tieuChi6 theo AGENTS.md: thiếu donVi: null, dư trường hoi lộ mã 'phân nhóm 7218.99' và dùng chuỗi tiếng Anh thay vì fact Boole riêng; chuẩn hóa về fact Boole làm rõ phần bù bán thành phẩm thép không gỉ mặt cắt ngang không phải hình chữ nhật hoặc là hình vuông (ngoài 7218.91).",
+        "sua": {
+          "hs6": "721899",
+          "fact": "laBanThanhPhamBangThepKhongGiCoMatCatNgangKhongPhaiHinhChuNhatHoacLaHinhVuong",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721899",
+          "trich": "721899 Steel, stainless; semi-finished products, other than of rectangular cross-section"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

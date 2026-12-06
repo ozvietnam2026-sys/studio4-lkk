@@ -1,0 +1,174 @@
+{
+ "nhom": "2924",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "1-cyanoguanidin (dicyandiamide)",
+   "sangNhom": "2926",
+   "nguon": "nhom2924.nhom",
+   "trich": "Nhóm này loại trừ 1 - cyanoguanidin (dicyandiamide) (nhóm 29. 26).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng câu loại trừ dứt khoát tại Chú giải chi tiết nhóm 29.24 chuyển 1-cyanoguanidin (dicyandiamide) sang nhóm 29.26, chưa có trong daCo."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hóa có phải là 1-cyanoguanidin (dicyandiamide) thuộc nhóm 29.26 không?",
+   "neuCo": "2926",
+   "neuKhong": "2924",
+   "nguon": "nhom2924.nhom",
+   "trich": "Nhóm này loại trừ 1 - cyanoguanidin (dicyandiamide) (nhóm 29. 26).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt đúng bản chất hóa học giữa 1-cyanoguanidin (dicyandiamide, nhóm 29.26) và các hợp chất chức carboxymit của nhóm 29.24."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "292411",
+   "fact": "laAmitMachHoMeprobamateInn",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292411",
+   "trich": "292411 Acyclic amides (including acyclic carbamates) and their derivatives; salts thereof; meprobamate (INN)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng đích danh meprobamate (INN) của phân nhóm 2924.11 (dẫn xuất và muối xếp sang 2924.19 theo Chú giải phân nhóm 1 Chương 29)."
+   }
+  },
+  {
+   "hs6": "292412",
+   "fact": "laAmitMachHoFluoroacetamideIsoMonocrotophosIsoHoacPhosphamidonIso",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292412",
+   "trich": "292412 Acyclic amides (including acyclic carbamates) and their derivatives; salts thereof; fluoroacetamide (ISO), monocrotophos (ISO) and phosphamidon (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng 3 hợp chất đích danh fluoroacetamide (ISO), monocrotophos (ISO) hoặc phosphamidon (ISO) của phân nhóm 2924.12."
+   }
+  },
+  {
+   "hs6": "292419",
+   "fact": "laAmitMachHoKeCaCarbamatMachHoHoacDanXuatHoacMuoiCuaChungKhongPhaiMeprobamateInnFluoroacetamideIsoMonocrotophosIsoHoacPhosphamidonIso",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292419",
+   "trich": "292419 Acyclic amides (including acyclic carbamates) and their derivatives; salts thereof, other than meprobamate (INN), fluoroacetamide (ISO), monocrotophos (ISO) or phosphamidon (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng phần bù của nhánh 2924.1: amit mạch hở (kể cả carbamat mạch hở), dẫn xuất hoặc muối của chúng ngoài 4 hợp chất đích danh của 2924.11 và 2924.12."
+   }
+  },
+  {
+   "hs6": "292421",
+   "fact": "laAmitMachVongUreinHoacDanXuatHoacMuoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292421",
+   "trich": "292421 Cyclic amides (including cyclic carbamates) and their derivatives, ureines and their derivatives; salts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2924.21: urein, dẫn xuất của urein hoặc muối của chúng."
+   }
+  },
+  {
+   "hs6": "292423",
+   "fact": "laAmitMachVongAxit2AcetamidobenzoicAxitNAcetylanthranilicHoacMuoiCuaNo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292423",
+   "trich": "292423 Cyclic amides (including cyclic carbamates) and their derivatives; 2-acetamidobenzoic acid (N-acetylanthranillic acid) and its salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Đúng lời văn phân nhóm 2924.23 (khớp 29242300): axit 2-acetamidobenzoic (axit N-acetylanthranilic) hoặc muối của nó."
+   }
+  },
+  {
+   "hs6": "292424",
+   "fact": "laAmitMachVongEthinamateInn",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29242400",
+   "trich": "29242400 - - Ethinamate (INN)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29242400 ('- - Ethinamate (INN)'), phân nhóm 2924.24 chỉ gồm đích danh ethinamate (INN), không kèm 'và muối của nó' (khác với 2924.23); nguồn wco.292424 ghi thừa 'and its salts'.",
+    "sua": {
+     "hs6": "292424",
+     "fact": "laAmitMachVongEthinamateInn",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29242400",
+     "trich": "29242400 - - Ethinamate (INN)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo dòng thuế 29242400 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2924.24 chỉ gồm đích danh ethinamate (INN), không kèm muối của nó; trích dẫn tax.29242400 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292425",
+   "fact": "laAmitMachVongAlachlorIso",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.29242500",
+   "trich": "29242500 - - Alachlor (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29242500 ('- - Alachlor (ISO)'), phân nhóm 2924.25 chỉ gồm đích danh alachlor (ISO), không kèm 'và muối của nó' (muối và dẫn xuất xếp sang 2924.29 theo Chú giải phân nhóm 1 Chương 29); nguồn wco.292425 ghi thừa 'and its salts'.",
+    "sua": {
+     "hs6": "292425",
+     "fact": "laAmitMachVongAlachlorIso",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.29242500",
+     "trich": "29242500 - - Alachlor (ISO)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: theo dòng thuế 29242500 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2924.25 chỉ gồm đích danh alachlor (ISO), không kèm muối của nó; trích dẫn tax.29242500 đúng nguyên văn."
+   }
+  },
+  {
+   "hs6": "292429",
+   "fact": "laAmitMachVongKeCaCarbamatMachVongHoacDanXuatHoacMuoiCuaChungKhongThuoc292421Den292425",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292429",
+   "trich": "292429 Cyclic amides (including cyclic carbamates) and their derivatives; other than the derivatives and salts of ureines, 2-acetamidobenzoic acid (N-acetylanthancillic acid),ethinamate S, and alachlor (ISO) and their derivatives and salts",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Fact thể hiện đúng phần bù 2924.29: amit mạch vòng (kể cả carbamat mạch vòng), dẫn xuất hoặc muối của chúng không thuộc các phân nhóm từ 2924.21 đến 2924.25."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

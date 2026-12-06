@@ -1,0 +1,94 @@
+{
+  "nhom": "2941",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "294110",
+      "fact": "laKhangSinhPenicillinVaDanXuatCoCauTrucAxitPenicillanicVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294110",
+      "trich": "294110 Antibiotics; penicillins and their derivatives with a penicillanic acid structure; salts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.294110, khớp nhánh 2941.10 và Chú giải phân nhóm 2941.10 trong nhom2941.nhom (chỉ gồm các penicillin và dẫn xuất giữ nguyên khung penin/axit 6-aminopenicillanic cùng muối của chúng; loại trừ các beta-lactam khác như cephalosporin, carbapenem sang 2941.90)."
+      }
+    },
+    {
+      "hs6": "294120",
+      "fact": "laKhangSinhStreptomycinDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294120",
+      "trich": "294120 Antibiotics; streptomycins and their derivatives; salts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.294120, khớp tax.29412000 và Chú giải phân nhóm 2941.20 trong nhom2941.nhom (gồm các streptomycin, dẫn xuất giữ đủ ba thành phần khung streptomycin và muối của chúng)."
+      }
+    },
+    {
+      "hs6": "294130",
+      "fact": "laKhangSinhTetracyclinDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294130",
+      "trich": "294130 Antibiotics; tetracyclines and their derivatives; salts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.294130, khớp tax.29413000 và Chú giải phân nhóm 2941.30 trong nhom2941.nhom (gồm các tetracycline, dẫn xuất giữ khung 4-dimethylamino-naphthacene-2-carboxamide hydro hóa một phần và muối của chúng)."
+      }
+    },
+    {
+      "hs6": "294140",
+      "fact": "laKhangSinhCloramphenicolDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294140",
+      "trich": "294140 Antibiotics; chloramphenicol and its derivatives; salts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.294140, khớp tax.29414000 và Chú giải phân nhóm 2941.40 trong nhom2941.nhom (gồm cloramphenicol, dẫn xuất kháng sinh hoạt tính chứa khung N-(2-hydroxy-1-methyl-2-phenethyl)acetamide như thiamphenicol, florfenicol và muối của chúng)."
+      }
+    },
+    {
+      "hs6": "294150",
+      "fact": "laKhangSinhErythromycinDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294150",
+      "trich": "294150 Antibiotics; erythromycin and its derivatives; salts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.294150, khớp tax.29415000 và Chú giải phân nhóm 2941.50 trong nhom2941.nhom (gồm erythromycin, dẫn xuất giữ khung 13-ethyl-13-tridecanolide liên kết desosamine và mycarose/cladinose như clarithromycin, dirithromycin và muối của chúng)."
+      }
+    },
+    {
+      "hs6": "294190",
+      "fact": "laKhangSinhChuaChiTietONoiKhacTrongNhom2941",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294190",
+      "trich": "294190 Antibiotics; n.e.c. in heading no. 2941",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.294190, khớp tax.29419000; fact diễn đạt chính xác phần bù các kháng sinh khác thuộc nhóm 29.41 ngoài 2941.10–2941.50 (như cephalosporin, aminoglycoside loại neomycin, azithromycin, polypeptide, vancomycin)."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

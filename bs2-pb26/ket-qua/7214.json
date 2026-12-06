@@ -1,0 +1,125 @@
+{
+  "nhom": "7214",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "721410",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimDuocRenThuoc721410",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721410",
+      "trich": "721410 Iron or non-alloy steel; bars and rods, forged, hot-rolled, hot-drawn or hot-extruded, but including those twisted after rolling",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "fact cũ chứa chuỗi tự quy chiếu 'Thuoc721410' vào chính mã phân nhóm đích thay vì chỉ mô tả điều kiện bản chất là thanh và que khác bằng sắt hoặc thép không hợp kim được rèn (theo ch72.chuong phần (IV)(A)(2) và wco.721410); bỏ hậu tố tự quy chiếu 'Thuoc721410'.",
+        "sua": {
+          "hs6": "721410",
+          "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimDuocRen",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721410",
+          "trich": "721410 Iron or non-alloy steel; bars and rods, forged, hot-rolled, hot-drawn or hot-extruded, but including those twisted after rolling"
+        }
+      }
+    },
+    {
+      "hs6": "721420",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCoKhiaRangCuaGanRanhHoacBienDangKhacTaoRaTrongQuaTrinhCanHoacDuocXoanSauKhiCan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721420",
+      "trich": "721420 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, containing indentations, ribs, grooves or other deformations produced during the rolling process or twisted after rolling",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "fact cũ bỏ sót điều kiện phương pháp gia công nhiệt 'hot-rolled, hot-drawn or hot-extruded' (chưa gia công quá mức cán nóng, kéo nóng hoặc ép đùn nóng, không phải rèn thuộc 7214.10 hay tạo hình nguội thuộc 72.15) nêu tại wco.721420; bổ sung đầy đủ vào fact.",
+        "sua": {
+          "hs6": "721420",
+          "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCanNongKeoNongHoacEpDunNongKhongRenCoKhiaRangCuaGanRanhHoacBienDangKhacTaoRaTrongQuaTrinhCanHoacDuocXoanSauKhiCan",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721420",
+          "trich": "721420 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, containing indentations, ribs, grooves or other deformations produced during the rolling process or twisted after rolling"
+        }
+      }
+    },
+    {
+      "hs6": "721430",
+      "fact": "laThanhVaQueKhacBangThepKhongHopKimDeCatGotKhongThuoc721410Va721420",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721430",
+      "trich": "721430 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, including those twisted after rolling, of free-cutting steel",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "fact cũ bỏ sót điều kiện gia công nhiệt 'hot-rolled, hot-drawn or hot-extruded' nêu tại wco.721430 (nếu thép dễ cắt gọt đã tạo hình nguội hoặc hoàn thiện nguội sẽ thuộc 7215.10 chứ không thuộc 7214.30); bổ sung điều kiện cán nóng, kéo nóng hoặc ép đùn nóng vào fact.",
+        "sua": {
+          "hs6": "721430",
+          "fact": "laThanhVaQueKhacBangThepKhongHopKimDeCatGotCanNongKeoNongHoacEpDunNongKhongThuoc721410Va721420",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721430",
+          "trich": "721430 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, including those twisted after rolling, of free-cutting steel"
+        }
+      }
+    },
+    {
+      "hs6": "721491",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCoMatCatNgangHinhChuNhatTruHinhVuongKhongThuoc721410Den721430",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721491",
+      "trich": "721491 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, n.e.c. in heading no. 7214, of rectangular (other than square) cross-section",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "fact cũ bỏ sót điều kiện gia công nhiệt 'hot-rolled, hot-drawn or hot-extruded' nêu tại wco.721491 để phân biệt với thanh chữ nhật tạo hình nguội/hoàn thiện nguội thuộc 72.15; bổ sung điều kiện cán nóng, kéo nóng hoặc ép đùn nóng vào fact.",
+        "sua": {
+          "hs6": "721491",
+          "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCanNongKeoNongHoacEpDunNongCoMatCatNgangHinhChuNhatTruHinhVuongKhongThuoc721410Den721430",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721491",
+          "trich": "721491 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, n.e.c. in heading no. 7214, of rectangular (other than square) cross-section"
+        }
+      }
+    },
+    {
+      "hs6": "721499",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCoMatCatNgangKhongPhaiHinhChuNhatTruHinhVuongKhongThuoc721410Den721491",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721499",
+      "trich": "721499 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, n.e.c. in heading no. 7214, other than of rectangular cross-section",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Hai lỗi trong fact cũ: (1) cụm 'KhongPhaiHinhChuNhatTruHinhVuong' diễn đạt tối nghĩa, dễ hiểu nhầm loại trừ cả hình vuông khỏi 7214.99 trong khi 7214.91 chỉ lấy hình chữ nhật (trừ hình vuông), nên thanh mặt cắt hình vuông thuộc phần bù 7214.99; (2) thiếu điều kiện 'hot-rolled, hot-drawn or hot-extruded' theo wco.721499.",
+        "sua": {
+          "hs6": "721499",
+          "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCanNongKeoNongHoacEpDunNongCoMatCatNgangKhongPhaiHinhChuNhatHoacLaHinhVuongKhongThuoc721410Den721491",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.721499",
+          "trich": "721499 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, n.e.c. in heading no. 7214, other than of rectangular cross-section"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

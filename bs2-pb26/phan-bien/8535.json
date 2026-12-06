@@ -1,0 +1,146 @@
+{
+  "nhom": "8535",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Thiết bị đóng ngắt mạch hay bảo vệ dòng điện hoặc dùng để đấu nối hay lắp trong mạch điện có điện áp trên 1000V không?",
+      "neuCo": "8535",
+      "neuKhong": "8536",
+      "nguon": "nhom8535.nhom",
+      "trich": "Nhóm này bao gồm các thiết bị đã được mô tả trong phần Chú giải chi tiết nhóm 85.36 khi điện áp trên 1000V.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt ranh giới điện áp trên 1000 V (nhóm 85.35) với không quá 1000 V (nhóm 85.36) trích nguyên văn nhom8535.nhom và bổ sung đúng câu hỏi còn thiếu trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là bộ phận của các thiết bị thuộc nhóm 85.35 không?",
+      "neuCo": "8538",
+      "neuKhong": "8535",
+      "nguon": "nhom8535.nhom",
+      "trich": "BỘ PHẬN Theo quy tắc chung về phân loại các bộ phận (xem Chú giải Chi tiết Tổng quát phần XVI), các bộ phận của các thiết bị thuộc nhóm này được phân loại ở nhóm 85.38.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt các bộ phận rời của thiết bị đóng ngắt/bảo vệ/đấu nối cao áp sang nhóm 85.38 trích nguyên văn nhom8535.nhom và chưa xuất hiện trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "853510",
+      "fact": "laCauChiDungChoDienApTren1000V",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853510",
+      "trich": "853510 Electrical apparatus; fuses, for a voltage exceeding 1000 volts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí cầu chì dùng cho điện áp trên 1000 V của phân nhóm 8535.10 chính xác và trích dẫn nguyên văn wco.853510."
+      }
+    },
+    {
+      "hs6": "853521",
+      "fact": "laBoNgatMachTuDongDungChoDienApTren1000VNhungDuoi72_5kV",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853521",
+      "trich": "853521 Electrical apparatus; automatic circuit breakers, for a voltage exceeding 1000 volts but less than 72.5kV",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí bộ ngắt mạch tự động dùng cho điện áp trên 1000 V nhưng dưới 72,5 kV cho phân nhóm 8535.21 phản ánh đúng dải điện áp luật định và trích nguyên văn wco.853521."
+      }
+    },
+    {
+      "hs6": "853529",
+      "fact": "laBoNgatMachTuDongDungChoDienApTu72_5kVTroLen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853529",
+      "trich": "853529 Electrical apparatus; automatic circuit breakers, for a voltage of 72.5kV or more",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí bộ ngắt mạch tự động dùng cho điện áp từ 72,5 kV trở lên cho phân nhóm 8535.29 khớp chặt với phần bù của 8535.21 và trích nguyên văn wco.853529."
+      }
+    },
+    {
+      "hs6": "853530",
+      "fact": "laCauDaoCachLyVaThietBiDongNgatDungChoDienApTren1000V",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853530",
+      "trich": "853530 Electrical apparatus; isolating and make-and-break switches, for a voltage exceeding 1000 volts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng liên từ Va (CauDaoCachLyVaThietBiDongNgat) sai logic vì theo mục (E) nhom8535.nhom, cầu dao cách ly không dùng để đóng ngắt mạch có dòng tải như dao đóng-ngắt (make-and-break switches); cần đổi Va sang Hoac.",
+        "sua": {
+          "hs6": "853530",
+          "fact": "laCauDaoCachLyHoacDaoDongNgatMachMakeAndBreakSwitchDungChoDienApTren1000V",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.853530",
+          "trich": "853530 Electrical apparatus; isolating and make-and-break switches, for a voltage exceeding 1000 volts"
+        }
+      }
+    },
+    {
+      "hs6": "853540",
+      "fact": "laBoChongSetBoKhongCheDienApVaBoTrietXungDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85354000",
+      "trich": "85354000 - Bộ chống sét, bộ khống chế điện áp và bộ triệt xung điện",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng liên từ Va buộc một mặt hàng đồng thời là cả ba thiết bị riêng biệt (bộ chống sét mục C, bộ khống chế điện áp mục D, bộ triệt xung điện mục F) và thiếu điều kiện điện áp trên 1000 V; cần đổi sang Hoac và dẫn nguồn wco.853540.",
+        "sua": {
+          "hs6": "853540",
+          "fact": "laBoChongSetBoKhongCheDienApHoacBoTrietXungDienDungChoDienApTren1000V",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.853540",
+          "trich": "853540 Electrical apparatus; lightning arresters, voltage limiters and surge suppressors (for a voltage exceeding 1000 volts)"
+        }
+      }
+    },
+    {
+      "hs6": "853590",
+      "fact": "laThietBiDienDeDongNgatHoacBaoVeMachDienDungChoDienApTren1000VChuaDuocChiTietONoiKhacTrongNhom8535",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853590",
+      "trich": "853590 Electrical apparatus; n.e.c. in heading no. 8535, for switching or protecting electrical circuits, for a voltage exceeding 1000 volts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dựa theo bản rút gọn wco.853590 đã bỏ sót toàn bộ nhóm thiết bị dùng để đấu nối hay lắp trong mạch điện có điện áp trên 1000 V (như đầu nối đã lắp ráp, hộp đấu nối thuộc dòng 8535.90.10/8535.90.90); cần bổ sung vế đấu nối/lắp trong mạch điện theo nhom8535.nhom.",
+        "sua": {
+          "hs6": "853590",
+          "fact": "laThietBiDienDeDongNgatBaoVeHoacDauNoiHayLapTrongMachDienDungChoDienApTren1000VChuaDuocChiTietONoiKhacTrongNhom8535",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom8535.nhom",
+          "trich": "Các điều khoản của Chú giải chi tiết nhóm 85.36 áp dụng, một cách tương tự, về khía cạnh các đặc điểm kỹ thuật và chức năng của các thiết bị, đóng ngắt mạch hay bảo vệ dòng điện, hoặc dùng để đấu nối hay lắp trong mạch điện. Nhóm này bao gồm các thiết bị đã được mô tả trong phần Chú giải chi tiết nhóm 85.36 khi điện áp trên 1000V."
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}
