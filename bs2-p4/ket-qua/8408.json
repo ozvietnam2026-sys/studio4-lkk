@@ -1,0 +1,33 @@
+{
+  "nhom": "8408",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "840810",
+      "fact": "laDongCoThuy",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840810",
+      "trich": "840810 Engines; for marine propulsion, compression-ignition internal combustion piston engines (diesel or semi-diesel engines)"
+    },
+    {
+      "hs6": "840820",
+      "fact": "laDongCoDayXeChuong87",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840820",
+      "trich": "840820 Engines; compression-ignition internal combustion piston engines (diesel or semi-diesel engines), of a kind used for the propulsion of vehicles of chapter 87"
+    },
+    {
+      "hs6": "840890",
+      "fact": "laDongCoKhongPhaiThuyVaXeChuong87",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840890",
+      "trich": "840890 Engines; compression-ignition internal combustion piston engines (diesel or semi-diesel engines), of a kind used for other than marine propulsion or the vehicles of chapter 87"
+    }
+  ],
+  "khongTimThay": []
+}

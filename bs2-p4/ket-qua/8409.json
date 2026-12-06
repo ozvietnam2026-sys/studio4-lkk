@@ -1,0 +1,49 @@
+{
+  "nhom": "8409",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là bơm phun các loại dùng cho động cơ đốt trong kiểu piston không?",
+      "neuCo": "8413",
+      "neuKhong": "8409",
+      "nguon": "nhom8409.nhom",
+      "trich": "(a) Bơm phun các loại (nhóm 84.13)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "840910",
+      "fact": "dungChoDongCoPhuongTienBay",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840910",
+      "trich": "840910 Engines; parts of aircraft engines (spark-ignition reciprocating or rotary internal combustion piston engines)"
+    },
+    {
+      "hs6": "840910",
+      "fact": "laBoPhanDongCoPhuongTienBay",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "tax.84091000",
+      "trich": "84091000 - Dùng cho động cơ phương tiện bay"
+    },
+    {
+      "hs6": "840991",
+      "fact": "chiHoacChuYeuDungChoDongCoDanhLuaCuongBucTruPhuongTienBay",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840991",
+      "trich": "840991 Engines; parts, suitable for use solely or principally with spark-ignition internal combustion piston engines (for other than aircraft)"
+    },
+    {
+      "hs6": "840999",
+      "fact": "dungChoDongCoPistonDotTrongKhacTruDanhLuaCuongBuc",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840999",
+      "trich": "840999 Engines; parts for internal combustion piston engines (excluding spark-ignition)"
+    }
+  ],
+  "khongTimThay": []
+}
