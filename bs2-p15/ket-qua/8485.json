@@ -1,0 +1,54 @@
+{
+  "nhom": "8485",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "848510",
+      "fact": "laMaySanXuatBoiDapBangLangDongKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848510",
+      "trich": "848510 Machines for additive manufacturing; by metal deposit"
+    },
+    {
+      "hs6": "848520",
+      "fact": "laMaySanXuatBoiDapBangLangDongPlasticHoacCaoSu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848520",
+      "trich": "848520 Machines for additive manufacturing; by plastic or rubber deposit"
+    },
+    {
+      "hs6": "848530",
+      "fact": "laMaySanXuatBoiDapBangLangDongThachCaoXiMangGomSuHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848530",
+      "trich": "848530 Machines for additive manufacturing; by plaster, cement, ceramics or glass deposit"
+    },
+    {
+      "hs6": "848580",
+      "fact": "laMaySanXuatBoiDapBangLangDongVatLieuKhacTruKimLoaiPlasticCaoSuThachCaoXiMangGomSuHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848580",
+      "trich": "848580 Machines for additive manufacturing; by other than metal, plastic, rubber, plaster, cement, ceramics or glass deposits"
+    },
+    {
+      "hs6": "848590",
+      "fact": "laBoPhanCuaMaySanXuatBoiDapThuocNhom8485",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848590",
+      "trich": "848590 Machines for additive manufacturing; parts"
+    }
+  ],
+  "khongTimThay": []
+}

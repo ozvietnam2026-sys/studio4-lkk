@@ -1,0 +1,27 @@
+{
+  "nhom": "8487",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "848710",
+      "fact": "laChanVitCuaTauHoacThuyenHoacCanhCuaChanVit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848710",
+      "trich": "848710 Ships' or boats' propellers and blades therefor"
+    },
+    {
+      "hs6": "848790",
+      "fact": "laBoPhanMayMocKhongChuaChiTietDienKhongThuocNhomKhacTruChanVitTauThuyenVaCanhChanVit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848790",
+      "trich": "848790 Machinery parts; not containing electrical connectors, insulators, coils, contacts or other electrical features, n.e.c. in chapter 84, other than ships' or boats' propellers and blades therefor"
+    }
+  ],
+  "khongTimThay": []
+}

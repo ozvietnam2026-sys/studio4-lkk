@@ -1,0 +1,27 @@
+{
+  "nhom": "8521",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "852110",
+      "fact": "laThietBiGhiHoacTaiTaoVideoDangBangTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852110",
+      "trich": "852110 Video recording or reproducing apparatus; magnetic tape-type"
+    },
+    {
+      "hs6": "852190",
+      "fact": "laThietBiGhiHoacTaiTaoVideoTruDangBangTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852190",
+      "trich": "852190 Video recording or reproducing apparatus; other than magnetic tape-type"
+    }
+  ],
+  "khongTimThay": []
+}

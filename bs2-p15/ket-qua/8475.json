@@ -1,0 +1,73 @@
+{
+  "nhom": "8475",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Lò nung không dùng điện thuộc nhóm 84.17",
+      "sangNhom": "8417",
+      "nguon": "nhom8475.nhom",
+      "trich": "Nhóm này cũng bao gồm những máy để sản xuất hoặc gia công nóng thuỷ tinh hoặc đồ thủy tinh (trừ lò nung thuộc nhóm 84.17 hoặc 85.14)."
+    },
+    {
+      "dieuKien": "Lò nung điện thuộc nhóm 85.14",
+      "sangNhom": "8514",
+      "nguon": "nhom8475.nhom",
+      "trich": "Nhóm này cũng bao gồm những máy để sản xuất hoặc gia công nóng thuỷ tinh hoặc đồ thủy tinh (trừ lò nung thuộc nhóm 84.17 hoặc 85.14)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là lò nung thuộc nhóm 84.17 không?",
+      "neuCo": "8417",
+      "neuKhong": "8475",
+      "nguon": "nhom8475.nhom",
+      "trich": "Nhóm này cũng bao gồm những máy để sản xuất hoặc gia công nóng thuỷ tinh hoặc đồ thủy tinh (trừ lò nung thuộc nhóm 84.17 hoặc 85.14)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là lò nung thuộc nhóm 85.14 không?",
+      "neuCo": "8514",
+      "neuKhong": "8475",
+      "nguon": "nhom8475.nhom",
+      "trich": "Nhóm này cũng bao gồm những máy để sản xuất hoặc gia công nóng thuỷ tinh hoặc đồ thủy tinh (trừ lò nung thuộc nhóm 84.17 hoặc 85.14)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "847510",
+      "fact": "laMayDeLapRapDenDienHoacDenDienTuDenOngHoacDenDienTuChanKhongHoacDenFlashVoiVoBocBangThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84751000",
+      "trich": "84751000 - Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh"
+    },
+    {
+      "hs6": "847521",
+      "fact": "laMaySanXuatHoacGiaCongNongThuyTinhDeSanXuatSoiQuangHocVaPhoiTaoHinhTruocCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847521",
+      "trich": "847521 Machines; for manufacturing or hot working glass or glassware, for making optical fibres and preforms thereof"
+    },
+    {
+      "hs6": "847529",
+      "fact": "laMaySanXuatHoacGiaCongNongThuyTinhHoacDoThuyTinhKhongPhaiDeSanXuatSoiQuangHocVaPhoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847529",
+      "trich": "847529 Machines; for manufacturing or hot working glass or glassware, not for making optical fibres and preforms thereof"
+    },
+    {
+      "hs6": "847590",
+      "fact": "laBoPhanCuaMayLapRapDenCoVoBocThuyTinhVaMaySanXuatHoacGiaCongNongThuyTinhHoacDoThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847590",
+      "trich": "847590 Machines; parts, of those for assembling electric or electronic lamps, tubes, valves or flash-bulbs, in glass envelopes and manufacturing or hot working glass or glassware"
+    }
+  ],
+  "khongTimThay": []
+}

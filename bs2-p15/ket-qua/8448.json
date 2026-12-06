@@ -1,0 +1,400 @@
+{
+ "nhom": "8448",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Ống dẫn sợi bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác",
+   "sangNhom": "7116",
+   "nguon": "nhom8448.nhom",
+   "trich": "(8) Ống dẫn sợi (nhưng không phải thủy tinh hoặc gốm, xem các nhóm 70.20 và 69.09, mà cũng không phải bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác, xem nhóm 71.16).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Mục loại trừ trích nguyên văn điểm (8) trong nhom8448.nhom cho ống dẫn sợi bằng đá mã não hoặc đá quý, đá bán quý khác sang nhóm 71.16, chưa có trong daCo.loaiTru."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hoá có phải là máy tết hoặc máy xoắn sợi thuộc nhóm 84.45 không?",
+   "neuCo": "8445",
+   "neuKhong": "8448",
+   "nguon": "nhom8448.nhom",
+   "trich": "Nhóm này không bao gồm máy tết hoặc máy xoắn sợi thuộc nhóm 84.45.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt khớp nguyên văn nhom8448.nhom cho máy tết hoặc máy xoắn sợi thuộc nhóm 84.45, bổ sung đúng phần thiếu của daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là go và bộ dây đai của sợi dệt hoặc dây dệt thuộc nhóm 59.11 không?",
+   "neuCo": "5911",
+   "neuKhong": "8448",
+   "nguon": "nhom8448.nhom",
+   "trich": "Nhóm này không bao gồm go và bộ dây đai của sợi dệt hoặc dây dệt (nhóm 59.11).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt trích nguyên văn nhom8448.nhom để tách go và bộ dây đai bằng sợi dệt hoặc dây dệt (nhóm 59.11) khỏi go kim loại thuộc nhóm 84.48."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là máy bơm được sử dụng trong ép đùn sợi nhân tạo thuộc nhóm 84.13 không?",
+   "neuCo": "8413",
+   "neuKhong": "8448",
+   "nguon": "nhom8448.nhom",
+   "trich": "(a) Máy bơm được sử dụng trong ép đùn sợi nhân tạo (nhóm 84.13).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt khớp nguyên văn mục (a) nhom8448.nhom cho máy bơm dùng trong ép đùn sợi nhân tạo sang nhóm 84.13, chưa có trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là bộ lọc được sử dụng trong ép đùn sợi nhân tạo thuộc nhóm 84.21 không?",
+   "neuCo": "8421",
+   "neuKhong": "8448",
+   "nguon": "nhom8448.nhom",
+   "trich": "(b) Bộ lọc được sử dụng trong ép đùn sợi nhân tạo (nhóm 84.21).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt trích nguyên văn mục (b) nhom8448.nhom cho bộ lọc dùng trong ép đùn sợi nhân tạo sang nhóm 84.21, chưa có trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là kim thuộc loại được sử dụng trên máy khâu thuộc nhóm 84.52 không?",
+   "neuCo": "8452",
+   "neuKhong": "8448",
+   "nguon": "nhom8448.nhom",
+   "trich": "(c) Kim thuộc loại được sử dụng trên máy khâu (nhóm 84.52).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt khớp nguyên văn mục (c) nhom8448.nhom để tách kim dùng trên máy khâu (nhóm 84.52) khỏi kim dệt của nhóm 84.48."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là phương tiện ghi dùng để điều khiển Jacquard hoặc các máy tương tự thuộc nhóm 85.23 không?",
+   "neuCo": "8523",
+   "neuKhong": "8448",
+   "nguon": "nhom8448.nhom",
+   "trich": "(d) Phương tiện ghi dùng để điều khiển Jacquard hoặc các máy tương tự (nhóm 85.23).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt trích nguyên văn mục (d) nhom8448.nhom cho phương tiện ghi dùng để điều khiển máy Jacquard hoặc máy tương tự sang nhóm 85.23."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là ống dẫn sợi bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác thuộc nhóm 71.16 không?",
+   "neuCo": "7116",
+   "neuKhong": "8448",
+   "nguon": "nhom8448.nhom",
+   "trich": "(8) Ống dẫn sợi (nhưng không phải thủy tinh hoặc gốm, xem các nhóm 70.20 và 69.09, mà cũng không phải bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác, xem nhóm 71.16).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt trích nguyên văn điểm (8) nhom8448.nhom giúp tách ống dẫn sợi bằng đá mã não, đá quý hoặc đá bán quý (nhóm 71.16) khỏi ống dẫn sợi thuộc nhóm 84.48."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "844811",
+   "fact": "laMayPhuTroCoCauDobbieHoacJacquardHoacMayThuGonSaoChepDucLoHoacLapRapBiaDungCungChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844811",
+   "trich": "844811 Machinery, auxiliary; dobbies and jacquards, card reducing, copying, punching or assembling machines for use therewith",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng 'Va' ('CoCauDobbieVaJacquardMayThuGon...') dễ gây hiểu lầm hàng hoá phải đồng thời gồm tất cả các cơ cấu/máy nêu trên; sửa thành liên từ 'Hoac' cho đúng bản chất liệt kê từng mặt hàng.",
+    "sua": {
+     "hs6": "844811",
+     "fact": "laMayPhuTroCoCauDobbieHoacJacquardHoacMayThuGonSaoChepDucLoHoacLapRapBiaDungCungChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844811",
+     "trich": "844811 Machinery, auxiliary; dobbies and jacquards, card reducing, copying, punching or assembling machines for use therewith"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong tên fact để từng loại cơ cấu hoặc máy phụ trợ đơn lẻ đều khớp 844811, câu trích wco.844811 giữ nguyên văn."
+   }
+  },
+  {
+   "hs6": "844819",
+   "fact": "laMayPhuTroKhacChoMayThuocNhom8444Hoac8445Hoac8446Hoac8447TruPhanNhom844811",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844819",
+   "trich": "844819 Machinery, auxiliary; for machines of heading no. 8444, 8445, 8446 or 8447, n.e.c. in item no. 8448.11",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.844819 với liên từ 'Hoac' cho các máy phụ trợ khác dùng cho máy thuộc nhóm 84.44, 84.45, 84.46 hoặc 84.47 trừ phân nhóm 8448.11."
+   }
+  },
+  {
+   "hs6": "844820",
+   "fact": "laBoPhanHoacPhuKienCuaMayThuocNhom8444HoacCacMayPhuTroCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.84482000",
+   "trich": "84482000 - Bộ phận và phụ kiện của máy thuộc nhóm 84.44 hoặc các máy phụ trợ của chúng",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Một mặt hàng cụ thể là bộ phận hoặc là phụ kiện chứ không đồng thời vừa là bộ phận vừa là phụ kiện; đổi 'BoPhanVaPhuKien' trong tên fact thành 'BoPhanHoacPhuKien'.",
+    "sua": {
+     "hs6": "844820",
+     "fact": "laBoPhanHoacPhuKienCuaMayThuocNhom8444HoacCacMayPhuTroCuaChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.84482000",
+     "trich": "84482000 - Bộ phận và phụ kiện của máy thuộc nhóm 84.44 hoặc các máy phụ trợ của chúng"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi BoPhanVaPhuKien thành BoPhanHoacPhuKien trong tên fact cho đúng logic một mặt hàng đơn lẻ, câu trích tax.84482000 giữ nguyên văn."
+   }
+  },
+  {
+   "hs6": "844831",
+   "fact": "laKimChaiThuocBoPhanHoacPhuKienCuaMay",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844831",
+   "trich": "844831 Machines, card clothing; parts and accessories",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích 2 gạch tax.84483100 chỉ ghi '- - Kim chải' không chứa nội dung 'bộ phận, phụ kiện của máy' mà tên fact nêu, đồng thời tên fact dùng 'Va'; chuyển sang nguồn wco.844831 và chỉnh tên fact bám đúng câu trích.",
+    "sua": {
+     "hs6": "844831",
+     "fact": "laKimChaiThuocBoPhanHoacPhuKienCuaMay",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844831",
+     "trich": "844831 Machines, card clothing; parts and accessories"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý chuyển sang nguồn nguyên văn wco.844831 và sửa tên fact laKimChaiThuocBoPhanHoacPhuKienCuaMay bám đúng nội dung câu trích."
+   }
+  },
+  {
+   "hs6": "844832",
+   "fact": "laBoPhanHoacPhuKienCuaMayChuanBiXoSoiDetHoacMayPhuTroCuaChungTruKimChai",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844832",
+   "trich": "844832 Machines; parts and accessories of machines or auxiliary machinery for preparing textile fibres, other than card clothing",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng 'BoPhanVaPhuKien' thay vì 'BoPhanHoacPhuKien' đối với một mặt hàng đơn lẻ; sửa thành 'Hoac' cho chuẩn xác.",
+    "sua": {
+     "hs6": "844832",
+     "fact": "laBoPhanHoacPhuKienCuaMayChuanBiXoSoiDetHoacMayPhuTroCuaChungTruKimChai",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844832",
+     "trich": "844832 Machines; parts and accessories of machines or auxiliary machinery for preparing textile fibres, other than card clothing"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi BoPhanVaPhuKien thành BoPhanHoacPhuKien trong tên fact, câu trích wco.844832 giữ nguyên văn."
+   }
+  },
+  {
+   "hs6": "844833",
+   "fact": "laCocSoiGangNoiHoacKhuyenThuocBoPhanHoacPhuKienCuaMayHoacMayPhuTro",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844833",
+   "trich": "844833 Machines; parts and accessories of machines or auxiliary machinery, spindles, spindle flyers, spinning rings and ring travellers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Dòng 2 gạch tax.84483300 thiếu ngữ cảnh bậc cha ('bộ phận và phụ kiện của máy hoặc máy phụ trợ') và tên fact dùng liên từ 'Va' khiến mặt hàng phải đồng thời là cọc sợi, gàng, nồi và khuyên; chuyển sang wco.844833 và sửa tên fact dùng 'Hoac'.",
+    "sua": {
+     "hs6": "844833",
+     "fact": "laCocSoiGangNoiHoacKhuyenThuocBoPhanHoacPhuKienCuaMayHoacMayPhuTro",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844833",
+     "trich": "844833 Machines; parts and accessories of machines or auxiliary machinery, spindles, spindle flyers, spinning rings and ring travellers"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý chuyển sang nguồn nguyên văn wco.844833 có đủ ngữ cảnh bộ phận và phụ kiện của máy hoặc máy phụ trợ và dùng liên từ Hoac trong tên fact."
+   }
+  },
+  {
+   "hs6": "844839",
+   "fact": "laBoPhanHoacPhuKienKhacCuaMayThuocNhom8445HoacMayPhuTroCuaChungChuaChiTietTai84483",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844839",
+   "trich": "844839 Machines; parts and accessories of machines or auxiliary machinery of heading no. 8445, n.e.c. in item no. 8448.3",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact ở 8448.39 dùng 'BoPhanVaPhuKien' thay vì 'BoPhanHoacPhuKien'; chỉnh lại thành 'Hoac' cho đúng logic mệnh đề.",
+    "sua": {
+     "hs6": "844839",
+     "fact": "laBoPhanHoacPhuKienKhacCuaMayThuocNhom8445HoacMayPhuTroCuaChungChuaChiTietTai84483",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844839",
+     "trich": "844839 Machines; parts and accessories of machines or auxiliary machinery of heading no. 8445, n.e.c. in item no. 8448.3"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi BoPhanVaPhuKien thành BoPhanHoacPhuKien trong tên fact, câu trích wco.844839 giữ nguyên văn."
+   }
+  },
+  {
+   "hs6": "844842",
+   "fact": "laLuocDetGoHoacKhungGoThuocBoPhanHoacPhuKienCuaMayDetHoacMayPhuTro",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844842",
+   "trich": "844842 Weaving machines (looms); parts including their auxiliary machinery, and accessories thereof, reeds for looms, healds and heald-frames",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích 2 gạch tax.84484200 thiếu ngữ cảnh bậc 1 gạch ('của máy dệt hoặc máy phụ trợ của chúng') và tên fact dùng liên từ 'Va' ('LuocDetGoVaKhungGo'); chuyển sang wco.844842 đủ ngữ cảnh và sửa tên fact dùng 'Hoac'.",
+    "sua": {
+     "hs6": "844842",
+     "fact": "laLuocDetGoHoacKhungGoThuocBoPhanHoacPhuKienCuaMayDetHoacMayPhuTro",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844842",
+     "trich": "844842 Weaving machines (looms); parts including their auxiliary machinery, and accessories thereof, reeds for looms, healds and heald-frames"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý chuyển sang nguồn nguyên văn wco.844842 có đủ ngữ cảnh bộ phận và phụ kiện của máy dệt hoặc máy phụ trợ và dùng liên từ Hoac trong tên fact."
+   }
+  },
+  {
+   "hs6": "844849",
+   "fact": "laBoPhanHoacPhuKienKhacCuaMayDetHoacMayPhuTroCuaChungChuaChiTietTai84484",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844849",
+   "trich": "844849 Weaving machines (looms); parts including their auxiliary machinery, and accessories thereof n.e.c. in item no. 8448.4",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact ở 8448.49 dùng 'BoPhanVaPhuKien' thay vì 'BoPhanHoacPhuKien'; đổi thành 'Hoac' đồng bộ với các phân nhóm bộ phận/phụ kiện khác.",
+    "sua": {
+     "hs6": "844849",
+     "fact": "laBoPhanHoacPhuKienKhacCuaMayDetHoacMayPhuTroCuaChungChuaChiTietTai84484",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844849",
+     "trich": "844849 Weaving machines (looms); parts including their auxiliary machinery, and accessories thereof n.e.c. in item no. 8448.4"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi BoPhanVaPhuKien thành BoPhanHoacPhuKien trong tên fact, câu trích wco.844849 giữ nguyên văn."
+   }
+  },
+  {
+   "hs6": "844851",
+   "fact": "laPlatinTaoVongKimDetHoacChiTietTaoVongKhacThuocBoPhanHoacPhuKienCuaMayNhom8447HoacMayPhuTro",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844851",
+   "trich": "844851 Machines; parts and accessories of machines of heading no. 8447 or auxiliary machinery, sinkers, needles and other articles used in forming stitches",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact ở 8448.51 dùng liên từ 'Va' ('PlatinTaoVongKimDetVaCacChiTietTaoVongKhac') khiến hàng hoá phải đồng thời là cả ba loại chi tiết; sửa thành 'Hoac' bám đúng wco.844851.",
+    "sua": {
+     "hs6": "844851",
+     "fact": "laPlatinTaoVongKimDetHoacChiTietTaoVongKhacThuocBoPhanHoacPhuKienCuaMayNhom8447HoacMayPhuTro",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844851",
+     "trich": "844851 Machines; parts and accessories of machines of heading no. 8447 or auxiliary machinery, sinkers, needles and other articles used in forming stitches"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong tên fact bám sát câu trích nguyên văn wco.844851."
+   }
+  },
+  {
+   "hs6": "844859",
+   "fact": "laBoPhanHoacPhuKienKhacCuaMayThuocNhom8447HoacMayPhuTroTruPlatinTaoVongKimDetVaChiTietTaoVong",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844859",
+   "trich": "844859 Machines; parts and accessories of machines or auxiliary machinery of heading no. 8447, other than sinkers, needles and other articles used in forming stitches",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact ở 8448.59 dùng 'BoPhanVaPhuKien' thay vì 'BoPhanHoacPhuKien'; sửa thành 'Hoac' cho chuẩn xác về mặt logic.",
+    "sua": {
+     "hs6": "844859",
+     "fact": "laBoPhanHoacPhuKienKhacCuaMayThuocNhom8447HoacMayPhuTroTruPlatinTaoVongKimDetVaChiTietTaoVong",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844859",
+     "trich": "844859 Machines; parts and accessories of machines or auxiliary machinery of heading no. 8447, other than sinkers, needles and other articles used in forming stitches"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi BoPhanVaPhuKien thành BoPhanHoacPhuKien trong tên fact, câu trích wco.844859 giữ nguyên văn."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

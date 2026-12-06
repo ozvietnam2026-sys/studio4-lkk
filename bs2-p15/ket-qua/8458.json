@@ -1,0 +1,65 @@
+{
+ "nhom": "8458",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "845811",
+   "fact": "laMayTienNgangBocTachKimLoaiDieuKhienSo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.845811",
+   "trich": "845811 Lathes; for removing metal, horizontal, numerically controlled",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.845811 cho máy tiện ngang bóc tách kim loại loại điều khiển số."
+   }
+  },
+  {
+   "hs6": "845819",
+   "fact": "laMayTienNgangBocTachKimLoaiKhongDieuKhienSo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.845819",
+   "trich": "845819 Lathes; for removing metal, horizontal, other than numerically controlled",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.845819 cho máy tiện ngang bóc tách kim loại loại không điều khiển số."
+   }
+  },
+  {
+   "hs6": "845891",
+   "fact": "laMayTienBocTachKimLoaiDieuKhienSoTruMayTienNgang",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.845891",
+   "trich": "845891 Lathes; for removing metal, numerically controlled, other than horizontal lathes",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.845891 cho máy tiện bóc tách kim loại loại điều khiển số trừ máy tiện ngang."
+   }
+  },
+  {
+   "hs6": "845899",
+   "fact": "laMayTienBocTachKimLoaiKhongPhaiMayTienNgangVaKhongDieuKhienSo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.845899",
+   "trich": "845899 Lathes; for removing metal, other than horizontal or numerically controlled lathes",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.845899 và diễn đạt đúng phép phủ định De Morgan (không phải máy tiện ngang và không điều khiển số)."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

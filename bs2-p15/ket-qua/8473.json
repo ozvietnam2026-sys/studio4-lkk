@@ -1,0 +1,104 @@
+{
+  "nhom": "8473",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là giấy nến nhân bản thuộc nhóm 48.16 không?",
+      "neuCo": "4816",
+      "neuKhong": "8473",
+      "nguon": "nhom8473.nhom",
+      "trich": "(c) Giấy nến nhân bản (nhóm 48.16) hoặc các nguyên liệu nhân bản khác (được phân loại theo vật liệu cấu thành)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là thẻ thống kê đã in thuộc nhóm 48.23 không?",
+      "neuCo": "4823",
+      "neuKhong": "8473",
+      "nguon": "nhom8473.nhom",
+      "trich": "(d) Thẻ thống kê đã in (nhóm 48.23)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là hộp đĩa từ hoặc phương tiện khác dùng để ghi từ thuộc nhóm 85.23 không?",
+      "neuCo": "8523",
+      "neuKhong": "8473",
+      "nguon": "nhom8473.nhom",
+      "trich": "(e) Hộp đĩa từ và phương tiện khác dùng để ghi từ (nhóm 85.23)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là mạch điện tử tích hợp thuộc nhóm 85.42 không?",
+      "neuCo": "8542",
+      "neuKhong": "8473",
+      "nguon": "nhom8473.nhom",
+      "trich": "(f) Mạch điện tử tích hợp (nhóm 85.42)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy đếm vòng quay (ví dụ gắn với máy chữ để kiểm tra tốc độ) thuộc nhóm 90.29 không?",
+      "neuCo": "9029",
+      "neuKhong": "8473",
+      "nguon": "nhom8473.nhom",
+      "trich": "(g) Máy đếm vòng quay (ví dụ gắn với máy chữ để kiểm tra tốc độ) (nhóm 90.29)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là ruy băng máy chữ và tương tự đã có mực hoặc các thứ khác được chuẩn bị để in thuộc nhóm 96.12 không?",
+      "neuCo": "9612",
+      "neuKhong": "8473",
+      "nguon": "nhom8473.nhom",
+      "trich": "(h) Ruy băng máy chữ và tương tự, đã hoặc chưa cuộn thành ống hoặc để trong vỏ ruy băng (được phân loại dựa trên vật liệu cấu thành, hoặc nhóm 96.12 nếu đã có mực hoặc các thứ khác được chuẩn bị để in."
+    },
+    {
+      "hoi": "Hàng hóa có phải là chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự thuộc nhóm 96.20 không?",
+      "neuCo": "9620",
+      "neuKhong": "8473",
+      "nguon": "nhom8473.nhom",
+      "trich": "(ij) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự của nhóm 96.20."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "847321",
+      "fact": "laBoPhanVaPhuKienCuaMayTinhDienTuThuocPhanNhom847010Hoac847021Hoac847029TruVoMayHopDungVaTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847321",
+      "trich": "847321 Calculating machines; parts and accessories of the electronic calculating machines of item no. 8470.10, 8470.21 or 8470.29 (other than covers, carrying cases and the like)"
+    },
+    {
+      "hs6": "847329",
+      "fact": "laBoPhanVaPhuKienCuaMayThuocPhanNhom847030Hoac847050Hoac847090TruVoMayHopDungVaTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847329",
+      "trich": "847329 Machinery; parts and accessories of the machines of item no. 8470.30. 8470.50 or 8470.90 (other than covers, carrying cases and the like)"
+    },
+    {
+      "hs6": "847330",
+      "fact": "laBoPhanVaPhuKienTruVoMayHopDungVaTuongTuCuaMayThuocNhom8471",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847330",
+      "trich": "847330 Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8471"
+    },
+    {
+      "hs6": "847340",
+      "fact": "laBoPhanVaPhuKienTruVoMayHopDungVaTuongTuCuaMayThuocNhom8472",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847340",
+      "trich": "847340 Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8472"
+    },
+    {
+      "hs6": "847350",
+      "fact": "laBoPhanVaPhuKienTruVoMayHopDungVaTuongTuPhuHopNhuNhauDeDungVoiMayThuocHaiNhieuNhomTu8470Den8472",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847350",
+      "trich": "847350 Machines; parts and accessories (other than covers, carrying cases and the like) equally suitable for use with machines of two or more of the headings 8470 to 8472"
+    }
+  ],
+  "khongTimThay": []
+}
