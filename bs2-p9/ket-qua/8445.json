@@ -1,0 +1,136 @@
+{
+  "nhom": "8445",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Máy cắt vải vụn được sử dụng trong chế biến giấy",
+      "sangNhom": "8439",
+      "nguon": "nhom8445.nhom",
+      "trich": "nhưng loại trừ máy cắt vải vụn được sử dụng trong chế biến giấy (nhóm 8439)."
+    },
+    {
+      "dieuKien": "Máy chuyên dùng để làm dây thừng",
+      "sangNhom": "8479",
+      "nguon": "nhom8445.nhom",
+      "trich": "tuy nhiên, loại trừ các máy chuyên dùng để làm dây thừng (nhóm 84.79)."
+    },
+    {
+      "dieuKien": "Máy dùng để cuộn dây thừng và dây cáp",
+      "sangNhom": "8479",
+      "nguon": "nhom8445.nhom",
+      "trich": "Máy dùng để cuộn dây thừng và dây cáp được phân vào nhóm 84.79."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là máy cắt vải vụn được sử dụng trong chế biến giấy thuộc nhóm 84.39 không?",
+      "neuCo": "8439",
+      "neuKhong": "8445",
+      "nguon": "nhom8445.nhom",
+      "trich": "nhưng loại trừ máy cắt vải vụn được sử dụng trong chế biến giấy (nhóm 8439)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy chuyên dùng để làm dây thừng thuộc nhóm 84.79 không?",
+      "neuCo": "8479",
+      "neuKhong": "8445",
+      "nguon": "nhom8445.nhom",
+      "trich": "tuy nhiên, loại trừ các máy chuyên dùng để làm dây thừng (nhóm 84.79)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy dùng để cuộn dây thừng và dây cáp thuộc nhóm 84.79 không?",
+      "neuCo": "8479",
+      "neuKhong": "8445",
+      "nguon": "nhom8445.nhom",
+      "trich": "Máy dùng để cuộn dây thừng và dây cáp được phân vào nhóm 84.79."
+    },
+    {
+      "hoi": "Hàng hoá có phải là các máy hồ bột cỡ khác (ví dụ dùng để hồ bột sợi khác kể cả sợi ngang trong các nùi chỉ hoặc như các sợi rời) thuộc nhóm 84.51 không?",
+      "neuCo": "8451",
+      "neuKhong": "8445",
+      "nguon": "nhom8445.nhom",
+      "trich": "Nhóm này không bao gồm các máy hồ bột cỡ khác, ví dụ, dùng để hồ bột sợi khác (kể cả sợi ngang) trong các nùi chỉ hoặc như các sợi rời (nhóm 84.51)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy nối sợi dọc được sử dụng để nối các sợi chỉ dọc bị đứt trong khi dệt thuộc nhóm 84.48 không?",
+      "neuCo": "8448",
+      "neuKhong": "8445",
+      "nguon": "nhom8445.nhom",
+      "trich": "Nhóm này không bao gồm máy nối sợi dọc được sử dụng để nối các sợi chỉ dọc bị đứt trong khi dệt (nhóm 84.48)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "844511",
+      "fact": "laMayChaiThoDungDeChuanBiXoSoiDet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844511",
+      "trich": "844511 Textile machinery; carding machines for preparing textile fibres"
+    },
+    {
+      "hs6": "844512",
+      "fact": "laMayChaiKyDungDeChuanBiXoSoiDet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844512",
+      "trich": "844512 Textile machinery; combing machines for preparing textile fibres"
+    },
+    {
+      "hs6": "844513",
+      "fact": "laMayGhepCuiHoacMaySoiTho",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84451300",
+      "trich": "84451300 - - Máy ghép cúi hoặc máy sợi thô"
+    },
+    {
+      "hs6": "844519",
+      "fact": "laMayChuanBiXoSoiDetKhacChuaDuocChiTietTaiNhom8445",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844519",
+      "trich": "844519 Textile machinery; n.e.c. in heading no. 8445, for preparing textile fibres"
+    },
+    {
+      "hs6": "844520",
+      "fact": "laMayKeoSoiDet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844520",
+      "trich": "844520 Textile machinery; spinning machines"
+    },
+    {
+      "hs6": "844530",
+      "fact": "laMayXeSoiHoacMayDauSoiDet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844530",
+      "trich": "844530 Textile machinery; doubling or twisting machines"
+    },
+    {
+      "hs6": "844540",
+      "fact": "laMayDanhOngKeCaMayCuonSoiNgangHoacMayGuongSoiDet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844540",
+      "trich": "844540 Textile machinery; winding (including weft-winding) or reeling machines"
+    },
+    {
+      "hs6": "844590",
+      "fact": "laMayKhacLienQuanDenChuanBiXoSoiDetHoacSoiDetChuaDuocChiTietTaiNhom8445",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844590",
+      "trich": "844590 Textile machinery; involved in textile fibre or textile yarn preparation and n.e.c. in heading no. 8445"
+    }
+  ],
+  "khongTimThay": []
+}

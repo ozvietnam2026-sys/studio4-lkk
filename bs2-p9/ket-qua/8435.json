@@ -1,0 +1,35 @@
+{
+  "nhom": "8435",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là máy ly tâm để tách rượu vang từ bã thuộc nhóm 84.21 không?",
+      "neuCo": "8421",
+      "neuKhong": "8435",
+      "nguon": "nhom8435.nhom",
+      "trich": "(c) Máy ly tâm để tách rượu vang từ bã (nhóm 84.21)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "843510",
+      "fact": "laMayEpMayNghienVaMayTuongTuDungTrongSanXuatRuouVangRuouTaoNuocHoaQuaHoacDoUongTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843510",
+      "trich": "843510 Presses, crushers and similar machinery; used in the manufacture of wine, cider, fruit juices or similar beverages"
+    },
+    {
+      "hs6": "843590",
+      "fact": "laBoPhanCuaMayEpMayNghienVaMayTuongTuDungTrongSanXuatRuouVangRuouTaoNuocHoaQuaHoacDoUongTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843590",
+      "trich": "843590 Presses, crushers and similar machinery; parts, used in the manufacture of wine, cider, fruit juices or similar beverages"
+    }
+  ],
+  "khongTimThay": []
+}
