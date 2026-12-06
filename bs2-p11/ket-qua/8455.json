@@ -1,0 +1,76 @@
+{
+  "nhom": "8455",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là các máy tương tự dùng để cán các vật liệu khác kim loại (ví dụ máy cán ép) thuộc nhóm 84.20 không?",
+      "neuCo": "8420",
+      "neuKhong": "8455",
+      "nguon": "nhom8455.nhom",
+      "trich": "Các máy tương tự dùng để cán các vật liệu khác kim loại, ví dụ máy cán ép bị loại trừ (nhóm 84.20)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy cán dùng để dán lá kim loại lên trên một tấm đỡ giấy thuộc nhóm 84.20 không?",
+      "neuCo": "8420",
+      "neuKhong": "8455",
+      "nguon": "nhom8455.nhom",
+      "trich": "Các máy cán khác (ví dụ máy cán dùng để dán lá kim loại lên trên một tấm đỡ giấy (nhóm 84.20),"
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy uốn, gấp, làm thẳng hoặc máy làm phẳng kim loại thuộc nhóm 84.62 không?",
+      "neuCo": "8462",
+      "neuKhong": "8455",
+      "nguon": "nhom8455.nhom",
+      "trich": "máy uốn, gấp, làm thẳng hoặc máy làm phẳng (nhóm 84.62) không được coi như là máy cán với cách hiểu được mô tả ở trên và do đó cũng bị loại trừ ra khỏi nhóm này."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "845510",
+      "fact": "laMayCanOngKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845510",
+      "trich": "845510 Metal-rolling mills; tube mills"
+    },
+    {
+      "hs6": "845521",
+      "fact": "laMayCanNongHoacMayCanNongVaNguoiKetHop",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84552100",
+      "trich": "84552100 - - Máy cán nóng hoặc máy cán nóng và nguội kết hợp"
+    },
+    {
+      "hs6": "845522",
+      "fact": "laMayCanNguoiKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845522",
+      "trich": "845522 Metal-rolling mills; cold"
+    },
+    {
+      "hs6": "845530",
+      "fact": "laTrucCanDungChoMayCanKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845530",
+      "trich": "845530 Metal-rolling mills; rolls thereof"
+    },
+    {
+      "hs6": "845590",
+      "fact": "laBoPhanCuaMayCanKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845590",
+      "trich": "845590 Metal-rolling mills; parts thereof"
+    }
+  ],
+  "khongTimThay": []
+}

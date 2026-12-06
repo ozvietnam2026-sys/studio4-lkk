@@ -1,0 +1,115 @@
+{
+  "nhom": "8477",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Khuôn thuộc nhóm 68.15",
+      "sangNhom": "6815",
+      "nguon": "nhom8477.nhom",
+      "trich": "(1) Máy đúc lốp hoặc các sản phẩm khác làm từ cao su hoặc plastic loại trừ những khuôn như ở các nhóm 68.15, 69.03 và 84.80)."
+    },
+    {
+      "dieuKien": "Khuôn thuộc nhóm 69.03",
+      "sangNhom": "6903",
+      "nguon": "nhom8477.nhom",
+      "trich": "(1) Máy đúc lốp hoặc các sản phẩm khác làm từ cao su hoặc plastic loại trừ những khuôn như ở các nhóm 68.15, 69.03 và 84.80)."
+    },
+    {
+      "dieuKien": "Khuôn thuộc nhóm 84.80",
+      "sangNhom": "8480",
+      "nguon": "nhom8477.nhom",
+      "trich": "(1) Máy đúc lốp hoặc các sản phẩm khác làm từ cao su hoặc plastic loại trừ những khuôn như ở các nhóm 68.15, 69.03 và 84.80)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là thiết bị bọc nhựa để lắp ráp các thiết bị bán dẫn thuộc nhóm 84.86 không?",
+      "neuCo": "8486",
+      "neuKhong": "8477",
+      "nguon": "nhom8477.nhom",
+      "trich": "Tuy nhiên, nhóm này không bao gồm các các thiết bị bọc nhựa để lắp ráp các thiết bị bán dẫn (nhóm 84.86)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là khuôn đúc thuộc nhóm 84.80 (chứ không phải máy đúc lốp hoặc sản phẩm từ cao su hoặc plastic) không?",
+      "neuCo": "8480",
+      "neuKhong": "8477",
+      "nguon": "nhom8477.nhom",
+      "trich": "(1) Máy đúc lốp hoặc các sản phẩm khác làm từ cao su hoặc plastic loại trừ những khuôn như ở các nhóm 68.15, 69.03 và 84.80)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "847710",
+      "fact": "laMayDucPhunDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847710",
+      "trich": "847710 Machinery; injection-moulding machines, for working rubber or plastics or for the manufacture of products from these materials"
+    },
+    {
+      "hs6": "847720",
+      "fact": "laMayDunDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847720",
+      "trich": "847720 Machinery; extruders, for working rubber or plastics or for the manufacture of products from these materials"
+    },
+    {
+      "hs6": "847730",
+      "fact": "laMayDucThoiDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847730",
+      "trich": "847730 Machinery; blow moulding machines, for working rubber or plastics or for the manufacture of products from these materials"
+    },
+    {
+      "hs6": "847740",
+      "fact": "laMayDucChanKhongVaMayTaoHinhBangNhietKhacDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847740",
+      "trich": "847740 Machinery; vacuum moulding machines and other thermoforming machines, for working rubber or plastics or for the manufacture of products from these materials"
+    },
+    {
+      "hs6": "847751",
+      "fact": "laMayDeDucHoacDapLaiLopHoiHoacDeDucHoacTaoHinhLoaiSamKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84775100",
+      "trich": "84775100 - - Để đúc hoặc đắp lại lốp hơi hoặc để đúc hoặc tạo hình loại săm khác"
+    },
+    {
+      "hs6": "847759",
+      "fact": "laMayDeDucHoacTaoHinhKhacDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNayChuaDuocChiTietONoiKhacTrongChuong84",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847759",
+      "trich": "847759 Machinery; for moulding or forming, for working rubber or plastics or for the manufacture of products from these materials, n.e.c. in this chapter"
+    },
+    {
+      "hs6": "847780",
+      "fact": "laMayGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNayChuaDuocChiTietONoiKhacTrongChuong84",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847780",
+      "trich": "847780 Machinery; for working rubber or plastics or for the manufacture of products from these materials, n.e.c. in this chapter"
+    },
+    {
+      "hs6": "847790",
+      "fact": "laBoPhanCuaMayThuocNhom8477",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847790",
+      "trich": "847790 Machinery; parts of the machines of heading no. 8477, n.e.c. in item no. 8477.90"
+    }
+  ],
+  "khongTimThay": []
+}

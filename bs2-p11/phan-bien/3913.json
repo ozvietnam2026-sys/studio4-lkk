@@ -1,0 +1,179 @@
+{
+  "nhom": "3913",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch",
+      "sangNhom": "3208",
+      "nguon": "ch39.chuong",
+      "trich": "(e) Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08);",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich khớp nguyên văn Chú giải 2(e) Chương 39 (nêu rõ phạm vi 39.01 đến 39.13), sangNhom 3208 chính xác và không trùng daCo.loaiTru."
+      }
+    },
+    {
+      "dieuKien": "Các nhựa trao đổi ion làm từ các polymer thuộc các nhóm từ 39.01 đến 39.13",
+      "sangNhom": "3914",
+      "nguon": "ch39.chuong",
+      "trich": "Nhóm 39.14 bao gồm các nhựa trao đổi ion làm từ các polymer thuộc các nhóm từ 39.01 đến 39.13.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich khớp nguyên văn đoạn Tổng quát Chương 39 tách riêng nhựa trao đổi ion chế tạo từ polyme 39.01–39.13 sang nhóm 39.14; chưa có trong daCo.loaiTru."
+      }
+    },
+    {
+      "dieuKien": "Các chế phẩm được chế tạo đặc biệt để sử dụng như các chất dính bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 chứa các chất phụ gia thêm vào khác không thuộc Chương 39 (ví dụ các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính có trọng lượng tịnh không quá 1 kg",
+      "sangNhom": "3506",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich khớp nguyên văn mục loại trừ (b) cuối Chú giải tổng quát Chương 39 cho keo/chất dính nhóm 39.01–39.13 sang 35.06; không trùng daCo.loaiTru (lưu ý nhom3913.nhom còn loại trừ protein làm cứng ở dạng tấm/que/ống sang 39.16/39.17/39.20/39.21)."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Dung dịch (trừ dung dịch keo) gồm sản phẩm thuộc nhóm 39.13 hòa tan trong dung môi hữu cơ dễ bay hơi có trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch không?",
+      "neuCo": "3208",
+      "neuKhong": "3913",
+      "nguon": "ch39.chuong",
+      "trich": "(e) Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08);",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich nguyên văn Chú giải 2(e), câu hỏi giới hạn rõ đối tượng thuộc nhóm 39.13 và điều kiện dung môi dễ bay hơi >50% để phân định 3208 với 3913, chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Sản phẩm có phải là nhựa trao đổi ion làm từ các polymer thuộc các nhóm từ 39.01 đến 39.13 không?",
+      "neuCo": "3914",
+      "neuKhong": "3913",
+      "nguon": "ch39.chuong",
+      "trich": "Nhóm 39.14 bao gồm các nhựa trao đổi ion làm từ các polymer thuộc các nhóm từ 39.01 đến 39.13.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich nguyên văn câu phạm vi nhóm 39.14, cặp neuCo 3914 / neuKhong 3913 tách đúng nhựa trao đổi ion khỏi polyme tự nhiên nguyên sinh 39.13 và chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Sản phẩm thuộc nhóm 39.13 có được đóng gói để bán lẻ như chất keo hoặc chất dính với trọng lượng tịnh không quá 1 kg (hoặc được chế tạo đặc biệt để dùng như chất dính có chứa chất phụ gia ngoài Chương 39 như sáp) không?",
+      "neuCo": "3506",
+      "neuKhong": "3913",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich nguyên văn mục (b) về chất dính và hàng đóng gói bán lẻ <= 1 kg sang 35.06, câu hỏi bám sát điều kiện phân tách 3506/3913 và chưa có trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "391310",
+      "fact": "laAxitAlginicMuoiHoacEsteCuaNoODangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391310",
+      "trich": "391310 Polymers, natural; alginic acid, its salts and esters, in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.391310: trich khớp nguyên văn, đúng phân nhóm 391310 trong dong8, fact/op/value (= true) khớp đầy đủ nội dung 'alginic acid, its salts and esters, in primary forms' và không trùng mục khác."
+      }
+    },
+    {
+      "hs6": "391310",
+      "fact": "laAxitAlginicCacMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39131000",
+      "trich": "39131000 - Axit alginic, các muối và este của nó",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu tax.39131000: trich khớp nguyên văn dòng biểu thuế thuộc phân nhóm 391310 trong dong8, khác nguồn và nội dung trích với mục wco.391310, fact/op/value chính xác."
+      }
+    },
+    {
+      "hs6": "391390",
+      "fact": "laAxitAlginicMuoiHoacEsteCuaNoODangNguyenSinh",
+      "op": "=",
+      "value": false,
+      "donVi": null,
+      "nguon": "wco.391390",
+      "trich": "391390 Polymers, natural and modified natural; in primary forms (excluding alginic acid, its salts and esters)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.391390: trich khớp nguyên văn mô tả phân nhóm phần dư 391390 trong dong8, mã hóa đúng phép phủ định (= false) của điều kiện axit alginic/muối/este so với 391310."
+      }
+    },
+    {
+      "hs6": "391390",
+      "fact": "laProteinDaDuocXuLyHoaHocDeLamCung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3913.nhom",
+      "trich": "Nhóm này chỉ bao gồm các protein đã được xử lý về hóa học để làm cứng chúng.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3913.nhom và tax.39139010: trich khớp nguyên văn mục (2) về protein xử lý hóa học để làm cứng, đúng phân nhóm 391390 (ngoài 3913.10) và fact/op/value chính xác."
+      }
+    },
+    {
+      "hs6": "391390",
+      "fact": "laChatDanXuatHoaHocCuaCaoSuTuNhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3913.nhom",
+      "trich": "(3) Các chất dẫn xuất hóa học của cao su tự nhiên",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3913.nhom và tax.39139020: trich khớp nguyên văn mục (3) dẫn xuất hóa học của cao su tự nhiên, thuộc đúng phân nhóm 391390 và fact/op/value khớp câu luật."
+      }
+    },
+    {
+      "hs6": "391390",
+      "fact": "laDextranGlycogenChitinHoacPlasticSanXuatTuLignin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3913.nhom",
+      "trich": "(4) Dextran, glycogen (“tinh bột động vật”) và chitin và các plastic được sản xuất từ lignin",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3913.nhom: trich khớp nguyên văn mục (4), do 391310 chỉ gồm axit alginic/muối/este nên các polyme tự nhiên này thuộc phân nhóm 391390, fact/op/value đầy đủ."
+      }
+    },
+    {
+      "hs6": "391390",
+      "fact": "laAmylopectinHoacAmyloseDaDuocTachThuDuocNhoPhanDoanTinhBot",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3913.nhom",
+      "trich": "Nhóm này cũng bao gồm amylopectin đã được tách và amylose đã được tách thu được nhờ phân đoạn tinh bột.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3913.nhom và tax.39139030: trich khớp nguyên văn đoạn cuối mục (4) về amylopectin/amylose tách từ tinh bột, xếp đúng phân nhóm 391390 và fact/op/value chuẩn xác."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}
