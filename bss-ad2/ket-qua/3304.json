@@ -1,0 +1,208 @@
+{
+  "nhom": "3304",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Chế phẩm dạng Gel được thiết kế dùng cho người hoặc thuốc thú y như một chất bôi trơn dùng cho các bộ phận của cơ thể khi phẫu thuật hoặc xét nghiệm thể chất hoặc như một tác nhân liên kết giữa cơ thể và các thiết bị y khoa",
+      "sangNhom": "3006",
+      "nguon": "ch33.chuong",
+      "trich": "(c) Chế phẩm dạng Gel được thiết kế dùng cho người hoặc thuốc thú y như một chất bôi trơn dùng cho các bộ phận của cơ thể khi phẫu thuật hoặc xét nghiệm thể chất hoặc như một tác nhân liên kết giữa cơ thể và các thiết bị y khoa (nhóm 30.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch33.chuong: trich khớp nguyên văn mục (c) phần Khái quát chung Chương 33 loại trừ gel bôi trơn y khoa/liên kết thiết bị y tế sang nhóm 30.06; chưa có trong daCo.loaiTru và đúng mã 3006."
+      }
+    },
+    {
+      "dieuKien": "Xà phòng và giấy, mền xơ, phớt và các sản phẩm không dệt, được thấm tẩm, tráng hoặc phủ với xà phòng hoặc chất tẩy",
+      "sangNhom": "3401",
+      "nguon": "ch33.chuong",
+      "trich": "(d) Xà phòng và giấy, mền xơ, phớt và các sản phẩm không dệt, được thấm tẩm, tráng hoặc phủ với xà phòng hoặc chất tẩy (nhóm 34.01).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch33.chuong: trich khớp nguyên văn mục (d) phần Khái quát chung Chương 33 loại trừ xà phòng và vật liệu thấm xà phòng/chất tẩy sang nhóm 34.01; không trùng daCo.loaiTru."
+      }
+    },
+    {
+      "dieuKien": "Mỡ (petroleum jelly), trừ loại dùng để chăm sóc da được đóng gói để bán lẻ cho mục đích này",
+      "sangNhom": "2712",
+      "nguon": "ch33.chuong",
+      "trich": "(a) Mỡ, trừ loại dùng để chăm sóc da được đóng gói để bán lẻ cho mục đích này (nhóm 27.12).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch33.chuong: trich khớp nguyên văn mục (a) loại trừ mỡ (petroleum jelly) không đóng gói bán lẻ để chăm sóc da sang nhóm 27.12; chưa có trong daCo.loaiTru. Lưu ý thêm ch33.chuong còn Chú giải 1(a) sang 13.01|13.02 và 1(c) sang 38.05 chưa đưa vào loaiTru."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Chế phẩm ngăn ngừa mụn trứng cá có phải là loại xà phòng thuộc nhóm 34.01 không?",
+      "neuCo": "3401",
+      "neuKhong": "3304",
+      "nguon": "nhom3304.nhom",
+      "trich": "các chế phẩm ngăn ngừa mụn trứng cá (trừ các loại xà phòng thuộc nhóm 34.01) mà công dụng chủ yếu là để làm sạch da và không chứa nhiều các thành phần hoạt tính cao như có tác dụng để phòng hoặc chữa mụn trứng cá;",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3304.nhom: trich khớp nguyên văn đoạn (3) phần (A) tách chế phẩm ngăn ngừa mụn trứng cá là xà phòng sang 34.01 so với dạng làm sạch da không chứa nhiều hoạt chất trị bệnh thuộc 33.04; chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Mỡ (petroleum jelly) có được đóng gói để bán lẻ dùng cho mục đích chăm sóc da không?",
+      "neuCo": "3304",
+      "neuKhong": "2712",
+      "nguon": "ch33.chuong",
+      "trich": "(a) Mỡ, trừ loại dùng để chăm sóc da được đóng gói để bán lẻ cho mục đích này (nhóm 27.12).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch33.chuong (kết hợp nhom3304.nhom xác nhận 'mỡ' là petroleum jelly): trich khớp nguyên văn, câu hỏi tách rạch ròi mỡ bán lẻ để chăm sóc da (3304) với loại không đóng gói bán lẻ cho mục đích này (2712)."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "330410",
+      "fact": "laSonMoiHoacChePhamTrangDiemMoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "(1) Các loại son môi và các chế phẩm khác dùng để trang điểm môi.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3304.nhom: trich khớp nguyên văn mục (1), đúng mã hs6 330410 trong dong8 và đánh trực tiếp vào lỗ hổng nhận diện chế phẩm trang điểm môi (3304.10) so với dưỡng da/dưỡng môi (3304.99)."
+      }
+    },
+    {
+      "hs6": "330410",
+      "fact": "congDungTrangDiemMoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330410",
+      "trich": "330410 Cosmetic and toilet preparations; lip make-up",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.330410: trich khớp nguyên văn mô tả tiếng Anh phân nhóm 330410 (lip make-up), bổ sung rõ tiêu chí công dụng trang điểm môi so với nhom3304.nhom."
+      }
+    },
+    {
+      "hs6": "330420",
+      "fact": "laNhuMiMatMascaraChiKeMayHoacChePhamTrangDiemMat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "(2) Nhũ để bôi mí mắt, mascara, các loại bút chì để tô lông mày và các loại chế phẩm khác dùng để trang điểm mắt.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3304.nhom: trich khớp nguyên văn mục (2) liệt kê đầy đủ chế phẩm trang điểm mắt thuộc phân nhóm 330420, khi daCo.tieuChi6 trước đó hoàn toàn rỗng."
+      }
+    },
+    {
+      "hs6": "330420",
+      "fact": "congDungTrangDiemMat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330420",
+      "trich": "330420 Cosmetic and toilet preparations; eye make-up",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.330420: trich khớp nguyên văn mô tả phân nhóm 330420 (eye make-up), đúng hs6 trong dong8."
+      }
+    },
+    {
+      "hs6": "330430",
+      "fact": "laChePhamDanhBongSonTayRuaHoacChamSocMongTayMongChan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "Phần này bao gồm nước đánh bóng móng, sơn bóng móng, các loại thuốc tẩy rửa sơn bóng móng, các loại thuốc tẩy rửa biểu bì và các chế phẩm khác dùng để chăm sóc móng tay hoặc móng chân.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3304.nhom: trich khớp nguyên văn mục (B) về chế phẩm chăm sóc móng tay/móng chân thuộc phân nhóm 330430, đúng hs6 và không bịa."
+      }
+    },
+    {
+      "hs6": "330430",
+      "fact": "congDungChoMongTayHoacMongChan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330430",
+      "trich": "330430 Cosmetic and toilet preparations; manicure or pedicure preparations",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.330430: trich khớp nguyên văn mô tả phân nhóm 330430 (manicure or pedicure preparations), mã hóa chuẩn cho cây tieuChi6."
+      }
+    },
+    {
+      "hs6": "330491",
+      "fact": "laPhanDaHoacChuaNen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330491",
+      "trich": "330491 Cosmetic and toilet preparations; powders, whether or not compressed (excluding lip, eye, manicure or pedicure preparations)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.330491: trich khớp nguyên văn mô tả phấn (đã hoặc chưa nén, loại trừ môi/mắt/móng) thuộc phân nhóm 330491 trong dong8."
+      }
+    },
+    {
+      "hs6": "330499",
+      "fact": "laChePhamChamSocDuongDaChongNangHoacLamDepKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.330499",
+      "trich": "330499 Cosmetic and toilet preparations; n.e.c. in heading no. 3304, for the care of the skin (excluding medicaments, including sunscreen or sun tan preparations)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.330499: trich khớp nguyên văn mô tả phân nhóm phần dư chăm sóc da (330499), là cơ sở chính để đưa chế phẩm chăm sóc/dưỡng (như dưỡng môi không nhằm trang điểm) vào 3304.99 thay vì 3304.10."
+      }
+    },
+    {
+      "hs6": "330499",
+      "fact": "laKemLamDepChatDuongDaPetroleumJellyBanLeGelLamDayMoiHoacChePhamNganNguaMun",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "kem làm đẹp, kem lạnh, kem trang điểm, kem làm sạch, chất dưỡng da (kể cả các loại kem có chứa sữa ong chúa) và nước dưỡng da hoặc sữa dưỡng thể; petroleum jelly, được đóng gói để bán lẻ dùng cho chăm sóc da; kem ngăn ngừa và bảo vệ chống mẩn ngứa da; các loại gel tiêm dưới da để loại bỏ lớp da nhăn và làm đầy môi (kể cả loại có chứa axit hyaluronic); các chế phẩm ngăn ngừa mụn trứng cá (trừ các loại xà phòng thuộc nhóm 34.01) mà công dụng chủ yếu là để làm sạch da và không chứa nhiều các thành phần hoạt tính cao như có tác dụng để phòng hoặc chữa mụn trứng cá; các loại giấm thơm là các hỗn hợp của giấm hoặc của axít axetic và cồn thơm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3304.nhom: trich khớp nguyên văn đoạn (3) về kem/chất dưỡng da, gel làm đầy môi và chế phẩm ngừa mụn thuộc 330499. Lưu ý: cụm từ 'dưỡng môi' không xuất hiện nguyên văn trong gói nguồn 3304 mà được bao quát gián tiếp qua 'chất dưỡng da' / 'for the care of the skin' (3304.99) đối lập với 'trang điểm môi' (3304.10)."
+      }
+    },
+    {
+      "hs6": "330499",
+      "fact": "laChePhamChongNangHoacRamNang",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3304.nhom",
+      "trich": "Nhóm này cũng gồm các chế phẩm chống nắng hoặc rám nắng.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom3304.nhom: trich khớp nguyên văn câu cuối phần (A) về chế phẩm chống nắng/rám nắng, khớp phân nhóm 330499 và không trùng daCo.tieuChi6."
+      }
+    }
+  ],
+  "khongTimThay": []
+}

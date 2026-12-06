@@ -1,0 +1,113 @@
+{
+  "nhom": "4811",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Giấy và bìa thuộc nhóm 48.11 nếu bị cắt thành bất kỳ hình dạng nào khác với dạng dải, dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông)",
+      "sangNhom": "4823",
+      "nguon": "nhom4811.nhom",
+      "trich": "Nếu chúng bị cắt thành bất kỳ hình dạng nào khác, chúng sẽ thuộc những nhóm sau của Chương này (ví dụ, nhóm\n\n48.23).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom4811.nhom: trich khớp nguyên văn câu loại trừ hàng cắt hình dạng khác khỏi nhóm 48.11 sang ví dụ nhóm 48.23; không trùng daCo.loaiTru (vốn chỉ có 4823 cho tấm trải sàn/phủ tường từ ch48.chuong)."
+      }
+    },
+    {
+      "dieuKien": "Các sản phẩm bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo (như nhãn các loại bằng giấy hoặc bìa thuộc nhóm 48.21, không phải giấy và bìa dạng cuộn hoặc tờ hình chữ nhật thuộc nhóm 48.11)",
+      "sangNhom": "4821",
+      "nguon": "ch48.chuong",
+      "trich": "(III) Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo, (nhưng không phải các loại thuộc các nhóm 48.02, 48.10 và 48.11, hoặc ở đoạn (II) trên đây), ở dạng cuộn hoặc dạng tờ cắt theo kích thuớc nhỏ hơn kích thước đã nêu ở đoạn (I) ở trên hoặc cắt theo hình dạng khác với hình chữ nhật (kể cả hình vuông) và các sản phẩm bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo. Các sản phẩm này được phân loại vào một nhóm hoặc nhóm khác trong các nhóm 48.16 đến 48.23.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch48.chuong mục (III) Phạm vi của Chương: trich khớp nguyên văn (kể cả chính tả \"kích thuớc\"); loại trừ sản phẩm bằng giấy/bìa (trong đó có nhóm đối chiếu 4821 nằm trong dải 48.16 đến 48.23) khỏi 48.11 và chưa có trong daCo.loaiTru."
+      }
+    },
+    {
+      "dieuKien": "Giấy, bìa, tấm xơ sợi xenlulo và các sản phẩm của chúng đã in các motip, các ký tự hoặc biểu tượng tranh ảnh mà không chỉ đơn thuần phục vụ cho công dụng chính của sản phẩm đó (trừ các hàng hoá thuộc nhóm 48.14 hoặc 48.21)",
+      "sangNhom": "4901",
+      "nguon": "ch48.chuong",
+      "trich": "12. Trừ các hàng hoá thuộc nhóm 48.14 hoặc 48.21, giấy, bìa, tấm xơ sợi xenlulo và các sản phẩm của chúng, đã in các motip, các ký tự hoặc biểu tượng tranh ảnh, mà không chỉ đơn thuần phục vụ cho công dụng chính của sản phẩm đó, được xếp vào Chương 49.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch48.chuong: trich khớp nguyên văn Chú giải 12 Chương 48, chưa có trong daCo.loaiTru; mã 4901 đóng vai trò mã đại diện 4 số cho Chương 49 theo yêu cầu khuôn của kiem.mjs (thực tế có thể gồm cả các nhóm khác của Chương 49 như 4911)."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là giấy và bìa (như giấy tự dính) ở dạng dải, dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông) với bất kỳ kích thước nào chưa cắt thành hình dạng khác hoặc thành sản phẩm nhãn hoàn chỉnh không?",
+      "neuCo": "4811",
+      "neuKhong": "4821",
+      "nguon": "nhom4811.nhom",
+      "trich": "Giấy và bìa chỉ được phân loại trong nhóm này nếu chúng ở dạng dải hoặc dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông) với bất kỳ kích thước nào.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom4811.nhom: trich khớp nguyên văn câu đầu tiên quy định điều kiện dạng dải/cuộn/tờ chữ nhật của nhóm 48.11; kết hợp bối cảnh loHong 48.11 <-> 48.21, câu hỏi tách biệt rạch ròi giấy cuộn/tờ chưa thành phẩm nhãn với nhãn 4821."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là sản phẩm bằng giấy hoặc bìa (như nhãn các loại trong dải nhóm 48.16 đến 48.23) hoặc giấy, bìa cắt theo hình dạng khác với hình chữ nhật (kể cả hình vuông), thay vì giấy và bìa dạng cuộn hoặc tờ hình chữ nhật thuộc nhóm 48.11 không?",
+      "neuCo": "4821",
+      "neuKhong": "4811",
+      "nguon": "ch48.chuong",
+      "trich": "(III) Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo, (nhưng không phải các loại thuộc các nhóm 48.02, 48.10 và 48.11, hoặc ở đoạn (II) trên đây), ở dạng cuộn hoặc dạng tờ cắt theo kích thuớc nhỏ hơn kích thước đã nêu ở đoạn (I) ở trên hoặc cắt theo hình dạng khác với hình chữ nhật (kể cả hình vuông) và các sản phẩm bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo. Các sản phẩm này được phân loại vào một nhóm hoặc nhóm khác trong các nhóm 48.16 đến 48.23.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch48.chuong mục (III): trich khớp nguyên văn, nêu trực tiếp ranh giới giữa nhóm 48.11 với nhóm sản phẩm giấy/bìa 48.16–48.23 (trong đó có nhóm đối chiếu 4821), vá đúng lỗ hổng 48.11 <-> 48.21 khi daCo.phanBiet đang rỗng."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là giấy và bìa tự dính ở dạng cuộn hoặc dạng tờ (self-adhesive, in rolls or sheets) thuộc phân nhóm 4811.41, chưa phải là sản phẩm nhãn thuộc nhóm 48.21 không?",
+      "neuCo": "4811",
+      "neuKhong": "4821",
+      "nguon": "wco.481141",
+      "trich": "481141 Paper and paperboard; self-adhesive, in rolls or sheets, other than goods of heading no. 4803, 4809, or 4810",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.481141: trich khớp nguyên văn mô tả phân nhóm 481141 (giấy tự dính dạng cuộn hoặc tờ), đánh đúng trường hợp \"giấy tự dính dạng cuộn/tờ\" nêu trong loHong so với nhãn 4821."
+      }
+    },
+    {
+      "hoi": "Giấy và bìa đã bị cắt thành hình dạng khác với dạng dải, dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông) phải không?",
+      "neuCo": "4823",
+      "neuKhong": "4811",
+      "nguon": "nhom4811.nhom",
+      "trich": "Nếu chúng bị cắt thành bất kỳ hình dạng nào khác, chúng sẽ thuộc những nhóm sau của Chương này (ví dụ, nhóm\n\n48.23).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom4811.nhom: trich khớp nguyên văn quy tắc cắt hình dạng khác dẫn sang 48.23; daCo.phanBiet đang rỗng nên mục này bổ sung đúng ranh giới 4811 <-> 4823."
+      }
+    },
+    {
+      "hoi": "Giấy và bìa ở dạng cuộn hoặc dạng tờ có được tráng phủ bằng cao-lanh (đất sét Trung Quốc) hoặc các chất vô cơ khác (có hoặc không có chất kết dính) không?",
+      "neuCo": "4810",
+      "neuKhong": "4811",
+      "nguon": "ch48.chuong",
+      "trich": "Giấy và bìa, được tráng phủ bằng cao-lanh (đất sét Trung Quốc) hoặc các chất vô cơ khác, có hoặc không có chất kết dính, ở dạng cuộn hoặc dạng tờ, thuộc nhóm 48.10.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch48.chuong: trich khớp nguyên văn câu phân định giấy tráng cao-lanh/chất vô cơ thuộc 48.10; daCo.loaiTru đã có 4810 nhưng daCo.phanBiet chưa có nên giữ mục này để tách 4810 <-> 4811."
+      }
+    }
+  ],
+  "tieuChi6": [],
+  "khongTimThay": [
+    {
+      "loHong": "Ranh giới 48.11 ↔ 48.21: định nghĩa chi tiết về 'nhãn các loại' của nhóm 48.21 nằm ở docThem['4821'] (cấm trích), trong khi nguon của 4811 chỉ đề cập nhóm 48.21 tại Chú giải 12 Chương 48 và dải nhóm 48.16 đến 48.23 tại Chú giải tổng quát (III) Chương 48 mà không có câu luật định nghĩa riêng về việc cắt giấy tự dính thành nhãn trong nhom4811.nhom",
+      "daTimO": "nhom4811.nhom, ch48.chuong, wco.481141",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đã soát toàn bộ nguon của 4811 (gồm cả sen.48119042, sen.48119092, phan48.phan, tax.*): đúng là không có câu luật riêng định nghĩa nhãn 48.21 hay ranh giới cắt giấy tự dính thành nhãn (chỉ có trong docThem['4821'] cấm trích). Lưu ý thêm trong ch48.chuong mục 'Giấy và bìa đã được in...' có câu phân biệt việc in phần phụ vs Chương 49 nhưng không giải quyết ranh giới 48.11 <-> 48.21."
+      }
+    }
+  ]
+}

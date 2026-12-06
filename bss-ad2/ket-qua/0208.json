@@ -1,0 +1,135 @@
+{
+  "nhom": "0208",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Thịt và phụ phẩm dạng thịt ăn được sau giết mổ của động vật nhóm 01.06 đã được muối, ngâm nước muối, làm khô hoặc hun khói (không còn ở dạng tươi, ướp lạnh hoặc đông lạnh)",
+      "sangNhom": "0210",
+      "nguon": "ch02.chuong",
+      "trich": "(4) Được muối, ngâm nước muối, làm khô hoặc hun khói.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đúng từ ch02.chuong trong gói 0208, khớp mẫu chuẩn vi-du/0208.json và lấp đúng lỗ hổng loại trừ thịt/phụ phẩm dạng thịt đã muối, ngâm nước muối, làm khô hoặc hun khói sang nhóm 02.10."
+      }
+    },
+    {
+      "dieuKien": "Thịt và phụ phẩm dạng thịt thích hợp dùng làm thức ăn cho người ở dạng bột mịn hoặc bột thô (dù đã được nấu chín hay chưa chín)",
+      "sangNhom": "0210",
+      "nguon": "ch02.chuong",
+      "trich": "Chương này cũng bao gồm thịt và phụ phẩm dạng thịt thích hợp dùng làm thức ăn cho người, dù được nấu chín hoặc chưa chín, ở dạng bột mịn hoặc bột thô.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đúng từ ch02.chuong của gói 0208; đối chiếu phạm vi nhóm 02.08 (chỉ gồm dạng tươi, ướp lạnh, đông lạnh tại wco.020810–020890) và docThem 02.10 xác nhận bột mịn, bột thô ăn được từ thịt hoặc phụ phẩm thịt thuộc 02.10, lấp đúng vế thứ hai của loHong sang 02.10."
+      }
+    },
+    {
+      "dieuKien": "Thịt và phụ phẩm dạng thịt ăn được sau giết mổ không phải của động vật thuộc nhóm 01.06 mà là của gia cầm thuộc nhóm 01.05",
+      "sangNhom": "0207",
+      "nguon": "nhom0208.nhom",
+      "trich": "Nhóm này bao gồm thịt và phụ phẩm dạng thịt sau giết mổ của động vật thuộc nhóm 01.06, miễn là chúng thích hợp dùng làm thức ăn cho người (ví dụ, thỏ, thỏ rừng, ếch, tuần lộc, hải ly, cá voi, rùa).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích nhom0208.nhom chỉ nêu phạm vi dương của nhóm 02.08 (động vật thuộc nhóm 01.06), hoàn toàn không nhắc đến gia cầm, nhóm 01.05 hay nhóm 02.07; việc suy ra gia cầm nhóm 01.05 sang 02.07 là tự đoán ngoài câu trích và trùng đích loại trừ sang 02.07 với loaiTru[3]."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích tại nhom0208.nhom chỉ nêu phạm vi dương của nhóm 02.08 (động vật thuộc nhóm 01.06) mà không có câu luật nguyên văn nêu nhóm 02.07 hay gia cầm, trong khi mục loại trừ sang 02.07 đã có câu luật nguyên văn trực tiếp ở loaiTru[3]."
+      }
+    },
+    {
+      "dieuKien": "Thịt và phụ phẩm dạng thịt ăn được sau giết mổ của gia cầm",
+      "sangNhom": "0207",
+      "nguon": "ch02.chuong",
+      "trich": "Thêm vào đó, sự pha trộn hoặc kết hợp các sản phẩm thuộc các nhóm khác nhau của Chương này (ví dụ thịt gia cầm thuộc nhóm 02.07 được bọc mỡ lợn thuộc nhóm 02.09) cũng thuộc Chương này.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích ch02.chuong nguyên văn chỉ chứng minh \"thịt gia cầm thuộc nhóm 02.07\", không nêu phụ phẩm dạng thịt của gia cầm thuộc 02.07 (thậm chí ngay trong ch02.chuong quy định mỡ gia cầm chưa nấu chảy thuộc nhóm 02.09). Cần thu hẹp dieuKien đúng chữ luật thành thịt gia cầm; đồng thời lưu ý gói nguon của 0208 thiếu chú giải nhóm 02.07 cho phần phụ phẩm gia cầm mà khongTimThay chưa ghi nhận.",
+        "sua": {
+          "dieuKien": "Thịt gia cầm (không phải thịt của động vật thuộc nhóm 01.06)",
+          "sangNhom": "0207",
+          "nguon": "ch02.chuong",
+          "trich": "Thêm vào đó, sự pha trộn hoặc kết hợp các sản phẩm thuộc các nhóm khác nhau của Chương này (ví dụ thịt gia cầm thuộc nhóm 02.07 được bọc mỡ lợn thuộc nhóm 02.09) cũng thuộc Chương này."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: câu trích nguyên văn trong ch02.chuong chỉ nêu \"thịt gia cầm thuộc nhóm 02.07\" (và ch02.chuong quy định mỡ gia cầm chưa nấu chảy thuộc nhóm 02.09), nên việc thu hẹp dieuKien về đúng \"Thịt gia cầm (không phải thịt của động vật thuộc nhóm 01.06)\" là chính xác theo nguồn."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Thịt hoặc phụ phẩm dạng thịt ăn được sau giết mổ đã được muối, ngâm nước muối, làm khô hoặc hun khói (thay vì ở dạng tươi, ướp lạnh hoặc đông lạnh)?",
+      "neuCo": "0210",
+      "neuKhong": "0208",
+      "nguon": "ch02.chuong",
+      "trich": "(4) Được muối, ngâm nước muối, làm khô hoặc hun khói.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt nhị phân rõ ràng giữa nhóm 02.10 và 02.08 theo phương thức chế biến/bảo quản, trích nguyên văn từ ch02.chuong và lấp đúng loHong phân biệt sang 02.10."
+      }
+    },
+    {
+      "hoi": "Thịt hoặc phụ phẩm dạng thịt thích hợp dùng làm thức ăn cho người ở dạng bột mịn hoặc bột thô (dù đã nấu chín hay chưa chín)?",
+      "neuCo": "0210",
+      "neuKhong": "0208",
+      "nguon": "ch02.chuong",
+      "trich": "Chương này cũng bao gồm thịt và phụ phẩm dạng thịt thích hợp dùng làm thức ăn cho người, dù được nấu chín hoặc chưa chín, ở dạng bột mịn hoặc bột thô.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn từ ch02.chuong, câu hỏi có/không đúng bản chất dạng bột mịn hoặc bột thô ăn được để rẽ nhánh sang 02.10 thay vì 02.08 (vốn chỉ gồm thịt/phụ phẩm tươi, ướp lạnh, đông lạnh), lấp đúng ca khách maChuan 02109990 trong loHong."
+      }
+    },
+    {
+      "hoi": "Thịt hoặc phụ phẩm dạng thịt ăn được sau giết mổ là của động vật thuộc nhóm 01.06 (ví dụ thỏ, thỏ rừng, ếch, tuần lộc, hải ly, cá voi, rùa) chứ không phải của gia cầm?",
+      "neuCo": "0208",
+      "neuKhong": "0207",
+      "nguon": "nhom0208.nhom",
+      "trich": "Nhóm này bao gồm thịt và phụ phẩm dạng thịt sau giết mổ của động vật thuộc nhóm 01.06, miễn là chúng thích hợp dùng làm thức ăn cho người (ví dụ, thỏ, thỏ rừng, ếch, tuần lộc, hải ly, cá voi, rùa).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai logic rẽ nhánh và suy diễn ngoài nguồn: nếu hàng không phải của động vật nhóm 01.06 (ví dụ thịt bò 02.01/02.02 hoặc thịt lợn 02.03) thì vế neuKhong đẩy nhầm sang 0207; mặt khác câu trích nhom0208.nhom không hề nhắc đến gia cầm hay nhóm 02.07 và mục này trùng vai trò với phanBiet[3]."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích nhom0208.nhom không có chữ luật nguyên văn về gia cầm hay nhóm 02.07, và việc đặt vế phủ định neuKhong = \"0207\" cho câu hỏi động vật nhóm 01.06 là không chặt chẽ khi đã có câu hỏi trực tiếp về thịt gia cầm nhóm 02.07 tại phanBiet[3]."
+      }
+    },
+    {
+      "hoi": "Hàng là thịt hoặc phụ phẩm dạng thịt ăn được sau giết mổ của gia cầm?",
+      "neuCo": "0207",
+      "neuKhong": "0208",
+      "nguon": "ch02.chuong",
+      "trich": "Thêm vào đó, sự pha trộn hoặc kết hợp các sản phẩm thuộc các nhóm khác nhau của Chương này (ví dụ thịt gia cầm thuộc nhóm 02.07 được bọc mỡ lợn thuộc nhóm 02.09) cũng thuộc Chương này.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích ch02.chuong chỉ nêu nguyên văn \"thịt gia cầm thuộc nhóm 02.07\", không có chữ luật về phụ phẩm dạng thịt của gia cầm thuộc 02.07 (trong khi mỡ gia cầm chưa nấu chảy thuộc 02.09). Cần sửa câu hỏi khớp đúng phạm vi \"thịt gia cầm\" có trong câu trích; phần phụ phẩm gia cầm thiếu câu luật trực tiếp trong nguon mà khongTimThay đã bỏ sót.",
+        "sua": {
+          "hoi": "Hàng là thịt gia cầm (thuộc nhóm 02.07, không phải thịt của động vật thuộc nhóm 01.06)?",
+          "neuCo": "0207",
+          "neuKhong": "0208",
+          "nguon": "ch02.chuong",
+          "trich": "Thêm vào đó, sự pha trộn hoặc kết hợp các sản phẩm thuộc các nhóm khác nhau của Chương này (ví dụ thịt gia cầm thuộc nhóm 02.07 được bọc mỡ lợn thuộc nhóm 02.09) cũng thuộc Chương này."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: trong ch02.chuong câu trích nguyên văn chỉ ghi nhận \"thịt gia cầm thuộc nhóm 02.07\" mà không nêu phụ phẩm dạng thịt của gia cầm, do đó chỉnh câu hỏi hoi về đúng \"thịt gia cầm\" là hoàn toàn bám sát văn bản nguồn."
+      }
+    }
+  ],
+  "tieuChi6": [],
+  "khongTimThay": []
+}

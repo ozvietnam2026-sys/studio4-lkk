@@ -1,0 +1,225 @@
+{
+  "nhom": "2202",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Nước, kể cả nước khoáng và nước có ga, chưa pha thêm đường hoặc chất làm ngọt khác và chưa pha hương liệu",
+      "sangNhom": "2201",
+      "nguon": "nhom2202.nhom",
+      "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích hiện tại chỉ lấy câu mở đầu nêu \"nhóm 20.09 hoặc 22.01\", chưa có chữ luật về nước/nước khoáng/nước có ga pha thêm đường, chất làm ngọt khác hoặc hương liệu mà dieuKien đang dùng. Cần nối liền thêm mục (A) ngay kế tiếp trong nhom2202.nhom để trich đủ căn cứ nguyên văn và diễn đạt chuẩn phạm vi nhóm 22.01.",
+        "sua": {
+          "dieuKien": "Đồ uống không chứa cồn thuộc nhóm 22.01 (như nước, kể cả nước khoáng và nước có ga, chưa pha thêm đường, chất làm ngọt khác hoặc hương liệu)",
+          "sangNhom": "2201",
+          "nguon": "nhom2202.nhom",
+          "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01.\n\n(A) Nước, kể cả nước khoáng và nước có ga, đã pha thêm đường hoặc chất làm ngọt khác hoặc đã pha hương liệu."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: việc nối liền câu mở đầu với mục (A) trong nhom2202.nhom giúp đoạn trích nguyên văn chứa đầy đủ tiêu chí nước đã pha thêm đường, chất làm ngọt khác hoặc hương liệu để phân định với nhóm 22.01."
+      }
+    },
+    {
+      "dieuKien": "Các sản phẩm của Chương 22 (trừ nhóm 22.09) được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống",
+      "sangNhom": "2103",
+      "nguon": "ch22.chuong",
+      "trich": "(a) Các sản phẩm của Chương này (trừ các sản phẩm của nhóm 22.09) được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống (thường ở nhóm 21.03);",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đúng Chú giải 1(a) trong ch22.chuong của gói 2202, không trùng daCo và phản ánh đúng loại trừ sản phẩm chế biến dùng cho nấu nướng sang nhóm 21.03."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Nước (kể cả nước khoáng và nước có ga) đã được pha thêm đường hoặc chất làm ngọt khác hoặc pha hương liệu (thay vì nước chưa pha ngọt/hương liệu thuộc nhóm 22.01)?",
+      "neuCo": "2202",
+      "neuKhong": "2201",
+      "nguon": "nhom2202.nhom",
+      "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích hiện tại mới dừng ở câu dẫn chung về nhóm 20.09 hoặc 22.01, thiếu đoạn (A) ngay bên dưới quy định điều kiện nước (kể cả nước khoáng và nước có ga) đã pha thêm đường, chất làm ngọt khác hoặc hương liệu. Cần lấy đoạn trích liền mạch gồm cả câu mở đầu và mục (A) trong nhom2202.nhom.",
+        "sua": {
+          "hoi": "Nước (kể cả nước khoáng và nước có ga) đã pha thêm đường hoặc chất làm ngọt khác hoặc đã pha hương liệu (không thuộc nhóm 22.01)?",
+          "neuCo": "2202",
+          "neuKhong": "2201",
+          "nguon": "nhom2202.nhom",
+          "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01.\n\n(A) Nước, kể cả nước khoáng và nước có ga, đã pha thêm đường hoặc chất làm ngọt khác hoặc đã pha hương liệu."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: việc bổ sung mục (A) của nhom2202.nhom vào đoạn trích nguyên văn cung cấp đầy đủ chữ luật cho điều kiện nước pha thêm đường, chất làm ngọt khác hoặc hương liệu trong câu hỏi phân biệt 2202 và 2201."
+      }
+    },
+    {
+      "hoi": "Sản phẩm đã được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống?",
+      "neuCo": "2103",
+      "neuKhong": "2202",
+      "nguon": "ch22.chuong",
+      "trich": "(a) Các sản phẩm của Chương này (trừ các sản phẩm của nhóm 22.09) được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống (thường ở nhóm 21.03);",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi nhị phân đúng bản chất hàng, hai vế 2103/2202 chuẩn xác và trích nguyên văn Chú giải 1(a) từ ch22.chuong."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "220210",
+      "fact": "laNuocKhoangHoacNuocCoGaPhaDuongHoacHuongLieu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.220210",
+      "trich": "220210 Waters; including mineral and aerated, containing added sugar or other sweetening matter or flavoured",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact laNuocKhoangHoacNuocCoGaPhaDuongHoacHuongLieu làm hẹp sai chữ luật \"Waters; including mineral and aerated, containing added sugar or other sweetening matter or flavoured\" thành chỉ nước khoáng hoặc nước có ga và bỏ sót chất làm ngọt khác — dễ đẩy nhầm nước uống không có ga pha ngọt/hương liệu (như nước tăng lực không có ga 2202.10.20) ra khỏi 2202.10. Cần sửa tên fact bao hàm mọi loại nước (kể cả nước khoáng, nước có ga) và chất làm ngọt khác.",
+        "sua": {
+          "hs6": "220210",
+          "fact": "laNuocKeCaNuocKhoangVaNuocCoGaCoDuongChatLamNgotHoacHuongLieu",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.220210",
+          "trich": "220210 Waters; including mineral and aerated, containing added sugar or other sweetening matter or flavoured"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: tên fact mới phản ánh đầy đủ cụm từ nguyên văn \"Waters; including mineral and aerated, containing added sugar or other sweetening matter or flavoured\" tại wco.220210, không bỏ sót nước thường không có ga và chất làm ngọt khác."
+      }
+    },
+    {
+      "hs6": "220210",
+      "fact": "laNuocDaPhaThemDuongChatLamNgotHoacHuongLieu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom2202.nhom",
+      "trich": "(A) Nước, kể cả nước khoáng và nước có ga, đã pha thêm đường hoặc chất làm ngọt khác hoặc đã pha hương liệu.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục (A) của nhom2202.nhom, tên fact phản ánh đầy đủ ranh giới của phân nhóm 2202.10 (nước nói chung kể cả nước khoáng, nước có ga đã pha đường, chất làm ngọt khác hoặc hương liệu), lấp đúng loHong."
+      }
+    },
+    {
+      "hs6": "220210",
+      "fact": "laNuocTangLucCoChuaHonHopChatKichThich",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "sen.22021020",
+      "trich": "Nước tăng lực là đồ uống có chứa một hỗn hợp chất kích thích và các chất phụ gia khác như chất bảo quản, chất ổn định,…",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn từ sen.22021020 trong gói 2202, neo trực tiếp định nghĩa SEN của nước tăng lực vào phân nhóm 2202.10 để lấp đúng lỗ hổng ca maChuan 22021020."
+      }
+    },
+    {
+      "hs6": "220210",
+      "fact": "laNuocTangLucCoHoacKhongCoGa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.22021020",
+      "trich": "22021020 - - Nước tăng lực có hoặc không có ga(SEN)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn tax.22021020, xác lập rõ nước tăng lực dù có ga hay không có ga đều thuộc phân nhóm 2202.10 (dòng 2202.10.20), giải quyết trực diện loHong."
+      }
+    },
+    {
+      "hs6": "220291",
+      "fact": "laBiaKhongCon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.220291",
+      "trich": "220291 Non-alcoholic beverages; non-alcoholic beer",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.220291, định danh chính xác phân nhóm 2202.91 (bia không cồn) để tách bạch với 2202.10 và 2202.99."
+      }
+    },
+    {
+      "hs6": "220291",
+      "fact": "nongDoConTinhTheoTheTichCuaBia",
+      "op": "<=",
+      "value": 0.5,
+      "donVi": "% vol",
+      "nguon": "nhom2202.nhom",
+      "trich": "(1) Bia làm từ mạch nha, nồng độ cồn tính theo thể tích giảm xuống còn 0,5% hoặc ít hơn.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích mới lấy khoản (1) về bia mạch nha, bỏ sót khoản (2) bia gừng, bia thảo mộc (<= 0,5% thể tích) và khoản (3) hỗn hợp bia với đồ uống không cồn (<= 0,5% thể tích) cùng thuộc mục (B) Bia không cồn của nhom2202.nhom. Cần trích trọn mục (B) để ngưỡng <= 0,5% bao phủ đủ cả 3 loại bia không cồn thuộc 2202.91.",
+        "sua": {
+          "hs6": "220291",
+          "fact": "nongDoConTinhTheoTheTichCuaBiaKhongCon",
+          "op": "<=",
+          "value": 0.5,
+          "donVi": "% vol",
+          "nguon": "nhom2202.nhom",
+          "trich": "(B) Bia không cồn. Nhóm này bao gồm:\n\n(1) Bia làm từ mạch nha, nồng độ cồn tính theo thể tích giảm xuống còn 0,5% hoặc ít hơn.\n\n(2) Bia gừng và bia thảo mộc, có nồng độ cồn không quá 0,5% tính theo thể tích.\n\n(3) Hỗn hợp bia và đồ uống không cồn (ví dụ, nước chanh), có nồng độ cồn không quá 0,5% tính theo thể tích."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: việc trích trọn mục (B) trong nhom2202.nhom giúp ngưỡng nồng độ cồn <= 0,5% tính theo thể tích bao quát đầy đủ cả bia mạch nha, bia gừng, bia thảo mộc và hỗn hợp bia với đồ uống không cồn thuộc phân nhóm 2202.91."
+      }
+    },
+    {
+      "hs6": "220299",
+      "fact": "laDoUongKhongConKhacNgoaiNuoc220210VaBiaKhongCon220291",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.220299",
+      "trich": "220299 Non-alcoholic beverages; other than non-alcoholic beer, n.e.c. in item no. 2202.10, not including fruit, nut or vegetable juices of heading no. 2009",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.220299, mô tả đúng bản chất phần bù của phân nhóm 2202.99 (đồ uống không cồn khác ngoài 2202.10, 2202.91 và trừ nước ép nhóm 20.09)."
+      }
+    },
+    {
+      "hs6": "220299",
+      "fact": "laDoUongKhongCoConKhacCoThanhPhanSuaCaCaoHoacNectar",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom2202.nhom",
+      "trich": "(C) Các loại đồ uống không có cồn khác, trừ nước quả ép và nước rau ép thuộc nhóm 20.09.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Tên fact tự thu hẹp sai phạm vi 2202.99 thành chỉ đồ uống có sữa, ca cao hoặc nectar (trong khi câu trích mục (C) không hề có các từ này, và 2202.99 còn gồm sữa đậu nành 2202.99.20, đồ uống từ nước dừa 2202.99.30, đồ uống cà phê 2202.99.40...); ranh giới chung của 2202.99 đã được tieuChi6[6] số hoá đầy đủ."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích mục (C) của nhom2202.nhom không chứa các từ sữa, ca cao hay nectar như trong tên fact, và việc gắn tên fact thu hẹp vào phân nhóm phần bù 2202.99 sẽ làm sót các đồ uống khác khi tieuChi6[6] đã số hoá trọn vẹn tiêu chí của 2202.99."
+      }
+    }
+  ],
+  "khongTimThay": []
+}

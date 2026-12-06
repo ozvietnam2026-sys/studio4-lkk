@@ -1,0 +1,212 @@
+{
+  "nhom": "3402",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Dung dịch của xà phòng trong nước (có thể thêm lượng nhỏ rượu hoặc glycerol thường không quá 5%) là xà phòng dạng lỏng",
+      "sangNhom": "3401",
+      "nguon": "nhom3402.nhom",
+      "trich": "(Dung dịch của xà phòng trong nước, có thể có một lượng nhỏ thêm vào là rượu hoặc glycerol (thường không quá 5%), là xà phòng dạng lỏng thuộc nhóm 34.01).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đúng mục (II)(A)(4) trong nhom3402.nhom của gói 3402, không trùng daCo và xác định đúng điều kiện loại trừ dung dịch xà phòng trong nước sang nhóm 34.01."
+      }
+    },
+    {
+      "dieuKien": "Dầu gội đầu chứa xà phòng hay chất hữu cơ hoạt động bề mặt khác",
+      "sangNhom": "3305",
+      "nguon": "ch34.chuong",
+      "trich": "(c) Dầu gội đầu, sản phẩm đánh răng, kem cạo và bọt cạo, hoặc các chế phẩm dùng để tắm, chứa xà phòng hay chất hữu cơ hoạt động bề mặt khác (nhóm 33.05, 33.06 hoặc 33.07).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn Chú giải 1(c) trong ch34.chuong, cụ thể hoá đích loại trừ dầu gội đầu sang đúng mã 4 số 3305 (khắc phục mục daCo cũ chỉ ghi sangNhom \"33\")."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng là dung dịch của xà phòng trong nước (có thể có một lượng nhỏ rượu hoặc glycerol thường không quá 5%) thay vì xà phòng hòa tan/phân tán trong dung môi hữu cơ?",
+      "neuCo": "3401",
+      "neuKhong": "3402",
+      "nguon": "nhom3402.nhom",
+      "trich": "(Dung dịch của xà phòng trong nước, có thể có một lượng nhỏ thêm vào là rượu hoặc glycerol (thường không quá 5%), là xà phòng dạng lỏng thuộc nhóm 34.01).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu hỏi đặt đối lập với \"xà phòng hòa tan/phân tán trong dung môi hữu cơ\" thuộc nhóm 34.02 nhưng câu trích mới chỉ lấy câu trong ngoặc đơn về nhóm 34.01, bỏ sót câu ngay liền trước tại mục (II)(A)(4) của nhom3402.nhom. Cần trích liền cả hai câu để đủ căn cứ nguyên văn cho cả hai vế neuCo (3401) và neuKhong (3402).",
+        "sua": {
+          "hoi": "Hàng là dung dịch của xà phòng trong nước (có thể có một lượng nhỏ rượu hoặc glycerol thường không quá 5%) thay vì xà phòng dạng dung dịch hoặc phân tán trong dung môi hữu cơ?",
+          "neuCo": "3401",
+          "neuKhong": "3402",
+          "nguon": "nhom3402.nhom",
+          "trich": "(4) Xà phòng dạng dung dịch hoặc dạng phân tán trong một dung môi hữu cơ như cyclohexanol. (Dung dịch của xà phòng trong nước, có thể có một lượng nhỏ thêm vào là rượu hoặc glycerol (thường không quá 5%), là xà phòng dạng lỏng thuộc nhóm 34.01)."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: việc trích liền cả hai câu tại mục (II)(A)(4) của nhom3402.nhom giúp đoạn trích có đủ căn cứ nguyên văn cho cả vế dung dịch xà phòng trong nước (34.01) và vế xà phòng dạng dung dịch hoặc phân tán trong dung môi hữu cơ (34.02)."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "340231",
+      "fact": "laAxitAlkylbenzenSulphonicMachThangVaMuoiCuaChungDangAnion",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340231",
+      "trich": "340231 Anionic organic surface-active agents (other than soap); linear alkylbenzene sulphonic acids and their salts, whether or not put up for retail sale",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.340231, số hoá đúng tiêu chí phân nhóm 6 số 3402.31 (chất hữu cơ hoạt động bề mặt dạng anion là axit alkylbenzen sulphonic mạch thẳng và muối của chúng)."
+      }
+    },
+    {
+      "hs6": "340239",
+      "fact": "laChatHuuCoHoatDongBeMatDangAnionKhacNgoaiLAS",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340239",
+      "trich": "340239 Anionic organic surface-active agents (other than soap); other than linear alkylbenzene sulphonic acids and their salts, whether or not put up for retail sale",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.340239, số hoá đúng phần bù chất hữu cơ hoạt động bề mặt dạng anion khác (ngoài LAS của 3402.31) cho phân nhóm 3402.39."
+      }
+    },
+    {
+      "hs6": "340241",
+      "fact": "laChatHuuCoHoatDongBeMatDangCation",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340241",
+      "trich": "340241 Organic surface-active agents; cationic (other than soap), whether or not put up for retail sale",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.340241, số hoá chính xác tiêu chí chất hữu cơ hoạt động bề mặt dạng cation của phân nhóm 3402.41."
+      }
+    },
+    {
+      "hs6": "340242",
+      "fact": "laChatHuuCoHoatDongBeMatDangNonIon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340242",
+      "trich": "340242 Organic surface-active agents; non-ionic (other than soap), whether or not put up for retail sale",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.340242, số hoá chính xác tiêu chí chất hữu cơ hoạt động bề mặt dạng non-ion của phân nhóm 3402.42."
+      }
+    },
+    {
+      "hs6": "340249",
+      "fact": "laChatHuuCoHoatDongBeMatDangLuongTinhHoacKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340249",
+      "trich": "340249 Organic surface-active agents; whether or not put up for retail sale, n.e.c. in item no. 3402",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.340249, số hoá đúng phân nhóm 3402.49 cho các chất hữu cơ hoạt động bề mặt còn lại (ngoài anion, cation, non-ion)."
+      }
+    },
+    {
+      "hs6": "340250",
+      "fact": "laChePhamHoatDongBeMatGiatRuaLamSachDaDongGoiDeBanLe",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340250",
+      "trich": "340250 Washing and cleaning preparations; powders, flakes and granules, surface-active, whether or not containing soap (excluding those of heading no. 3401), put up for retail sale",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.340250, tách đúng trục chế phẩm đã đóng gói để bán lẻ (trừ nhóm 34.01) của phân nhóm 3402.50 với 3402.90."
+      }
+    },
+    {
+      "hs6": "340290",
+      "fact": "laChePhamHoatDongBeMatGiatRuaLamSachChuaDongGoiDeBanLe",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.340290",
+      "trich": "340290 Washing and cleaning preparations; surface-active, whether or not containing soap (excluding those of heading no. 3401), including auxiliary washing preparations, not for retail sale",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.340290, số hoá chuẩn xác tiêu chí cấp 6 số của phân nhóm 3402.90 (chế phẩm hoạt động bề mặt, giặt rửa, làm sạch chưa đóng gói để bán lẻ)."
+      }
+    },
+    {
+      "hs6": "340290",
+      "fact": "ionHoaTrongDungDichNuocTaoIonHuuCoTichDienAmAnion",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3402.nhom",
+      "trich": "(1) Anion, trong trường hợp chúng ion hóa trong dung dịch nước để tạo ra ion hữu cơ tích điện âm hoạt động bề mặt.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai cấp và sai phạm vi: câu trích thuộc Phần (I)(1) định nghĩa đơn chất hoạt động bề mặt dạng anion (3402.31/3402.39), không phải tiêu chí chung của phân nhóm 6 số 3402.90 (vốn là chế phẩm Phần (II) gồm cả dạng không phải anion như 3402.90.13, 3402.90.19, 3402.90.93, 3402.90.99). Ngoài ra gói nguon không có câu luật phân định chế phẩm giặt rửa hỗn hợp khi nào tính là \"dạng anion\" ở bậc 8 số 3402.90.12 vs 3402.90.13 — lẽ ra phải ghi vào khongTimThay nhưng bản soạn đã bỏ sót."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích tại Phần (I)(1) của nhom3402.nhom là định nghĩa đơn chất hữu cơ hoạt động bề mặt dạng anion (3402.31/3402.39), không phải tiêu chí của phân nhóm 6 số 3402.90 (vốn bao gồm cả các chế phẩm không phải dạng anion), và gói nguồn không có câu luật phân định ranh giới bậc 8 số 3402.90.12 với 3402.90.13 ngoài tên dòng biểu."
+      }
+    },
+    {
+      "hs6": "340290",
+      "fact": "laChePhamGiatRuaHoacLamSachDangAnion",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.34029012",
+      "trich": "34029012 - - - Chế phẩm giặt, rửa hoặc chế phẩm làm sạch dạng anion, kể cả các chế phẩm tẩy trắng, làm sạch hoặc tẩy nhờn",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Gắn tiêu chí riêng của dòng 8 số 3402.90.12 (dạng anion) lên phân nhóm 6 số 340290 làm loại sai các dòng không phải anion cùng phân nhóm (3402.90.13, .19, .93, .99) và mâu thuẫn trực tiếp với tieuChi6[9]; mặt khác tax.34029012 chỉ lặp lại tên dòng biểu trong khi loHong yêu cầu tiêu chí tách \"ngoài tên loại\" — câu luật này không có trong nguon (nhom3402.nhom Phần (II)(B), ch34.chuong, sen) nhưng khongTimThay đã bỏ sót."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: tax.34029012 chỉ là tên dòng biểu 8 số của nhánh dạng anion, việc gắn vào hs6 340290 vừa sai cấp (loại mất các dòng không phải anion trong cùng 3402.90) vừa không phải là câu luật phân định ngoài tên loại như loHong yêu cầu."
+      }
+    },
+    {
+      "hs6": "340290",
+      "fact": "laChePhamGiatRuaHoacLamSachKhongPhaiDangAnion",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.34029013",
+      "trich": "34029013 - - - Chế phẩm giặt, rửa hoặc chế phẩm làm sạch khác, kể cả các chế phẩm tẩy trắng, làm sạch hoặc tẩy nhờn",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Gắn tiêu chí riêng của dòng 8 số 3402.90.13 (không phải dạng anion) lên hs6 340290 gây mâu thuẫn loại trừ lẫn nhau với tieuChi6[8] và loại sai các dòng dạng anion (3402.90.11, .12, .14, .91, .92, .94) khỏi 3402.90; đồng thời chỉ chép tên dòng 8 số chứ không có câu luật định lượng/định tính ngoài tên loại trong gói nguon (lỗ hổng không có câu luật ở bậc 8 số bị khongTimThay bỏ sót)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: tax.34029013 chỉ là tên dòng biểu 8 số của nhánh loại khác, gắn lên phân nhóm 6 số 340290 gây mâu thuẫn với các dòng dạng anion trong cùng 3402.90 và cũng không cung cấp câu luật ngoài tên loại theo yêu cầu của loHong."
+      }
+    }
+  ],
+  "khongTimThay": []
+}

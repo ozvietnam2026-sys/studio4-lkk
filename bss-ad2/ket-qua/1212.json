@@ -1,0 +1,135 @@
+{
+  "nhom": "1212",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê)",
+      "sangNhom": "2101",
+      "nguon": "nhom1212.nhom",
+      "trich": "Nhóm này không bao gồm các loại hạt quả hoặc các loại hạt dùng trong nghệ thuật trạm khắc (ví dụ, hạt chà là) (nhóm 14.04) và các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê - nhóm 21.01).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom1212.nhom: trich khớp nguyên văn câu cuối mục (D); daCo.loaiTru trước đó bị cắt lửng ở mục 14.04 nên chưa có phần loại trừ nhân quả đã rang sang nhóm 21.01 (chỉ mới có rễ rau diếp xoăn đã rang)."
+      }
+    },
+    {
+      "dieuKien": "Các loại rễ của rau diếp xoăn thuộc loài khác (không phải loài Cichorium intybus satirum) chưa rang",
+      "sangNhom": "0601",
+      "nguon": "nhom1212.nhom",
+      "trich": "Các loại rễ của rau diếp xoăn thuộc loài khác chưa rang được phân loại vào nhóm 06.01.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom1212.nhom: trich khớp nguyên văn mục (D) về rễ rau diếp xoăn loài khác chưa rang thuộc nhóm 06.01; daCo.phanBiet có đề cập nhưng daCo.loaiTru chưa có mục sangNhom 0601 nên giữ."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là bột của phôi nhũ cây minh quyết dùng như chất nhầy hoặc chất làm đông thuộc nhóm 13.02 không?",
+      "neuCo": "1302",
+      "neuKhong": "1212",
+      "nguon": "nhom1212.nhom",
+      "trich": "Nhóm này không bao gồm bột của phôi nhũ cây minh quyết, loại được phân loại vào nhóm 13.02 như chất nhầy hoặc chất làm đông.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu nhom1212.nhom: trich khớp nguyên văn mục (C) loại trừ bột phôi nhũ minh quyết dùng làm chất nhầy/chất làm đông sang nhóm 13.02; chưa có trong daCo.phanBiet và phản ánh đúng ranh giới thực có trong nguồn."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê thuộc nhóm 21.01) không?",
+      "neuCo": "2101",
+      "neuKhong": "1212",
+      "nguon": "nhom1212.nhom",
+      "trich": "Nhóm này không bao gồm các loại hạt quả hoặc các loại hạt dùng trong nghệ thuật trạm khắc (ví dụ, hạt chà là) (nhóm 14.04) và các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê - nhóm 21.01).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "SUA",
+        "lyDo": "Trich khớp nguyên văn nhom1212.nhom, nhưng câu hoi tự ghép thêm 'hoặc rễ rau diếp xoăn' vốn không nằm trong đoạn trich (nằm ở đoạn trên của nhom1212.nhom). Cần sửa câu hoi cho bám đúng đối tượng 'các nhân quả đã rang' trong câu trích.",
+        "sua": {
+          "hoi": "Hàng hóa có phải là các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê thuộc nhóm 21.01) không?",
+          "neuCo": "2101",
+          "neuKhong": "1212",
+          "nguon": "nhom1212.nhom",
+          "trich": "Nhóm này không bao gồm các loại hạt quả hoặc các loại hạt dùng trong nghệ thuật trạm khắc (ví dụ, hạt chà là) (nhóm 14.04) và các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê - nhóm 21.01)."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: đối chiếu lại câu trích nguyên văn ở cuối mục (D) trong nhom1212.nhom, câu trích chỉ quy định về 'các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê - nhóm 21.01)' mà không nêu cụm 'rễ rau diếp xoăn', nên sửa câu hỏi bám sát đúng đối tượng 'các nhân quả đã rang' là chính xác."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "121291",
+      "fact": "laCuCaiDuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.12129100",
+      "trich": "12129100 - - Củ cải đường",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu tax.12129100: trich khớp nguyên văn, đúng hs6 121291 trong dong8; bổ sung dấu hiệu định danh 'củ cải đường' mà daCo.tieuChi6 còn thiếu (mới chỉ có dung_cho_nguoi)."
+      }
+    },
+    {
+      "hs6": "121292",
+      "fact": "laQuaMinhQuyetCarob",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.12129200",
+      "trich": "12129200 - - Quả minh quyết (carob) (1)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu tax.12129200: trich khớp nguyên văn kể cả ký hiệu '(1)', đúng hs6 121292 trong dong8 và không trùng daCo.tieuChi6."
+      }
+    },
+    {
+      "hs6": "121294",
+      "fact": "laReRauDiepXoanChuaRang",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.12129400",
+      "trich": "12129400 - - Rễ rau diếp xoăn",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu tax.12129400: trich khớp nguyên văn tên dòng 12129400, đúng hs6 121294 trong dong8 và không trùng daCo.tieuChi6 (lưu ý điều kiện 'chưa rang' gắn trong tên fact bắt nguồn từ ngữ cảnh nhóm 12.12 tại nhom1212.nhom chứ không ghi chữ tại tax.12129400)."
+      }
+    },
+    {
+      "hs6": "121299",
+      "fact": "laHatVaNhanHatCuaQuaMoDaoHoacMan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.12129910",
+      "trich": "12129910 - - - Hạt và nhân hạt của quả mơ, đào (kể cả xuân đào) hoặc mận (SEN)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu tax.12129910: trich khớp nguyên văn, đúng hs6 121299 trong dong8 và bổ sung được phân mục hạt/nhân hạt mơ, đào, mận chưa có trong daCo.tieuChi6."
+      }
+    }
+  ],
+  "khongTimThay": [
+    {
+      "loHong": "Ranh giới 12.12 ↔ 20.08: câu luật dẫn chiếu trực tiếp mã nhóm '20.08' đối với quả/hạt (như bột quả minh quyết) đã rang hoặc chế biến/bảo quản theo cách khác nằm ở docThem['2008'] (cấm trích), trong khi nguon của 1212 chỉ quy định phạm vi tươi, ướp lạnh, đông lạnh, làm khô, nghiền và giới hạn xử lý nhiệt tại ch12.chuong cùng loại trừ nhân quả đã rang sang nhóm 21.01 tại nhom1212.nhom",
+      "daTimO": "nhom1212.nhom, ch12.chuong, phan12.phan, wco.121292, wco.121299",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đã rà toàn bộ dau-vao/1212.json: xác nhận đúng là không có câu luật nào trong nguon của 1212 dẫn chiếu ranh giới với nhóm 20.08 (tài liệu 20.08 nằm ở docThem['2008'] bị cấm trích). Tuy nhiên cần đính chính nhận định trong loHong này: đoạn giới hạn xử lý nhiệt tại ch12.chuong thực chất chỉ áp dụng cho 'Nhóm 12.01 đến 12.07' chứ không áp dụng cho nhóm 12.12; đồng thời tieuChi6 mới bổ sung 4 phân nhóm mà bỏ sót mô tả loại hàng cho 121221, 121229 và 121293 (mía đường)."
+      }
+    }
+  ]
+}
