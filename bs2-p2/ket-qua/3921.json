@@ -1,0 +1,101 @@
+{
+  "nhom": "3921",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các sản phẩm gồm giấy hoặc bìa giấy được bao phủ bởi một tấm bảo vệ mỏng bằng plastics ở cả hai mặt mà vẫn giữ được những đặc trưng cơ bản của giấy hoặc bìa giấy",
+      "sangNhom": "4811",
+      "nguon": "ch39.chuong",
+      "trich": "Các sản phẩm gồm giấy hoặc bìa giấy được bao phủ bởi một tấm bảo vệ mỏng bằng plastics ở cả hai mặt bị loại trừ khỏi Chương này với điều kiện chúng vẫn giữ được những đặc trưng cơ bản của giấy hoặc bìa giấy (thường thuộc nhóm 48.11)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Sản phẩm có phải là tấm phủ tường hoặc phủ trần bằng plastic tuân theo Chú giải 9 của Chương 39 (ở dạng cuộn, chiều rộng từ 45 cm trở lên, thích hợp cho trang trí tường hoặc trần, gồm plastic gắn cố định trên lớp nền bằng vật liệu bất kỳ trừ giấy, lớp plastic trên bề mặt được sơn giả vân, rập nổi, tạo màu, in mẫu thiết kế hoặc trang trí cách khác) không?",
+      "neuCo": "3918",
+      "neuKhong": "3921",
+      "nguon": "ch39.chuong",
+      "trich": "Các tấm phủ tường hoặc trần tuân theo Chú giải 9 thuộc Chương này thì được phân loại trong nhóm 39.18."
+    },
+    {
+      "hoi": "Sản phẩm gồm giấy hoặc bìa giấy được bao phủ bởi một tấm bảo vệ mỏng bằng plastics ở cả hai mặt có vẫn giữ được những đặc trưng cơ bản của giấy hoặc bìa giấy không?",
+      "neuCo": "4811",
+      "neuKhong": "3921",
+      "nguon": "ch39.chuong",
+      "trich": "Các sản phẩm gồm giấy hoặc bìa giấy được bao phủ bởi một tấm bảo vệ mỏng bằng plastics ở cả hai mặt bị loại trừ khỏi Chương này với điều kiện chúng vẫn giữ được những đặc trưng cơ bản của giấy hoặc bìa giấy (thường thuộc nhóm 48.11)."
+    },
+    {
+      "hoi": "Sản phẩm có phải là các loại tấm phủ tường thuộc nhóm 48.14 không?",
+      "neuCo": "4814",
+      "neuKhong": "3921",
+      "nguon": "ch39.chuong",
+      "trich": "(o) Các loại tấm phủ tường thuộc nhóm 48.14;"
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "392111",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuPolymeStyren",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392111",
+      "trich": "392111 Plastics; plates, sheets, film, foil and strip, of polymers of styrene, cellular"
+    },
+    {
+      "hs6": "392112",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuPolymeVinylClorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392112",
+      "trich": "392112 Plastics; plates, sheets, film, foil and strip, of polymers of vinyl chloride, cellular"
+    },
+    {
+      "hs6": "392112",
+      "fact": "tuCacPolymeTuVinylClorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39211200",
+      "trich": "39211200 - - Từ các polyme từ vinyl clorua"
+    },
+    {
+      "hs6": "392113",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuPolyuretan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392113",
+      "trich": "392113 Plastics; plates, sheets, film, foil and strip, of polyurethanes, cellular"
+    },
+    {
+      "hs6": "392114",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuXenluloTaiSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392114",
+      "trich": "392114 Plastics; plates, sheets, film, foil and strip, of regenerated cellulose, cellular"
+    },
+    {
+      "hs6": "392119",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuPlasticKhacNgoaiStyrenVinylCloruaPolyuretanVaXenluloTaiSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392119",
+      "trich": "392119 Plastics; plates, sheets, film, foil and strip, of plastics n.e.c. in heading no. 3921, cellular"
+    },
+    {
+      "hs6": "392190",
+      "fact": "laSanPhamPlasticLoaiXop",
+      "op": "=",
+      "value": false,
+      "donVi": null,
+      "nguon": "wco.392190",
+      "trich": "392190 Plastics; plates, sheets, film, foil and strip, other than cellular"
+    }
+  ],
+  "khongTimThay": []
+}
