@@ -1,0 +1,1728 @@
+{
+ "chuong": "85",
+ "phan": 5,
+ "nguoiDoc1": "gemini-4-hydrogen",
+ "nguoiDoc2": "gemini-4-neon",
+ "soMuc": 2,
+ "muc": [
+  {
+   "id": "t85:0091",
+   "ten": "Bộ chuyển đổi tín hiệu",
+   "moTa": "Bộ chuyển đổi tín hiệu ; công dụng: Chuyển đổi tín hiệu từ PLC đến máy tính thông qua giao thức RS485/RS232",
+   "chot": {
+    "ma": "85176249",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8517",
+      "trich": [
+       {
+        "id": "bieu:8517",
+        "cau": "Bộ điện thoại, kể cả điện thoại thông minh và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyền hoặc thu của nhóm 84.43, 85.25, 85.27 hoặc 85.28",
+        "nut": "bieu:8517",
+        "tu": 0,
+        "den": 376,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:851762",
+      "trich": [
+       {
+        "id": "bieu:851762",
+        "cau": "- - Máy thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến",
+        "nut": "bieu:851762",
+        "tu": 0,
+        "den": 132,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:85176249",
+      "trich": [
+       {
+        "id": "bieu:85176249",
+        "cau": "- - - - Loại khác",
+        "nut": "bieu:85176249",
+        "tu": 0,
+        "den": 17,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-argon",
+     "B": "gemini-4-carbon",
+     "khop": true,
+     "cach": "TRONG_TAI",
+     "miniMax": false
+    }
+   },
+   "goi": {
+    "bac4": "4:8517,8471",
+    "bac6": "6:8517",
+    "bac8": "8:851762"
+   },
+   "dong6": [
+    {
+     "id": "bieu:851711",
+     "chu": "- - Bộ điện thoại hữu tuyến với điện thoại cầm tay không dây"
+    },
+    {
+     "id": "bieu:851713",
+     "chu": "- - Điện thoại thông minh"
+    },
+    {
+     "id": "bieu:851714",
+     "chu": "- - Điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác"
+    },
+    {
+     "id": "bieu:851718",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:851761",
+     "chu": "- - Thiết bị trạm gốc"
+    },
+    {
+     "id": "bieu:851762",
+     "chu": "- - Máy thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến:"
+    },
+    {
+     "id": "bieu:851769",
+     "chu": "- - Loại khác"
+    },
+    {
+     "id": "bieu:851771",
+     "chu": "- - Ăng ten và bộ phản xạ của ăng ten; các bộ phận sử dụng kèm"
+    },
+    {
+     "id": "bieu:851779",
+     "chu": "- - Loại khác:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:85176210",
+     "chu": "- - - Thiết bị phát và thu sóng vô tuyến sử dụng cho phiên dịch trực tiếp tại các hội nghị sử dụng nhiều thứ tiếng"
+    },
+    {
+     "id": "bieu:85176230",
+     "chu": "- - - Thiết bị chuyển mạch điện báo hoặc điện thoại"
+    },
+    {
+     "id": "bieu:8517624",
+     "chu": "- - - Thiết bị dùng cho hệ thống hữu tuyến sóng mang hoặc hệ thống hữu tuyến kỹ thuật số:"
+    },
+    {
+     "id": "bieu:85176241",
+     "chu": "- - - - Bộ điều chế/giải điều chế (modems) kể cả loại sử dụng cáp nối và dạng thẻ cắm"
+    },
+    {
+     "id": "bieu:85176242",
+     "chu": "- - - - Bộ tập trung hoặc bộ dồn kênh"
+    },
+    {
+     "id": "bieu:85176243",
+     "chu": "- - - - Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ định tuyến và các thiết bị tương tự khác được thiết kế chỉ để kết nối với máy xử lý dữ liệu tự động thuộc nhóm 84.71"
+    },
+    {
+     "id": "bieu:85176249",
+     "chu": "- - - - Loại khác"
+    },
+    {
+     "id": "bieu:8517625",
+     "chu": "- - - Thiết bị truyền dẫn khác kết hợp với thiết bị thu:"
+    },
+    {
+     "id": "bieu:85176251",
+     "chu": "- - - - Thiết bị mạng nội bộ không dây"
+    },
+    {
+     "id": "bieu:85176252",
+     "chu": "- - - - Thiết bị phát và thu dùng cho phiên dịch trực tiếp tại các hội nghị sử dụng nhiều thứ tiếng"
+    },
+    {
+     "id": "bieu:85176253",
+     "chu": "- - - - Thiết bị phát khác dùng cho điện báo hoặc điện thoại truyền dẫn dưới dạng sóng vô tuyến"
+    },
+    {
+     "id": "bieu:85176259",
+     "chu": "- - - - Loại khác"
+    },
+    {
+     "id": "bieu:8517626",
+     "chu": "- - - Thiết bị truyền dẫn khác:"
+    },
+    {
+     "id": "bieu:85176261",
+     "chu": "- - - - Dùng cho điện báo hoặc điện thoại truyền dẫn dưới dạng sóng vô tuyến"
+    },
+    {
+     "id": "bieu:85176269",
+     "chu": "- - - - Loại khác"
+    },
+    {
+     "id": "bieu:8517629",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "id": "bieu:85176291",
+     "chu": "- - - - Thiết bị thu xách tay để gọi, báo hiệu hoặc nhắn tin và thiết bị cảnh báo bằng tin nhắn, kể cả máy nhắn tin"
+    },
+    {
+     "id": "bieu:85176292",
+     "chu": "- - - - Dùng cho điện báo hoặc điện thoại truyền dẫn dưới dạng sóng vô tuyến"
+    },
+    {
+     "id": "bieu:85176299",
+     "chu": "- - - - Loại khác"
+    }
+   ]
+  },
+  {
+   "id": "t85:0283",
+   "ten": "Bugi đánh lửa",
+   "moTa": "Bugi đánh lửa ; chất liệu: thép kết hợp sứ ; công dụng: dùng cho máy cắt cỏ",
+   "chot": {
+    "ma": "85111090",
+    "vet": [
+     {
+      "bac": "4 số",
+      "chon": "bieu:8511",
+      "trich": [
+       {
+        "id": "bieu:8511",
+        "cau": "Thiết bị đánh lửa hoặc khởi động bằng điện loại dùng cho động cơ đốt trong đốt cháy bằng tia lửa điện hoặc cháy do nén (ví dụ, magneto đánh lửa, dynamo magneto, cuộn dây đánh lửa, bugi đánh lửa và bugi sấy, động cơ khởi động)",
+        "nut": "bieu:8511",
+        "tu": 0,
+        "den": 225,
+        "moHinh": "A"
+       },
+       {
+        "id": "bieu:8511",
+        "cau": "Thiết bị đánh lửa hoặc khởi động bằng điện loại dùng cho động cơ đốt trong đốt cháy bằng tia lửa điện hoặc cháy do nén (ví dụ, magneto đánh lửa, dynamo magneto, cuộn dây đánh lửa, bugi đánh lửa và bugi sấy, động cơ khởi động); máy phát điện (ví dụ, dynamo, alternator) và thiết bị ngắt mạch loại được sử dụng cùng các động cơ nêu trên",
+        "nut": "bieu:8511",
+        "tu": 0,
+        "den": 334,
+        "moHinh": "B"
+       }
+      ]
+     },
+     {
+      "bac": "6 số",
+      "chon": "bieu:851110",
+      "trich": [
+       {
+        "id": "bieu:851110",
+        "cau": "- Bugi đánh lửa",
+        "nut": "bieu:851110",
+        "tu": 0,
+        "den": 15,
+        "moHinh": "AB"
+       }
+      ]
+     },
+     {
+      "bac": "8 số",
+      "chon": "bieu:85111090",
+      "trich": [
+       {
+        "id": "bieu:85111090",
+        "cau": "- - Loại khác",
+        "nut": "bieu:85111090",
+        "tu": 0,
+        "den": 13,
+        "moHinh": "AB"
+       }
+      ]
+     }
+    ],
+    "kiemCheo": {
+     "A": "gemini-4-neon-high",
+     "B": "gemini-4-argon",
+     "khop": true,
+     "miniMax": false
+    }
+   },
+   "caCai": true,
+   "goi": {
+    "bac4": "4:8511,9849,8547,9603,8409",
+    "bac6": "6:8511",
+    "bac8": "8:851110"
+   },
+   "dong6": [
+    {
+     "id": "bieu:851110",
+     "chu": "- Bugi đánh lửa:"
+    },
+    {
+     "id": "bieu:851120",
+     "chu": "- Magneto đánh lửa; dynamo mangneto; bánh đà từ tính:"
+    },
+    {
+     "id": "bieu:851130",
+     "chu": "- Bộ phân phối điện; cuộn dây đánh lửa:"
+    },
+    {
+     "id": "bieu:851140",
+     "chu": "- Động cơ khởi động và máy tổ hợp hai tính năng khởi động và phát điện:"
+    },
+    {
+     "id": "bieu:851150",
+     "chu": "- Máy phát điện khác:"
+    },
+    {
+     "id": "bieu:851180",
+     "chu": "- Thiết bị khác:"
+    },
+    {
+     "id": "bieu:851190",
+     "chu": "- Bộ phận:"
+    }
+   ],
+   "dong8": [
+    {
+     "id": "bieu:85111010",
+     "chu": "- - Loại dùng cho động cơ của phương tiện bay"
+    },
+    {
+     "id": "bieu:85111020",
+     "chu": "- - Sử dụng cho động cơ ô tô"
+    },
+    {
+     "id": "bieu:85111090",
+     "chu": "- - Loại khác"
+    }
+   ]
+  }
+ ],
+ "goi": {
+  "4:8517,8471": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:8517",
+     "chu": "Bộ điện thoại, kể cả điện thoại thông minh và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyền hoặc thu của nhóm 84.43, 85.25, 85.27 hoặc 85.28"
+    },
+    {
+     "id": "bieu:8471",
+     "chu": "Máy xử lý dữ liệu tự động và các khối chức năng của chúng; đầu đọc từ tính hoặc đầu đọc quang học, máy truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và máy xử lý những dữ liệu này, chưa được chi tiết hoặc ghi ở nơi khác",
+     "en": "Other automatic data processing machines:"
+    }
+   ],
+   "phanBiet": [
+    {
+     "id": "C5:8471>8517:0268b27f92fc",
+     "cap": "8471-8517",
+     "noiDung": "Bộ điều khiển và bộ thích ứng dùng trong viễn thông nối mạng hữu tuyến hoặc không dây (LAN, WAN)",
+     "trich": "Tuy nhiên, bộ điều khiển và thích ứng dùng trong viễn thông nối mạng hữu tuyến hoặc không dây (như mạng máy tính cục bộ LAN hoặc mạng diện rộng WAN) thì bị loại trừ (nhóm 85.17)."
+    },
+    {
+     "id": "C5:8471>8517:76139600d1ed",
+     "cap": "8471-8517",
+     "noiDung": "Modem (bộ điều biến-giải biến) truyền dữ liệu qua mạng điện thoại",
+     "trich": "(b) Bộ điều biến-giải biến (modem), dùng để điều biến những thông tin thu thập được từ một máy xử lý dữ liệu tự động có thể được truyền phát qua mạng điện thoại, và chuyển đổi lại thành dạng số (nhóm 85.17)."
+    },
+    {
+     "id": "C7:8517>84718010:48a7509bfde6",
+     "cap": "8471-8517",
+     "noiDung": "Bộ điều khiển/bộ thích ứng dùng để nối mạng viễn thông hữu tuyến hoặc không dây (LAN/WAN)? Có → 8517; Không → 84718010",
+     "trich": "(3) Bộ điều khiển và bộ thích ứng (adaptor), thực hiện việc kết nối bộ xử lý trung tâm với bộ nhập hoặc bộ xuất (ví du: bộ chia cổng usb ). Tuy nhiên, bộ điều khiển và thích ứng dùng trong viễn thông nối mạng hữu tuyến hoặc không dây (như mạng máy tính cục bộ LAN hoặc mạng diện rộng WAN) thì bị loại"
+    }
+   ],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 12,
+    "CHU_GIAI_CHUONG": 90,
+    "LOAI_TRU_RA": 1,
+    "LOAI_TRU_VAO": 12,
+    "NHAC_TOI": 32,
+    "DUOC_NHAC": 54,
+    "CHU_GIAI_NHOM": 127,
+    "CHU_GIAI_PHAN_NHOM": 12,
+    "WCO": 47,
+    "PHAN_BIET": 4,
+    "PHAN_BIET_NGHIA": 10
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "phan:XVI",
+     "nhom": [
+      "bieu:8517",
+      "bieu:8471"
+     ],
+     "cau": {
+      "phan:XVI:cg:1": "1. Phần này không bao gồm:",
+      "phan:XVI:cg:1:a": "(a) Băng truyền hoặc băng tải hoặc dây đai, bằng plastic thuộc Chương 39, hoặc bằng cao su lưu hóa (nhóm 40.10), hoặc các sản phẩm khác sử dụng cho máy móc hoặc thiết bị cơ khí hoặc thiết bị điện hoặc sản phẩm sử dụng cho mục đích kỹ thuật khác, bằng cao su lưu hóa trừ loại cao su cứng (nhóm 40.16);",
+      "phan:XVI:cg:1:b": "(b) Các sản phẩm bằng da thuộc hoặc bằng da thuộc tổng hợp (nhóm 42.05) hoặc bằng da lông (nhóm 43.03), sử dụng trong các máy móc hoặc thiết bị cơ khí hoặc các mục đích kỹ thuật khác;",
+      "phan:XVI:cg:1:c": "(c) Ống chỉ, trục cuốn, ống lõi sợi con, lõi ống sợi, lõi ống côn, lõi guồng hoặc các loại lõi tương tự, bằng vật liệu bất kỳ (ví dụ, Chương 39, 40, 44 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:d": "(d) Thẻ đục lỗ dùng cho máy Jacquard hoặc các máy tương tự (ví dụ, Chương 39 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:e": "(e) Băng truyền hoặc băng tải hoặc dây curoa bằng vật liệu dệt (nhóm 59.10) hoặc các sản phẩm khác bằng vật liệu dệt dùng cho các mục đích kỹ thuật (nhóm 59.11);",
+      "phan:XVI:cg:1:f": "(f) Đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) thuộc các nhóm 71.02 đến 71.04, hoặc các sản phẩm làm toàn bộ bằng loại đá này thuộc nhóm 71.16, trừ đá saphia và kim cương đã được gia công nhưng chưa gắn để làm đầu kim đĩa hát (nhóm 85.22);",
+      "phan:XVI:cg:1:g": "(g) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVI:cg:1:h": "(h) Ống khoan (nhóm 73.04);",
+      "phan:XVI:cg:1:ij": "(ij) Đai liên tục bằng dây hoặc dải kim loại (Phần XV);",
+      "phan:XVI:cg:1:k": "(k) Các sản phẩm thuộc Chương 82 hoặc 83;",
+      "phan:XVI:cg:1:l": "(l) Các sản phẩm thuộc Phần XVII;",
+      "phan:XVI:cg:1:m": "(m) Các sản phẩm thuộc Chương 90;",
+      "phan:XVI:cg:1:n": "(n) Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91;",
+      "phan:XVI:cg:1:o": "(o) Các dụng cụ có thể thay đổi thuộc nhóm 82.07 hoặc bàn chải sử dụng như các bộ phận của máy (nhóm 96.03); những dụng cụ có thể thay đổi tương tự được phân loại theo vật liệu cấu thành bộ phận làm việc của chúng (ví dụ, trong Chương 40, 42, 43, 45 hoặc Chương 59 hoặc nhóm 68.04 hoặc 69.09);",
+      "phan:XVI:cg:1:p": "(p) Các sản phẩm thuộc Chương 95; hoặc",
+      "phan:XVI:cg:1:q": "(q) Ruy băng máy chữ hoặc ruy băng tương tự, đã hoặc chưa cuộn vào lõi hoặc nằm trong vỏ (được phân loại theo vật liệu cấu thành, hoặc trong nhóm 96.12 nếu chúng đã nạp mực hoặc được chuẩn bị khác để dùng cho in ấn), hoặc chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự, thuộc nhóm 96.20."
+     }
+    },
+    {
+     "goc": "chuong:85",
+     "nhom": [
+      "bieu:8517"
+     ],
+     "cau": {
+      "chuong:85:cg:1": "1. Chương này không bao gồm:",
+      "chuong:85:cg:1:b": "(b) Các sản phẩm thủy tinh thuộc nhóm 70.11;",
+      "chuong:85:cg:1:c": "(c) Máy và thiết bị của nhóm 84.86;",
+      "chuong:85:cg:1:d": "(d) Thiết bị hút chân không sử dụng trong lĩnh vực y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.18); hoặc",
+      "chuong:85:cg:1:e": "(e) Đồ nội thất được gia nhiệt bằng điện thuộc Chương 94.",
+      "chuong:85:cg:4": "4. Nhóm 85.09 chỉ gồm những máy cơ điện loại thông thường được sử dụng cho mục đích gia dụng sau đây:",
+      "chuong:85:cg:4:ket": "Tuy nhiên, nhóm này không bao gồm quạt hoặc nắp chụp hút tuần hoàn gió hoặc thông gió có kèm theo quạt, có hoặc không lắp bộ phận lọc (nhóm 84.14), máy làm khô quần áo bằng ly tâm (nhóm 84.21), máy rửa bát đĩa (nhóm 84.22), máy giặt gia đình (nhóm 84.50), các loại máy cán hoặc máy là khác (nhóm 84.20 hoặc 84.51), máy khâu (nhóm 84.52), kéo điện (nhóm 84.67) hoặc các dụng cụ nhiệt điện (nhóm 85.16)."
+     }
+    },
+    {
+     "goc": "nhom:8517",
+     "nhom": [
+      "bieu:8517"
+     ],
+     "cau": {
+      "nhom:8517:ct:13": "Khi xuất trình riêng rẽ, micro và bộ thu (có hay không kết hợp thành tay cầm điện thoại), và loa được phân loại trong nhóm 85.18 trong khi chuông hoặc chuông điện được phân loại trong nhóm 85.31.",
+      "nhom:8517:ct:30": "(D) Thiết bị truyền tin điện báo trừ máy fax của nhóm 84.43.",
+      "nhom:8517:ct:35": "(3) Thiết bị điện báo hình ảnh. Các thiết bị chụp ảnh phụ trợ với các thiết bị này (ví dụ thiết bị rửa ảnh) thuộc Chương 90.",
+      "nhom:8517:ct:66": "(a) Máy fax (nhóm 84.43).",
+      "nhom:8517:ct:67": "(b) Máy đục lỗ, có hoặc không hoạt động bằng điện, được sử dụng để đục lỗ các dải giấy sẵn sàng sử dụng cho thiết bị điện báo tự động (nhóm 84.72).",
+      "nhom:8517:ct:68": "(c) Cuộn dây cảm ứng để chèn vào các mạch điện thoại hoặc điện báo (nhóm 85.04).",
+      "nhom:8517:ct:69": "(d) Pin, bộ pin và ắc quy (nhóm 85.06 hoặc 85.07).",
+      "nhom:8517:ct:70": "(e) Máy trả lời điện thoại được thiết kế để hoạt động với một bộ điện thoại nhưng không phải là một bộ phận không thể tách rời của bộ điện thoại (nhóm 85.19).",
+      "nhom:8517:ct:71": "(f) Thiết bị truyền hoặc nhận sóng phát thanh hoặc tín hiệu truyền hình (nhóm 85.25, 85.27 hoặc 85.28).",
+      "nhom:8517:ct:72": "(g) Chuông hoặc các chỉ báo bằng điện (ví dụ các chỉ dẫn báo sáng hoạt động khi quay điện thoại) (nhóm 85.31).",
+      "nhom:8517:ct:73": "(h) Rơle và các thiết bị chuyển mạch như bộ chọn cho trạm điện thoại tự động, thuộc nhóm 85.36.",
+      "nhom:8517:ct:74": "(ij) Các dây, cáp cách điện…, cũng như các sợi cáp quang, có vỏ bọc riêng cho từng sợi, có hoặc chưa gắn với đầu nối, bao gồm dây và phích cắm cho tổng đài điện thoại (nhóm 85.44).",
+      "nhom:8517:ct:75": "(k) Vệ tinh viễn thông (nhóm 88.02).",
+      "nhom:8517:ct:76": "(l) Quầy tính và đăng ký cuộc gọi điện thoại (Chương 90).",
+      "nhom:8517:ct:77": "(m) Thiết bị phát và thu sóng mang hoặc loại khác mà nó tạo thành một tổ hợp duy nhất với thiết bị viễn trắc kỹ thuật số hoặc tín hiệu tương tự hoặc các các thiết bị, hoặc kết hợp với các thiết bị khác để tạo nên tổ hợp chức năng theo chú giải 3 của Chương 90 (chương 90).",
+      "nhom:8517:ct:78": "(n) Máy đếm thời gian (ghi thời gian) (nhóm 91.06).",
+      "nhom:8517:ct:79": "(o) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự (nhóm 96.20)\n***"
+     }
+    },
+    {
+     "goc": "chuong:84",
+     "nhom": [
+      "bieu:8471"
+     ],
+     "cau": {
+      "chuong:84:cg:1": "1. Chương này không bao gồm:",
+      "chuong:84:cg:1:a": "(a) Đá nghiền, đá mài hoặc các sản phẩm khác của Chương 68;",
+      "chuong:84:cg:1:b": "(b) Máy móc hoặc thiết bị (ví dụ, bơm) bằng vật liệu gốm sứ và các bộ phận bằng gốm sứ của máy hoặc thiết bị bằng vật liệu bất kỳ (Chương 69);",
+      "chuong:84:cg:1:c": "(c) Đồ thủy tinh dùng cho phòng thí nghiệm (nhóm 70.17); máy, thiết bị hoặc các sản phẩm khác dùng cho các mục đích kỹ thuật hoặc các bộ phận của chúng, bằng thủy tinh (nhóm 70.19 hoặc 70.20);",
+      "chuong:84:cg:1:d": "(d) Các sản phẩm thuộc nhóm 73.21 hoặc 73.22 hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (từ Chương 74 đến Chương 76 hoặc từ Chương 78 đến Chương 81);",
+      "chuong:84:cg:1:e": "(e) Máy hút bụi thuộc nhóm 85.08;",
+      "chuong:84:cg:1:f": "(f) Thiết bị cơ điện gia dụng thuộc nhóm 85.09; camera kỹ thuật số thuộc nhóm 85.25;",
+      "chuong:84:cg:1:g": "(g) Bộ tản nhiệt cho các hàng hóa của Phần XVII; hoặc",
+      "chuong:84:cg:1:h": "(h) Máy quét sàn cơ khí thao tác bằng tay, không có động cơ (nhóm 96.03).",
+      "chuong:84:cg:7": "7. Không kể những đề cập khác, nhóm 84.82 áp dụng cho các bi thép đã đánh bóng, có dung sai lớn nhất và nhỏ nhất so với đường kính danh nghĩa không quá 1% hoặc không quá 0,05 mm, theo mức dung sai nhỏ hơn.\nCác loại bi thép khác được xếp vào nhóm 73.26."
+     }
+    },
+    {
+     "goc": "nhom:8471",
+     "nhom": [
+      "bieu:8471"
+     ],
+     "cau": {
+      "nhom:8471:ct:45": "(3) Bộ điều khiển và bộ thích ứng (adaptor), thực hiện việc kết nối bộ xử lý trung tâm với bộ nhập hoặc bộ xuất (ví du: bộ chia cổng usb ). Tuy nhiên, bộ điều khiển và thích ứng dùng trong viễn thông nối mạng hữu tuyến hoặc không dây (như mạng máy tính cục bộ LAN hoặc mạng diện rộng WAN) thì bị loại trừ (nhóm 85.17).",
+      "nhom:8471:ct:55": "(b) Máy tính, máy kế toán, máy tính tiền thuộc nhóm 84.70 chúng khác hoàn toàn những máy mà trong đó chúng không có bộ phận nhập thủ công mà chỉ nhận dữ liệu ở dạng mã hóa (băng từ, đĩa, CD-ROm v.v..",
+      "nhom:8471:ct:56": "(c) Máy chữ tự động và máy soạn thảo văn bản (nhóm 84.72).",
+      "nhom:8471:ct:68": "Theo các quy định chung liên quan đến phân loại các bộ phận (xem chú giải tổng quát của phần XVI), các bộ phận và phụ kiện của những máy thuộc nhóm này được phân loại vào nhóm 84.73.\n***",
+      "nhom:8471:ct:70": "(a) Bộ nguồn (thuộc nhóm 85.04).",
+      "nhom:8471:ct:71": "(b) Bộ điều biến-giải biến (modem), dùng để điều biến những thông tin thu thập được từ một máy xử lý dữ liệu tự động có thể được truyền phát qua mạng điện thoại, và chuyển đổi lại thành dạng số (nhóm 85.17).",
+      "nhom:8471:ct:72": "(c) Mạch điện tử tích hợp (nhóm 85.42).",
+      "nhom:8471:ct:73": "(d) Thiết bị mô phỏng bay (ví dụ nhóm 88.05).\n***"
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "phan:XVI:cg:1:g"
+     ],
+     "cau": {
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và",
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:90:cg:3",
+     "tu": [
+      "nhom:8517:ct:77"
+     ],
+     "cau": {
+      "chuong:90:cg:3": "3. Các quy định trong Chú giải 3 và 4 của Phần XVI cũng áp dụng đối với Chương này."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    },
+    {
+     "den": "phan:XVI:cg:3",
+     "tu": [
+      "chuong:90:cg:3"
+     ],
+     "cau": {
+      "phan:XVI:cg:3": "3. Trừ khi có yêu cầu cụ thể khác, các loại máy liên hợp gồm hai hoặc nhiều máy lắp ghép với nhau thành một thiết bị đồng bộ và các loại máy khác được thiết kế để thực hiện hai hoặc nhiều chức năng khác nhau hoặc bổ trợ lẫn nhau được phân loại theo bộ phận chính hoặc máy thực hiện chức năng chính."
+     }
+    },
+    {
+     "den": "phan:XVI:cg:4",
+     "tu": [
+      "chuong:90:cg:3"
+     ],
+     "cau": {
+      "phan:XVI:cg:4": "4. Khi một máy (kể cả một tổ hợp máy) gồm các bộ phận cấu thành riêng lẻ (dù tách biệt hoặc được liên kết với nhau bằng ống, bằng bộ phận truyền, bằng cáp điện hoặc bằng bộ phận khác) để thực hiện một chức năng được xác định rõ đã quy định chi tiết tại một trong các nhóm của Chương 84 hoặc Chương 85, thì toàn bộ máy đó phải được phân loại vào nhóm phù hợp với chức năng xác định của máy."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:39",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:a",
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:d",
+      "phan:XVI:cg:1:g"
+     ],
+     "cau": {
+      "chuong:39:cg:2": "2. Chương này không bao gồm:",
+      "chuong:39:cg:2:s": "(s) Các mặt hàng thuộc Phần XVI (máy và các thiết bị cơ khí hoặc điện);"
+     }
+    },
+    {
+     "den": "chuong:40",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:o#2"
+     ],
+     "cau": {
+      "chuong:40:cg:2": "2. Chương này không bao gồm:",
+      "chuong:40:cg:2:d": "(d) Dụng cụ điện hoặc cơ khí hoặc các bộ phận của chúng thuộc Phần XVI (kể cả đồ điện các loại), làm bằng cao su cứng;"
+     }
+    },
+    {
+     "den": "chuong:44",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:c"
+     ],
+     "cau": {
+      "chuong:44:cg:1": "1. Chương này không bao gồm:",
+      "chuong:44:cg:1:l": "(l) Các mặt hàng thuộc Phần XVI hoặc Phần XVII (ví dụ, các bộ phận của máy móc, hòm, vỏ, hộp dùng cho máy móc và thiết bị và đồ dùng của thợ đóng xe);"
+     }
+    },
+    {
+     "den": "phan:XV",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:d",
+      "phan:XVI:cg:1:g",
+      "phan:XVI:cg:1:ij"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:f": "(f) Các sản phẩm thuộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);"
+     }
+    },
+    {
+     "den": "chuong:82",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:k"
+     ],
+     "cau": {
+      "chuong:82:cg:2#3": "Đầu, lưỡi dao và lưỡi cắt của máy cạo râu dùng điện hoặc tông đơ cắt tóc dùng điện được xếp vào nhóm 85.10."
+     }
+    },
+    {
+     "den": "phan:XVII",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:l",
+      "chuong:84:cg:1:g#1"
+     ],
+     "cau": {
+      "phan:XVII:cg:2": "2. Khái niệm \"bộ phận\" và \"bộ phận và phụ kiện\" không áp dụng cho các sản phẩm sau đây, dù chúng có hoặc không được nhận biết như những bộ phận dùng cho hàng hoá thuộc Phần này:",
+      "phan:XVII:cg:2:f": "(f) Máy điện hoặc thiết bị điện (Chương 85);"
+     }
+    }
+   ],
+   "chuGiaiDichConLai": [
+    "chuong:91",
+    "chuong:95",
+    "chuong:94",
+    "chuong:68",
+    "chuong:90"
+   ],
+   "kichThuoc": 20474
+  },
+  "6:8517": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 8517",
+   "nut": "bieu:8517",
+   "duongDan": [
+    "bieu:85",
+    "bieu:8517"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:85171",
+     "chu": "- Bộ điện thoại, kể cả điện thoại thông minh và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác:",
+     "en": "Telephone sets, including smartphones and other telephones for cellular networks or for other wireless networks:",
+     "dieuKien": [
+      "Hàng hóa là bộ điện thoại (hữu tuyến, di động tế bào, thông minh hoặc mạng không dây khác), thiết bị viễn thông khác, ha… [mô tả: nhom:8517:ct:5#1, nhom:8517:ct:19#1]"
+     ]
+    },
+    {
+     "id": "bieu:85176",
+     "chu": "- Thiết bị khác để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kể cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng):",
+     "en": "Other apparatus for transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network):",
+     "dieuKien": [
+      "Hàng hóa có phải là thiết bị viễn thông khác (không phải bộ điện thoại) để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu k… [mô tả: nhom:8517:ct:23#1, nhom:8517:ct:54#1]",
+      "Thiết bị có phải là bộ điện thoại thuộc 8517.1 (trừ tay cầm không dây hoặc bộ thiết bị gốc trình bày riêng rẽ thuộc 8517… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:85177",
+     "chu": "- Bộ phận:",
+     "dieuKien": [
+      "Hàng hóa có phải là bộ phận rời của thiết bị thuộc nhóm 85.17 (chưa đạt đặc trưng cơ bản của thiết bị hoàn chỉnh) không? [định nghĩa: phan:XVI:cg:2:b#1, phan:XVI:cg:2:b#2]"
+     ]
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 15,
+     "muc": [
+      {
+       "id": "nhom:8517:ct:66",
+       "cauDau": "(a) Máy fax (nhóm 84.43)."
+      },
+      {
+       "id": "nhom:8517:ct:67",
+       "cauDau": "(b) Máy đục lỗ, có hoặc không hoạt động bằng điện, được sử dụng để đục lỗ các dải giấy sẵn sàng sử dụng cho thiết bị đi…"
+      },
+      {
+       "id": "nhom:8517:ct:68",
+       "cauDau": "(c) Cuộn dây cảm ứng để chèn vào các mạch điện thoại hoặc điện báo (nhóm 85.04)."
+      },
+      {
+       "id": "nhom:8517:ct:69",
+       "cauDau": "(d) Pin, bộ pin và ắc quy (nhóm 85.06 hoặc 85.07)."
+      },
+      {
+       "id": "nhom:8517:ct:13",
+       "cauDau": "Khi xuất trình riêng rẽ, micro và bộ thu (có hay không kết hợp thành tay cầm điện thoại), và loa được phân loại trong n…"
+      },
+      {
+       "id": "nhom:8517:ct:70",
+       "cauDau": "(e) Máy trả lời điện thoại được thiết kế để hoạt động với một bộ điện thoại nhưng không phải là một bộ phận không thể t…"
+      },
+      {
+       "id": "nhom:8517:ct:71",
+       "cauDau": "(f) Thiết bị truyền hoặc nhận sóng phát thanh hoặc tín hiệu truyền hình (nhóm 85.25, 85.27 hoặc 85.28)."
+      },
+      {
+       "id": "nhom:8517:ct:72",
+       "cauDau": "(g) Chuông hoặc các chỉ báo bằng điện (ví dụ các chỉ dẫn báo sáng hoạt động khi quay điện thoại) (nhóm 85.31)."
+      },
+      {
+       "id": "nhom:8517:ct:73",
+       "cauDau": "(h) Rơle và các thiết bị chuyển mạch như bộ chọn cho trạm điện thoại tự động, thuộc nhóm 85.36."
+      },
+      {
+       "id": "nhom:8517:ct:74",
+       "cauDau": "(ij) Các dây, cáp cách điện…, cũng như các sợi cáp quang, có vỏ bọc riêng cho từng sợi, có hoặc chưa gắn với đầu nối, b…"
+      },
+      {
+       "id": "nhom:8517:ct:75",
+       "cauDau": "(k) Vệ tinh viễn thông (nhóm 88.02)."
+      },
+      {
+       "id": "nhom:8517:ct:78",
+       "cauDau": "(n) Máy đếm thời gian (ghi thời gian) (nhóm 91.06)."
+      },
+      {
+       "id": "nhom:8517:ct:79",
+       "cauDau": "(o) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự (nhóm 96.20) ***"
+      },
+      {
+       "id": "nhom:8517:ct:76",
+       "cauDau": "(l) Quầy tính và đăng ký cuộc gọi điện thoại (Chương 90)."
+      },
+      {
+       "id": "nhom:8517:ct:77",
+       "cauDau": "(m) Thiết bị phát và thu sóng mang hoặc loại khác mà nó tạo thành một tổ hợp duy nhất với thiết bị viễn trắc kỹ thuật s…"
+      }
+     ]
+    },
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 9,
+     "muc": [
+      {
+       "id": "nhom:8471:ct:45",
+       "cauDau": "(3) Bộ điều khiển và bộ thích ứng (adaptor), thực hiện việc kết nối bộ xử lý trung tâm với bộ nhập hoặc bộ xuất (ví du:"
+      }
+     ],
+     "conLai": 8
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 31,
+    "CHU_GIAI_CHUONG": 47,
+    "NHAC_TOI": 19,
+    "DUOC_NHAC": 21,
+    "CHU_GIAI_NHOM": 79,
+    "CHU_GIAI_PHAN_NHOM": 6,
+    "WCO": 36,
+    "PHAN_BIET": 8,
+    "PHAN_BIET_NGHIA": 9
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:85171",
+      "bieu:85176"
+     ],
+     "theo": "bieu:85176#1",
+     "chu": "- Thiết bị khác để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kể cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng):"
+    },
+    {
+     "cap": [
+      "bieu:85171",
+      "bieu:85177"
+     ],
+     "theo": "phan:XVI:kq:64#2",
+     "chu": "Như vậy, một máy móc chỉ thiếu tay lái, đế, trục cán là, giá để dụng cụ.... được phân loại vào cùng nhóm với máy móc đó, và không phân loại riêng rẽ vào bất kỳ nhóm nào quy định ch…"
+    },
+    {
+     "cap": [
+      "bieu:85176",
+      "bieu:85177"
+     ],
+     "theo": "phan:XVI:kq:64#2",
+     "chu": "Như vậy, một máy móc chỉ thiếu tay lái, đế, trục cán là, giá để dụng cụ.... được phân loại vào cùng nhóm với máy móc đó, và không phân loại riêng rẽ vào bất kỳ nhóm nào quy định ch…"
+    }
+   ],
+   "nguonDieuKien": {
+    "nhom:8517:ct:5#1": "Bộ điện thoại hữu tuyến là các thiết bị viễn thông mà chuyển đổi giọng nói thành tín hiệu để truyền sang thiết bị khác. ",
+    "nhom:8517:ct:19#1": "Nhóm này bao gồm các điện thoại để sử dụng cho bất cứ mạng không dây nào. ",
+    "nhom:8517:ct:23#1": "(II) CÁC THIẾT BỊ KHÁC ĐỂ PHÁT HOẶC NHẬN ÂM THANH, HÌNH ẢNH HOẶC DỮ LIỆU KHÁC BAO GỒM THIẾT BỊ TRUYỀN THÔNG TRONG MẠNG HỮU TUYẾN HOẶC KHÔNG DÂY (NHƯ LÀ MẠNG CỤC BỘ HOẶC MANG TOÀN CỤC)",
+    "nhom:8517:ct:54#1": "Nhóm này bao gồm các thiết bị cho phép kết nối tới mạng có dây hoặc không dây hoặc phát hoặc thu tiếng nói hoặc âm thanh khác, hình ảnh hoặc các dữ liệu khác trong một mạng lưới như vậy.",
+    "phan:XVI:cg:2:b#1": "(b) Các bộ phận khác, nếu phù hợp để chỉ sử dụng hoặc chủ yếu sử dụng cho các loại máy cụ thể, hoặc cho một số loại máy cùng nhóm (kể cả máy thuộc nhóm 84.79 hoặc 85.43) được phân loại theo nhóm của các máy cụ thể đó hoặ…",
+    "phan:XVI:cg:2:b#2": "Tuy nhiên, bộ phận phù hợp để chủ yếu sử dụng cho các hàng hóa thuộc các nhóm 85.17 và 85.25 đến 85.28 được phân loại vào nhóm 85.17; "
+   },
+   "kichThuoc": 8013
+  },
+  "8:851762": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 851762",
+   "nut": "bieu:851762",
+   "duongDan": [
+    "bieu:85",
+    "bieu:8517",
+    "bieu:85176",
+    "bieu:851762"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:85176210",
+     "chu": "- - - Thiết bị phát và thu sóng vô tuyến sử dụng cho phiên dịch trực tiếp tại các hội nghị sử dụng nhiều thứ tiếng",
+     "dieuKien": [
+      "Thiết bị có phải là thiết bị phát và thu sóng vô tuyến sử dụng cho phiên dịch trực tiếp tại hội nghị sử dụng nhiều thứ t… [mô tả: nhom:8517:ct:48#1]"
+     ]
+    },
+    {
+     "id": "bieu:85176230",
+     "chu": "- - - Thiết bị chuyển mạch điện báo hoặc điện thoại",
+     "dieuKien": [
+      "Thiết bị có phải là thiết bị chuyển mạch điện báo hoặc điện thoại (tổng đài PBX, bảng chuyển mạch tự động/thủ công) khôn… [mô tả: nhom:8517:ct:38#2, nhom:8517:ct:43#1]"
+     ]
+    },
+    {
+     "id": "bieu:8517624",
+     "chu": "- - - Thiết bị dùng cho hệ thống hữu tuyến sóng mang hoặc hệ thống hữu tuyến kỹ thuật số:",
+     "en": "Apparatus for carrier-current line systems or for digital line systems:",
+     "dieuKien": [
+      "Thiết bị có được thiết kế dùng cho hệ thống hữu tuyến sóng mang hoặc hệ thống hữu tuyến kỹ thuật số (có dây) không? [mô tả: nhom:8517:ct:55#1]"
+     ]
+    },
+    {
+     "id": "bieu:8517625",
+     "chu": "- - - Thiết bị truyền dẫn khác kết hợp với thiết bị thu:",
+     "en": "Other transmission apparatus incorporating reception apparatus:",
+     "dieuKien": [
+      "Thiết bị có phải là thiết bị truyền dẫn khác (ngoài 8517.62.10, 8517.62.30, 8517.62.4) có kết hợp với thiết bị thu trong… [nghĩa thường, luật không định nghĩa]",
+      "Thiết bị có thuộc 8517.62.10 (phiên dịch sóng vô tuyến), 8517.62.30 (chuyển mạch điện báo/điện thoại) hoặc 8517.62.4 (hệ… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:8517626",
+     "chu": "- - - Thiết bị truyền dẫn khác:",
+     "en": "Other transmission apparatus:",
+     "dieuKien": [
+      "Thiết bị có phải là thiết bị truyền dẫn khác (chỉ phát/truyền, không kết hợp thiết bị thu) không? [nghĩa thường, luật không định nghĩa]",
+      "Thiết bị truyền dẫn này có thuộc 8517.62.10, 8517.62.30, 8517.62.4 hay có kết hợp với thiết bị thu (8517.62.5) không? [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:8517629",
+     "chu": "- - - Loại khác:",
+     "en": "Other:"
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_RA",
+     "tong": 15,
+     "muc": [
+      {
+       "id": "nhom:8517:ct:66",
+       "cauDau": "(a) Máy fax (nhóm 84.43)."
+      },
+      {
+       "id": "nhom:8517:ct:67",
+       "cauDau": "(b) Máy đục lỗ, có hoặc không hoạt động bằng điện, được sử dụng để đục lỗ các dải giấy sẵn sàng sử dụng cho thiết bị đi…"
+      }
+     ],
+     "conLai": 13
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 31,
+    "CHU_GIAI_CHUONG": 47,
+    "LOAI_TRU_VAO": 9,
+    "DUOC_NHAC": 11,
+    "CHU_GIAI_NHOM": 79,
+    "CHU_GIAI_PHAN_NHOM": 6,
+    "WCO": 24,
+    "PHAN_BIET": 8,
+    "PHAN_BIET_NGHIA": 9
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "mh:bieu:851762:01",
+     "van": "Thiết bị phát và thu dùng cho phiên dịch trực tiếp tại hội nghị đa ngôn ngữ được phân biệt thế nào giữa 8517.62.10 (ghi \"sóng vô tuyến\") và 8517.62.52 (không gh…",
+     "luat": [
+      "bieu:85176210#1",
+      "bieu:8517625#1",
+      "bieu:85176252#1",
+      "nhom:8517:ct:48#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Thiết bị phát và thu dùng cho phiên dịch trực tiếp tại hội nghị đa ngôn ngữ này hoạt động bằng sóng vô tuyến (8517.62.10) hay là thiết bị truyền dẫn kết hợp với thiết bị thu sử dụng phương thức truyền…"
+    },
+    {
+     "id": "mh:bieu:851762:02",
+     "van": "Bộ định tuyến (router), cổng nối (gateway) hoặc bộ thích ứng kết hợp cả cổng mạng hữu tuyến (LAN/WAN kết nối máy 84.71) và thu-phát mạng không dây (Wi-Fi) thuộc…",
+     "luat": [
+      "bieu:8517624#1",
+      "bieu:85176243#1",
+      "bieu:8517625#1",
+      "bieu:85176251#1",
+      "phan:XVI:cg:3#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Thiết bị (bộ định tuyến/cổng nối/cầu nối/bộ thích ứng) hoạt động thuần túy trên hệ thống hữu tuyến và được thiết kế chỉ để kết nối với máy xử lý dữ liệu tự động nhóm 84.71 (8517.62.43), là thiết bị hữ…"
+    },
+    {
+     "id": "mh:bieu:851762:03",
+     "van": "Thiết bị đeo cổ tay có màn hình quang điện tử/cảm ứng (vòng đeo tay thông minh, đồng hồ thông minh) được phân định giữa 8517.62 (máy thu, đổi và truyền dữ liệu …",
+     "luat": [
+      "phan:XVI:cg:1:n#1",
+      "bieu:851762#1",
+      "bieu:9102#1",
+      "bieu:910212#1",
+      "nhom:9102:ct:1#1",
+      "gir:3:b#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Thiết bị đeo tay này có tích hợp bộ thu phát không dây (Bluetooth/Wi-Fi/SIM) để truyền/nhận dữ liệu, thông báo với điện thoại như chức năng chính (8517.62) hay chức năng chính chỉ là đồng hồ đeo tay x…"
+    }
+   ],
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:8517624",
+      "bieu:8517625"
+     ],
+     "theo": "bieu:8517625#1",
+     "chu": "- - - Thiết bị truyền dẫn khác kết hợp với thiết bị thu:"
+    },
+    {
+     "cap": [
+      "bieu:8517625",
+      "bieu:8517626"
+     ],
+     "theo": "bieu:8517626#1",
+     "chu": "- - - Thiết bị truyền dẫn khác:"
+    },
+    {
+     "cap": [
+      "bieu:85176210",
+      "bieu:8517625"
+     ],
+     "theo": "bieu:8517625#1",
+     "chu": "- - - Thiết bị truyền dẫn khác kết hợp với thiết bị thu:"
+    },
+    {
+     "cap": [
+      "bieu:85176230",
+      "bieu:8517625"
+     ],
+     "theo": "bieu:8517625#1",
+     "chu": "- - - Thiết bị truyền dẫn khác kết hợp với thiết bị thu:"
+    },
+    {
+     "cap": [
+      "bieu:85176210",
+      "bieu:8517626"
+     ],
+     "theo": "bieu:8517626#1",
+     "chu": "- - - Thiết bị truyền dẫn khác:"
+    },
+    {
+     "cap": [
+      "bieu:85176230",
+      "bieu:8517626"
+     ],
+     "theo": "bieu:8517626#1",
+     "chu": "- - - Thiết bị truyền dẫn khác:"
+    },
+    {
+     "cap": [
+      "bieu:8517624",
+      "bieu:8517626"
+     ],
+     "theo": "bieu:8517626#1",
+     "chu": "- - - Thiết bị truyền dẫn khác:"
+    },
+    {
+     "cap": [
+      "bieu:85176210",
+      "bieu:8517629"
+     ],
+     "theo": "bieu:8517629#1",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "cap": [
+      "bieu:85176230",
+      "bieu:8517629"
+     ],
+     "theo": "bieu:8517629#1",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "cap": [
+      "bieu:8517624",
+      "bieu:8517629"
+     ],
+     "theo": "bieu:8517629#1",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "cap": [
+      "bieu:8517625",
+      "bieu:8517629"
+     ],
+     "theo": "bieu:8517629#1",
+     "chu": "- - - Loại khác:"
+    },
+    {
+     "cap": [
+      "bieu:8517626",
+      "bieu:8517629"
+     ],
+     "theo": "bieu:8517629#1",
+     "chu": "- - - Loại khác:"
+    }
+   ],
+   "nguonDieuKien": {
+    "nhom:8517:ct:48#1": "(2) Thiết bị phát và thu sóng vô tuyến để phiên dịch trực tiếp tại các hội nghị sử dụng nhiều thứ tiếng.",
+    "nhom:8517:ct:38#2": "Tính năng chính của hệ thống chuyển mạch là khả năng cung cấp, đáp ứng việc mã hóa tín hiệu, tạo kết nối tự động giữa những người sử dụng. ",
+    "nhom:8517:ct:43#1": "(2) Tổng đài và trạm điện thoại không tự động.",
+    "nhom:8517:ct:55#1": "Mạng thông tin liên lạc bao gồm cả hệ thống dây dẫn sóng mang, hệ thống dây dẫn kỹ thuật số và kết hợp của chúng. "
+   },
+   "kichThuoc": 8087
+  },
+  "4:8511,9849,8547,9603,8409": {
+   "cheDo": "goi_bac",
+   "bac": "4 số",
+   "nut": null,
+   "luaChon": [
+    {
+     "id": "bieu:8511",
+     "chu": "Thiết bị đánh lửa hoặc khởi động bằng điện loại dùng cho động cơ đốt trong đốt cháy bằng tia lửa điện hoặc cháy do nén (ví dụ, magneto đánh lửa, dynamo magneto, cuộn dây đánh lửa, bugi đánh lửa và bugi sấy, động cơ khởi động); máy phát điện (ví dụ, dynamo, alternator) và thiết bị ngắt mạch loại được sử dụng cùng các động cơ nêu trên"
+    },
+    {
+     "id": "bieu:9849",
+     "chu": "Các mặt hàng linh kiện ô tô nhập khẩu để thực hiện Chương trình ưu đãi thuế."
+    },
+    {
+     "id": "bieu:8547",
+     "chu": "Phụ kiện cách điện dùng cho máy điện, dụng cụ điện hoặc thiết bị điện, được làm hoàn toàn bằng vật liệu cách điện trừ một số phụ kiện thứ yếu bằng kim loại (ví dụ, phần ống có ren) đã làm sẵn khi đúc chủ yếu để lắp, trừ cách điện thuộc nhóm 85.46; ống dẫn dây điện và các khớp nối của chúng, bằng kim loại cơ bản được lót lớp vật liệu cách điện"
+    },
+    {
+     "id": "bieu:9603",
+     "chu": "Chổi, bàn chải (kể cả các loại bàn chải là những bộ phận của máy, dụng cụ hoặc xe), dụng cụ cơ học vận hành bằng tay để quét sàn, không có động cơ, giẻ lau sàn và chổi bằng lông vũ; túm và búi đã làm sẵn để làm chổi hoặc bàn chải; miếng thấm và con lăn để sơn hoặc vẽ; chổi cao su (trừ con lăn bằng cao su)"
+    },
+    {
+     "id": "bieu:8409",
+     "chu": "Các bộ phận chỉ dùng hoặc chủ yếu dùng cho các loại động cơ thuộc nhóm 84.07 hoặc 84.08"
+    }
+   ],
+   "phanBiet": [
+    {
+     "id": "C5:8409>8511:a8b13f189f45",
+     "cap": "8409-8511",
+     "noiDung": "Thiết bị điện dùng khởi động hoặc mồi (kể cả bugi đánh lửa hoặc làm nóng)",
+     "trich": "(c) Thiết bị điện dùng khởi động hoặc mồi, (kể cả bugi đánh lửa hoặc làm nóng) (nhóm 85.11)."
+    },
+    {
+     "id": "C16:8511>8409:a9c4ce735541",
+     "cap": "8409-8511",
+     "noiDung": "bộ phận cơ khí của động cơ piston hay thiết bị điện khởi động đánh lửa: nhóm này bao gồm các bộ phận của động cơ đốt trong kiểu piston thuộc các nhóm 84.07 hoặc 84.08 (như piston, xi lanh, thân động cơ, quy lát, phần vỏ xi lanh, xu páp, van nạp và van xả, hệ thống ống thu, nạp nhiên liệu, xéc -măng, biên (thanh truyền), bộ chế hoà khí, bơm phun). → 8409; thiết bị khởi động điện hoặc thiết bị đánh lửa điện và các thiết bị dùng cho các loại động cơ đốt trong → 8511",
+     "trich": "nhóm này bao gồm các bộ phận của động cơ đốt trong kiểu piston thuộc các nhóm 84.07 hoặc 84.08 (như piston, xi lanh, thân động cơ, quy lát, phần vỏ xi lanh, xu páp, van nạp và van xả, hệ thống ống thu, nạp nhiên liệu, xéc -măng, biên (thanh truyền), bộ chế hoà khí, bơm phun)."
+    }
+   ],
+   "quyTac": "Quy tắc 1: theo lời văn nhóm và chú giải Phần/Chương; soát loại trừ trước khi chọn. Phân biệt giữa các nhóm ứng viên ở phanBiet.",
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. Quy tắc 1, soát loại trừ TRƯỚC khi chọn: soatLoaiTru là câu chú giải loại trừ của Phần/Chương chứa ứng viên. Hàng thuộc câu nào thì nhóm đó bị loại, đi theo đích của câu. chuGiaiDich là chú giải của Phần/Chương đích (luật kéo hàng vào đích, câu loại trừ ngược lại). Hàng có thể thuộc một đích chưa có chú giải ở đây (chuGiaiDichConLai, ví dụ hàng là bộ phận của máy): gọi lại goi_bac, ungVien thêm một nhóm của đích đó. Vết bậc 4 phải trích ít nhất một câu loại trừ đã soát (kiem_vet đòi). Chưa đủ dữ kiện để biết hàng có rơi vào câu loại trừ không: hỏi khách đúng dữ kiện đó, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh. Gói đủ: soatLoaiTru gồm cả đoạn chú giải chi tiết riêng của nhóm loại hàng sang nơi khác (gốc nhom:…); chuGiaiDanChieu là nguyên văn chú giải mà chữ trong gói dẫn tới (den, tu = câu dẫn tới). lienQuanTrongSoat: id câu ở soatLoaiTru/chuGiaiDich/chuGiaiDanChieu nhắc tới tên hàng. Mọi chữ luật trong gói là trọn nguyên văn; mục không vừa thì chỉ ghi số còn lại.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 39,
+     "muc": [
+      {
+       "id": "nhom:8431:ct:3",
+       "nguyenVan": "(a) Chúng được chi tiết cụ thể ở chỗ khác trong Danh mục, ví dụ, lò xo treo (nhóm 73.20), động cơ (nhóm 84.07 hoặc 84.08...) và thiết bị khởi động hoặc đánh lửa bằng điện (nhóm 85.11)."
+      }
+     ],
+     "conLai": 38
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 14,
+    "CHU_GIAI_CHUONG": 98,
+    "NHAC_TOI": 24,
+    "DUOC_NHAC": 81,
+    "CHU_GIAI_NHOM": 96,
+    "CHU_GIAI_PHAN_NHOM": 9,
+    "WCO": 1,
+    "PHAN_BIET": 22,
+    "PHAN_BIET_NGHIA": 13
+   },
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "soatLoaiTru": [
+    {
+     "goc": "phan:XVI",
+     "nhom": [
+      "bieu:8511",
+      "bieu:8547",
+      "bieu:8409"
+     ],
+     "cau": {
+      "phan:XVI:cg:1": "1. Phần này không bao gồm:",
+      "phan:XVI:cg:1:a": "(a) Băng truyền hoặc băng tải hoặc dây đai, bằng plastic thuộc Chương 39, hoặc bằng cao su lưu hóa (nhóm 40.10), hoặc các sản phẩm khác sử dụng cho máy móc hoặc thiết bị cơ khí hoặc thiết bị điện hoặc sản phẩm sử dụng cho mục đích kỹ thuật khác, bằng cao su lưu hóa trừ loại cao su cứng (nhóm 40.16);",
+      "phan:XVI:cg:1:b": "(b) Các sản phẩm bằng da thuộc hoặc bằng da thuộc tổng hợp (nhóm 42.05) hoặc bằng da lông (nhóm 43.03), sử dụng trong các máy móc hoặc thiết bị cơ khí hoặc các mục đích kỹ thuật khác;",
+      "phan:XVI:cg:1:c": "(c) Ống chỉ, trục cuốn, ống lõi sợi con, lõi ống sợi, lõi ống côn, lõi guồng hoặc các loại lõi tương tự, bằng vật liệu bất kỳ (ví dụ, Chương 39, 40, 44 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:d": "(d) Thẻ đục lỗ dùng cho máy Jacquard hoặc các máy tương tự (ví dụ, Chương 39 hoặc 48 hoặc Phần XV);",
+      "phan:XVI:cg:1:e": "(e) Băng truyền hoặc băng tải hoặc dây curoa bằng vật liệu dệt (nhóm 59.10) hoặc các sản phẩm khác bằng vật liệu dệt dùng cho các mục đích kỹ thuật (nhóm 59.11);",
+      "phan:XVI:cg:1:f": "(f) Đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) thuộc các nhóm 71.02 đến 71.04, hoặc các sản phẩm làm toàn bộ bằng loại đá này thuộc nhóm 71.16, trừ đá saphia và kim cương đã được gia công nhưng chưa gắn để làm đầu kim đĩa hát (nhóm 85.22);",
+      "phan:XVI:cg:1:g": "(g) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "phan:XVI:cg:1:h": "(h) Ống khoan (nhóm 73.04);",
+      "phan:XVI:cg:1:ij": "(ij) Đai liên tục bằng dây hoặc dải kim loại (Phần XV);",
+      "phan:XVI:cg:1:k": "(k) Các sản phẩm thuộc Chương 82 hoặc 83;",
+      "phan:XVI:cg:1:l": "(l) Các sản phẩm thuộc Phần XVII;",
+      "phan:XVI:cg:1:m": "(m) Các sản phẩm thuộc Chương 90;",
+      "phan:XVI:cg:1:n": "(n) Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91;",
+      "phan:XVI:cg:1:o": "(o) Các dụng cụ có thể thay đổi thuộc nhóm 82.07 hoặc bàn chải sử dụng như các bộ phận của máy (nhóm 96.03); những dụng cụ có thể thay đổi tương tự được phân loại theo vật liệu cấu thành bộ phận làm việc của chúng (ví dụ, trong Chương 40, 42, 43, 45 hoặc Chương 59 hoặc nhóm 68.04 hoặc 69.09);",
+      "phan:XVI:cg:1:p": "(p) Các sản phẩm thuộc Chương 95; hoặc",
+      "phan:XVI:cg:1:q": "(q) Ruy băng máy chữ hoặc ruy băng tương tự, đã hoặc chưa cuộn vào lõi hoặc nằm trong vỏ (được phân loại theo vật liệu cấu thành, hoặc trong nhóm 96.12 nếu chúng đã nạp mực hoặc được chuẩn bị khác để dùng cho in ấn), hoặc chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự, thuộc nhóm 96.20."
+     }
+    },
+    {
+     "goc": "chuong:85",
+     "nhom": [
+      "bieu:8511",
+      "bieu:8547"
+     ],
+     "cau": {
+      "chuong:85:cg:1": "1. Chương này không bao gồm:",
+      "chuong:85:cg:1:b": "(b) Các sản phẩm thủy tinh thuộc nhóm 70.11;",
+      "chuong:85:cg:1:c": "(c) Máy và thiết bị của nhóm 84.86;",
+      "chuong:85:cg:1:d": "(d) Thiết bị hút chân không sử dụng trong lĩnh vực y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.18); hoặc",
+      "chuong:85:cg:1:e": "(e) Đồ nội thất được gia nhiệt bằng điện thuộc Chương 94.",
+      "chuong:85:cg:4": "4. Nhóm 85.09 chỉ gồm những máy cơ điện loại thông thường được sử dụng cho mục đích gia dụng sau đây:",
+      "chuong:85:cg:4:ket": "Tuy nhiên, nhóm này không bao gồm quạt hoặc nắp chụp hút tuần hoàn gió hoặc thông gió có kèm theo quạt, có hoặc không lắp bộ phận lọc (nhóm 84.14), máy làm khô quần áo bằng ly tâm (nhóm 84.21), máy rửa bát đĩa (nhóm 84.22), máy giặt gia đình (nhóm 84.50), các loại máy cán hoặc máy là khác (nhóm 84.20 hoặc 84.51), máy khâu (nhóm 84.52), kéo điện (nhóm 84.67) hoặc các dụng cụ nhiệt điện (nhóm 85.16)."
+     }
+    },
+    {
+     "goc": "nhom:8511",
+     "nhom": [
+      "bieu:8511"
+     ],
+     "cau": {
+      "nhom:8511:ct:34": "(a) Các khởi động động cơ sử dụng trong sân bay, trạm xe buýt..., để khởi động động cơ đốt trong và bao gồm chủ yếu là máy biến thế và bộ chỉnh lưu (nhóm 85.04).",
+      "nhom:8511:ct:35": "(b) Các ắc qui điện (nhóm 85.07).",
+      "nhom:8511:ct:36": "(c) Các dynamo cho xe đạp, chỉ dùng để chiếu sáng (nhóm 85.12)."
+     }
+    },
+    {
+     "goc": "nhom:8547",
+     "nhom": [
+      "bieu:8547"
+     ],
+     "cau": {
+      "nhom:8547:ct:1": "(A) PHỤ KIỆN CÁCH ĐIỆN DÙNG CHO MÁY ĐIỆN, DỤNG CỤ ĐIỆN HAY THIẾT BỊ ĐIỆN, ĐƯỢC LÀM HOÀN TOÀN BẰNG VẬT LIỆU CÁCH ĐIỆN TRỪ MỘT SỐ PHỤ KIỆN THỨ YẾU BẰNG KIM LOẠI (VÍ DỤ, PHẦN ỐNG CÓ REN) ĐÃ LÀM SẴN KHI ĐÚC CHỦ YẾU ĐỂ LẮP, TRỪ CÁCH ĐIỆN THUỘC NHÓM 85.46",
+      "nhom:8547:ct:2": "Ngoại trừ các cách điện như vậy (nhóm 85.46), nhóm này bao gồm toàn bộ các bộ phận dùng cho máy điện, dụng cụ điện hoặc thiết bị điện với điều kiện:",
+      "nhom:8547:ct:8": "Nhóm này không bao gồm những phụ kiện, mặc dù được làm hoàn toàn từ vật liệu cách điện (hoặc làm hoàn toàn từ vật liệu cách điện trừ các thành phần nhỏ bằng kim loại được gắn vào trong quá trình đúc chỉ nhằm mục đích lắp ráp), không có cấu trúc đặc biệt cho mục đích cách điện, chẳng hạn các vỏ bọc, các tấm phủ và các tấm vách ngăn ắc quy (nhóm 85.07).",
+      "nhom:8547:ct:10": "Nhóm này bao gồm ống kim loại dùng trong các hệ thống lắp đặt điện cố định (ví dụ, các ống đi dây điện trong nhà) làm nhiệm vụ cách điện và bảo vệ dây dẫn, với điều kiện chúng có một lớp lót bên trong bằng vật liệu cách điện. Các ống kim loại không được cách điện, thường được dùng với cùng mục đích thì bị loại trừ (Phần XV)",
+      "nhom:8547:ct:11": "Những ống thuộc nhóm này có một dải kim loại cuốn hình xoắn ốc lên ống bên trong làm bằng vật liệu cách điện hoặc là ống kim loại cứng (thường bằng sắt hoặc bằng thép) được phủ hay lót một lớp vật liệu cách điện vào bên trong. Vật liệu cách điện có thể là chất cách điện đặc biệt như vecni, giấy hoặc bìa, cao su, nhựa.... Ống kim loại chỉ được phủ đơn giản bằng vecni để tránh ăn mòn bị loại trừ (Phần XV).",
+      "nhom:8547:ct:13": "Các khớp nối chữ T, chữ thập, v.v..., gắn với các đầu nối điện bị loại trừ (nhóm 85.35 hoặc 85.36).",
+      "nhom:8547:ct:14": "Nhóm này cũng không bao gồm các ống làm toàn bộ bằng vật liệu cách điện (ví dụ, cao su, plastic, sợi dệt tết hoặc sợi thủy tinh); chúng được phân loại tùy theo vật liệu cấu thành, trừ khi tạo thành một chất cách điện thuộc nhóm 85.46."
+     }
+    },
+    {
+     "goc": "chuong:96",
+     "nhom": [
+      "bieu:9603"
+     ],
+     "cau": {
+      "chuong:96:cg:1": "1. Chương này không bao gồm:",
+      "chuong:96:cg:1:a": "(a) Bút chì dùng để trang điểm (Chương 33);",
+      "chuong:96:cg:1:b": "(b) Các mặt hàng thuộc Chương 66 (ví dụ, các bộ phận của ô hoặc gậy chống);",
+      "chuong:96:cg:1:c": "(c) Đồ trang sức làm bằng chất liệu khác (nhóm 71.17);",
+      "chuong:96:cg:1:d": "(d) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hóa tương tự bằng plastic (Chương 39);",
+      "chuong:96:cg:1:e": "(e) Dao kéo hoặc các mặt hàng khác thuộc Chương 82 có cán hoặc các bộ phận khác được khảm hoặc đúc; tuy nhiên, cán hoặc các bộ phận khác được khảm hoặc đúc của các mặt hàng này được trình bày riêng lẻ thuộc nhóm 96.01 hoặc 96.02;",
+      "chuong:96:cg:1:f": "(f) Các mặt hàng thuộc Chương 90 (ví dụ, gọng kính đeo (nhóm 90.03), bút vẽ toán học (nhóm 90.17), bàn chải chuyên dùng trong nha khoa hoặc y tế, phẫu thuật hoặc thú y (nhóm 90.18));",
+      "chuong:96:cg:1:g": "(g) Các mặt hàng thuộc Chương 91 (ví dụ, vỏ đồng hồ cá nhân hoặc vỏ đồng hồ thời gian);",
+      "chuong:96:cg:1:h": "(h) Nhạc cụ hoặc bộ phận hoặc phụ kiện của chúng (Chương 92);",
+      "chuong:96:cg:1:ij": "(ij) Các mặt hàng thuộc Chương 93 (vũ khí và bộ phận của chúng);",
+      "chuong:96:cg:1:k": "(k) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất, đèn (luminaires) và bộ đèn);",
+      "chuong:96:cg:1:l": "(l) Các sản phẩm thuộc Chương 95 (đồ chơi, trò chơi, dụng cụ, thiết bị thể thao); hoặc",
+      "chuong:96:cg:1:m": "(m) Tác phẩm nghệ thuật, đồ sưu tầm hoặc đồ cổ (Chương 97)."
+     }
+    },
+    {
+     "goc": "nhom:9603",
+     "nhom": [
+      "bieu:9603"
+     ],
+     "cau": {
+      "nhom:9603:ct:17": "Nhóm này không bao gồm các bàn chải có chứa kim loại quí, kim loại mạ kim loại quí, ngọc trai thiên nhiên hoặc nuôi cấy, đá quí hoặc đá bán quí (tự nhiên, tổng hợp hoặc tái tạo), mà các thành phần này không chiếm một phần nhỏ (Chương 71).",
+      "nhom:9603:ct:41": "(b) Đĩa và miếng gạc để đánh bóng, làm bằng chất liệu dệt (nhóm 59.11).",
+      "nhom:9603:ct:42": "(c) Kim chải (nhóm 84.48).",
+      "nhom:9603:ct:43": "(d) Đĩa để lau ổ đĩa trong các máy ADP,... (nhóm 84.73).",
+      "nhom:9603:ct:44": "(e) Bàn chải chuyên dụng dùng trong nha khoa hoặc y tế, giải phẫu, hoặc thú y (bàn chải soi họng, bàn chải được thiết kế để gắn trên máy khoan răng) (nhóm 90.18).",
+      "nhom:9603:ct:45": "(f) Bàn chải mang tính chất đồ chơi (nhóm 95.03).",
+      "nhom:9603:ct:46": "(g) Nùi bông thoa phấn dùng trong trang điểm hoặc các sản phẩm vệ sinh (nhóm 96.16).",
+      "nhom:9603:ct:49": "Nhóm này không bao gồm máy quét có gắn môtơ (nhóm 84.79)",
+      "nhom:9603:ct:53": "Nhóm này không bao gồm khăn lau làm bằng nguyên liệu dệt được thiết kế để dùng như là khăn lau tay hoặc gắn vào đầu khung của giẻ lau hoặc đế khác, khi chúng được để riêng lẻ (Phần XI).",
+      "nhom:9603:ct:64": "Tuy nhiên, nhóm này không bao gồm chổi cao su dùng con lăn, gồm một hoặc nhiều con lăn lắp trên một tay cầm và được dùng trong nghề chụp ảnh (nhóm 90.10)."
+     }
+    },
+    {
+     "goc": "chuong:84",
+     "nhom": [
+      "bieu:8409"
+     ],
+     "cau": {
+      "chuong:84:cg:1": "1. Chương này không bao gồm:",
+      "chuong:84:cg:1:a": "(a) Đá nghiền, đá mài hoặc các sản phẩm khác của Chương 68;",
+      "chuong:84:cg:1:b": "(b) Máy móc hoặc thiết bị (ví dụ, bơm) bằng vật liệu gốm sứ và các bộ phận bằng gốm sứ của máy hoặc thiết bị bằng vật liệu bất kỳ (Chương 69);",
+      "chuong:84:cg:1:c": "(c) Đồ thủy tinh dùng cho phòng thí nghiệm (nhóm 70.17); máy, thiết bị hoặc các sản phẩm khác dùng cho các mục đích kỹ thuật hoặc các bộ phận của chúng, bằng thủy tinh (nhóm 70.19 hoặc 70.20);",
+      "chuong:84:cg:1:d": "(d) Các sản phẩm thuộc nhóm 73.21 hoặc 73.22 hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (từ Chương 74 đến Chương 76 hoặc từ Chương 78 đến Chương 81);",
+      "chuong:84:cg:1:e": "(e) Máy hút bụi thuộc nhóm 85.08;",
+      "chuong:84:cg:1:f": "(f) Thiết bị cơ điện gia dụng thuộc nhóm 85.09; camera kỹ thuật số thuộc nhóm 85.25;",
+      "chuong:84:cg:1:g": "(g) Bộ tản nhiệt cho các hàng hóa của Phần XVII; hoặc",
+      "chuong:84:cg:1:h": "(h) Máy quét sàn cơ khí thao tác bằng tay, không có động cơ (nhóm 96.03).",
+      "chuong:84:cg:7": "7. Không kể những đề cập khác, nhóm 84.82 áp dụng cho các bi thép đã đánh bóng, có dung sai lớn nhất và nhỏ nhất so với đường kính danh nghĩa không quá 1% hoặc không quá 0,05 mm, theo mức dung sai nhỏ hơn.\nCác loại bi thép khác được xếp vào nhóm 73.26."
+     }
+    },
+    {
+     "goc": "nhom:8409",
+     "nhom": [
+      "bieu:8409"
+     ],
+     "cau": {
+      "nhom:8409:ct:3": "(a) Bơm phun các loại (nhóm 84.13).",
+      "nhom:8409:ct:4": "(b) Trục quay (trục khuỷu) và trục cam (nhóm 84.83); hộp số (nhóm 84.83).",
+      "nhom:8409:ct:5": "(c) Thiết bị điện dùng khởi động hoặc mồi, (kể cả bugi đánh lửa hoặc làm nóng) (nhóm 85.11)."
+     }
+    }
+   ],
+   "chuGiaiDanChieu": [
+    {
+     "den": "phan:XV:cg:2",
+     "tu": [
+      "phan:XVI:cg:1:g",
+      "chuong:96:cg:1:d"
+     ],
+     "cau": {
+      "phan:XV:cg:2": "2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:",
+      "phan:XV:cg:2:a": "(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác, trừ các sản phẩm được thiết kế đặc biệt để chuyên dùng cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.21);",
+      "phan:XV:cg:2:b": "(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và",
+      "phan:XV:cg:2:c": "(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương, bằng kim loại cơ bản, thuộc nhóm 83.06.",
+      "phan:XV:cg:2:ket": "Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hóa thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.\nTheo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81."
+     }
+    },
+    {
+     "den": "chuong:83:cg:1",
+     "tu": [
+      "phan:XV:cg:2:ket"
+     ],
+     "cau": {
+      "chuong:83:cg:1": "1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này."
+     }
+    }
+   ],
+   "chuGiaiDich": [
+    {
+     "den": "chuong:39",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:a",
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:d",
+      "phan:XVI:cg:1:g",
+      "chuong:96:cg:1:d"
+     ],
+     "cau": {
+      "chuong:39:cg:2": "2. Chương này không bao gồm:",
+      "chuong:39:cg:2:s": "(s) Các mặt hàng thuộc Phần XVI (máy và các thiết bị cơ khí hoặc điện);"
+     }
+    },
+    {
+     "den": "chuong:40",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:o#2"
+     ],
+     "cau": {
+      "chuong:40:cg:2": "2. Chương này không bao gồm:",
+      "chuong:40:cg:2:d": "(d) Dụng cụ điện hoặc cơ khí hoặc các bộ phận của chúng thuộc Phần XVI (kể cả đồ điện các loại), làm bằng cao su cứng;"
+     }
+    },
+    {
+     "den": "chuong:44",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:c"
+     ],
+     "cau": {
+      "chuong:44:cg:1": "1. Chương này không bao gồm:",
+      "chuong:44:cg:1:l": "(l) Các mặt hàng thuộc Phần XVI hoặc Phần XVII (ví dụ, các bộ phận của máy móc, hòm, vỏ, hộp dùng cho máy móc và thiết bị và đồ dùng của thợ đóng xe);"
+     }
+    },
+    {
+     "den": "phan:XV",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:c",
+      "phan:XVI:cg:1:d",
+      "phan:XVI:cg:1:g",
+      "phan:XVI:cg:1:ij",
+      "chuong:96:cg:1:d"
+     ],
+     "cau": {
+      "phan:XV:cg:1": "1. Phần này không bao gồm:",
+      "phan:XV:cg:1:f": "(f) Các sản phẩm thuộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);"
+     }
+    },
+    {
+     "den": "chuong:82",
+     "vi": "HAI_CHIEU",
+     "tu": [
+      "phan:XVI:cg:1:k",
+      "chuong:96:cg:1:e#1"
+     ],
+     "cau": {
+      "chuong:82:cg:2#3": "Đầu, lưỡi dao và lưỡi cắt của máy cạo râu dùng điện hoặc tông đơ cắt tóc dùng điện được xếp vào nhóm 85.10."
+     }
+    }
+   ],
+   "chuGiaiDichConLai": [
+    "chuong:90",
+    "chuong:91",
+    "chuong:95",
+    "chuong:94",
+    "chuong:92",
+    "chuong:68",
+    "phan:XVII"
+   ],
+   "kichThuoc": 22271
+  },
+  "6:8511": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 8511",
+   "nut": "bieu:8511",
+   "duongDan": [
+    "bieu:85",
+    "bieu:8511"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:851110",
+     "chu": "- Bugi đánh lửa:",
+     "en": "Ignition or starting equipment; spark plugs, of a kind used for spark or compression-ignition internal combustion engines",
+     "dieuKien": [
+      "Hàng hóa là bugi đánh lửa hoàn chỉnh (hoặc chưa hoàn chỉnh có đặc trưng cơ bản) hay chỉ là bộ phận rời của bugi? [mô tả: nhom:8511:ct:4#1]",
+      "Thiết bị có phải là bugi đánh lửa (có điện cực phát tia lửa đốt cháy hỗn hợp nổ trong xi-lanh) không? [mô tả: nhom:8511:ct:3#1, nhom:8511:ct:4#1]"
+     ]
+    },
+    {
+     "id": "bieu:851120",
+     "chu": "- Magneto đánh lửa; dynamo mangneto; bánh đà từ tính:",
+     "en": "Ignition or starting equipment; ignition magnetos, magneto-dynamos and magnetic flywheels, of a kind used for spark or compression-ignition internal combustion engines",
+     "dieuKien": [
+      "Hàng hóa là thiết bị hoàn chỉnh/bộ chưa lắp ráp hay chỉ là bộ phận rời? [mô tả: nhom:8511:ct:5#1, nhom:8511:ct:11#1]",
+      "Thiết bị thuộc loại nào: magneto đánh lửa, dynamo magneto, hay bánh đà từ tính? [mô tả: nhom:8511:ct:6#1, nhom:8511:ct:10#2]"
+     ]
+    },
+    {
+     "id": "bieu:851130",
+     "chu": "- Bộ phân phối điện; cuộn dây đánh lửa:",
+     "en": "Ignition or starting equipment; distributors and ignition coils of a kind used for spark-ignition or compression-ignition internal combustion engines",
+     "dieuKien": [
+      "Hàng hóa là bộ phân phối điện / cuộn dây đánh lửa hoàn chỉnh (hoặc bộ chưa lắp ráp) hay chỉ là bộ phận rời? [mô tả: nhom:8511:ct:13#1, nhom:8511:ct:15#1]",
+      "Thiết bị có phải là bộ phân phối điện đánh lửa hoặc cuộn dây đánh lửa (kể cả cuộn đánh lửa bugi kép) không? [mô tả: nhom:8511:ct:14#1, nhom:8511:ct:16#1]"
+     ]
+    },
+    {
+     "id": "bieu:851140",
+     "chu": "- Động cơ khởi động và máy tổ hợp hai tính năng khởi động và phát điện:",
+     "en": "Ignition or starting equipment; starter motors and dual purpose starter-generators, of a kind used for spark or compression-ignition internal combustion engines",
+     "dieuKien": [
+      "Hàng hóa là động cơ khởi động / máy tổ hợp khởi động-phát điện hoàn chỉnh (hoặc chưa lắp ráp) hay chỉ là bộ phận rời? [mô tả: nhom:8511:ct:19#1]",
+      "Thiết bị có phải là động cơ khởi động hoặc máy tổ hợp hai tính năng khởi động và phát điện không? [mô tả: nhom:8511:ct:19#1, nhom:8511:ct:19#2]"
+     ]
+    },
+    {
+     "id": "bieu:851150",
+     "chu": "- Máy phát điện khác:",
+     "en": "Ignition or starting equipment; generators n.e.c. in heading no. 8511, of a kind used for spark or compression-ignition internal combustion engines",
+     "dieuKien": [
+      "Hàng hóa là máy phát điện hoàn chỉnh (hoặc chưa lắp ráp) hay chỉ là bộ phận rời? [mô tả: nhom:8511:ct:21#1]"
+     ]
+    },
+    {
+     "id": "bieu:851180",
+     "chu": "- Thiết bị khác:",
+     "en": "Ignition or starting equipment; n.e.c. in heading no. 8511, of a kind used for spark or compression-ignition internal combustion engines"
+    },
+    {
+     "id": "bieu:851190",
+     "chu": "- Bộ phận:",
+     "en": "Ignition or starting equipment; parts of the equipment of heading no. 8511, for use in spark-ignition or compression-ignition internal combustion engines"
+    }
+   ],
+   "quyTac": "Quy tắc 1: tên nhóm và chú giải Phần, Chương quyết định; soát loại trừ và dẫn chiếu trước. Nhận nhóm xong mới xuống cấp dưới.",
+   "phaiDoc": [],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 31,
+    "CHU_GIAI_CHUONG": 47,
+    "LOAI_TRU_VAO": 9,
+    "NHAC_TOI": 4,
+    "DUOC_NHAC": 12,
+    "CHU_GIAI_NHOM": 36,
+    "CHU_GIAI_PHAN_NHOM": 5,
+    "PHAN_BIET": 5,
+    "PHAN_BIET_NGHIA": 11
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "diemMoHo": [
+    {
+     "id": "dmh:8511:03",
+     "van": "Thiết bị khởi động/đánh lửa hoặc máy phát điện ở dạng chưa lắp ráp (CKD/SKD) thiếu một số chi tiết nhỏ được xếp vào dòng \"chưa lắp ráp\" theo Quy tắc 2(a) hay sa…",
+     "luat": [
+      "gir:2:a#1",
+      "gir:2:a:ct:7#1",
+      "phan:XVI:kq:67#2",
+      "bieu:851190#1"
+     ],
+     "ketLuan": "CHƯA ĐỦ DỮ KIỆN",
+     "hoiKhach": "Lô hàng dạng chưa lắp ráp này gồm những cụm chi tiết nào (đã đủ các thành phần chính tạo nên đặc trưng cơ bản của thiết bị hoàn chỉnh chưa, thiếu chi tiết gì), và các chi tiết đó chỉ cần lắp ghép đơn …"
+    }
+   ],
+   "giaiChong": [
+    {
+     "cap": [
+      "bieu:851110",
+      "bieu:851180"
+     ],
+     "theo": "nhom:8511:ct:25#1",
+     "chu": "Đây là loại tương tự như các bugi, nhưng thay vì các điện cực và các điểm để tạo ra các tia lửa, chúng có một điện trở nhỏ nên khi dòng điện đi qua, chúng được gia nhiệt. "
+    },
+    {
+     "cap": [
+      "bieu:851120",
+      "bieu:851150"
+     ],
+     "theo": "bieu:851150#1",
+     "chu": "- Máy phát điện khác:"
+    },
+    {
+     "cap": [
+      "bieu:851140",
+      "bieu:851150"
+     ],
+     "theo": "bieu:851150#1",
+     "chu": "- Máy phát điện khác:"
+    },
+    {
+     "cap": [
+      "bieu:851110",
+      "bieu:851190"
+     ],
+     "theo": "phan:XVI:kq:64#2",
+     "chu": "Như vậy, một máy móc chỉ thiếu tay lái, đế, trục cán là, giá để dụng cụ.... được phân loại vào cùng nhóm với máy móc đó, và không phân loại riêng rẽ vào bất kỳ nhóm nào quy định ch…"
+    },
+    {
+     "cap": [
+      "bieu:851120",
+      "bieu:851190"
+     ],
+     "theo": "phan:XVI:kq:64#2",
+     "chu": "Như vậy, một máy móc chỉ thiếu tay lái, đế, trục cán là, giá để dụng cụ.... được phân loại vào cùng nhóm với máy móc đó, và không phân loại riêng rẽ vào bất kỳ nhóm nào quy định ch…"
+    },
+    {
+     "cap": [
+      "bieu:851130",
+      "bieu:851190"
+     ],
+     "theo": "phan:XVI:kq:64#2",
+     "chu": "Như vậy, một máy móc chỉ thiếu tay lái, đế, trục cán là, giá để dụng cụ.... được phân loại vào cùng nhóm với máy móc đó, và không phân loại riêng rẽ vào bất kỳ nhóm nào quy định ch…"
+    },
+    {
+     "cap": [
+      "bieu:851140",
+      "bieu:851190"
+     ],
+     "theo": "phan:XVI:kq:64#2",
+     "chu": "Như vậy, một máy móc chỉ thiếu tay lái, đế, trục cán là, giá để dụng cụ.... được phân loại vào cùng nhóm với máy móc đó, và không phân loại riêng rẽ vào bất kỳ nhóm nào quy định ch…"
+    },
+    {
+     "cap": [
+      "bieu:851150",
+      "bieu:851190"
+     ],
+     "theo": "phan:XVI:kq:64#2",
+     "chu": "Như vậy, một máy móc chỉ thiếu tay lái, đế, trục cán là, giá để dụng cụ.... được phân loại vào cùng nhóm với máy móc đó, và không phân loại riêng rẽ vào bất kỳ nhóm nào quy định ch…"
+    },
+    {
+     "cap": [
+      "bieu:851180",
+      "bieu:851190"
+     ],
+     "theo": "phan:XVI:kq:64#2",
+     "chu": "Như vậy, một máy móc chỉ thiếu tay lái, đế, trục cán là, giá để dụng cụ.... được phân loại vào cùng nhóm với máy móc đó, và không phân loại riêng rẽ vào bất kỳ nhóm nào quy định ch…"
+    },
+    {
+     "cap": [
+      "bieu:851120",
+      "bieu:851180"
+     ],
+     "theo": "bieu:851180#1",
+     "chu": "- Thiết bị khác:"
+    },
+    {
+     "cap": [
+      "bieu:851130",
+      "bieu:851180"
+     ],
+     "theo": "bieu:851180#1",
+     "chu": "- Thiết bị khác:"
+    },
+    {
+     "cap": [
+      "bieu:851140",
+      "bieu:851180"
+     ],
+     "theo": "bieu:851180#1",
+     "chu": "- Thiết bị khác:"
+    },
+    {
+     "cap": [
+      "bieu:851150",
+      "bieu:851180"
+     ],
+     "theo": "bieu:851180#1",
+     "chu": "- Thiết bị khác:"
+    }
+   ],
+   "dieuKienConLai": 6,
+   "kichThuoc": 8105
+  },
+  "8:851110": {
+   "cheDo": "goi_bac",
+   "bac": "dưới 851110",
+   "nut": "bieu:851110",
+   "duongDan": [
+    "bieu:85",
+    "bieu:8511",
+    "bieu:851110"
+   ],
+   "luaChon": [
+    {
+     "id": "bieu:85111010",
+     "chu": "- - Loại dùng cho động cơ của phương tiện bay",
+     "dieuKien": [
+      "Thiết bị/bộ phận này có được thiết kế để dùng cho động cơ của phương tiện bay không? [mô tả: pn:840710:ct:1#1]"
+     ]
+    },
+    {
+     "id": "bieu:85111020",
+     "chu": "- - Sử dụng cho động cơ ô tô",
+     "dieuKien": [
+      "Thiết bị/bộ phận này có sử dụng cho động cơ ô tô không (và cụ thể là ô tô chở người hay xe có động cơ thuộc nhóm 87.01–8… [nghĩa thường, luật không định nghĩa]"
+     ]
+    },
+    {
+     "id": "bieu:85111090",
+     "chu": "- - Loại khác"
+    }
+   ],
+   "quyTac": "Quy tắc 6: chỉ so các dòng CÙNG CẤP gạch trong cùng nhánh, theo lời văn phân nhóm và chú giải phân nhóm.",
+   "phaiDoc": [
+    {
+     "buoc": "LOAI_TRU_VAO",
+     "tong": 9,
+     "muc": [
+      {
+       "id": "nhom:8409:ct:5",
+       "cauDau": "(c) Thiết bị điện dùng khởi động hoặc mồi, (kể cả bugi đánh lửa hoặc làm nóng) (nhóm 85.11)."
+      },
+      {
+       "id": "nhom:8431:ct:3",
+       "cauDau": "(a) Chúng được chi tiết cụ thể ở chỗ khác trong Danh mục, ví dụ, lò xo treo (nhóm 73.20), động cơ (nhóm 84.07 hoặc 84.0…"
+      },
+      {
+       "id": "nhom:8479:ct:84",
+       "cauDau": "(2) Bộ phận khởi động động cơ (bằng cơ khí, thủy lực, khí nén, v.v..) nhưng không phải là thiết bị điện thuộc nhóm 85.1…"
+      },
+      {
+       "id": "nhom:8501:ct:31",
+       "cauDau": "(í) Các máy phát (đinamô và xoay chiều) được sử dụng chung với động cơ đốt trong, hoặc cho thiết bị phát ánh sáng hoặc …"
+      },
+      {
+       "id": "nhom:8501:ct:5",
+       "cauDau": "Ngoại trừ các động cơ khởi động sử dụng trong các động cơ đốt trong (nhóm 85.11), nhóm này còn bao gồm tất cả các loại …"
+      },
+      {
+       "id": "chuong:85:cg:2",
+       "cauDau": "2. Các nhóm từ 85.01 đến 85.04 không áp dụng cho các loại hàng hóa đã mô tả trong nhóm 85.11, 85.12, 85.40, 85.41 hoặc …"
+      },
+      {
+       "id": "nhom:8504:ct:7",
+       "cauDau": "Nhóm này cũng bao gồm các cuộn cảm, một dạng máy biến điện mà trong đó sự gián đoạn hoặc dao động của dòng điện 1 chiều…"
+      },
+      {
+       "id": "phan:XVII:kq:43",
+       "cauDau": "(d) Thiết bị đánh lửa hoặc khởi động bằng điện loại được dùng cho các động cơ đốt trong đốt cháy bằng tia lửa điện hoặc…"
+      },
+      {
+       "id": "nhom:9032:ct:53",
+       "cauDau": "(a) Các thiết bị ngắt mạch kết hợp sử dụng trong nhà riêng kết hợp với một dụng cụ điều chỉnh điện áp hoặc dòng điện để…"
+      }
+     ]
+    },
+    {
+     "buoc": "CHU_GIAI_NHOM",
+     "tong": 36,
+     "muc": [
+      {
+       "id": "nhom:8511:ct:1",
+       "cauDau": "Nhóm này bao gồm các thiết bị khởi động điện hoặc thiết bị đánh lửa điện và các thiết bị dùng cho các loại động cơ đốt …"
+      },
+      {
+       "id": "nhom:8511:ct:2",
+       "cauDau": "Nhóm này bao gồm:"
+      },
+      {
+       "id": "nhom:8511:ct:3",
+       "cauDau": "(A) Các bugi đánh lửa."
+      },
+      {
+       "id": "nhom:8511:ct:4",
+       "cauDau": "Các bugi này bao gồm một cực điện cách điện trung tâm và một (hoặc đa điểm) đã được gắn với thân."
+      },
+      {
+       "id": "nhom:8511:ct:5",
+       "cauDau": "(B) Các magneto đánh lửa (kể cả các dynamo magneto)."
+      },
+      {
+       "id": "nhom:8511:ct:6",
+       "cauDau": "Các dụng cụ này được dùng để cung cấp một điện áp cao cần thiết để cung cấp cho bugi trong động cơ đốt trong;"
+      },
+      {
+       "id": "nhom:8511:ct:7",
+       "cauDau": "Chúng gồm các loại chủ yếu sau:"
+      },
+      {
+       "id": "nhom:8511:ct:8",
+       "cauDau": "(1) Các magneto có phần ứng xoay."
+      },
+      {
+       "id": "nhom:8511:ct:9",
+       "cauDau": "(2) Các magneto có phần ứng cố định."
+      },
+      {
+       "id": "nhom:8511:ct:10",
+       "cauDau": "(3) Các dynamo magneto."
+      },
+      {
+       "id": "nhom:8511:ct:11",
+       "cauDau": "(C) Các bánh đà (bánh xe) từ tính."
+      },
+      {
+       "id": "nhom:8511:ct:12",
+       "cauDau": "Chúng bao gồm một bộ phận từ tính gắn vào bánh đà của động cơ để tạo ra một dòng điện áp thấp để đánh lửa."
+      },
+      {
+       "id": "nhom:8511:ct:13",
+       "cauDau": "(D) Các bộ phân phối điện."
+      },
+      {
+       "id": "nhom:8511:ct:14",
+       "cauDau": "Các bộ này phân phối dòng đánh lửa cho các bugi lần lượt, và cũng được liên kết với một bộ ngắt để đóng ngắt mạch trong…"
+      },
+      {
+       "id": "nhom:8511:ct:15",
+       "cauDau": "(E) Các cuộn dây đánh lửa."
+      },
+      {
+       "id": "nhom:8511:ct:16",
+       "cauDau": "Chúng bao gồm các cuộn dây cảm ứng đặc biệt, thường bọc trong một vỏ hình trụ."
+      },
+      {
+       "id": "nhom:8511:ct:17",
+       "cauDau": "Trong một vài hệ thống đánh lửa, một cuộn dây đánh lửa bugi kép được nối trực tiếp với 2 bugi và cuộn dây phát ra tia l…"
+      },
+      {
+       "id": "nhom:8511:ct:18",
+       "cauDau": "(F) Các động cơ khởi động."
+      },
+      {
+       "id": "nhom:8511:ct:19",
+       "cauDau": "Các thiết bị này là các động cơ điện nhỏ, thường là động cơ một chiều kiểu cuốn."
+      },
+      {
+       "id": "nhom:8511:ct:20",
+       "cauDau": "(G) Các máy phát điện (dynamo, alternator)"
+      },
+      {
+       "id": "nhom:8511:ct:21",
+       "cauDau": "Chúng được điều khiển bằng động cơ, và sử dụng để sạc pin và cung cấp dòng cho thiết bị phát sáng, tín hiệu, thiết bị n…"
+      },
+      {
+       "id": "nhom:8511:ct:22",
+       "cauDau": "(H) Cuộn tăng áp"
+      },
+      {
+       "id": "nhom:8511:ct:23",
+       "cauDau": "Đây là những cuộn cảm ứng nhỏ được dùng chủ yếu trên các máy bay, để cho các magneto có thể hoạt động khi tốc độ quay ở…"
+      },
+      {
+       "id": "nhom:8511:ct:24",
+       "cauDau": "(IJ) Các bugi sấy nóng"
+      },
+      {
+       "id": "nhom:8511:ct:25",
+       "cauDau": "Đây là loại tương tự như các bugi, nhưng thay vì các điện cực và các điểm để tạo ra các tia lửa, chúng có một điện trở …"
+      },
+      {
+       "id": "nhom:8511:ct:26",
+       "cauDau": "(K) Các cuộn xông nóng"
+      }
+     ],
+     "conLai": 10
+    },
+    {
+     "buoc": "CHU_GIAI_PHAN_NHOM",
+     "tong": 5,
+     "muc": [
+      {
+       "id": "chuong:85:cgpn:1",
+       "cauDau": "1. Phân nhóm 8525.81 chỉ bao gồm camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh tốc độ cao có một hoặc n…"
+      },
+      {
+       "id": "chuong:85:cgpn:2",
+       "cauDau": "2. Đối với phân nhóm 8525.82, camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh được làm cứng bức xạ hoặc c…"
+      },
+      {
+       "id": "chuong:85:cgpn:3",
+       "cauDau": "3. Phân nhóm 8525.83 bao gồm camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh nhìn ban đêm sử dụng một ca-…"
+      },
+      {
+       "id": "chuong:85:cgpn:4",
+       "cauDau": "4. Phân nhóm 8527.12 chỉ gồm các loại máy cát sét có bộ khuếch đại lắp sẵn, không có loa lắp sẵn, có khả năng hoạt động…"
+      },
+      {
+       "id": "chuong:85:cgpn:5",
+       "cauDau": "5. Theo mục đích của phân nhóm 8549.11 đến 8549.19, “các loại pin, bộ pin và ắc qui điện đã sử dụng hết” là các loại pi…"
+      }
+     ]
+    }
+   ],
+   "phaiDocConLai": {
+    "CHU_GIAI_PHAN": 136,
+    "CHU_GIAI_CHUONG": 74,
+    "PHAN_BIET": 5,
+    "PHAN_BIET_NGHIA": 11
+   },
+   "huongDan": "Chọn MỘT dòng trong luaChon bằng câu luật nguyên văn (trích kèm id). Thiếu dữ kiện để phân biệt các dòng cùng cấp thì dừng và hỏi đúng dữ kiện đó. Mục có lienQuan=true là câu luật nhắc tới tên hàng. diemMoHo: điểm mơ hồ người đọc đã soát giữa các dòng này (câu luật, kết luận, câu hỏi khách). Điểm CHƯA ĐỦ DỮ KIỆN mà mô tả không trả lời được: hỏi khách đúng hoiKhach, hoặc chốt kèm giả định ghi rõ khi gần như luôn một nhánh; không chọn bừa, kể cả “Loại khác” (chỉ đúng khi hàng KHÔNG thỏa điều kiện các dòng anh em). dieuKien ở từng dòng là điều kiện để vào dòng đó (nguyên văn nguồn ở nguonDieuKien).",
+   "layDu": "Mục chỉ có cauDau, phần conLai và phaiDocConLai: lấy đủ bằng GET /api/dataset?resource=phai_doc&id=<id>&dayDu=1.",
+   "nguonDieuKien": {
+    "pn:840710:ct:1#1": "Phân nhóm 8407.10\nKhái niệm “động cơ phương tiện bay” dùng để chỉ loại động cơ được thiết kế hoặc cải tiến để phù hợp gắn với cánh quạt hoặc roto."
+   },
+   "kichThuoc": 8123
+  }
+ }
+}
