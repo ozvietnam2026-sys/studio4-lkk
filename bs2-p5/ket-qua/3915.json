@@ -1,0 +1,90 @@
+{
+  "nhom": "3915",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "391510",
+      "fact": "pheLieuPheThaiVaManhVunTuPolymeEtylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391510",
+      "trich": "391510 Ethylene polymers; waste, parings and scrap"
+    },
+    {
+      "hs6": "391520",
+      "fact": "pheLieuPheThaiVaManhVunTuPolymeStyren",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391520",
+      "trich": "391520 Styrene polymers; waste, parings and scrap"
+    },
+    {
+      "hs6": "391530",
+      "fact": "pheLieuPheThaiVaManhVunTuPolymeVinylClorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391530",
+      "trich": "391530 Vinyl chloride polymers; waste, parings and scrap"
+    },
+    {
+      "hs6": "391590",
+      "fact": "pheLieuPheThaiVaManhVunTuPolymeEtylenStyrenHoacVinylClorua",
+      "op": "=",
+      "value": false,
+      "donVi": null,
+      "nguon": "wco.391590",
+      "trich": "391590 Plastics n.e.c. in heading no. 3915; waste, parings and scrap"
+    },
+    {
+      "hs6": "391590",
+      "fact": "tuPolyEtyleneTerephthalate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39159010",
+      "trich": "39159010 - - Từ poly(etylene terephthalate)"
+    },
+    {
+      "hs6": "391590",
+      "fact": "tuPolypropylene",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39159020",
+      "trich": "39159020 - - Từ polypropylene"
+    },
+    {
+      "hs6": "391590",
+      "fact": "tuPolycarbonate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39159030",
+      "trich": "39159030 - - Từ polycarbonate"
+    },
+    {
+      "hs6": "391590",
+      "fact": "tuCacPolyvinylAcetal",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39159040",
+      "trich": "39159040 - - Từ các polyvinyl Acetal"
+    },
+    {
+      "hs6": "391590",
+      "fact": "tuNhuaPhenolicNhuaAminoProteinDaLamCungHoacDanXuatHoaHocCuaCaoSuTuNhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39159050",
+      "trich": "39159050 - - Từ các nhựa phenolic; từ các nhựa amino; từ các protein đã được làm cứng; từ các dẫn xuất hóa học của cao su tự nhiên"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,185 @@
+{
+  "nhom": "8428",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là máy lựa chọn, sàng, rửa đất, đá, quặng hoặc các chất khoáng rắn khác không?",
+      "neuCo": "8474",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(b) Các máy lựa chọn, sàng, rửa đất, đá, quặng hoặc các chất khoáng rắn khác (nhóm 84.74)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là cầu di chuyển hành khách không?",
+      "neuCo": "8479",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(c) Cầu di chuyển hành khách (nhóm 84.79)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy móc và thiết bị chỉ dùng hoặc chủ yếu dùng cho nâng hạ, giữ, xếp hoặc dỡ các khối, tấm, thiết bị bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt không?",
+      "neuCo": "8486",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(d) Máy móc và thiết bị chỉ dùng hoặc chủ yếu dùng cho nâng hạ, giữ, xếp hoặc dỡ các khối, tấm, thiết bị bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt (nhóm 84.86)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là bàn quay thuộc nhóm 86.08 không?",
+      "neuCo": "8608",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(e) Bàn quay thuộc nhóm 86.08."
+    },
+    {
+      "hoi": "Hàng hóa có phải là xe (thiết bị) tự đổ không?",
+      "neuCo": "8704",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(f) Xe (thiết bị) tự đổ (nhóm 87.04)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy nạp nhiên liệu cơ khí, các ghi lò cơ khí và các thiết bị tương tự không?",
+      "neuCo": "8416",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "Cần chú ý rằng các máy nạp nhiên liệu cơ khí, các ghi lò cơ khí và các thiết bị tương tự bị loại trừ khỏi nhóm này (nhóm 84.16)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là bộ phận của các máy móc hoặc thiết bị thuộc nhóm 84.28 không?",
+      "neuCo": "8431",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "các bộ phận của các máy móc hoặc thiết bị thuộc nhóm này được xếp trong nhóm 84.31."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "842810",
+      "fact": "laThangMayHoacToiNangKieuGauNang",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842810",
+      "trich": "842810 Lifts and skip hoists"
+    },
+    {
+      "hs6": "842820",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongBangKhiNen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842820",
+      "trich": "842820 Elevators and conveyors; pneumatic"
+    },
+    {
+      "hs6": "842831",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongLienTucChoHangHoaVaVatLieuThietKeChuyenSuDungDuoiLongDatTruLoaiKhiNen842820",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842831",
+      "trich": "842831 Elevators and conveyors; continuous-action, for goods and materials, specially designed for underground use, n.e.c. in item no. 8428.20"
+    },
+    {
+      "hs6": "842831",
+      "fact": "thietKeChuyenSuDungDuoiLongDat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84283100",
+      "trich": "84283100 - - Thiết kế chuyên sử dụng dưới lòng đất "
+    },
+    {
+      "hs6": "842832",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongLienTucChoHangHoaHoacVatLieuKieuGauTru842820Va842831",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842832",
+      "trich": "842832 Elevators and conveyors; continuous-action, for goods or materials, bucket type, n.e.c. in item no. 8428.20 or 8428.31"
+    },
+    {
+      "hs6": "842833",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongLienTucChoHangHoaHoacVatLieuKieuDaiTru842820Va842831",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842833",
+      "trich": "842833 Elevators and conveyors; continuous-action, for goods or materials, belt type, n.e.c. in item no. 8428.20 or 8428.31"
+    },
+    {
+      "hs6": "842839",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongLienTucChoHangHoaHoacVatLieuKhacTru842820Va842831Va842832Va842833",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842839",
+      "trich": "842839 Elevators and conveyors; continuous-action, for goods or materials, n.e.c. in item no. 8428.20, 8428.31, 8428.32 or 8428.33"
+    },
+    {
+      "hs6": "842840",
+      "fact": "laThangCuonHoacBangTaiTuDongDungChoNguoiDiBo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842840",
+      "trich": "842840 Escalators and moving walkways"
+    },
+    {
+      "hs6": "842840",
+      "fact": "laThangCuonVaBangTaiTuDongDungChoNguoiDiBoTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84284000",
+      "trich": "84284000 - Thang cuốn và băng tải tự động dùng cho người đi bộ"
+    },
+    {
+      "hs6": "842860",
+      "fact": "laThungCapTreoGheTreoCoCauKeoNguoiTruotTuyetHoacCoCauKeoDungChoDuongSatLeoNui",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842860",
+      "trich": "842860 Teleferics, chair-lifts, ski-draglines, traction mechanisms for funiculars"
+    },
+    {
+      "hs6": "842860",
+      "fact": "laThungCapTreoGheTreoCoCauKeoNguoiTruotTuyetLenCaoHoacCoCauKeoDungChoDuongSatLeoNuiTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84286000",
+      "trich": "84286000 - Thùng cáp treo, ghế treo, cơ cấu kéo người trượt tuyết lên cao dùng trong môn trượt tuyết; cơ cấu kéo dùng cho đường sắt leo núi"
+    },
+    {
+      "hs6": "842870",
+      "fact": "laRoBotCongNghiep",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842870",
+      "trich": "842870 Industrial robots"
+    },
+    {
+      "hs6": "842870",
+      "fact": "laRoBotCongNghiepTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84287000",
+      "trich": "84287000 - Rô bốt công nghiệp"
+    },
+    {
+      "hs6": "842890",
+      "fact": "laMayNangXepDoBocDoHangKhacChuaChiTietONoiKhacTrongNhom8425Den8428",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842890",
+      "trich": "842890 Lifting, handling, loading or unloading machinery; n.e.c. in heading no. 8425, 8426, 8427 or 8428"
+    }
+  ],
+  "khongTimThay": []
+}

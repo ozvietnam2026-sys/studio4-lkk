@@ -1,0 +1,87 @@
+{
+  "nhom": "8404",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Van vòi các loại (ví dụ van điều khiển dòng dùng cho nồi hơi hoặc thiết bị phụ trợ nồi hơi) khi trình bày riêng rẽ",
+      "sangNhom": "8481",
+      "nguon": "phan84.phan",
+      "trich": "Những nguyên tắc trên không áp dụng với các bộ phận mà chính bản thân chúng đã tạo thành\nmột sản phẩm được xếp vào một nhóm của Phần này (trừ các nhóm 84.87 và 85.48); những bộ\nphận này trong mọi trường hợp sẽ phải xếp vào đúng nhóm hàng phù hợp với chúng ngay cả\nkhi chúng được thiết kế đặc biệt để sử dụng như là bộ phận của một loại máy cụ thể. Nguyên\ntắc này áp dụng với:\n(1) Bơm và máy nén (nhóm 84.13 và 84.14).\n(2) Máy và thiết bị dùng để lọc, v.v..., thuộc nhóm 84.21.\n(3) Máy nâng và máy xếp hàng (thuộc các nhóm 84.25, 84.26, 84.28 hoặc 84.86).\n(4) Van vòi các loại…. (nhóm 84.81)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là van vòi các loại (thuộc nhóm 84.81) trình bày riêng rẽ?",
+      "neuCo": "8481",
+      "neuKhong": "8404",
+      "nguon": "phan84.phan",
+      "trich": "Những nguyên tắc trên không áp dụng với các bộ phận mà chính bản thân chúng đã tạo thành\nmột sản phẩm được xếp vào một nhóm của Phần này (trừ các nhóm 84.87 và 85.48); những bộ\nphận này trong mọi trường hợp sẽ phải xếp vào đúng nhóm hàng phù hợp với chúng ngay cả\nkhi chúng được thiết kế đặc biệt để sử dụng như là bộ phận của một loại máy cụ thể. Nguyên\ntắc này áp dụng với:\n(1) Bơm và máy nén (nhóm 84.13 và 84.14).\n(2) Máy và thiết bị dùng để lọc, v.v..., thuộc nhóm 84.21.\n(3) Máy nâng và máy xếp hàng (thuộc các nhóm 84.25, 84.26, 84.28 hoặc 84.86).\n(4) Van vòi các loại…. (nhóm 84.81)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "840410",
+      "fact": "laThietBiPhuTroDungChoNoiHoiThuocNhom8402Hoac8403",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840410",
+      "trich": "840410 Boilers; auxiliary plant, for use with boilers of heading no. 8402 or 8403 (e.g. economisers, super-heaters, soot removers, gas recoverers)"
+    },
+    {
+      "hs6": "840410",
+      "fact": "laBoTietKiemNhienLieuDunNongSoBoNuocCapChoNoiHoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8404.nhom",
+      "trich": "(1) Bộ tiết kiệm nhiên liệu dùng cho việc đun nóng sơ bộ nước cấp cho nồi hơi bằng cách tận dụng nhiệt thừa của khí thải hoặc, trong một số loại từ hơi nước thoát ra."
+    },
+    {
+      "hs6": "840410",
+      "fact": "laThietBiLoaiBoMuoiMayThoiMuoiDungChoNoiHoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8404.nhom",
+      "trich": "(9) Thiết bị loại bỏ muội (máy thổi muội), loại tự động hoặc không, được dùng để cạo rửa muội bám hoặc các phần lắc đọng tương tự từ các bộ phận hình ống của nồi hơi (ống nước hoặc ống khói, bộ phận quá nhiệt, bộ tiết kiệm nhiệt,…) bằng cách sử dụng một dòng hơi nước hoặc không khí nén."
+    },
+    {
+      "hs6": "840420",
+      "fact": "laThietBiNgungTuDungChoToMayDongLucHoiNuocHoacHoiKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840420",
+      "trich": "840420 Boilers; condensers, for steam or other vapour power units"
+    },
+    {
+      "hs6": "840420",
+      "fact": "laThietBiNgungTuLamGiamApSuatVaLamLanhNgungTuHoiNuocThoatRaKhoiMoTo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8404.nhom",
+      "trich": "Chúng bao gồm nhiều loại thiết bị ngưng tụ, có vai trò làm giảm áp suất của hơi nước khi thoát ra khỏi mô tơ, làm tăng công suất của nó bằng cách làm lạnh và ngưng tụ hơi nước thoát ra, qua đó làm tăng hiệu suất của động cơ."
+    },
+    {
+      "hs6": "840490",
+      "fact": "laBoPhanCuaThietBiPhuTroNoiHoiHoacBoPhanCuaThietBiNgungTuThuocNhom8404",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840490",
+      "trich": "840490 Boilers; parts of auxiliary plant, for use with boilers of heading no. 8402 and 8403 and parts of condensers for steam or other vapour power units"
+    },
+    {
+      "hs6": "840490",
+      "fact": "laBoPhanChuyenDungCuaMayVaThietBiThuocNhom8404",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8404.nhom",
+      "trich": "BỘ PHẬN Theo những quy tắc chung về phân loại các bộ phận (xem Chú giải tổng quát phần XVI), nhóm này cũng bao gồm bộ phận của các loại máy và thiết bị nêu trên."
+    }
+  ],
+  "khongTimThay": []
+}

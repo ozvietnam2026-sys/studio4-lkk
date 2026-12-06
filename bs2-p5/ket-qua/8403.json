@@ -1,0 +1,79 @@
+{
+  "nhom": "8403",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các loại ống dẫn bằng sắt hoặc thép nối nồi hơi với bộ tản nhiệt và phụ tùng của chúng (thuộc các nhóm 73.03 đến 73.07)",
+      "sangNhom": "7303",
+      "nguon": "nhom8403.nhom",
+      "trich": "(a) Các loại ống dẫn nối nồi hơi với bộ tản nhiệt và phụ tùng của chúng (thường ở các nhóm 73.03 đến 73.07)."
+    },
+    {
+      "dieuKien": "Bình hoặc khoang chứa giãn nở bằng sắt hoặc thép có dung tích trên 300 lít, chưa lắp thiết bị cơ khí hoặc nhiệt",
+      "sangNhom": "7309",
+      "nguon": "nhom8403.nhom",
+      "trich": "(b) Bình hoặc khoang chứa giãn nở (nhóm 73.09 và 73.10 hoặc 84.79)."
+    },
+    {
+      "dieuKien": "Bình hoặc khoang chứa giãn nở bằng sắt hoặc thép có dung tích không quá 300 lít, chưa lắp thiết bị cơ khí hoặc nhiệt",
+      "sangNhom": "7310",
+      "nguon": "nhom8403.nhom",
+      "trich": "(b) Bình hoặc khoang chứa giãn nở (nhóm 73.09 và 73.10 hoặc 84.79)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là các loại ống dẫn nối nồi hơi với bộ tản nhiệt và phụ tùng ống dẫn của chúng (thuộc các nhóm 73.03 đến 73.07)?",
+      "neuCo": "7303",
+      "neuKhong": "8403",
+      "nguon": "nhom8403.nhom",
+      "trich": "(a) Các loại ống dẫn nối nồi hơi với bộ tản nhiệt và phụ tùng của chúng (thường ở các nhóm 73.03 đến 73.07)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là bình hoặc khoang chứa giãn nở bằng sắt hoặc thép thuộc nhóm 73.09 hoặc 73.10?",
+      "neuCo": "7309",
+      "neuKhong": "8403",
+      "nguon": "nhom8403.nhom",
+      "trich": "(b) Bình hoặc khoang chứa giãn nở (nhóm 73.09 và 73.10 hoặc 84.79)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "840310",
+      "fact": "laNoiHoiDunSuoiTrungTamTruNhungLoaiThuocNhom8402",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840310",
+      "trich": "840310 Boilers; central heating boilers (excluding those of heading no. 8402)"
+    },
+    {
+      "hs6": "840310",
+      "fact": "laNoiHoiNuocTrungTamSuoiAmBangSuTuanHoanCuaNuocHoacHoatDongBangDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8403.nhom",
+      "trich": "Nhóm này bao gồm các loại nồi hơi nước trung tâm đủ mọi kích cỡ (trừ các loại bếp có nồi hơi phụ của nhóm 73.21) dùng với bất kỳ loại nhiên liệu nào, (ví dụ: gỗ, than đá, than cốc, khí ga, dầu nhiên liệu, .v.v..) được dùng để sưởi ấm nhà ở, căn hộ, nhà máy, xưởng sản xuất, nhà kính v.v.. bằng sự tuần hoàn của nước; nhóm này cũng bao gồm nồi hơi nước sưởi trung tâm hoạt động bằng điện."
+    },
+    {
+      "hs6": "840390",
+      "fact": "laBoPhanCuaNoiHoiDunSuoiTrungTamThuocNhom8403",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840390",
+      "trich": "840390 Boilers; parts of central heating boilers (excluding those of heading no. 8402)"
+    },
+    {
+      "hs6": "840390",
+      "fact": "laBoPhanCuaNoiHoiNuocSuoiTrungTamNhuVoDayDaiNapDay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8403.nhom",
+      "trich": "BỘ PHẬN Theo những quy tắc chung về phân loại các bộ phận (xem Chú giải Khái quát của phần XVI), nhóm này bao gồm các bộ phận của nồi hơi nước sưởi trung tâm như vỏ, đáy, đai, nắp đậy..."
+    }
+  ],
+  "khongTimThay": []
+}

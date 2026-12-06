@@ -1,0 +1,157 @@
+{
+  "nhom": "3921",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các sản phẩm gồm giấy hoặc bìa giấy được bao phủ bởi một tấm bảo vệ mỏng bằng plastics ở cả hai mặt mà vẫn giữ được những đặc trưng cơ bản của giấy hoặc bìa giấy",
+      "sangNhom": "4811",
+      "nguon": "ch39.chuong",
+      "trich": "Các sản phẩm gồm giấy hoặc bìa giấy được bao phủ bởi một tấm bảo vệ mỏng bằng plastics ở cả hai mặt bị loại trừ khỏi Chương này với điều kiện chúng vẫn giữ được những đặc trưng cơ bản của giấy hoặc bìa giấy (thường thuộc nhóm 48.11).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich khớp nguyên văn đoạn (b) mục kết hợp plastic với vật liệu trừ vật liệu dệt loại trừ giấy/bìa giấy phủ plastic hai mặt còn đặc trưng giấy sang 48.11, chưa có trong daCo.loaiTru (lưu ý ch39.chuong còn loại trừ tấm xốp kết hợp vải dệt hai mặt sang 56.02/56.03/59.03 và tấm cắt hình khác chữ nhật sang 39.22–39.26)."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Sản phẩm có phải là tấm phủ tường hoặc phủ trần bằng plastic tuân theo Chú giải 9 của Chương 39 (ở dạng cuộn, chiều rộng từ 45 cm trở lên, thích hợp cho trang trí tường hoặc trần, gồm plastic gắn cố định trên lớp nền bằng vật liệu bất kỳ trừ giấy, lớp plastic trên bề mặt được sơn giả vân, rập nổi, tạo màu, in mẫu thiết kế hoặc trang trí cách khác) không?",
+      "neuCo": "3918",
+      "neuKhong": "3921",
+      "nguon": "ch39.chuong",
+      "trich": "Các tấm phủ tường hoặc trần tuân theo Chú giải 9 thuộc Chương này thì được phân loại trong nhóm 39.18.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich khớp nguyên văn câu phân loại tấm phủ tường/trần sang 39.18, phần mở ngoặc trong hoi lấy chuẩn xác từ Chú giải 9 Chương 39 và chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Sản phẩm gồm giấy hoặc bìa giấy được bao phủ bởi một tấm bảo vệ mỏng bằng plastics ở cả hai mặt có vẫn giữ được những đặc trưng cơ bản của giấy hoặc bìa giấy không?",
+      "neuCo": "4811",
+      "neuKhong": "3921",
+      "nguon": "ch39.chuong",
+      "trich": "Các sản phẩm gồm giấy hoặc bìa giấy được bao phủ bởi một tấm bảo vệ mỏng bằng plastics ở cả hai mặt bị loại trừ khỏi Chương này với điều kiện chúng vẫn giữ được những đặc trưng cơ bản của giấy hoặc bìa giấy (thường thuộc nhóm 48.11).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich khớp nguyên văn quy tắc phân định giữa 48.11 và tấm kết hợp plastic/giấy thuộc 39.21, câu hỏi nhị phân chính xác và chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Sản phẩm có phải là các loại tấm phủ tường thuộc nhóm 48.14 không?",
+      "neuCo": "4814",
+      "neuKhong": "3921",
+      "nguon": "ch39.chuong",
+      "trich": "(o) Các loại tấm phủ tường thuộc nhóm 48.14;",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu ch39.chuong: trich khớp nguyên văn Chú giải 2(o) Chương 39, tách tấm phủ tường bằng giấy thuộc 48.14 ra khỏi 39.21 và chưa có trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "392111",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuPolymeStyren",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392111",
+      "trich": "392111 Plastics; plates, sheets, film, foil and strip, of polymers of styrene, cellular",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.392111: trich khớp nguyên văn, đúng phân nhóm 392111 trong dong8, fact/op/value (= true) khớp đầy đủ dạng tấm/phiến/màng/lá/dải loại xốp từ polyme styren."
+      }
+    },
+    {
+      "hs6": "392112",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuPolymeVinylClorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392112",
+      "trich": "392112 Plastics; plates, sheets, film, foil and strip, of polymers of vinyl chloride, cellular",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.392112: trich khớp nguyên văn, đúng phân nhóm 392112 trong dong8, fact/op/value (= true) phản ánh đúng loại xốp từ polyme vinyl clorua."
+      }
+    },
+    {
+      "hs6": "392112",
+      "fact": "tuCacPolymeTuVinylClorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39211200",
+      "trich": "39211200 - - Từ các polyme từ vinyl clorua",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu tax.39211200: trich khớp nguyên văn dòng biểu thuế thuộc phân nhóm 392112 trong dong8, khác nguồn và nội dung trích so với wco.392112, fact/op/value chính xác."
+      }
+    },
+    {
+      "hs6": "392113",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuPolyuretan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392113",
+      "trich": "392113 Plastics; plates, sheets, film, foil and strip, of polyurethanes, cellular",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.392113: trich khớp nguyên văn, đúng phân nhóm 392113 trong dong8, fact/op/value (= true) phản ánh đúng loại xốp từ polyuretan."
+      }
+    },
+    {
+      "hs6": "392114",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuXenluloTaiSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392114",
+      "trich": "392114 Plastics; plates, sheets, film, foil and strip, of regenerated cellulose, cellular",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.392114: trich khớp nguyên văn, đúng phân nhóm 392114 trong dong8, fact/op/value (= true) khớp đúng loại xốp từ xenlulo tái sinh."
+      }
+    },
+    {
+      "hs6": "392119",
+      "fact": "laTamPhienMangLaHoacDaiLoaiXopTuPlasticKhacNgoaiStyrenVinylCloruaPolyuretanVaXenluloTaiSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.392119",
+      "trich": "392119 Plastics; plates, sheets, film, foil and strip, of plastics n.e.c. in heading no. 3921, cellular",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.392119: trich khớp nguyên văn phân nhóm phần dư loại xốp 392119 trong dong8; tên fact cụ thể hóa chính xác phạm vi ngoài 4 polyme đã chi tiết ở 3921.11–3921.14."
+      }
+    },
+    {
+      "hs6": "392190",
+      "fact": "laSanPhamPlasticLoaiXop",
+      "op": "=",
+      "value": false,
+      "donVi": null,
+      "nguon": "wco.392190",
+      "trich": "392190 Plastics; plates, sheets, film, foil and strip, other than cellular",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-hydrogen",
+        "ketLuan": "GIU",
+        "lyDo": "Đối chiếu wco.392190: trich khớp nguyên văn mô tả phân nhóm không xốp 392190 trong dong8; fact/op/value (= false) mã hóa chính xác điều kiện 'other than cellular'."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

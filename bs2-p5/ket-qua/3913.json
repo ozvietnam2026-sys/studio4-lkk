@@ -1,0 +1,113 @@
+{
+  "nhom": "3913",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch",
+      "sangNhom": "3208",
+      "nguon": "ch39.chuong",
+      "trich": "(e) Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08);"
+    },
+    {
+      "dieuKien": "Các nhựa trao đổi ion làm từ các polymer thuộc các nhóm từ 39.01 đến 39.13",
+      "sangNhom": "3914",
+      "nguon": "ch39.chuong",
+      "trich": "Nhóm 39.14 bao gồm các nhựa trao đổi ion làm từ các polymer thuộc các nhóm từ 39.01 đến 39.13."
+    },
+    {
+      "dieuKien": "Các chế phẩm được chế tạo đặc biệt để sử dụng như các chất dính bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 chứa các chất phụ gia thêm vào khác không thuộc Chương 39 (ví dụ các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính có trọng lượng tịnh không quá 1 kg",
+      "sangNhom": "3506",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Dung dịch (trừ dung dịch keo) gồm sản phẩm thuộc nhóm 39.13 hòa tan trong dung môi hữu cơ dễ bay hơi có trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch không?",
+      "neuCo": "3208",
+      "neuKhong": "3913",
+      "nguon": "ch39.chuong",
+      "trich": "(e) Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08);"
+    },
+    {
+      "hoi": "Sản phẩm có phải là nhựa trao đổi ion làm từ các polymer thuộc các nhóm từ 39.01 đến 39.13 không?",
+      "neuCo": "3914",
+      "neuKhong": "3913",
+      "nguon": "ch39.chuong",
+      "trich": "Nhóm 39.14 bao gồm các nhựa trao đổi ion làm từ các polymer thuộc các nhóm từ 39.01 đến 39.13."
+    },
+    {
+      "hoi": "Sản phẩm thuộc nhóm 39.13 có được đóng gói để bán lẻ như chất keo hoặc chất dính với trọng lượng tịnh không quá 1 kg (hoặc được chế tạo đặc biệt để dùng như chất dính có chứa chất phụ gia ngoài Chương 39 như sáp) không?",
+      "neuCo": "3506",
+      "neuKhong": "3913",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "391310",
+      "fact": "laAxitAlginicMuoiHoacEsteCuaNoODangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391310",
+      "trich": "391310 Polymers, natural; alginic acid, its salts and esters, in primary forms"
+    },
+    {
+      "hs6": "391310",
+      "fact": "laAxitAlginicCacMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.39131000",
+      "trich": "39131000 - Axit alginic, các muối và este của nó"
+    },
+    {
+      "hs6": "391390",
+      "fact": "laAxitAlginicMuoiHoacEsteCuaNoODangNguyenSinh",
+      "op": "=",
+      "value": false,
+      "donVi": null,
+      "nguon": "wco.391390",
+      "trich": "391390 Polymers, natural and modified natural; in primary forms (excluding alginic acid, its salts and esters)"
+    },
+    {
+      "hs6": "391390",
+      "fact": "laProteinDaDuocXuLyHoaHocDeLamCung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3913.nhom",
+      "trich": "Nhóm này chỉ bao gồm các protein đã được xử lý về hóa học để làm cứng chúng."
+    },
+    {
+      "hs6": "391390",
+      "fact": "laChatDanXuatHoaHocCuaCaoSuTuNhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3913.nhom",
+      "trich": "(3) Các chất dẫn xuất hóa học của cao su tự nhiên"
+    },
+    {
+      "hs6": "391390",
+      "fact": "laDextranGlycogenChitinHoacPlasticSanXuatTuLignin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3913.nhom",
+      "trich": "(4) Dextran, glycogen (“tinh bột động vật”) và chitin và các plastic được sản xuất từ lignin"
+    },
+    {
+      "hs6": "391390",
+      "fact": "laAmylopectinHoacAmyloseDaDuocTachThuDuocNhoPhanDoanTinhBot",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3913.nhom",
+      "trich": "Nhóm này cũng bao gồm amylopectin đã được tách và amylose đã được tách thu được nhờ phân đoạn tinh bột."
+    }
+  ],
+  "khongTimThay": []
+}

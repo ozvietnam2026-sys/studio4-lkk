@@ -1,0 +1,149 @@
+{
+  "nhom": "3912",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Sợi lưu hóa ở dạng que, ống, phiến, tấm hoặc dải (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21)",
+      "sangNhom": "3916",
+      "nguon": "nhom3912.nhom",
+      "trich": "Sợi lưu hóa, được điều chế bằng quá trình xử lý giấy hoặc các tấm bột giấy cellulose bằng kẽm clorua, nó thường ở dạng que, ống, phiến, tấm hoặc dải và do đó cũng bị loại trừ (thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21)."
+    },
+    {
+      "dieuKien": "Các acetate xenlulo tồn tại ở dạng tấm, màng, que, ống (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21)",
+      "sangNhom": "3920",
+      "nguon": "nhom3912.nhom",
+      "trich": "Các acetate xenlulo tồn tại ở dạng tấm, màng, que, ống... bị loại trừ (thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21)."
+    },
+    {
+      "dieuKien": "Celluloid (nitrate cellulose đã hóa dẻo bằng long não) ở dạng tấm, màng, que, ống hoặc các dạng bị ép, đùn khác (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21)",
+      "sangNhom": "3920",
+      "nguon": "nhom3912.nhom",
+      "trich": "Celluloid thường là các dạng tấm, màng, que hoặc ống, hoặc các dạng bị ép, đùn khác, và khi đó bị loại trừ khỏi nhóm này (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21); nó không phù hợp cho đúc phun ép và do đó không được xem như bột đúc khuôn."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Acetate xenlulo ở dạng tấm, màng, que, ống (thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21) hay ở dạng nguyên sinh (bột, hạt nhỏ, hòa tan)?",
+      "neuCo": "3920",
+      "neuKhong": "3912",
+      "nguon": "nhom3912.nhom",
+      "trich": "Các acetate xenlulo tồn tại ở dạng tấm, màng, que, ống... bị loại trừ (thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21)."
+    },
+    {
+      "hoi": "Celluloid (nitrate cellulose hóa dẻo bằng long não) đang ở dạng tấm, màng, que, ống hoặc dạng bị ép, đùn khác?",
+      "neuCo": "3920",
+      "neuKhong": "3912",
+      "nguon": "nhom3912.nhom",
+      "trich": "Celluloid thường là các dạng tấm, màng, que hoặc ống, hoặc các dạng bị ép, đùn khác, và khi đó bị loại trừ khỏi nhóm này (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21); nó không phù hợp cho đúc phun ép và do đó không được xem như bột đúc khuôn."
+    },
+    {
+      "hoi": "Ete cellulose (như carboxymethyl cellulose) đã được chế tạo đặc biệt thành chất dính có thêm phụ gia ngoài Chương 39 hoặc đóng gói bán lẻ làm keo/chất dính có trọng lượng tịnh không quá 1 kg?",
+      "neuCo": "3506",
+      "neuKhong": "3912",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "391211",
+      "fact": "laAxetatXenluloChuaHoaDeoDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391211",
+      "trich": "391211 Cellulose acetates; non-plasticised, in primary forms"
+    },
+    {
+      "hs6": "391211",
+      "fact": "trangThaiHoaDeoCuaAxetatXenlulo",
+      "op": "=",
+      "value": "chưa hóa dẻo",
+      "donVi": null,
+      "nguon": "tax.39121100",
+      "trich": "39121100 - - Chưa hóa dẻo"
+    },
+    {
+      "hs6": "391212",
+      "fact": "laAxetatXenluloDaHoaDeoDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391212",
+      "trich": "391212 Cellulose acetates; plasticised, in primary forms"
+    },
+    {
+      "hs6": "391212",
+      "fact": "trangThaiHoaDeoCuaAxetatXenlulo",
+      "op": "=",
+      "value": "đã hóa dẻo",
+      "donVi": null,
+      "nguon": "tax.39121200",
+      "trich": "39121200 - - Đã hóa dẻo"
+    },
+    {
+      "hs6": "391220",
+      "fact": "laNitratXenluloKeCaCollodionDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391220",
+      "trich": "391220 Cellulose nitrates (including collodions); in primary forms"
+    },
+    {
+      "hs6": "391220",
+      "fact": "laCollodionDungDichNitrocelluloseTrongHonHopDietylEteVaEtanol",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3912.nhom",
+      "trich": "Các dung dịch chứa nitrocellulose trong hỗn hợp ete (dietyl ete) và rượu (etanol) là các collodion mà chúng cũng được bao gồm ở đây."
+    },
+    {
+      "hs6": "391231",
+      "fact": "laEteXenluloCarboxymethylcelluloseVaCacMuoiCuaNoDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391231",
+      "trich": "391231 Cellulose ethers; carboxymethylcellulose and its salts, in primary forms"
+    },
+    {
+      "hs6": "391231",
+      "fact": "loaiEteXenlulo",
+      "op": "=",
+      "value": "carboxymethylcellulose và các muối của nó",
+      "donVi": null,
+      "nguon": "tax.39123100",
+      "trich": "39123100 - - Carboxymethylcellulose và các muối của nó"
+    },
+    {
+      "hs6": "391239",
+      "fact": "laEteXenluloKhacNgoaiCarboxymethylcelluloseVaCacMuoiCuaNoDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391239",
+      "trich": "391239 Cellulose ethers; (other than carboxymethylcellulose and its salts), in primary forms"
+    },
+    {
+      "hs6": "391290",
+      "fact": "laXenluloHoacDanXuatHoaHocKhacCuaXenluloChuaChiTietONoiKhacDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391290",
+      "trich": "391290 Cellulose and its chemical derivatives; n.e.c. in item no. 3912, in primary forms"
+    },
+    {
+      "hs6": "391290",
+      "fact": "laEsteCelluloseKhacNhuCelluloseAcetateButyrateHoacCellulosePropionate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3912.nhom",
+      "trich": "(3) Cellulose acetate butyrate và cellulose propionate. Đây là các este cellulose tạo thành các plastic có đặc tính chung giống nhau như các chất tạo ra bởi cellulose acetate."
+    }
+  ],
+  "khongTimThay": []
+}

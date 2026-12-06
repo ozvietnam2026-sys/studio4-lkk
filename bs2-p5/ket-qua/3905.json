@@ -1,0 +1,140 @@
+{
+  "nhom": "3905",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Copolyme vinyl chloride-vinyl acetate có đơn vị monome vinyl chloride (cùng các comonome thuộc nhóm 39.04) chiếm tỷ trọng cao hơn đơn vị comonome của nhóm 39.05",
+      "sangNhom": "3904",
+      "nguon": "ch39.chuong",
+      "trich": "Như vậy, ví dụ, một copolyme vinyl chloride-vinyl acetate chứa 55% đơn vị monome vinyl chloride thuộc nhóm 39.04, nhưng một copolyme chứa 55% đơn vị monome vinyl acetate thì thuộc nhóm 39.05."
+    },
+    {
+      "dieuKien": "Dung dịch (trừ các dung dịch keo) gồm các sản phẩm thuộc nhóm 39.05 hòa tan trong dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch",
+      "sangNhom": "3208",
+      "nguon": "ch39.chuong",
+      "trich": "(e) Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08);"
+    },
+    {
+      "dieuKien": "Chế phẩm được chế tạo đặc biệt để sử dụng như chất dính có chứa phụ gia ngoài Chương 39 (ví dụ sáp) hoặc sản phẩm thuộc nhóm 39.05 đóng gói để bán lẻ như chất keo hoặc chất dính có trọng lượng tịnh không quá 1 kg",
+      "sangNhom": "3506",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Trong copolyme vinyl chloride-vinyl acetate, đơn vị monome vinyl acetate (hoặc tổng các đơn vị comonome thuộc nhóm 39.05) chiếm tỷ trọng cao hơn đơn vị monome vinyl chloride (thuộc nhóm 39.04)?",
+      "neuCo": "3905",
+      "neuKhong": "3904",
+      "nguon": "ch39.chuong",
+      "trich": "Như vậy, ví dụ, một copolyme vinyl chloride-vinyl acetate chứa 55% đơn vị monome vinyl chloride thuộc nhóm 39.04, nhưng một copolyme chứa 55% đơn vị monome vinyl acetate thì thuộc nhóm 39.05."
+    },
+    {
+      "hoi": "Sản phẩm là dung dịch (trừ dung dịch keo) trong dung môi hữu cơ dễ bay hơi có trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch?",
+      "neuCo": "3208",
+      "neuKhong": "3905",
+      "nguon": "ch39.chuong",
+      "trich": "(e) Các dung dịch (trừ các dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong các nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08);"
+    },
+    {
+      "hoi": "Sản phẩm được đóng gói để bán lẻ như chất keo hoặc chất dính với trọng lượng tịnh không quá 1 kg (hoặc chế tạo đặc biệt làm chất dính có chứa phụ gia ngoài Chương 39 như sáp)?",
+      "neuCo": "3506",
+      "neuKhong": "3905",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "390512",
+      "fact": "laPolyVinylAcetatDangPhanTanTrongMoiTruongNuoc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390512",
+      "trich": "390512 Poly(vinyl acetate); in aqueous dispersion, in primary forms"
+    },
+    {
+      "hs6": "390512",
+      "fact": "hamLuongDonViMonomeVinylAcetatTrongPolyme",
+      "op": ">=",
+      "value": 95,
+      "donVi": "%",
+      "nguon": "ch39.chuong",
+      "trich": "(1) Việc gọi tên một polyme trong 1 phân nhóm với tiếp đầu ngữ “poly” (ví dụ như polyetylen và polyamit -6,6) nghĩa là đơn vị monome cấu thành hoặc các đơn vị monome của polyme đã được gọi tên phải chiếm 95% trở lên tính theo trọng lượng trong tổng thành phần polyme."
+    },
+    {
+      "hs6": "390519",
+      "fact": "laPolyVinylAcetatKhongPhaiDangPhanTanTrongMoiTruongNuoc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390519",
+      "trich": "390519 Poly(vinyl acetate); (other than in aqueous dispersion), in primary forms"
+    },
+    {
+      "hs6": "390519",
+      "fact": "hamLuongDonViMonomeVinylAcetatTrongPolyme",
+      "op": ">=",
+      "value": 95,
+      "donVi": "%",
+      "nguon": "ch39.chuong",
+      "trich": "(1) Việc gọi tên một polyme trong 1 phân nhóm với tiếp đầu ngữ “poly” (ví dụ như polyetylen và polyamit -6,6) nghĩa là đơn vị monome cấu thành hoặc các đơn vị monome của polyme đã được gọi tên phải chiếm 95% trở lên tính theo trọng lượng trong tổng thành phần polyme."
+    },
+    {
+      "hs6": "390521",
+      "fact": "laCopolymeVinylAcetatDangPhanTanTrongMoiTruongNuoc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390521",
+      "trich": "390521 Vinyl acetate copolymers; in aqueous dispersion, in primary forms"
+    },
+    {
+      "hs6": "390529",
+      "fact": "laCopolymeVinylAcetatKhongPhaiDangPhanTanTrongMoiTruongNuoc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390529",
+      "trich": "390529 Vinyl acetate copolymers; (other than in aqueous dispersion), in primary forms"
+    },
+    {
+      "hs6": "390530",
+      "fact": "laPolyVinylAlcoholCoHoacKhongChuaNhomAcetatChuaThuyPhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390530",
+      "trich": "390530 Poly(vinyl alcohol); whether or not containing unhydrolysed acetate groups"
+    },
+    {
+      "hs6": "390530",
+      "fact": "tongHamLuongDonViMonomeVinylAcetatVaVinylAlcohol",
+      "op": ">=",
+      "value": 95,
+      "donVi": "%",
+      "nguon": "ch39.chuong",
+      "trich": "Định nghĩa trên về các polyme có tiếp đầu ngữ \"poly\", khi áp dụng đối với poly(vinyl alcohol), không đòi hỏi là chúng phải chứa từ 95% trở lên tính theo trọng lượng là các đơn vị monome được gọi tên là \"vinyl alcohol”. Tuy nhiên, nó đòi hỏi là các đơn vị monome của vinyl acetate và của vinyl alcohol cộng lại chiếm từ 95% trở lên trọng lượng của polyme."
+    },
+    {
+      "hs6": "390591",
+      "fact": "laCopolymeCuaEsteVinylKhacHoacPolymeVinylKhacThuocNhom3905",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390591",
+      "trich": "390591 Vinyl acetate, vinyl ester polymers, vinyl polymers; n.e.c. in heading no. 3905, in primary forms, copolymers"
+    },
+    {
+      "hs6": "390599",
+      "fact": "laPolymeVinylKhacHoacEsteVinylKhacKhongPhaiCopolymeThuocNhom3905",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390599",
+      "trich": "390599 Vinyl acetate, vinyl ester polymers, vinyl polymers; n.e.c. in heading no. 3905, in primary forms, other than copolymers"
+    }
+  ],
+  "khongTimThay": []
+}
