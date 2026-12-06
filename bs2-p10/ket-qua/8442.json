@@ -1,0 +1,58 @@
+{
+  "nhom": "8442",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là màn lụa phục vụ cho việc in trên màn lụa (có hoặc không được tráng phủ) thuộc nhóm 59.11 không?",
+      "neuCo": "5911",
+      "neuKhong": "8442",
+      "nguon": "nhom8442.nhom",
+      "trich": "(c) Màn lụa phục vụ cho việc in trên màn lụa, có hoặc không được tráng phủ (nhóm 59.11);"
+    },
+    {
+      "hoi": "Hàng hoá có phải là thiết bị đo đạc hoặc kiểm tra thuộc nhóm 90.17 không?",
+      "neuCo": "9017",
+      "neuKhong": "8442",
+      "nguon": "nhom8442.nhom",
+      "trich": "(ij) Các thiết bị đo đạc hoặc kiểm tra (nhóm 90.17 hoặc 90.31)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là thiết bị đo đạc hoặc kiểm tra thuộc nhóm 90.31 không?",
+      "neuCo": "9031",
+      "neuKhong": "8442",
+      "nguon": "nhom8442.nhom",
+      "trich": "(ij) Các thiết bị đo đạc hoặc kiểm tra (nhóm 90.17 hoặc 90.31)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "844230",
+      "fact": "laMayThietBiVaDungCuDungDeChuanBiHoacCheTaoCacBoPhanInTruMayThuocNhom8456Den8465",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844230",
+      "trich": "844230 Machinery, apparatus and equipment (excluding machines of heading no. 8456 to 8465) for preparing or making printing components"
+    },
+    {
+      "hs6": "844240",
+      "fact": "laBoPhanCuaMayThietBiVaDungCuDungDeChuanBiHoacCheTaoCacBoPhanIn",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844240",
+      "trich": "844240 Machinery, apparatus and equipment (excluding machines of heading no. 8456 to 8465) for preparing or making printing components; parts thereof"
+    },
+    {
+      "hs6": "844250",
+      "fact": "laKhuonInOngInVaCacBoPhanInKhacHoacDaInLitoDuocChuanBiChoMucDichIn",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844250",
+      "trich": "844250 Plates, cylinders and other printing components; lithographic stones prepared for printing purposes (for example, planed, grained or polished)"
+    }
+  ],
+  "khongTimThay": []
+}

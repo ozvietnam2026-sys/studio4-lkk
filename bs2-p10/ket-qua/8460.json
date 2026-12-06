@@ -1,0 +1,176 @@
+{
+  "nhom": "8460",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Máy cắt răng, mài răng hoặc máy gia công răng lần cuối",
+      "sangNhom": "8461",
+      "nguon": "nhom8460.nhom",
+      "trich": "Nhóm này bao gồm một số máy gia công tinh bề mặt kim loại, hoặc gốm kim loại nhưng không bao gồm các loại máy cát răng, mài răng hoặc máy gia công răng lần cuối (nhóm 84.61)."
+    },
+    {
+      "dieuKien": "Các bộ phận và phụ tùng (trừ dụng cụ thuộc Chương 82) của các loại máy công cụ của nhóm 84.60",
+      "sangNhom": "8466",
+      "nguon": "nhom8460.nhom",
+      "trich": "các bộ phận và phụ tùng (trừ dụng cụ thuộc Chương 82) của các loại máy công cụ của nhóm này được phân vào nhóm 84.66)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là máy cắt răng, mài răng hoặc máy gia công răng lần cuối không?",
+      "neuCo": "8461",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "Nhóm này bao gồm một số máy gia công tinh bề mặt kim loại, hoặc gốm kim loại nhưng không bao gồm các loại máy cát răng, mài răng hoặc máy gia công răng lần cuối (nhóm 84.61)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là bộ phận và phụ tùng (trừ dụng cụ thuộc Chương 82) của các loại máy công cụ thuộc nhóm 84.60 không?",
+      "neuCo": "8466",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "các bộ phận và phụ tùng (trừ dụng cụ thuộc Chương 82) của các loại máy công cụ của nhóm này được phân vào nhóm 84.66)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là dụng cụ cầm tay, đá mài dạng hình tròn hoạt động bằng tay hoặc chân thuộc nhóm 82.05 không?",
+      "neuCo": "8205",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "(a) Các dụng cụ cầm tay, đá mài dạng hình tròn hoạt động bằng tay hoặc chân (nhóm 82.05)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy phun cát không?",
+      "neuCo": "8424",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "(b) Máy phun cát (nhóm 84.24)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy công cụ để gia công mọi loại vật liệu bằng cách bóc tách vật liệu bằng các quy trình công nghệ tia lade hoặc tia sáng khác hoặc chùm phô-tông, siêu âm, phóng điện, điện hóa, tia điện tử, tia ion hoặc hồ quang plasma, hoặc máy cắt bằng tia nước không?",
+      "neuCo": "8456",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "(c) Máy công cụ để gia công mọi loại vật liệu bằng cách bóc tách vật liệu, bằng các quy trình công nghệ tia lade hoặc tia sáng khác hoặc chùm phô-tông, siêu âm, phóng điện,\n\nđiện hóa, tia điện tử, tia ion hoặc hồ quang plasma; máy cắt bằng tia nước (nhóm 84.56)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là trung tâm gia công, máy kết cấu nguyên khối (một vị trí gia công) hoặc máy gia công chuyển dịch đa vị trí để gia công kim loại không?",
+      "neuCo": "8457",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "(d) Trung tâm gia công, máy kết cấu nguyên khối (một vị trí gia công) và máy gia công chuyển dịch đa vị trí để gia công kim loại (nhóm 84.57)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là dụng cụ cầm tay hoạt động bằng khí nén, thủy lực hoặc gắn động cơ dùng điện hoặc không dùng điện không?",
+      "neuCo": "8467",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "(e) Dụng cụ cầm tay hoạt động bằng khí nén, thủy lực hoặc gắn động cơ dùng điện hoặc không dùng điện (nhóm 84.67)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là thùng quay tròn dùng để đánh bóng bằng cát, đánh sạch gỉ hoặc đánh bóng đồ kim loại không?",
+      "neuCo": "8479",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "(f) Các thùng quay tròn dùng để đánh bóng bằng cát, đánh sạch gỉ hoặc đánh bóng đồ kim loại (nhóm 84.79)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy và thiết bị kiểm tra thuộc nhóm 90.24 không?",
+      "neuCo": "9024",
+      "neuKhong": "8460",
+      "nguon": "nhom8460.nhom",
+      "trich": "(g) Máy và thiết bị kiểm tra (nhóm 90.24)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "846012",
+      "fact": "laMayMaiPhangLoaiDieuKhienSo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846012",
+      "trich": "846012 Machine-tools; flat-surface grinding machines, numerically controlled"
+    },
+    {
+      "hs6": "846019",
+      "fact": "laMayMaiPhangTruLoaiDieuKhienSo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846019",
+      "trich": "846019 Machine-tools; flat-surface grinding machines, other than numerically controlled"
+    },
+    {
+      "hs6": "846022",
+      "fact": "laMayMaiKhongTamLoaiDieuKhienSo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84602200",
+      "trich": "84602200 - - Máy mài không tâm, loại điều khiển số"
+    },
+    {
+      "hs6": "846023",
+      "fact": "laMayMaiTruKhacLoaiDieuKhienSo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84602300",
+      "trich": "84602300 - - Máy mài trụ khác, loại điều khiển số"
+    },
+    {
+      "hs6": "846024",
+      "fact": "laMayMaiTruMayMaiPhangMayMaiTruVaMayMaiKhongTamLoaiDieuKhienSo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846024",
+      "trich": "846024 Machine-tools; grinding machines (excluding flat-surface, cylindrical and centreless), numerically controlled"
+    },
+    {
+      "hs6": "846029",
+      "fact": "laMayMaiTruMayMaiPhangKhongPhaiLoaiDieuKhienSo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846029",
+      "trich": "846029 Machine-tools; grinding machines (excluding flat-surface), other than numerically controlled"
+    },
+    {
+      "hs6": "846031",
+      "fact": "laMayMaiSacDungCuHoacDaoCatLoaiDieuKhienSo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846031",
+      "trich": "846031 Machine-tools; sharpening (tool or cutter grinding) machines, numerically controlled"
+    },
+    {
+      "hs6": "846039",
+      "fact": "laMayMaiSacDungCuHoacDaoCatTruLoaiDieuKhienSo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846039",
+      "trich": "846039 Machine-tools; sharpening (tool or cutter grinding) machines, other than numerically controlled"
+    },
+    {
+      "hs6": "846040",
+      "fact": "laMayMaiKhonHoacMayMaiRa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84604000",
+      "trich": "84604000 - Máy mài khôn hoặc máy mài rà"
+    },
+    {
+      "hs6": "846090",
+      "fact": "laMayCongCuLamSachBaviaMaiDanhBongHoacHoanThienKimLoaiChuaDuocChiTietONoiKhacTrongNhom8460",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846090",
+      "trich": "846090 Machine-tools; for deburring, grinding, polishing or otherwise finishing metal, sintered metal carbides or cermets by means of grinding stones, abrasives or polishing products, n.e.c. in heading no. 8460"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,60 @@
+{
+  "nhom": "8463",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Máy gia công bằng việc biến dạng kim loại (máy tiện ép) thay vì cắt bỏ vật liệu như máy tiện thuộc nhóm 84.58 phải không?",
+      "neuCo": "8463",
+      "neuKhong": "8458",
+      "nguon": "nhom8463.nhom",
+      "trich": "(7) Máy tiện ép. Những máy này khác máy tiện thuộc nhóm 84.58 vì trên thực tế, chúng làm việc bằng việc biến dạng kim loại."
+    },
+    {
+      "hoi": "Hàng hóa có phải là tổ hợp khung cửi sử dụng dây thép đã uốn không?",
+      "neuCo": "8479",
+      "neuKhong": "8463",
+      "nguon": "nhom8463.nhom",
+      "trich": "Tổ hợp khung cửi sử dụng dây thép đã uốn thì không được phân loại vào nhóm này (nhóm 84.79 ...)"
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "846310",
+      "fact": "laMayKeoCacDangThanhOngHinhDayHoacTuongTuKhongCatBoVatLieu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846310",
+      "trich": "846310 Machine-tools; for working metal, sintered metal carbides or cermets, without removing material, draw-benches for bars, tubes, profiles, wire or the like"
+    },
+    {
+      "hs6": "846320",
+      "fact": "laMayCanRenKhongCatBoVatLieu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846320",
+      "trich": "846320 Machine-tools; for working metal, sintered metal carbides or cermets, without removing material, thread rolling machines"
+    },
+    {
+      "hs6": "846330",
+      "fact": "laMayGiaCongDayKhongCatBoVatLieu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846330",
+      "trich": "846330 Machine-tools; machines for working wire, without removing material"
+    },
+    {
+      "hs6": "846390",
+      "fact": "laMayCongCuGiaCongKimLoaiCacbuaKimLoaiThieuKetHoacGomKimLoaiKhongCatBoVatLieuChuaChiTietONoiKhacTrongNhom8463",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846390",
+      "trich": "846390 Machine-tools; for working metal, sintered metal carbides or cermets, without removing material, n.e.c. in heading no. 8463"
+    }
+  ],
+  "khongTimThay": []
+}

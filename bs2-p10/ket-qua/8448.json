@@ -1,0 +1,165 @@
+{
+  "nhom": "8448",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Ống dẫn sợi bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác",
+      "sangNhom": "7116",
+      "nguon": "nhom8448.nhom",
+      "trich": "(8) Ống dẫn sợi (nhưng không phải thủy tinh hoặc gốm, xem các nhóm 70.20 và 69.09, mà cũng không phải bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác, xem nhóm 71.16)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là máy tết hoặc máy xoắn sợi thuộc nhóm 84.45 không?",
+      "neuCo": "8445",
+      "neuKhong": "8448",
+      "nguon": "nhom8448.nhom",
+      "trich": "Nhóm này không bao gồm máy tết hoặc máy xoắn sợi thuộc nhóm 84.45."
+    },
+    {
+      "hoi": "Hàng hoá có phải là go và bộ dây đai của sợi dệt hoặc dây dệt thuộc nhóm 59.11 không?",
+      "neuCo": "5911",
+      "neuKhong": "8448",
+      "nguon": "nhom8448.nhom",
+      "trich": "Nhóm này không bao gồm go và bộ dây đai của sợi dệt hoặc dây dệt (nhóm 59.11)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy bơm được sử dụng trong ép đùn sợi nhân tạo thuộc nhóm 84.13 không?",
+      "neuCo": "8413",
+      "neuKhong": "8448",
+      "nguon": "nhom8448.nhom",
+      "trich": "(a) Máy bơm được sử dụng trong ép đùn sợi nhân tạo (nhóm 84.13)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là bộ lọc được sử dụng trong ép đùn sợi nhân tạo thuộc nhóm 84.21 không?",
+      "neuCo": "8421",
+      "neuKhong": "8448",
+      "nguon": "nhom8448.nhom",
+      "trich": "(b) Bộ lọc được sử dụng trong ép đùn sợi nhân tạo (nhóm 84.21)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là kim thuộc loại được sử dụng trên máy khâu thuộc nhóm 84.52 không?",
+      "neuCo": "8452",
+      "neuKhong": "8448",
+      "nguon": "nhom8448.nhom",
+      "trich": "(c) Kim thuộc loại được sử dụng trên máy khâu (nhóm 84.52)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là phương tiện ghi dùng để điều khiển Jacquard hoặc các máy tương tự thuộc nhóm 85.23 không?",
+      "neuCo": "8523",
+      "neuKhong": "8448",
+      "nguon": "nhom8448.nhom",
+      "trich": "(d) Phương tiện ghi dùng để điều khiển Jacquard hoặc các máy tương tự (nhóm 85.23)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là ống dẫn sợi bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác thuộc nhóm 71.16 không?",
+      "neuCo": "7116",
+      "neuKhong": "8448",
+      "nguon": "nhom8448.nhom",
+      "trich": "(8) Ống dẫn sợi (nhưng không phải thủy tinh hoặc gốm, xem các nhóm 70.20 và 69.09, mà cũng không phải bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác, xem nhóm 71.16)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "844811",
+      "fact": "laMayPhuTroCoCauDobbieVaJacquardMayThuGonSaoChepDucLoHoacLapRapBiaDungCungChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844811",
+      "trich": "844811 Machinery, auxiliary; dobbies and jacquards, card reducing, copying, punching or assembling machines for use therewith"
+    },
+    {
+      "hs6": "844819",
+      "fact": "laMayPhuTroKhacChoMayThuocNhom8444Hoac8445Hoac8446Hoac8447TruPhanNhom844811",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844819",
+      "trich": "844819 Machinery, auxiliary; for machines of heading no. 8444, 8445, 8446 or 8447, n.e.c. in item no. 8448.11"
+    },
+    {
+      "hs6": "844820",
+      "fact": "laBoPhanVaPhuKienCuaMayThuocNhom8444HoacCacMayPhuTroCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84482000",
+      "trich": "84482000 - Bộ phận và phụ kiện của máy thuộc nhóm 84.44 hoặc các máy phụ trợ của chúng"
+    },
+    {
+      "hs6": "844831",
+      "fact": "laKimChaiBoPhanVaPhuKienCuaMayThuocNhom8445HoacMayPhuTroCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84483100",
+      "trich": "84483100 - - Kim chải"
+    },
+    {
+      "hs6": "844832",
+      "fact": "laBoPhanVaPhuKienCuaMayChuanBiXoSoiDetHoacMayPhuTroCuaChungTruKimChai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844832",
+      "trich": "844832 Machines; parts and accessories of machines or auxiliary machinery for preparing textile fibres, other than card clothing"
+    },
+    {
+      "hs6": "844833",
+      "fact": "laCocSoiGangNoiVaKhuyen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84483300",
+      "trich": "84483300 - - Cọc sợi, gàng, nồi và khuyên"
+    },
+    {
+      "hs6": "844839",
+      "fact": "laBoPhanVaPhuKienKhacCuaMayThuocNhom8445HoacMayPhuTroCuaChungChuaChiTietTai84483",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844839",
+      "trich": "844839 Machines; parts and accessories of machines or auxiliary machinery of heading no. 8445, n.e.c. in item no. 8448.3"
+    },
+    {
+      "hs6": "844842",
+      "fact": "laLuocDetGoVaKhungGoCuaMayDet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84484200",
+      "trich": "84484200 - - Lược dệt, go và khung go"
+    },
+    {
+      "hs6": "844849",
+      "fact": "laBoPhanVaPhuKienKhacCuaMayDetHoacMayPhuTroCuaChungChuaChiTietTai84484",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844849",
+      "trich": "844849 Weaving machines (looms); parts including their auxiliary machinery, and accessories thereof n.e.c. in item no. 8448.4"
+    },
+    {
+      "hs6": "844851",
+      "fact": "laPlatinTaoVongKimDetVaCacChiTietTaoVongKhacCuaMayThuocNhom8447HoacMayPhuTro",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844851",
+      "trich": "844851 Machines; parts and accessories of machines of heading no. 8447 or auxiliary machinery, sinkers, needles and other articles used in forming stitches"
+    },
+    {
+      "hs6": "844859",
+      "fact": "laBoPhanVaPhuKienKhacCuaMayThuocNhom8447HoacMayPhuTroTruPlatinTaoVongKimDetVaChiTietTaoVong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844859",
+      "trich": "844859 Machines; parts and accessories of machines or auxiliary machinery of heading no. 8447, other than sinkers, needles and other articles used in forming stitches"
+    }
+  ],
+  "khongTimThay": []
+}

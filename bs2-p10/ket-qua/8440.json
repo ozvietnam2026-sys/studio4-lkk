@@ -1,0 +1,63 @@
+{
+  "nhom": "8440",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối",
+      "sangNhom": "8443",
+      "nguon": "nhom8440.nhom",
+      "trich": "và máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối (nhóm 84.43)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là bàn (thường bằng gỗ) với một thiết bị đinh vít để giữ các sợi chỉ vắt ngang, được sử dụng trong việc khâu sách bằng tay thuộc nhóm 44.21 không?",
+      "neuCo": "4421",
+      "neuKhong": "8440",
+      "nguon": "nhom8440.nhom",
+      "trich": "(a) Bàn, thường bằng gỗ, với một thiết bị đinh vít để giữ các sợi chỉ vắt ngang, được sử dụng trong việc khâu sách bằng tay (nhóm 44.21)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy cắt vải dệt thuộc nhóm 84.51 không?",
+      "neuCo": "8451",
+      "neuKhong": "8440",
+      "nguon": "nhom8440.nhom",
+      "trich": "(e) Máy cắt vải dệt (nhóm 84.51)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là kim của máy khâu thuộc nhóm 84.52 không?",
+      "neuCo": "8452",
+      "neuKhong": "8440",
+      "nguon": "nhom8440.nhom",
+      "trich": "(f) Kim của máy khâu (nhóm 84.52)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối thuộc nhóm 84.43 không?",
+      "neuCo": "8443",
+      "neuKhong": "8440",
+      "nguon": "nhom8440.nhom",
+      "trich": "và máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối (nhóm 84.43)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "844010",
+      "fact": "laMayDongSachKeCaMayKhauSach",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844010",
+      "trich": "844010 Book-binding machinery; including book-sewing machines"
+    },
+    {
+      "hs6": "844090",
+      "fact": "laBoPhanCuaMayDongSachKeCaMayKhauSach",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844090",
+      "trich": "844090 Book-binding machinery; including book-sewing machines, parts thereof"
+    }
+  ],
+  "khongTimThay": []
+}
