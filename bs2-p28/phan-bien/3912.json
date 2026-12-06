@@ -1,0 +1,235 @@
+{
+  "nhom": "3912",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Sợi lưu hóa ở dạng que, ống, phiến, tấm hoặc dải (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21)",
+      "sangNhom": "3916",
+      "nguon": "nhom3912.nhom",
+      "trich": "Sợi lưu hóa, được điều chế bằng quá trình xử lý giấy hoặc các tấm bột giấy cellulose bằng kẽm clorua, nó thường ở dạng que, ống, phiến, tấm hoặc dải và do đó cũng bị loại trừ (thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích chỉ dẫn sang 4 nhóm khác nhau \"(thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21)\", không khẳng định cả dạng ống (39.17) và phiến, tấm, dải (39.20 hoặc 39.21) đều thuộc sangNhom = \"3916\"; việc gán cứng 3916 làm phân loại sai nhóm đích."
+      }
+    },
+    {
+      "dieuKien": "Các acetate xenlulo tồn tại ở dạng tấm, màng, que, ống (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21)",
+      "sangNhom": "3920",
+      "nguon": "nhom3912.nhom",
+      "trich": "Các acetate xenlulo tồn tại ở dạng tấm, màng, que, ống... bị loại trừ (thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích nêu dải 4 nhóm \"(thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21)\", không nói mọi dạng tấm, màng, que, ống của acetate xenlulo đều thuộc sangNhom = \"3920\" (dạng que thuộc 39.16, ống thuộc 39.17, tấm/màng xốp hoặc gia cố thuộc 39.21)."
+      }
+    },
+    {
+      "dieuKien": "Celluloid (nitrate cellulose đã hóa dẻo bằng long não) ở dạng tấm, màng, que, ống hoặc các dạng bị ép, đùn khác (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21)",
+      "sangNhom": "3920",
+      "nguon": "nhom3912.nhom",
+      "trich": "Celluloid thường là các dạng tấm, màng, que hoặc ống, hoặc các dạng bị ép, đùn khác, và khi đó bị loại trừ khỏi nhóm này (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21); nó không phù hợp cho đúc phun ép và do đó không được xem như bột đúc khuôn.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích chỉ dẫn sang 4 nhóm \"(thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21)\", không khẳng định celluloid dạng que (39.16), ống (39.17) hoặc tấm xốp/gia cố (39.21) đều thuộc sangNhom = \"3920\"."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Acetate xenlulo ở dạng tấm, màng, que, ống (thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21) hay ở dạng nguyên sinh (bột, hạt nhỏ, hòa tan)?",
+      "neuCo": "3920",
+      "neuKhong": "3912",
+      "nguon": "nhom3912.nhom",
+      "trich": "Các acetate xenlulo tồn tại ở dạng tấm, màng, que, ống... bị loại trừ (thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai nhóm đích ở vế neuCo và sai dạng câu hỏi: câu trích nêu \"(thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21)\" nên việc đẩy cả dạng que (39.16), ống (39.17) và tấm 39.21 vào neuCo = \"3920\" là sai luật; đồng thời câu hỏi đặt dạng \"A hay B?\" thay vì câu hỏi có/không."
+      }
+    },
+    {
+      "hoi": "Celluloid (nitrate cellulose hóa dẻo bằng long não) đang ở dạng tấm, màng, que, ống hoặc dạng bị ép, đùn khác?",
+      "neuCo": "3920",
+      "neuKhong": "3912",
+      "nguon": "nhom3912.nhom",
+      "trich": "Celluloid thường là các dạng tấm, màng, que hoặc ống, hoặc các dạng bị ép, đùn khác, và khi đó bị loại trừ khỏi nhóm này (thường thuộc nhóm 39.16, 39.17, 39.20 hoặc 39.21); nó không phù hợp cho đúc phun ép và do đó không được xem như bột đúc khuôn.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích nêu celluloid ở các dạng này thuộc 4 nhóm 39.16, 39.17, 39.20 hoặc 39.21 tuỳ hình dạng, không khẳng định tất cả đều thuộc neuCo = \"3920\" (gán cứng 3920 làm sai mã cho que 39.16, ống 39.17 và tấm 39.21)."
+      }
+    },
+    {
+      "hoi": "Ete cellulose (như carboxymethyl cellulose) đã được chế tạo đặc biệt thành chất dính có thêm phụ gia ngoài Chương 39 hoặc đóng gói bán lẻ làm keo/chất dính có trọng lượng tịnh không quá 1 kg?",
+      "neuCo": "3506",
+      "neuKhong": "3912",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi có/không đúng bản chất hàng, rẽ nhánh chính xác sang 3506 hoặc ở lại 3912 dựa trên đoạn loại trừ (b) nguyên văn trong ch39.chuong (được nhom3912.nhom mục (4) dẫn chiếu trực tiếp)."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "391211",
+      "fact": "laAxetatXenluloChuaHoaDeoDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391211",
+      "trich": "391211 Cellulose acetates; non-plasticised, in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.391211, số hoá đầy đủ cả bản chất axetat xenlulo và trạng thái chưa hoá dẻo ở dạng nguyên sinh của phân nhóm 3912.11."
+      }
+    },
+    {
+      "hs6": "391211",
+      "fact": "trangThaiHoaDeoCuaAxetatXenlulo",
+      "op": "=",
+      "value": "chưa hóa dẻo",
+      "donVi": null,
+      "nguon": "tax.39121100",
+      "trich": "39121100 - - Chưa hóa dẻo",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn nội dung tiêu chí chưa hoá dẻo đã được số hoá tại tieuChi6[0] từ wco.391211, đồng thời câu trích tax.39121100 khuyết tiêu đề cấp 1 gạch nên không tự thể hiện được điều kiện \"axetat xenlulo\" ghi trong tên fact."
+      }
+    },
+    {
+      "hs6": "391212",
+      "fact": "laAxetatXenluloDaHoaDeoDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391212",
+      "trich": "391212 Cellulose acetates; plasticised, in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.391212, số hoá đầy đủ cả bản chất axetat xenlulo và trạng thái đã hoá dẻo ở dạng nguyên sinh của phân nhóm 3912.12."
+      }
+    },
+    {
+      "hs6": "391212",
+      "fact": "trangThaiHoaDeoCuaAxetatXenlulo",
+      "op": "=",
+      "value": "đã hóa dẻo",
+      "donVi": null,
+      "nguon": "tax.39121200",
+      "trich": "39121200 - - Đã hóa dẻo",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí đã hoá dẻo với tieuChi6[2] (wco.391212), và câu trích tax.39121200 khuyết tiêu đề cấp 1 gạch nên không có chữ \"axetat xenlulo\" mà fact khẳng định."
+      }
+    },
+    {
+      "hs6": "391220",
+      "fact": "laNitratXenluloKeCaCollodionDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391220",
+      "trich": "391220 Cellulose nitrates (including collodions); in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.391220, số hoá chính xác và trọn vẹn phạm vi phân nhóm 3912.20 là nitrat xenlulo (kể cả collodion) ở dạng nguyên sinh."
+      }
+    },
+    {
+      "hs6": "391220",
+      "fact": "laCollodionDungDichNitrocelluloseTrongHonHopDietylEteVaEtanol",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3912.nhom",
+      "trich": "Các dung dịch chứa nitrocellulose trong hỗn hợp ete (dietyl ete) và rượu (etanol) là các collodion mà chúng cũng được bao gồm ở đây.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Thu hẹp sai phạm vi phân nhóm 3912.20: collodion chỉ là một trường hợp con được bao gồm trong 3912.20, việc gắn fact laCollodion... = true lên hs6 391220 làm loại sai nitroxenlulo đã ngâm nước (3912.20.11), ngâm cồn (3912.20.12) và nitroxenlulo đã hoá dẻo (3912.20.20)."
+      }
+    },
+    {
+      "hs6": "391231",
+      "fact": "laEteXenluloCarboxymethylcelluloseVaCacMuoiCuaNoDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391231",
+      "trich": "391231 Cellulose ethers; carboxymethylcellulose and its salts, in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.391231, số hoá chính xác tiêu chí phân nhóm 3912.31 là ete xenlulo loại carboxymethylcellulose và các muối của nó ở dạng nguyên sinh."
+      }
+    },
+    {
+      "hs6": "391231",
+      "fact": "loaiEteXenlulo",
+      "op": "=",
+      "value": "carboxymethylcellulose và các muối của nó",
+      "donVi": null,
+      "nguon": "tax.39123100",
+      "trich": "39123100 - - Carboxymethylcellulose và các muối của nó",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn nội dung tiêu chí với tieuChi6[6] (wco.391231), đồng thời câu trích tax.39123100 thiếu tiêu đề cha \"Ete xenlulo\"."
+      }
+    },
+    {
+      "hs6": "391239",
+      "fact": "laEteXenluloKhacNgoaiCarboxymethylcelluloseVaCacMuoiCuaNoDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391239",
+      "trich": "391239 Cellulose ethers; (other than carboxymethylcellulose and its salts), in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.391239, số hoá đầy đủ và chính xác tiêu chí phủ định của phân nhóm 3912.39 (ete xenlulo khác ngoài carboxymethylcellulose và các muối của nó)."
+      }
+    },
+    {
+      "hs6": "391290",
+      "fact": "laXenluloHoacDanXuatHoaHocKhacCuaXenluloChuaChiTietONoiKhacDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.391290",
+      "trich": "391290 Cellulose and its chemical derivatives; n.e.c. in item no. 3912, in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.391290, số hoá chính xác tiêu chí phần còn lại của phân nhóm 3912.90 (xenlulo và các dẫn xuất hoá học khác của xenlulo chưa được chi tiết ở phân nhóm trước thuộc 39.12, ở dạng nguyên sinh)."
+      }
+    },
+    {
+      "hs6": "391290",
+      "fact": "laEsteCelluloseKhacNhuCelluloseAcetateButyrateHoacCellulosePropionate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3912.nhom",
+      "trich": "(3) Cellulose acetate butyrate và cellulose propionate. Đây là các este cellulose tạo thành các plastic có đặc tính chung giống nhau như các chất tạo ra bởi cellulose acetate.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Thu hẹp sai phạm vi phân nhóm 3912.90: gắn fact laEsteCelluloseKhac... = true lên hs6 391290 làm loại sai bản thân xenlulo chưa biến đổi ở dạng nguyên sinh (mục (A) CELLULOSE của nhom3912.nhom, như bột xenlulo vi tinh thể) vốn cũng thuộc 3912.90."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

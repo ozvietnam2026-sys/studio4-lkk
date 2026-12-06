@@ -1,0 +1,99 @@
+{
+  "nhom": "7228",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa thanh và que rỗng thích hợp cho các mũi khoan tại Chú giải 1(p) Chương 72",
+      "sangNhom": "7304",
+      "nguon": "ch72.chuong",
+      "trich": "Thanh và que rỗng với mặt cắt ngang bất kỳ, thích hợp cho các mũi khoan, kích thước bên ngoài lớn nhất của mặt cắt ngang trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất. Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa này được phân loại vào nhóm 73.04."
+    }
+  ],
+  "phanBiet": [
+    {
+      "nhomNay": "7228",
+      "nhomKia": "7304",
+      "tieuChi": "thanhQueRongThoaDinhNghiaChuGiai1p",
+      "hoi": "Thanh và que rỗng bằng sắt hoặc thép có không đúng như định nghĩa thanh và que rỗng thích hợp cho các mũi khoan tại Chú giải 1(p) Chương 72 (kích thước bên ngoài lớn nhất của mặt cắt ngang trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất) nên phải phân loại vào nhóm 73.04 không?",
+      "neuCo": "7304",
+      "neuKhong": "7228",
+      "nguon": "ch72.chuong",
+      "trich": "Thanh và que rỗng với mặt cắt ngang bất kỳ, thích hợp cho các mũi khoan, kích thước bên ngoài lớn nhất của mặt cắt ngang trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất. Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa này được phân loại vào nhóm 73.04."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "722810",
+      "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+      "op": "=",
+      "value": "bars_and_rods_of_high_speed_steel",
+      "hoi": "Có phải thanh và que bằng thép gió (Steel, alloy; bars and rods, of high speed steel - phân nhóm 7228.10) không?",
+      "nguon": "wco.722810",
+      "trich": "722810 Steel, alloy; bars and rods, of high speed steel"
+    },
+    {
+      "hs6": "722820",
+      "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+      "op": "=",
+      "value": "bars_and_rods_of_silico_manganese_steel",
+      "hoi": "Có phải thanh và que bằng thép silic-mangan (Steel, alloy; bars and rods, of silico-manganese steel - phân nhóm 7228.20) không?",
+      "nguon": "wco.722820",
+      "trich": "722820 Steel, alloy; bars and rods, of silico-manganese steel"
+    },
+    {
+      "hs6": "722830",
+      "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+      "op": "=",
+      "value": "bars_and_rods_hot_rolled_hot_drawn_or_extruded",
+      "hoi": "Có phải thanh và que khác bằng thép hợp kim khác, chưa được gia công quá mức cán nóng, kéo nóng hoặc ép đùn qua khuôn (Steel, alloy; bars and rods, hot-rolled, hot-drawn or extruded - phân nhóm 7228.30) không?",
+      "nguon": "wco.722830",
+      "trich": "722830 Steel, alloy; bars and rods, hot-rolled, hot-drawn or extruded"
+    },
+    {
+      "hs6": "722840",
+      "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+      "op": "=",
+      "value": "bars_and_rods_forged",
+      "hoi": "Có phải thanh và que khác bằng thép hợp kim khác, chưa được gia công quá mức rèn (Steel, alloy; bars and rods, forged - phân nhóm 7228.40) không?",
+      "nguon": "wco.722840",
+      "trich": "722840 Steel, alloy; bars and rods, forged"
+    },
+    {
+      "hs6": "722850",
+      "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+      "op": "=",
+      "value": "bars_and_rods_cold_formed_or_cold_finished",
+      "hoi": "Có phải thanh và que khác bằng thép hợp kim khác, chưa được gia công quá mức tạo hình nguội hoặc hoàn thiện nguội (Steel, alloy; bars and rods, cold-formed or cold-finished - phân nhóm 7228.50) không?",
+      "nguon": "wco.722850",
+      "trich": "722850 Steel, alloy; bars and rods, cold-formed or cold-finished"
+    },
+    {
+      "hs6": "722860",
+      "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+      "op": "=",
+      "value": "bars_and_rods_nec_in_7228",
+      "hoi": "Có phải thanh và que khác bằng thép hợp kim khác chưa được chi tiết ở nơi khác trong nhóm 72.28 (Steel, alloy; bars and rods n.e.c. in heading no. 7228 - phân nhóm 7228.60) không?",
+      "nguon": "wco.722860",
+      "trich": "722860 Steel, alloy; bars and rods n.e.c. in heading no. 7228"
+    },
+    {
+      "hs6": "722870",
+      "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+      "op": "=",
+      "value": "angles_shapes_and_sections",
+      "hoi": "Có phải các dạng góc, khuôn và hình bằng thép hợp kim khác (Steel, alloy; angles, shapes and sections - phân nhóm 7228.70) không?",
+      "nguon": "wco.722870",
+      "trich": "722870 Steel, alloy; angles, shapes and sections"
+    },
+    {
+      "hs6": "722880",
+      "fact": "loaiSanPhamThanhQueGocKhuonHinh7228",
+      "op": "=",
+      "value": "hollow_drill_bars_and_rods",
+      "hoi": "Có phải thanh và que khoan rỗng bằng thép hợp kim hoặc không hợp kim (Steel, alloy or non-alloy; hollow drill bars and rods - phân nhóm 7228.80) không?",
+      "nguon": "wco.722880",
+      "trich": "722880 Steel, alloy or non-alloy; hollow drill bars and rods"
+    }
+  ],
+  "khongTimThay": []
+}

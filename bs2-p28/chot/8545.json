@@ -1,0 +1,105 @@
+{
+  "nhom": "8545",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là bộ phận giữ chổi than (đã hoặc chưa phù hợp với chổi than) thuộc nhóm 85.03 không?",
+      "neuCo": "8503",
+      "neuKhong": "8545",
+      "nguon": "nhom8545.nhom",
+      "trich": "Bộ phận giữ chổi than (đã hoặc chưa phù hợp với chổi than) được phân loại như các bộ phận của máy (ví dụ nhóm 85.03).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt bộ phận giữ chổi than thuộc nhóm 85.03 với chổi than thuộc nhóm 85.45 trích nguyên văn nhom8545.nhom và bổ sung đúng cặp phân biệt còn thiếu trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các điện trở than thuộc nhóm 85.33 không?",
+      "neuCo": "8533",
+      "neuKhong": "8545",
+      "nguon": "nhom8545.nhom",
+      "trich": "(b) Các điện trở than (nhóm 85.33).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt các điện trở than thuộc nhóm 85.33 (trái với điện trở đốt nóng bằng carbon mục H(3) thuộc nhóm 85.45) trích nguyên văn điểm loại trừ (b) nhom8545.nhom và chưa có trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "854511",
+      "fact": "laDienCucThanCoHoacKhongCoKimLoaiLoaiDungChoLoNung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854511",
+      "trich": "854511 Carbon electrodes; with or without metal, of a kind used for furnaces",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí điện cực than (có hoặc không có kim loại) loại dùng cho lò nung tách chính xác phân nhóm 8545.11 theo nguyên văn wco.854511."
+      }
+    },
+    {
+      "hs6": "854519",
+      "fact": "laDienCucThanCoHoacKhongCoKimLoaiTruLoaiDungChoLoNung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854519",
+      "trich": "854519 Carbon electrodes; with or without metal, of a kind used for other than furnaces",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù điện cực than (có hoặc không có kim loại) trừ loại dùng cho lò nung (như điện cực hàn, điện cực điện phân) khớp chính xác phân nhóm 8545.19 theo nguyên văn wco.854519."
+      }
+    },
+    {
+      "hs6": "854520",
+      "fact": "laChoiThanCoHoacKhongCoKimLoaiDungChoMucDichDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854520",
+      "trich": "854520 Carbon brushes; with or without metal, used for electrical purposes",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí chổi than (có hoặc không có kim loại) dùng cho mục đích điện tách đúng phân nhóm 8545.20 theo nguyên văn wco.854520."
+      }
+    },
+    {
+      "hs6": "854590",
+      "fact": "laThanDenThanPinVaSanPhamKhacBangGraphitHoacCarbonKhacCoHoacKhongCoKimLoaiDungChoMucDichDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854590",
+      "trich": "854590 Carbon; lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal, of a kind used for electrical purposes",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng liên từ Va giữa than đèn, than pin và sản phẩm khác (buộc mặt hàng đồng thời là cả ba loại) và chưa ghi rõ phần bù loại trừ điện cực than (8545.11/8545.19) và chổi than (8545.20); cần đổi Va sang Hoac và bổ sung phủ định hai nhánh anh em.",
+        "sua": {
+          "hs6": "854590",
+          "fact": "laThanDenThanPinHoacSanPhamKhacBangGraphitHoacCarbonKhacKhongPhaiDienCucThanHoacChoiThanCoHoacKhongCoKimLoaiDungChoMucDichDien",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.854590",
+          "trich": "854590 Carbon; lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal, of a kind used for electrical purposes"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa các sản phẩm thuộc phân nhóm 8545.90 và bổ sung phủ định điện cực than (8545.11/8545.19) và chổi than (8545.20); phần sửa trích đúng nguyên văn wco.854590."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

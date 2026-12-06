@@ -1,0 +1,234 @@
+{
+ "nhom": "8473",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hóa có phải là giấy nến nhân bản thuộc nhóm 48.16 không?",
+   "neuCo": "4816",
+   "neuKhong": "8473",
+   "nguon": "nhom8473.nhom",
+   "trich": "(c) Giấy nến nhân bản (nhóm 48.16) hoặc các nguyên liệu nhân bản khác (được phân loại theo vật liệu cấu thành).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi tách đúng giấy nến nhân bản thuộc nhóm 48.16 khỏi bộ phận và phụ kiện của nhóm 84.73 theo điểm (c) nguyên văn trong nhom8473.nhom, chưa có trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là thẻ thống kê đã in thuộc nhóm 48.23 không?",
+   "neuCo": "4823",
+   "neuKhong": "8473",
+   "nguon": "nhom8473.nhom",
+   "trich": "(d) Thẻ thống kê đã in (nhóm 48.23).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt đúng thẻ thống kê đã in thuộc nhóm 48.23 với phụ kiện nhóm 84.73 theo điểm (d) nguyên văn trong nhom8473.nhom."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là hộp đĩa từ hoặc phương tiện khác dùng để ghi từ thuộc nhóm 85.23 không?",
+   "neuCo": "8523",
+   "neuKhong": "8473",
+   "nguon": "nhom8473.nhom",
+   "trich": "(e) Hộp đĩa từ và phương tiện khác dùng để ghi từ (nhóm 85.23).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi tách đúng hộp đĩa từ và phương tiện ghi từ thuộc nhóm 85.23 khỏi nhóm 84.73 theo điểm (e) nguyên văn trong nhom8473.nhom."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là mạch điện tử tích hợp thuộc nhóm 85.42 không?",
+   "neuCo": "8542",
+   "neuKhong": "8473",
+   "nguon": "nhom8473.nhom",
+   "trich": "(f) Mạch điện tử tích hợp (nhóm 85.42).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt đúng mạch điện tử tích hợp thuộc nhóm 85.42 với các mô-đun và bộ phận thuộc nhóm 84.73 theo điểm (f) nguyên văn trong nhom8473.nhom."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là máy đếm vòng quay (ví dụ gắn với máy chữ để kiểm tra tốc độ) thuộc nhóm 90.29 không?",
+   "neuCo": "9029",
+   "neuKhong": "8473",
+   "nguon": "nhom8473.nhom",
+   "trich": "(g) Máy đếm vòng quay (ví dụ gắn với máy chữ để kiểm tra tốc độ) (nhóm 90.29).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi tách đúng máy đếm vòng quay thuộc nhóm 90.29 khỏi nhóm 84.73 theo điểm (g) nguyên văn trong nhom8473.nhom."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là ruy băng máy chữ và tương tự đã có mực hoặc các thứ khác được chuẩn bị để in thuộc nhóm 96.12 không?",
+   "neuCo": "9612",
+   "neuKhong": "8473",
+   "nguon": "nhom8473.nhom",
+   "trich": "(h) Ruy băng máy chữ và tương tự, đã hoặc chưa cuộn thành ống hoặc để trong vỏ ruy băng (được phân loại dựa trên vật liệu cấu thành, hoặc nhóm 96.12 nếu đã có mực hoặc các thứ khác được chuẩn bị để in.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt đúng ruy băng máy chữ và tương tự đã nạp mực hoặc chuẩn bị để in thuộc nhóm 96.12 khỏi nhóm 84.73 theo điểm (h) nhom8473.nhom."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự thuộc nhóm 96.20 không?",
+   "neuCo": "9620",
+   "neuKhong": "8473",
+   "nguon": "nhom8473.nhom",
+   "trich": "(ij) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự của nhóm 96.20.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi tách đúng chân đế monopod, bipod, tripod và mặt hàng tương tự thuộc nhóm 96.20 khỏi nhóm 84.73 theo điểm (ij) nguyên văn trong nhom8473.nhom."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "847321",
+   "fact": "laBoPhanHoacPhuKienCuaMayTinhDienTuThuocPhanNhom847010Hoac847021Hoac847029TruVoMayHopDungHoacTuongTu",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.847321",
+   "trich": "847321 Calculating machines; parts and accessories of the electronic calculating machines of item no. 8470.10, 8470.21 or 8470.29 (other than covers, carrying cases and the like)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va trong BoPhanVaPhuKien và HopDungVaTuongTu thay vì Hoac cho tập hợp lựa chọn; đổi thành BoPhanHoacPhuKien và HopDungHoacTuongTu theo đúng wco.847321.",
+    "sua": {
+     "hs6": "847321",
+     "fact": "laBoPhanHoacPhuKienCuaMayTinhDienTuThuocPhanNhom847010Hoac847021Hoac847029TruVoMayHopDungHoacTuongTu",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.847321",
+     "trich": "847321 Calculating machines; parts and accessories of the electronic calculating machines of item no. 8470.10, 8470.21 or 8470.29 (other than covers, carrying cases and the like)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong BoPhanHoacPhuKien và HopDungHoacTuongTu cho phân nhóm 8473.21, câu trích trong sua đúng nguyên văn wco.847321."
+   }
+  },
+  {
+   "hs6": "847329",
+   "fact": "laBoPhanHoacPhuKienCuaMayThuocPhanNhom847030Hoac847050Hoac847090TruVoMayHopDungHoacTuongTu",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.847329",
+   "trich": "847329 Machinery; parts and accessories of the machines of item no. 8470.30. 8470.50 or 8470.90 (other than covers, carrying cases and the like)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng BoPhanVaPhuKien và HopDungVaTuongTu có liên từ Va thay vì Hoac cho hợp các trường hợp thuộc phân nhóm 8473.29; sửa thành BoPhanHoacPhuKien và HopDungHoacTuongTu.",
+    "sua": {
+     "hs6": "847329",
+     "fact": "laBoPhanHoacPhuKienCuaMayThuocPhanNhom847030Hoac847050Hoac847090TruVoMayHopDungHoacTuongTu",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.847329",
+     "trich": "847329 Machinery; parts and accessories of the machines of item no. 8470.30. 8470.50 or 8470.90 (other than covers, carrying cases and the like)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong BoPhanHoacPhuKien và HopDungHoacTuongTu cho phân nhóm 8473.29, câu trích trong sua đúng nguyên văn wco.847329."
+   }
+  },
+  {
+   "hs6": "847330",
+   "fact": "laBoPhanHoacPhuKienTruVoMayHopDungHoacTuongTuCuaMayThuocNhom8471",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.847330",
+   "trich": "847330 Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8471",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va trong BoPhanVaPhuKien và HopDungVaTuongTu thay vì Hoac khi xét từng mặt hàng của phân nhóm 8473.30; sửa thành Hoac để chuẩn hóa mệnh đề.",
+    "sua": {
+     "hs6": "847330",
+     "fact": "laBoPhanHoacPhuKienTruVoMayHopDungHoacTuongTuCuaMayThuocNhom8471",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.847330",
+     "trich": "847330 Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8471"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong BoPhanHoacPhuKien và HopDungHoacTuongTu cho phân nhóm 8473.30, câu trích trong sua đúng nguyên văn wco.847330."
+   }
+  },
+  {
+   "hs6": "847340",
+   "fact": "laBoPhanHoacPhuKienTruVoMayHopDungHoacTuongTuCuaMayThuocNhom8472",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.847340",
+   "trich": "847340 Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8472",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng BoPhanVaPhuKien và HopDungVaTuongTu với liên từ Va thay vì Hoac cho bộ phận hoặc phụ kiện của máy nhóm 84.72; đổi sang Hoac theo đúng wco.847340.",
+    "sua": {
+     "hs6": "847340",
+     "fact": "laBoPhanHoacPhuKienTruVoMayHopDungHoacTuongTuCuaMayThuocNhom8472",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.847340",
+     "trich": "847340 Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8472"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong BoPhanHoacPhuKien và HopDungHoacTuongTu cho phân nhóm 8473.40, câu trích trong sua đúng nguyên văn wco.847340."
+   }
+  },
+  {
+   "hs6": "847350",
+   "fact": "laBoPhanHoacPhuKienTruVoMayHopDungHoacTuongTuPhuHopNhuNhauDeDungVoiMayThuocHaiHoacNhieuNhomTu8470Den8472",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.847350",
+   "trich": "847350 Machines; parts and accessories (other than covers, carrying cases and the like) equally suitable for use with machines of two or more of the headings 8470 to 8472",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact vừa dùng Va trong BoPhanVaPhuKien/HopDungVaTuongTu vừa thiếu chữ Hoac ở cụm HaiNhieuNhom ('two or more'); sửa thành BoPhanHoacPhuKien...HaiHoacNhieuNhomTu8470Den8472.",
+    "sua": {
+     "hs6": "847350",
+     "fact": "laBoPhanHoacPhuKienTruVoMayHopDungHoacTuongTuPhuHopNhuNhauDeDungVoiMayThuocHaiHoacNhieuNhomTu8470Den8472",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.847350",
+     "trich": "847350 Machines; parts and accessories (other than covers, carrying cases and the like) equally suitable for use with machines of two or more of the headings 8470 to 8472"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý sửa tên fact thành laBoPhanHoacPhuKienTruVoMayHopDungHoacTuongTuPhuHopNhuNhauDeDungVoiMayThuocHaiHoacNhieuNhomTu8470Den8472, câu trích trong sua đúng nguyên văn wco.847350."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

@@ -1,0 +1,108 @@
+{
+  "nhom": "2910",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291010",
+      "fact": "laOxiranEtylenOxit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29101000",
+      "trich": "29101000 - Oxiran (etylen oxit)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí oxiran (etylen oxit, epoxyetan có vòng ba cạnh) tách chính xác phân nhóm 2910.10 theo nguyên văn tax.29101000."
+      }
+    },
+    {
+      "hs6": "291020",
+      "fact": "laMetyloxiranPropylenOxit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29102000",
+      "trich": "29102000 - Metyloxiran (propylen oxit)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí metyloxiran (propylen oxit, 1,2-epoxypropan) tách chính xác phân nhóm 2910.20 theo nguyên văn tax.29102000."
+      }
+    },
+    {
+      "hs6": "291030",
+      "fact": "la1Chloro23EpoxypropaneEpichlorohydrin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29103000",
+      "trich": "29103000 - 1-Chloro-2,3-epoxypropane (epichlorohydrin)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất halogen hóa 1-chloro-2,3-epoxypropane (epichlorohydrin) tách chính xác phân nhóm 2910.30 theo nguyên văn tax.29103000."
+      }
+    },
+    {
+      "hs6": "291040",
+      "fact": "laDieldrin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29104000",
+      "trich": "29104000 - Dieldrin (ISO, INN)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hợp chất epoxy vòng ba cạnh dieldrin (ISO, INN) tách chính xác phân nhóm 2910.40 theo nguyên văn tax.29104000."
+      }
+    },
+    {
+      "hs6": "291050",
+      "fact": "laEndrin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29105000",
+      "trich": "29105000 - Endrin (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hợp chất epoxy vòng ba cạnh endrin (ISO) tách chính xác phân nhóm 2910.50 theo nguyên văn tax.29105000."
+      }
+    },
+    {
+      "hs6": "291090",
+      "fact": "laEpoxitRuoUEpoxyPhenolEpoxyVaEteEpoxyCoVongBaCanhVaCacDanXuatCuaChungChuaChiTietONoiKhacTrongNhom2910",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291090",
+      "trich": "291090 Epoxides, epoxyalcohols, epoxyphenols and epoxyethers; with a three-membered ring and their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2910",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact sai hoa thường chữ RuoUEpoxy, dùng liên từ Va buộc mặt hàng đồng thời là epoxit, rượu epoxy, phenol epoxy, ete epoxy và dẫn xuất, đồng thời bỏ sót giới hạn dẫn xuất chỉ gồm halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa (các dẫn xuất chức khác sang nhóm sau theo Chú giải 3 Chương 29).",
+        "sua": {
+          "hs6": "291090",
+          "fact": "laEpoxitRuouEpoxyPhenolEpoxyHoacEteEpoxyCoVongBaCanhHoacDanXuatHalogenHoaSulphonatHoaNitratHoaHoacNitrosoHoaCuaChungChuaChiTietONoiKhacTrongNhom2910",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291090",
+          "trich": "291090 Epoxides, epoxyalcohols, epoxyphenols and epoxyethers; with a three-membered ring and their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2910"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa lỗi hoa thường RuouEpoxy, đổi liên từ sang Hoac và ghi rõ giới hạn các dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa cho phân nhóm 2910.90; phần sửa trích đúng nguyên văn wco.291090."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

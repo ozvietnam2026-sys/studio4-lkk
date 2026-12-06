@@ -1,0 +1,99 @@
+{
+  "nhom": "2912",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291211",
+      "fact": "laAldehytMachHoKhongCoChucOxyKhacMetanalFormaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291211",
+      "trich": "291211 Aldehydes; acyclic, without other oxygen function, methanal (formaldehyde)"
+    },
+    {
+      "hs6": "291212",
+      "fact": "laAldehytMachHoKhongCoChucOxyKhacEtanalAxetaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291212",
+      "trich": "291212 Aldehydes; acyclic, without other oxygen function, ethanal (acetaldehyde)"
+    },
+    {
+      "hs6": "291219",
+      "fact": "laAldehytMachHoKhongCoChucOxyKhacKhongPhaiMetanalHoacEtanal",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291219",
+      "trich": "291219 Aldehydes; acyclic, without other oxygen function, n.e.c. in item no. 2912.1"
+    },
+    {
+      "hs6": "291221",
+      "fact": "laAldehytMachVongKhongCoChucOxyKhacBenzaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291221",
+      "trich": "291221 Aldehydes; cyclic, without other oxygen function, benzaldehyde"
+    },
+    {
+      "hs6": "291229",
+      "fact": "laAldehytMachVongKhongCoChucOxyKhacKhongPhaiBenzaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291229",
+      "trich": "291229 Aldehydes; cyclic, without other oxygen function, other than benzaldehyde"
+    },
+    {
+      "hs6": "291241",
+      "fact": "laVanillin4Hydroxy3Methoxybenzaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291241",
+      "trich": "291241 Aldehydes; aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function, vanillin (4-hydroxy-3-methoxybenzaldehyde)"
+    },
+    {
+      "hs6": "291242",
+      "fact": "laEthylvanillin3Ethoxy4Hydroxybenzaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291242",
+      "trich": "291242 Aldehydes; aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function, ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde)"
+    },
+    {
+      "hs6": "291249",
+      "fact": "laAldehytRuouHoacAldehytEteHoacAldehytPhenolHoacAldehytCoChucOxyKhacKhongPhaiVanillinHoacEthylvanillin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291249",
+      "trich": "291249 Aldehyde-alcohols, aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function; other than vanillin (4-hydroxy-3-methoxybenzaldehyde) and ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde)"
+    },
+    {
+      "hs6": "291250",
+      "fact": "laPolymeMachVongCuaAldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291250",
+      "trich": "291250 Aldehydes; cyclic polymers of aldehydes"
+    },
+    {
+      "hs6": "291260",
+      "fact": "laParaformaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291260",
+      "trich": "291260 Paraformaldehyde"
+    }
+  ],
+  "khongTimThay": []
+}

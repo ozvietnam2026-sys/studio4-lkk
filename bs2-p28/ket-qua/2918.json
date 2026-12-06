@@ -1,0 +1,153 @@
+{
+  "nhom": "2918",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291811",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitLacticMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291811",
+      "trich": "291811 Acids; carboxylic acids, (with alcohol function but without other oxygen function), lactic acid, its salts and esters"
+    },
+    {
+      "hs6": "291812",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitTartaric",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291812",
+      "trich": "291812 Acids; carboxylic acids, (with alcohol function but without other oxygen function), tartaric acid"
+    },
+    {
+      "hs6": "291813",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacMuoiVaEsteCuaAxitTartaric",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291813",
+      "trich": "291813 Acids; carboxylic acids, (with alcohol function but without other oxygen function); salts and esters of tartaric acid"
+    },
+    {
+      "hs6": "291814",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitCitric",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291814",
+      "trich": "291814 Acids; carboxylic acids, (with alcohol function but without other oxygen function), citric acid"
+    },
+    {
+      "hs6": "291815",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacMuoiVaEsteCuaAxitCitric",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291815",
+      "trich": "291815 Acids; carboxylic acids, (with alcohol function but without other oxygen function), salts and esters of citric acid"
+    },
+    {
+      "hs6": "291816",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitGluconicMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291816",
+      "trich": "291816 Acids; carboxylic acids, (with alcohol function but without other oxygen function), gluconic acid, its salts and esters"
+    },
+    {
+      "hs6": "291817",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxit22Diphenyl2HydroxyaceticAxitBenzilic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291817",
+      "trich": "291817 Acids; carboxylic acids, (with alcohol function but without other oxygen function), 2,2-Diphenyl-2-hydroxyacetic acid (benzilic acid)"
+    },
+    {
+      "hs6": "291818",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacChlorobenzilate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291818",
+      "trich": "291818 Acids; carboxylic acids, (with alcohol function but without other oxygen function), chlorobenzilate (ISO)"
+    },
+    {
+      "hs6": "291819",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacNgoaiAxitLacticTartaricCitricGluconicVaMuoiVaEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291819",
+      "trich": "291819 Acids; carboxylic acids, (with alcohol function but without other oxygen function), other than lactic, tartaric, citric, and gluconic acids and their salts and esters"
+    },
+    {
+      "hs6": "291821",
+      "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacAxitSalicylicVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291821",
+      "trich": "291821 Acids; carboxylic acids, (with phenol function but without other oxygen function), salicylic acid and its salts"
+    },
+    {
+      "hs6": "291822",
+      "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacAxitOAxetylsalicylicMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291822",
+      "trich": "291822 Acids; carboxylic acids, (with phenol function but without other oxygen function), o-acetylsalicylic acid, its salts and esters"
+    },
+    {
+      "hs6": "291823",
+      "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacEsteKhacCuaAxitSalicylicVaMuoiCuaChungChuaChiTietONoiKhacTrongPhanNhom29182",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291823",
+      "trich": "291823 Acids; carboxylic acids, (with phenol function but without other oxygen function), other esters of salicylic acid and its salts n.e.c. in item no. 2918.2"
+    },
+    {
+      "hs6": "291829",
+      "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacAnhydritHalogenuaPeroxitPeroxyaxitVaDanXuatCuaChungChuaChiTietONoiKhacTrongPhanNhom29182",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291829",
+      "trich": "291829 Acids; carboxylic acids, (with phenol function but without other oxygen function), their anhydrides, halides, peroxides, peroxyacids and their derivatives, n.e.c. in item no. 2918.2"
+    },
+    {
+      "hs6": "291830",
+      "fact": "laAxitCarboxylicCoChucAldehytHoacChucXetonKhongCoChucOxyKhacAnhydritHalogenuaPeroxitPeroxyaxitVaDanXuatCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291830",
+      "trich": "291830 Acids; carboxylic acids, (with aldehyde or ketone function but without other oxygen function), their anhydrides, halides, peroxides, peroxyacids and their derivatives"
+    },
+    {
+      "hs6": "291891",
+      "fact": "laAxitCarboxylicCoThemChucOxyKhongPhaiRuouPhenolAldehytXeton245TMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291891",
+      "trich": "291891 Acids; carboxylic acids, with additional oxygen function (not alcohol, phenol, aldehyde or ketone) and their anhydrides, halides, peroxides and peroxyacids; 2,4,5-T (ISO) (2,4,5-trichlorophenoxyacetic acid), its salts and esters"
+    },
+    {
+      "hs6": "291899",
+      "fact": "laAxitCarboxylicCoThemChucOxyKhongPhaiRuouPhenolAldehytXetonAnhydritHalogenuaPeroxitPeroxyaxitVaDanXuatNgoai245T",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291899",
+      "trich": "291899 Acids; carboxylic acids, with additional oxygen function (not alcohol, phenol, aldehyde or ketone) and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives; other than 2,4,5-T (ISO)"
+    }
+  ],
+  "khongTimThay": []
+}

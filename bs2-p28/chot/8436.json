@@ -1,0 +1,260 @@
+{
+  "nhom": "8436",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Tổ ong được phân loại theo vật liệu cấu thành (thường thuộc nhóm 44.21)",
+      "sangNhom": "4421",
+      "nguon": "nhom8436.nhom",
+      "trich": "(a) Tổ ong, được phân loại theo vật liệu cấu thành (thường thuộc nhóm 44.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích quy định tổ ong được phân loại theo vật liệu cấu thành và chỉ nêu nhóm 44.21 là trường hợp thông thường (\"thường thuộc nhóm 44.21\"), không khẳng định mọi tổ ong đều chuyển cố định sang nhóm 4421 và gói nguồn không nêu vật liệu cụ thể của nhóm 44.21."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích chỉ quy định tổ ong được phân loại theo vật liệu cấu thành (\"thường thuộc nhóm 44.21\") chứ không ấn định mọi tổ ong đều sang 4421 bất kể vật liệu."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là những lưỡi dao hoặc dao cắt cho máy thái củ, máy cắt rơm thuộc nhóm 82.08 không?",
+      "neuCo": "8208",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(a) Những lưỡi dao hoặc dao cắt cho máy thái củ, máy cắt rơm, v.v.. (nhóm 82.08).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (a) phần (I) trong nhom8436.nhom chuyển lưỡi dao, dao cắt cho máy thái củ, máy cắt rơm sang nhóm 8208."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là thiết bị cơ khí để phun bắn, phun rải hoặc phun áp lực chất lỏng hoặc chất bột thuộc nhóm 84.24 không?",
+      "neuCo": "8424",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(c) Thiết bị cơ khí để phun bắn, phun rải hoặc phun áp lực chất lỏng hoặc chất bột (nhóm 84.24).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (c) phần (I) trong nhom8436.nhom chuyển thiết bị cơ khí phun bắn, phun rải chất lỏng hoặc chất bột sang nhóm 8424."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy thái củ cải đường loại dùng trong công nghiệp thuộc nhóm 84.38 không?",
+      "neuCo": "8438",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(f) Máy thái củ cải đường loại dùng trong công nghiệp (nhóm 84.38).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (f) phần (I) trong nhom8436.nhom tách máy thái củ cải đường loại dùng trong công nghiệp sang nhóm 8438."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy chặt củi thuộc nhóm 84.39 không?",
+      "neuCo": "8439",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(g) Máy chặt củi thuộc nhóm 84.39.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (g) phần (I) trong nhom8436.nhom chuyển máy chặt củi sang nhóm 8439."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy hút chân không loại thiết bị dùng để chải lông cho ngựa hoặc gia súc thuộc nhóm 85.08 không?",
+      "neuCo": "8508",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(k) Máy hút chân không loại thiết bị dùng để chải lông cho ngựa hoặc gia súc (nhóm 85.08)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (k) phần (I) trong nhom8436.nhom chuyển máy hút chân không dùng chải lông ngựa hoặc gia súc sang nhóm 8508."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy kéo được thiết kế chuyên để kéo khúc gỗ (khúc củi) thuộc nhóm 87.01 không?",
+      "neuCo": "8701",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(l) Máy kéo được thiết kế chuyên để kéo khúc gỗ (khúc củi) (nhóm 87.01).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (l) phần (I) trong nhom8436.nhom chuyển máy kéo chuyên kéo khúc gỗ sang nhóm 8701."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy dùng để chăm sóc cho bê non mới sinh thuộc nhóm 90.18 không?",
+      "neuCo": "9018",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(m) Máy dùng để chăm sóc cho bê non mới sinh (nhóm 90.18).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (m) phần (I) trong nhom8436.nhom chuyển máy chăm sóc bê non mới sinh sang nhóm 9018."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là súng bắn để chống mưa đá thuộc nhóm 93.03 không?",
+      "neuCo": "9303",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(n) Súng bắn để chống mưa đá (nhóm 93.03).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (n) phần (I) trong nhom8436.nhom chuyển súng bắn chống mưa đá sang nhóm 9303."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là bể nước nóng để làm nóng chảy lại các tầng ong (kể cả những máy có trục vít ép) thuộc nhóm 84.19 không?",
+      "neuCo": "8419",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(b) Bể nước nóng để làm nóng chảy lại các tầng ong, kể cả những máy có trục vít ép (nhóm 84.19).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (b) phần (III) trong nhom8436.nhom chuyển bể nước nóng làm nóng chảy lại tầng ong sang nhóm 8419."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy chiết xuất mật ong loại li tâm thuộc nhóm 84.21 không?",
+      "neuCo": "8421",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(c) Máy chiết xuất mật ong loại li tâm (nhóm 84.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (c) phần (III) trong nhom8436.nhom chuyển máy chiết xuất mật ong loại ly tâm sang nhóm 8421."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "843610",
+      "fact": "laMayCheBienThucAnChoDongVat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843610",
+      "trich": "843610 Machinery; for preparing animal feeding stuffs",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn mô tả phân nhóm wco.843610 cho máy chế biến thức ăn cho động vật."
+      }
+    },
+    {
+      "hs6": "843621",
+      "fact": "laMayApTrungGiaCamVaThietBiSuoiAmGiaCamMoiNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843621",
+      "trich": "843621 Poultry incubators and brooders",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Máy ấp trứng gia cầm (incubators) và thiết bị sưởi ấm gia cầm mới nở (brooders) là hai loại thiết bị độc lập cùng thuộc 8436.21; sửa Va thành Hoac trong tên fact để một máy ấp hoặc một thiết bị sưởi đơn lẻ đều thoả điều kiện.",
+        "sua": {
+          "hs6": "843621",
+          "fact": "laMayApTrungGiaCamHoacThietBiSuoiAmGiaCamMoiNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.843621",
+          "trich": "843621 Poultry incubators and brooders"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa liên từ Va thành Hoac trong tên fact để máy ấp trứng gia cầm hoặc thiết bị sưởi ấm gia cầm mới nở đơn lẻ đều khớp phân nhóm 843621, câu trích wco.843621 giữ nguyên văn."
+      }
+    },
+    {
+      "hs6": "843629",
+      "fact": "laMayChanNuoiGiaCamTruMayApTrungVaThietBiSuoiAmGiaCamMoiNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843629",
+      "trich": "843629 Poultry-keeping machinery; other than incubators and brooders",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.843629 cho máy chăn nuôi gia cầm khác trừ máy ấp trứng và thiết bị sưởi ấm gia cầm mới nở."
+      }
+    },
+    {
+      "hs6": "843680",
+      "fact": "laMayKhacDungTrongNongNghiepLamVuonHoacLamNghiepChuaDuocChiTietTaiNhom8436",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843680",
+      "trich": "843680 Machinery; for agricultural, horticultural or forestry use and n.e.c. in heading no. 8436",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.843680 cho các máy khác dùng trong nông nghiệp, làm vườn hoặc lâm nghiệp chưa được chi tiết ở phân nhóm khác của nhóm 84.36."
+      }
+    },
+    {
+      "hs6": "843691",
+      "fact": "laBoPhanCuaMayChamSocGiaCamHoacMayApTrungGiaCamVaThietBiSuoiAmGiaCamMoiNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84369100",
+      "trich": "84369100 - - Của máy chăm sóc gia cầm hoặc máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích tax.84369100 ở bậc 2 gạch bị khuyết dòng cha 1 gạch nên không có chữ 'Bộ phận', đồng thời tên fact dùng Va trước thiết bị sưởi ấm; đổi sang wco.843691 có nguyên văn 'parts' và dùng Hoac trong tên fact.",
+        "sua": {
+          "hs6": "843691",
+          "fact": "laBoPhanCuaMayChanNuoiGiaCamHoacMayApTrungGiaCamHoacThietBiSuoiAmGiaCamMoiNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.843691",
+          "trich": "843691 Machinery; parts of poultry-keeping machinery or poultry incubators and brooders"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi sang nguồn nguyên văn wco.843691 có đủ chữ \"parts\" (thay vì dòng 2 gạch tax.84369100 khuyết dòng cha \"Bộ phận\") và dùng liên từ Hoac trong tên fact."
+      }
+    },
+    {
+      "hs6": "843699",
+      "fact": "laBoPhanCuaMayDungTrongNongNghiepLamVuonHoacLamNghiepChuaDuocChiTietTaiNhom8436",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843699",
+      "trich": "843699 Machinery; parts of that machinery for agricultural, horticultural or forestry use n.e.c. in heading no. 8436",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.843699 cho bộ phận của máy dùng trong nông nghiệp, làm vườn hoặc lâm nghiệp chưa được chi tiết ở nơi khác trong nhóm 84.36."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

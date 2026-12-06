@@ -1,0 +1,106 @@
+{
+ "nhom": "3912",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [
+  {
+   "hoi": "Ete cellulose (như carboxymethyl cellulose) đã được chế tạo đặc biệt thành chất dính có thêm phụ gia ngoài Chương 39 hoặc đóng gói bán lẻ làm keo/chất dính có trọng lượng tịnh không quá 1 kg?",
+   "neuCo": "3506",
+   "neuKhong": "3912",
+   "nguon": "ch39.chuong",
+   "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi có/không đúng bản chất hàng, rẽ nhánh chính xác sang 3506 hoặc ở lại 3912 dựa trên đoạn loại trừ (b) nguyên văn trong ch39.chuong (được nhom3912.nhom mục (4) dẫn chiếu trực tiếp)."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "391211",
+   "fact": "laAxetatXenluloChuaHoaDeoDangNguyenSinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391211",
+   "trich": "391211 Cellulose acetates; non-plasticised, in primary forms",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.391211, số hoá đầy đủ cả bản chất axetat xenlulo và trạng thái chưa hoá dẻo ở dạng nguyên sinh của phân nhóm 3912.11."
+   }
+  },
+  {
+   "hs6": "391212",
+   "fact": "laAxetatXenluloDaHoaDeoDangNguyenSinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391212",
+   "trich": "391212 Cellulose acetates; plasticised, in primary forms",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.391212, số hoá đầy đủ cả bản chất axetat xenlulo và trạng thái đã hoá dẻo ở dạng nguyên sinh của phân nhóm 3912.12."
+   }
+  },
+  {
+   "hs6": "391220",
+   "fact": "laNitratXenluloKeCaCollodionDangNguyenSinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391220",
+   "trich": "391220 Cellulose nitrates (including collodions); in primary forms",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.391220, số hoá chính xác và trọn vẹn phạm vi phân nhóm 3912.20 là nitrat xenlulo (kể cả collodion) ở dạng nguyên sinh."
+   }
+  },
+  {
+   "hs6": "391231",
+   "fact": "laEteXenluloCarboxymethylcelluloseVaCacMuoiCuaNoDangNguyenSinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391231",
+   "trich": "391231 Cellulose ethers; carboxymethylcellulose and its salts, in primary forms",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.391231, số hoá chính xác tiêu chí phân nhóm 3912.31 là ete xenlulo loại carboxymethylcellulose và các muối của nó ở dạng nguyên sinh."
+   }
+  },
+  {
+   "hs6": "391239",
+   "fact": "laEteXenluloKhacNgoaiCarboxymethylcelluloseVaCacMuoiCuaNoDangNguyenSinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391239",
+   "trich": "391239 Cellulose ethers; (other than carboxymethylcellulose and its salts), in primary forms",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.391239, số hoá đầy đủ và chính xác tiêu chí phủ định của phân nhóm 3912.39 (ete xenlulo khác ngoài carboxymethylcellulose và các muối của nó)."
+   }
+  },
+  {
+   "hs6": "391290",
+   "fact": "laXenluloHoacDanXuatHoaHocKhacCuaXenluloChuaChiTietONoiKhacDangNguyenSinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.391290",
+   "trich": "391290 Cellulose and its chemical derivatives; n.e.c. in item no. 3912, in primary forms",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.391290, số hoá chính xác tiêu chí phần còn lại của phân nhóm 3912.90 (xenlulo và các dẫn xuất hoá học khác của xenlulo chưa được chi tiết ở phân nhóm trước thuộc 39.12, ở dạng nguyên sinh)."
+   }
+  }
+ ],
+ "khongTimThay": []
+}
