@@ -1,0 +1,245 @@
+{
+  "nhom": "8432",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "843210",
+      "fact": "laMayCayLamDat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843210",
+      "trich": "843210 Ploughs; for soil preparation",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843210, đúng khuôn chuẩn và tách chính xác máy cày làm đất thuộc phân nhóm 8432.10."
+      }
+    },
+    {
+      "hs6": "843210",
+      "fact": "laMayCayTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84321000",
+      "trich": "84321000 - Máy cày",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8432.10 với tieuChi6[0], chỉ thêm hậu tố giả tạo TheoBieuThue vào tên fact."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng tiêu chí phân nhóm 843210 với tieuChi6[0] (wco.843210)."
+      }
+    },
+    {
+      "hs6": "843221",
+      "fact": "laBuaDia",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843221",
+      "trich": "843221 Harrows; disc harrows",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843221, đúng khuôn chuẩn và xác định rõ mặt hàng bừa đĩa thuộc phân nhóm 8432.21."
+      }
+    },
+    {
+      "hs6": "843221",
+      "fact": "laBuaDiaTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84322100",
+      "trich": "84322100 - - Bừa đĩa",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8432.21 với tieuChi6[2], chỉ gắn hậu tố giả tạo TheoBieuThue vào tên fact."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng tiêu chí phân nhóm 843221 với tieuChi6[2] (wco.843221)."
+      }
+    },
+    {
+      "hs6": "843229",
+      "fact": "laBuaKhacTruBuaDiaMayCaoMayXoiMayLamCoHoacMayCuoc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843229",
+      "trich": "843229 Harrows; (excluding disc), scarifiers, cultivators, weeders and hoes",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843229, phản ánh đầy đủ phạm vi bừa khác (trừ bừa đĩa), máy cào, máy xới, máy làm cỏ hoặc máy cuốc thuộc phân nhóm 8432.29."
+      }
+    },
+    {
+      "hs6": "843231",
+      "fact": "laMayGieoHatMayTrongCayHoacMayCayTrucTiepKhongCanXoiDat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843231",
+      "trich": "843231 Seeders, planters and transplanters; no-till direct seeders, planters and transplanters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843231, đúng khuôn chuẩn và dùng phép Hoac chính xác cho nhóm máy gieo hạt, máy trồng cây hoặc máy cấy trực tiếp không cần xới đất (no-till) thuộc 8432.31."
+      }
+    },
+    {
+      "hs6": "843231",
+      "fact": "laMayGieoHatMayTrongCayVaMayCayTrucTiepKhongCanXoiDatNoTillTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84323100",
+      "trich": "84323100 - - Máy gieo hạt, máy trồng cây và máy cấy trực tiếp không cần xới đất (no-till)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng tiêu chí phân nhóm 8432.31 với tieuChi6[5], đồng thời gắn hậu tố giả tạo TheoBieuThue và dùng \"Va\" thay vì \"Hoac\"."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng tiêu chí phân nhóm 843231 với tieuChi6[5] (wco.843231)."
+      }
+    },
+    {
+      "hs6": "843239",
+      "fact": "laMayGieoHatMayTrongCayHoacMayCayKhacTruLoaiTrucTiepKhongCanXoiDat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843239",
+      "trich": "843239 Seeders, planters and transplanters; other than no-till direct seeders, planters and transplanters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843239, tách rõ phần bù máy gieo hạt, máy trồng cây hoặc máy cấy khác ngoài loại trực tiếp không cần xới đất thuộc phân nhóm 8432.39."
+      }
+    },
+    {
+      "hs6": "843241",
+      "fact": "laMayRaiPhanHuuCo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843241",
+      "trich": "843241 Spreaders and distributors; for manure and fertilizers, for agricultural, horticultural or forestry use; manure spreaders",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843241, đúng khuôn chuẩn và xác định chính xác máy rải phân hữu cơ (manure spreaders) thuộc phân nhóm 8432.41."
+      }
+    },
+    {
+      "hs6": "843241",
+      "fact": "laMayRaiPhanHuuCoTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84324100",
+      "trich": "84324100 - - Máy rải phân hữu cơ",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8432.41 với tieuChi6[8], chỉ gắn thêm hậu tố giả tạo TheoBieuThue vào tên fact."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng tiêu chí phân nhóm 843241 với tieuChi6[8] (wco.843241)."
+      }
+    },
+    {
+      "hs6": "843242",
+      "fact": "laMayRacPhanBon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843242",
+      "trich": "843242 Spreaders and distributors; for manure and fertilizers, for agricultural, horticultural or forestry use; fertiliser distributors",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843242, đúng khuôn chuẩn và xác định chính xác máy rắc phân bón (fertiliser distributors) thuộc phân nhóm 8432.42."
+      }
+    },
+    {
+      "hs6": "843242",
+      "fact": "laMayRacPhanBonTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84324200",
+      "trich": "84324200 - - Máy rắc phân bón",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8432.42 với tieuChi6[10], chỉ gắn thêm hậu tố giả tạo TheoBieuThue vào tên fact."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng tiêu chí phân nhóm 843242 với tieuChi6[10] (wco.843242)."
+      }
+    },
+    {
+      "hs6": "843280",
+      "fact": "laMayCanBaiCoHoacSanTheThaoVaMayKhacThuocNhom8432",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843280",
+      "trich": "843280 Rollers; for lawns or sports-grounds",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.843280 chỉ nêu \"Rollers; for lawns or sports-grounds\" (không có vế \"và máy khác thuộc nhóm 84.32\"), hơn nữa tên fact dùng phép \"Va\" gây sai logic. Cần sửa tên fact khớp đúng nội dung nguyên văn của câu trích wco.843280.",
+        "sua": {
+          "hs6": "843280",
+          "fact": "laMayCanChoBaiCoHoacSanChoiTheThao",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.843280",
+          "trich": "843280 Rollers; for lawns or sports-grounds"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa tên fact thành laMayCanChoBaiCoHoacSanChoiTheThao khớp đúng nguyên văn câu trích wco.843280 (không tự thêm vế \"VaMayKhacThuocNhom8432\")."
+      }
+    },
+    {
+      "hs6": "843290",
+      "fact": "laBoPhanCuaMayLamDatTrongTrotHoacMayCanBaiCoSanTheThao",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843290",
+      "trich": "843290 Machinery; parts of machinery for soil preparation or cultivation or for rollers for lawns or sports-grounds",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.843290, phản ánh đầy đủ tiêu chí bộ phận của máy làm đất, trồng trọt hoặc máy cán bãi cỏ/sân thể thao thuộc phân nhóm 8432.90."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

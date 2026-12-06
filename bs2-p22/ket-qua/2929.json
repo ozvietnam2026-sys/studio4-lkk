@@ -1,0 +1,27 @@
+{
+  "nhom": "2929",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "292910",
+      "fact": "laHopChatChucNitoChuaChiTietONoiKhacTrongChuong29Isoxyanat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292910",
+      "trich": "292910 Nitrogen-function compounds; n.e.c. in chapter 29, isocyanates"
+    },
+    {
+      "hs6": "292990",
+      "fact": "laHopChatChucNitoChuaChiTietONoiKhacTrongChuong29TruIsoxyanat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292990",
+      "trich": "292990 Nitrogen-function compounds; n.e.c. in chapter 29, excluding isocyanates"
+    }
+  ],
+  "khongTimThay": []
+}

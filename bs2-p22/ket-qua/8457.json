@@ -1,0 +1,51 @@
+{
+ "nhom": "8457",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "845710",
+   "fact": "laTrungTamGiaCongKimLoai",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.845710",
+   "trich": "845710 Machining centres; for working metal",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.845710 cho trung tâm gia công kim loại, tách bạch rõ với 8457.20 và 8457.30."
+   }
+  },
+  {
+   "hs6": "845720",
+   "fact": "laMayKetCauNguyenKhoiMotViTriGiaCongKimLoai",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.845720",
+   "trich": "845720 Machines; unit construction machines (single station), for working metal",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.845720 cho máy kết cấu nguyên khối (một vị trí gia công) dùng để gia công kim loại."
+   }
+  },
+  {
+   "hs6": "845730",
+   "fact": "laMayGiaCongChuyenDichDaViTriGiaCongKimLoai",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.845730",
+   "trich": "845730 Metal machines; multi-station transfer machines, for working metal",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.845730 cho máy gia công chuyển dịch đa vị trí dùng để gia công kim loại."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

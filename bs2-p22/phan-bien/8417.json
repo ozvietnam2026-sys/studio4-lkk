@@ -1,0 +1,162 @@
+{
+  "nhom": "8417",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các thiết bị nâng hoặc xử lý (đưa vào hoặc chuyển ra sản phẩm, đóng mở cửa lò, nắp lò, sàn hoặc làm nghiêng lò) không phải là một phần hợp thành không tách rời của lò",
+      "sangNhom": "8428",
+      "nguon": "nhom8417.nhom",
+      "trich": "Các thiết bị nâng hoặc xử lý này sẽ được phân loại theo lò nếu chúng là một phần hợp thành không tách rời của lò; nếu không, chúng được phân loại vào nhóm 84.28.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn quy định trong nhom8417.nhom loại trừ thiết bị nâng hoặc xử lý không phải phần hợp thành không tách rời của lò sang nhóm 84.28; daCo.loaiTru đang khuyết mục này."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Thiết bị nâng hoặc xử lý dùng cho lò công nghiệp có phải là một phần hợp thành không tách rời của lò không?",
+      "neuCo": "8417",
+      "neuKhong": "8428",
+      "nguon": "nhom8417.nhom",
+      "trich": "Các thiết bị nâng hoặc xử lý này sẽ được phân loại theo lò nếu chúng là một phần hợp thành không tách rời của lò; nếu không, chúng được phân loại vào nhóm 84.28.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi nhị phân đúng trọng tâm ranh giới pháp lý giữa 8417 và 8428 đối với thiết bị nâng/xử lý dùng cho lò công nghiệp, trích nguyên văn nhom8417.nhom và không trùng daCo."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "841710",
+      "fact": "dungDeNungNauChayHoacXuLyNhietQuangQuangPiritHoacKimLoai",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841710",
+      "trich": "841710 Furnaces and ovens; non-electric, for the roasting, melting or other heat-treatment of ores, pyrites or of metals, for industrial or laboratory use",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.841710 nguyên văn và xác định đầy đủ tiêu chí phân nhóm 8417.10 (lò không dùng điện để nung, nấu chảy hoặc xử lý nhiệt quặng, pirit hoặc kim loại), nhưng cần sửa \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null.",
+        "sua": {
+          "hs6": "841710",
+          "fact": "laLoKhongDungDienDungDeNungNauChayHoacXuLyNhietQuangPiritHoacKimLoai",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.841710",
+          "trich": "841710 Furnaces and ovens; non-electric, for the roasting, melting or other heat-treatment of ores, pyrites or of metals, for industrial or laboratory use"
+        }
+      }
+    },
+    {
+      "hs6": "841710",
+      "fact": "laLoLuyenNungNauChayHoacXuLyNhietQuangPiritHoacKimLoai",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "tax.84171000",
+      "trich": "84171000 - Lò luyện, nung và lò dùng để nung, nấu chảy hoặc xử lý nhiệt các loại quặng, quặng pirit hoặc kim loại",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8417.10 với tieuChi6[0] (wco.841710 đã nêu đầy đủ cả điều kiện không dùng điện và mục đích công nghiệp/phòng thí nghiệm), đồng thời bản ghi dùng sai trường \"giaTri\"."
+      }
+    },
+    {
+      "hs6": "841720",
+      "fact": "laLoNuongBanhKeCaBanhQuy",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841720",
+      "trich": "841720 Ovens; non-electric, bakery ovens, including biscuit ovens",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.841720 nguyên văn xác định đúng phân nhóm 8417.20 (lò nướng bánh không dùng điện, kể cả lò nướng bánh quy), nhưng phải đổi \"giaTri\": \"co\" sang \"value\": true, \"donVi\": null theo khuôn chuẩn.",
+        "sua": {
+          "hs6": "841720",
+          "fact": "laLoNuongBanhKhongDungDienKeCaLoNuongBanhQuy",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.841720",
+          "trich": "841720 Ovens; non-electric, bakery ovens, including biscuit ovens"
+        }
+      }
+    },
+    {
+      "hs6": "841720",
+      "fact": "laLoNuongBanhVaBanhQuy",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "tax.84172000",
+      "trich": "84172000 - Lò nướng bánh, kể cả lò nướng bánh quy",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng tiêu chí phân nhóm 8417.20 với tieuChi6[2] (wco.841720), tên fact dùng \"Va\" dễ gây hiểu nhầm phải nướng cả hai loại bánh, và bản ghi ghi sai trường \"giaTri\"."
+      }
+    },
+    {
+      "hs6": "841780",
+      "fact": "laLoCongNghiepHoacPhongThiNghiemKhongDungDienLoaiKhacKeCaLoDotRac",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841780",
+      "trich": "841780 Furnaces and ovens; including incinerators, non-electric, for industrial or laboratory use, n.e.c. in heading no. 8417",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.841780 nguyên văn và tách đúng phân nhóm còn lại 8417.80 (kể cả lò đốt rác, chưa chi tiết ở phân nhóm khác của 8417), nhưng cần sửa \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null.",
+        "sua": {
+          "hs6": "841780",
+          "fact": "laLoCongNghiepHoacPhongThiNghiemKhongDungDienKhacKeCaLoDotRacChuaChiTietTrongNhom8417",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.841780",
+          "trich": "841780 Furnaces and ovens; including incinerators, non-electric, for industrial or laboratory use, n.e.c. in heading no. 8417"
+        }
+      }
+    },
+    {
+      "hs6": "841790",
+      "fact": "laBoPhanCuaLoNungLoLuyenKhongDungDien",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841790",
+      "trich": "841790 Furnaces and ovens; parts of non-electric furnaces and ovens (including incinerators), of industrial or laboratory use",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.841790 nguyên văn và nêu đầy đủ phạm vi phân nhóm bộ phận 8417.90 (bộ phận của lò nung, lò luyện, lò đốt rác không dùng điện trong công nghiệp/phòng thí nghiệm), nhưng cần đổi \"giaTri\": \"co\" sang \"value\": true, \"donVi\": null.",
+        "sua": {
+          "hs6": "841790",
+          "fact": "laBoPhanCuaLoNungLoLuyenKhongDungDien",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.841790",
+          "trich": "841790 Furnaces and ovens; parts of non-electric furnaces and ovens (including incinerators), of industrial or laboratory use"
+        }
+      }
+    },
+    {
+      "hs6": "841790",
+      "fact": "laBoPhanCuaLoNhom8417",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "tax.84179000",
+      "trich": "84179000  - Bộ phận",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng tiêu chí phân nhóm 8417.90 với tieuChi6[5] (wco.841790), câu trích tax.84179000 chỉ có \"84179000  - Bộ phận\" thiếu danh từ đối tượng chính mà nó là bộ phận, đồng thời ghi sai trường \"giaTri\"."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

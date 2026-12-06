@@ -1,0 +1,133 @@
+{
+  "nhom": "8404",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Van vòi các loại (ví dụ van điều khiển dòng dùng cho nồi hơi hoặc thiết bị phụ trợ nồi hơi) khi trình bày riêng rẽ",
+      "sangNhom": "8481",
+      "nguon": "phan84.phan",
+      "trich": "Những nguyên tắc trên không áp dụng với các bộ phận mà chính bản thân chúng đã tạo thành\nmột sản phẩm được xếp vào một nhóm của Phần này (trừ các nhóm 84.87 và 85.48); những bộ\nphận này trong mọi trường hợp sẽ phải xếp vào đúng nhóm hàng phù hợp với chúng ngay cả\nkhi chúng được thiết kế đặc biệt để sử dụng như là bộ phận của một loại máy cụ thể. Nguyên\ntắc này áp dụng với:\n(1) Bơm và máy nén (nhóm 84.13 và 84.14).\n(2) Máy và thiết bị dùng để lọc, v.v..., thuộc nhóm 84.21.\n(3) Máy nâng và máy xếp hàng (thuộc các nhóm 84.25, 84.26, 84.28 hoặc 84.86).\n(4) Van vòi các loại…. (nhóm 84.81).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn quy tắc phân loại bộ phận tại mục (II)(4) trong phan84.phan, không trùng daCo.loaiTru và xác định đúng van vòi các loại (dù thiết kế chuyên dùng cho thiết bị nhóm 84.04 như van điều khiển dòng máy thổi muội) khi trình bày riêng rẽ phải sang nhóm 84.81."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là van vòi các loại (thuộc nhóm 84.81) trình bày riêng rẽ?",
+      "neuCo": "8481",
+      "neuKhong": "8404",
+      "nguon": "phan84.phan",
+      "trich": "Những nguyên tắc trên không áp dụng với các bộ phận mà chính bản thân chúng đã tạo thành\nmột sản phẩm được xếp vào một nhóm của Phần này (trừ các nhóm 84.87 và 85.48); những bộ\nphận này trong mọi trường hợp sẽ phải xếp vào đúng nhóm hàng phù hợp với chúng ngay cả\nkhi chúng được thiết kế đặc biệt để sử dụng như là bộ phận của một loại máy cụ thể. Nguyên\ntắc này áp dụng với:\n(1) Bơm và máy nén (nhóm 84.13 và 84.14).\n(2) Máy và thiết bị dùng để lọc, v.v..., thuộc nhóm 84.21.\n(3) Máy nâng và máy xếp hàng (thuộc các nhóm 84.25, 84.26, 84.28 hoặc 84.86).\n(4) Van vòi các loại…. (nhóm 84.81).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi nhị phân có/không rõ ràng, trích nguyên văn từ phan84.phan, rẽ nhánh chính xác giữa van vòi trình bày riêng rẽ (8481) và thiết bị/bộ phận thuộc nhóm 8404, chưa có trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "840410",
+      "fact": "laThietBiPhuTroDungChoNoiHoiThuocNhom8402Hoac8403",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840410",
+      "trich": "840410 Boilers; auxiliary plant, for use with boilers of heading no. 8402 or 8403 (e.g. economisers, super-heaters, soot removers, gas recoverers)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840410, đúng phân nhóm 840410 trong dong8 và bao quát trọn vẹn toàn bộ thiết bị phụ trợ dùng cho nồi hơi thuộc nhóm 84.02 hoặc 84.03."
+      }
+    },
+    {
+      "hs6": "840410",
+      "fact": "laBoTietKiemNhienLieuDunNongSoBoNuocCapChoNoiHoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8404.nhom",
+      "trich": "(1) Bộ tiết kiệm nhiên liệu dùng cho việc đun nóng sơ bộ nước cấp cho nồi hơi bằng cách tận dụng nhiệt thừa của khí thải hoặc, trong một số loại từ hơi nước thoát ra.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Thu hẹp sai phạm vi phân nhóm 840410: bộ tiết kiệm nhiên liệu (mục (1)) chỉ là 1 trong 11 loại thiết bị phụ trợ nồi hơi thuộc mục (A) của nhom8404.nhom; gắn fact này = true lên hs6 840410 làm loại sai bộ làm nóng sơ bộ khí, bộ phận quá nhiệt, bộ thu hồi khí ga, máy thổi muội... cùng thuộc 8404.10."
+      }
+    },
+    {
+      "hs6": "840410",
+      "fact": "laThietBiLoaiBoMuoiMayThoiMuoiDungChoNoiHoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8404.nhom",
+      "trich": "(9) Thiết bị loại bỏ muội (máy thổi muội), loại tự động hoặc không, được dùng để cạo rửa muội bám hoặc các phần lắc đọng tương tự từ các bộ phận hình ống của nồi hơi (ống nước hoặc ống khói, bộ phận quá nhiệt, bộ tiết kiệm nhiệt,…) bằng cách sử dụng một dòng hơi nước hoặc không khí nén.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai cấp phân nhóm và thu hẹp phạm vi 840410: thiết bị loại bỏ muội (máy thổi muội) chỉ là 1 mặt hàng con (dòng 8 số 8404.10.11 khi dùng cho nồi hơi 84.02), gắn fact này = true lên hs6 840410 vừa mâu thuẫn với tieuChi6[1] vừa loại sai 10 nhóm thiết bị phụ trợ nồi hơi còn lại thuộc 8404.10."
+      }
+    },
+    {
+      "hs6": "840420",
+      "fact": "laThietBiNgungTuDungChoToMayDongLucHoiNuocHoacHoiKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840420",
+      "trich": "840420 Boilers; condensers, for steam or other vapour power units",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840420, đúng phân nhóm 840420 trong dong8 và số hoá chính xác định danh thiết bị ngưng tụ dùng cho tổ máy động lực hơi nước hoặc hơi khác."
+      }
+    },
+    {
+      "hs6": "840420",
+      "fact": "laThietBiNgungTuLamGiamApSuatVaLamLanhNgungTuHoiNuocThoatRaKhoiMoTo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8404.nhom",
+      "trich": "Chúng bao gồm nhiều loại thiết bị ngưng tụ, có vai trò làm giảm áp suất của hơi nước khi thoát ra khỏi mô tơ, làm tăng công suất của nó bằng cách làm lạnh và ngưng tụ hơi nước thoát ra, qua đó làm tăng hiệu suất của động cơ.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn câu định nghĩa tổng quát mở đầu mục (B) trong nhom8404.nhom, nêu đúng nguyên lý hoạt động chung của mọi thiết bị ngưng tụ thuộc phân nhóm 840420 (khác với thiết bị ngưng tụ thông thường thuộc 84.19)."
+      }
+    },
+    {
+      "hs6": "840490",
+      "fact": "laBoPhanCuaThietBiPhuTroNoiHoiHoacBoPhanCuaThietBiNgungTuThuocNhom8404",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840490",
+      "trich": "840490 Boilers; parts of auxiliary plant, for use with boilers of heading no. 8402 and 8403 and parts of condensers for steam or other vapour power units",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840490, đúng phân nhóm 840490 trong dong8 và số hoá đầy đủ phạm vi bộ phận của thiết bị phụ trợ nồi hơi (84.02, 84.03) và bộ phận của thiết bị ngưng tụ."
+      }
+    },
+    {
+      "hs6": "840490",
+      "fact": "laBoPhanChuyenDungCuaMayVaThietBiThuocNhom8404",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8404.nhom",
+      "trich": "BỘ PHẬN Theo những quy tắc chung về phân loại các bộ phận (xem Chú giải tổng quát phần XVI), nhóm này cũng bao gồm bộ phận của các loại máy và thiết bị nêu trên.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng lặp hoàn toàn ý nghĩa với tieuChi6[5] (wco.840490) mà không bổ sung được dấu hiệu hay bộ phận cụ thể nào, đồng thời câu trích chỉ ghi \"các loại máy và thiết bị nêu trên\" (khuyết chủ ngữ cụ thể) và không có chữ \"chuyên dụng\" mà fact khẳng định."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

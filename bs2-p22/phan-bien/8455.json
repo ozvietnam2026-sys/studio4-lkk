@@ -1,0 +1,142 @@
+{
+  "nhom": "8455",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là các máy tương tự dùng để cán các vật liệu khác kim loại (ví dụ máy cán ép) thuộc nhóm 84.20 không?",
+      "neuCo": "8420",
+      "neuKhong": "8455",
+      "nguon": "nhom8455.nhom",
+      "trich": "Các máy tương tự dùng để cán các vật liệu khác kim loại, ví dụ máy cán ép bị loại trừ (nhóm 84.20).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt trích nguyên văn câu loại trừ trong nhom8455.nhom cho các máy cán vật liệu khác kim loại (như máy cán ép) sang nhóm 84.20, bổ sung đúng phần thiếu của daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy cán dùng để dán lá kim loại lên trên một tấm đỡ giấy thuộc nhóm 84.20 không?",
+      "neuCo": "8420",
+      "neuKhong": "8455",
+      "nguon": "nhom8455.nhom",
+      "trich": "Các máy cán khác (ví dụ máy cán dùng để dán lá kim loại lên trên một tấm đỡ giấy (nhóm 84.20),",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích bị cắt cụt ở dấu phẩy giữa ngoặc đơn, làm mất hoàn toàn vị ngữ loại trừ pháp lý ('không được coi như là máy cán... và do đó cũng bị loại trừ ra khỏi nhóm này'); mở rộng trích dẫn nguyên văn trọn câu trong nhom8455.nhom.",
+        "sua": {
+          "hoi": "Hàng hoá có phải là máy cán dùng để dán lá kim loại lên trên một tấm đỡ giấy thuộc nhóm 84.20 không?",
+          "neuCo": "8420",
+          "neuKhong": "8455",
+          "nguon": "nhom8455.nhom",
+          "trich": "Các máy cán khác (ví dụ máy cán dùng để dán lá kim loại lên trên một tấm đỡ giấy (nhóm 84.20), máy uốn, gấp, làm thẳng hoặc máy làm phẳng (nhóm 84.62) không được coi như là máy cán với cách hiểu được mô tả ở trên và do đó cũng bị loại trừ ra khỏi nhóm này."
+        }
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy uốn, gấp, làm thẳng hoặc máy làm phẳng kim loại thuộc nhóm 84.62 không?",
+      "neuCo": "8462",
+      "neuKhong": "8455",
+      "nguon": "nhom8455.nhom",
+      "trich": "máy uốn, gấp, làm thẳng hoặc máy làm phẳng (nhóm 84.62) không được coi như là máy cán với cách hiểu được mô tả ở trên và do đó cũng bị loại trừ ra khỏi nhóm này.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt trích nguyên văn mệnh đề loại trừ trong nhom8455.nhom có đủ đối tượng, mã nhóm đích 84.62 và cụm từ loại trừ, bổ sung tương ứng cho daCo.loaiTru."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "845510",
+      "fact": "laMayCanOngKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845510",
+      "trich": "845510 Metal-rolling mills; tube mills",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.845510 cho máy cán ống kim loại."
+      }
+    },
+    {
+      "hs6": "845521",
+      "fact": "laMayCanNongHoacMayCanNongVaNguoiKetHop",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84552100",
+      "trich": "84552100 - - Máy cán nóng hoặc máy cán nóng và nguội kết hợp",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Dòng 2 gạch tax.84552100 và tên fact thiếu phạm vi 'kim loại' ('Metal-rolling mills') so với các phân nhóm anh em 8455.10 và 8455.22; chuyển sang nguồn wco.845521 đầy đủ ngữ cảnh và cập nhật tên fact đồng bộ.",
+        "sua": {
+          "hs6": "845521",
+          "fact": "laMayCanNongHoacMayCanNongVaNguoiKetHopKimLoai",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.845521",
+          "trich": "845521 Metal-rolling mills; hot or combination hot and cold rolling mills"
+        }
+      }
+    },
+    {
+      "hs6": "845522",
+      "fact": "laMayCanNguoiKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845522",
+      "trich": "845522 Metal-rolling mills; cold",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.845522 cho máy cán nguội kim loại."
+      }
+    },
+    {
+      "hs6": "845530",
+      "fact": "laTrucCanDungChoMayCanKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845530",
+      "trich": "845530 Metal-rolling mills; rolls thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.845530 cho trục cán dùng cho máy cán kim loại."
+      }
+    },
+    {
+      "hs6": "845590",
+      "fact": "laBoPhanCuaMayCanKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845590",
+      "trich": "845590 Metal-rolling mills; parts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Nguồn wco.845590 lược mất chữ 'khác' và tên fact 'laBoPhanCuaMayCanKimLoai' bị trùng lấn với trục cán thuộc 8455.30 (vốn cũng là bộ phận của máy cán theo mục (II) nhom8455.nhom); chuyển sang nguồn luật tiếng Việt tax.84559000 ('- Bộ phận khác') và làm rõ tên fact loại trừ trục cán.",
+        "sua": {
+          "hs6": "845590",
+          "fact": "laBoPhanKhacCuaMayCanKimLoaiTruTrucCan",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "tax.84559000",
+          "trich": "84559000 - Bộ phận khác"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}
