@@ -1,0 +1,96 @@
+{
+  "nhom": "2924",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "1-cyanoguanidin (dicyandiamide)",
+      "sangNhom": "2926",
+      "nguon": "nhom2924.nhom",
+      "trich": "Nhóm này loại trừ 1 - cyanoguanidin (dicyandiamide) (nhóm 29. 26)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là 1-cyanoguanidin (dicyandiamide) thuộc nhóm 29.26 không?",
+      "neuCo": "2926",
+      "neuKhong": "2924",
+      "nguon": "nhom2924.nhom",
+      "trich": "Nhóm này loại trừ 1 - cyanoguanidin (dicyandiamide) (nhóm 29. 26)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "292411",
+      "fact": "laAmitMachHoMeprobamateInn",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292411",
+      "trich": "292411 Acyclic amides (including acyclic carbamates) and their derivatives; salts thereof; meprobamate (INN)"
+    },
+    {
+      "hs6": "292412",
+      "fact": "laAmitMachHoFluoroacetamideIsoMonocrotophosIsoHoacPhosphamidonIso",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292412",
+      "trich": "292412 Acyclic amides (including acyclic carbamates) and their derivatives; salts thereof; fluoroacetamide (ISO), monocrotophos (ISO) and phosphamidon (ISO)"
+    },
+    {
+      "hs6": "292419",
+      "fact": "laAmitMachHoKeCaCarbamatMachHoHoacDanXuatHoacMuoiCuaChungKhongPhaiMeprobamateInnFluoroacetamideIsoMonocrotophosIsoHoacPhosphamidonIso",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292419",
+      "trich": "292419 Acyclic amides (including acyclic carbamates) and their derivatives; salts thereof, other than meprobamate (INN), fluoroacetamide (ISO), monocrotophos (ISO) or phosphamidon (ISO)"
+    },
+    {
+      "hs6": "292421",
+      "fact": "laAmitMachVongUreinHoacDanXuatHoacMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292421",
+      "trich": "292421 Cyclic amides (including cyclic carbamates) and their derivatives, ureines and their derivatives; salts thereof"
+    },
+    {
+      "hs6": "292423",
+      "fact": "laAmitMachVongAxit2AcetamidobenzoicAxitNAcetylanthranilicHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292423",
+      "trich": "292423 Cyclic amides (including cyclic carbamates) and their derivatives; 2-acetamidobenzoic acid (N-acetylanthranillic acid) and its salts"
+    },
+    {
+      "hs6": "292424",
+      "fact": "laAmitMachVongEthinamateInnHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292424",
+      "trich": "292424 Cyclic amides (including cyclic carbamates) and their derivatives; ethinamate and its salts"
+    },
+    {
+      "hs6": "292425",
+      "fact": "laAmitMachVongAlachlorIsoHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292425",
+      "trich": "292425 Cyclic amides (including cyclic carbamates) and their derivatives; alachlor (ISO) and its salts"
+    },
+    {
+      "hs6": "292429",
+      "fact": "laAmitMachVongKeCaCarbamatMachVongHoacDanXuatHoacMuoiCuaChungKhongThuoc292421Den292425",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292429",
+      "trich": "292429 Cyclic amides (including cyclic carbamates) and their derivatives; other than the derivatives and salts of ureines, 2-acetamidobenzoic acid (N-acetylanthancillic acid),ethinamate S, and alachlor (ISO) and their derivatives and salts"
+    }
+  ],
+  "khongTimThay": []
+}

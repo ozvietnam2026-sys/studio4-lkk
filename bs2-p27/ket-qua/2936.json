@@ -1,0 +1,114 @@
+{
+  "nhom": "2936",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng có phải là chất thay thế tổng hợp cho vitamin K thuộc loại Vitamin K6 (1,4-diamino-2-methylnaphthalene) không?",
+      "neuCo": "2921",
+      "neuKhong": "2936",
+      "nguon": "nhom2936.nhom",
+      "trich": "(b) Vitamin K6: 1,4-diamino-2-methylnaphthalene (heading 29.21)."
+    },
+    {
+      "hoi": "Hàng có phải là chất thay thế tổng hợp cho vitamin K thuộc loại Vitamin K5 (4-amino-2-methyl-1-naphthol hydrochloride) không?",
+      "neuCo": "2922",
+      "neuKhong": "2936",
+      "nguon": "nhom2936.nhom",
+      "trich": "(c) Vitamin K5: 4-amino-2-methyl-1-naphthol hydrochloride (heading 29.22)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "293621",
+      "fact": "laVitaminAHoacDanXuatCuaChungChuaPhaTron",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293621",
+      "trich": "293621 Vitamins; vitamins A and their derivatives, unmixed"
+    },
+    {
+      "hs6": "293622",
+      "fact": "laVitaminB1HoacDanXuatCuaNoChuaPhaTron",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293622",
+      "trich": "293622 Vitamins; vitamin B1 and its derivatives, unmixed"
+    },
+    {
+      "hs6": "293623",
+      "fact": "laVitaminB2HoacDanXuatCuaNoChuaPhaTron",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293623",
+      "trich": "293623 Vitamins; vitamin B2 and its derivatives, unmixed"
+    },
+    {
+      "hs6": "293624",
+      "fact": "laAxitDHoacDlPantothenicVitaminB5HoacDanXuatCuaNoChuaPhaTron",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293624",
+      "trich": "293624 Vitamins; D- or DL-pantothenic acid (vitamin B5) and its derivatives, unmixed"
+    },
+    {
+      "hs6": "293625",
+      "fact": "laVitaminB6HoacDanXuatCuaNoChuaPhaTron",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293625",
+      "trich": "293625 Vitamins; vitamin B6 and its derivatives, unmixed"
+    },
+    {
+      "hs6": "293626",
+      "fact": "laVitaminB12HoacDanXuatCuaNoChuaPhaTron",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293626",
+      "trich": "293626 Vitamins; vitamin B12 and its derivatives, unmixed"
+    },
+    {
+      "hs6": "293627",
+      "fact": "laVitaminCHoacDanXuatCuaNoChuaPhaTron",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293627",
+      "trich": "293627 Vitamins; vitamin C and its derivatives, unmixed"
+    },
+    {
+      "hs6": "293628",
+      "fact": "laVitaminEHoacDanXuatCuaNoChuaPhaTron",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293628",
+      "trich": "293628 Vitamins; vitamin E and its derivatives, unmixed"
+    },
+    {
+      "hs6": "293629",
+      "fact": "laVitaminKhacHoacDanXuatCuaChungChuaPhaTronKhongThuoc293621Den293628",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293629",
+      "trich": "293629 Vitamins; n.e.c. in item no. 2936.2, and their derivatives, unmixed"
+    },
+    {
+      "hs6": "293690",
+      "fact": "laTienVitaminHoacHonHopVitaminHoacChatCoDacTuNhienKhongThuoc293621Den293629",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293690",
+      "trich": "293690 Vitamins; n.e.c. in heading no. 2936, including natural concentrates"
+    }
+  ],
+  "khongTimThay": []
+}

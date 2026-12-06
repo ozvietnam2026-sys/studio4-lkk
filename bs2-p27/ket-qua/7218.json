@@ -1,0 +1,36 @@
+{
+  "nhom": "7218",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "721810",
+      "fact": "loaiSanPhamThepKhongGi7218",
+      "op": "=",
+      "value": "ingots_and_other_primary_forms",
+      "hoi": "Có phải thép không gỉ ở dạng thỏi đúc và dạng thô khác (Steel, stainless; ingots and other primary forms - phân nhóm 7218.10) không?",
+      "nguon": "wco.721810",
+      "trich": "721810 Steel, stainless; ingots and other primary forms"
+    },
+    {
+      "hs6": "721891",
+      "fact": "loaiSanPhamThepKhongGi7218",
+      "op": "=",
+      "value": "semi_finished_rectangular_other_than_square_cross_section",
+      "hoi": "Có phải bán thành phẩm bằng thép không gỉ có mặt cắt ngang hình chữ nhật (trừ hình vuông) (Steel, stainless; semi-finished products, of rectangular (other than square) cross-section - phân nhóm 7218.91) không?",
+      "nguon": "wco.721891",
+      "trich": "721891 Steel, stainless; semi-finished products, of rectangular (other than square) cross-section"
+    },
+    {
+      "hs6": "721899",
+      "fact": "loaiSanPhamThepKhongGi7218",
+      "op": "=",
+      "value": "semi_finished_other_than_of_rectangular_cross_section",
+      "hoi": "Có phải bán thành phẩm bằng thép không gỉ có mặt cắt ngang không phải hình chữ nhật (Steel, stainless; semi-finished products, other than of rectangular cross-section - phân nhóm 7218.99) không?",
+      "nguon": "wco.721899",
+      "trich": "721899 Steel, stainless; semi-finished products, other than of rectangular cross-section"
+    }
+  ],
+  "khongTimThay": []
+}

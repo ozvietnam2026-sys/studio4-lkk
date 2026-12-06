@@ -1,0 +1,63 @@
+{
+  "nhom": "2941",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "294110",
+      "fact": "laKhangSinhPenicillinVaDanXuatCoCauTrucAxitPenicillanicVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294110",
+      "trich": "294110 Antibiotics; penicillins and their derivatives with a penicillanic acid structure; salts thereof"
+    },
+    {
+      "hs6": "294120",
+      "fact": "laKhangSinhStreptomycinDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294120",
+      "trich": "294120 Antibiotics; streptomycins and their derivatives; salts thereof"
+    },
+    {
+      "hs6": "294130",
+      "fact": "laKhangSinhTetracyclinDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294130",
+      "trich": "294130 Antibiotics; tetracyclines and their derivatives; salts thereof"
+    },
+    {
+      "hs6": "294140",
+      "fact": "laKhangSinhCloramphenicolDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294140",
+      "trich": "294140 Antibiotics; chloramphenicol and its derivatives; salts thereof"
+    },
+    {
+      "hs6": "294150",
+      "fact": "laKhangSinhErythromycinDanXuatVaMuoiCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294150",
+      "trich": "294150 Antibiotics; erythromycin and its derivatives; salts thereof"
+    },
+    {
+      "hs6": "294190",
+      "fact": "laKhangSinhChuaChiTietONoiKhacTrongNhom2941",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.294190",
+      "trich": "294190 Antibiotics; n.e.c. in heading no. 2941"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,63 @@
+{
+  "nhom": "2934",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "293410",
+      "fact": "laHopChatDiVongChuaMotVongThiazolChuaNgungTuTrongCauTruc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293410",
+      "trich": "293410 Heterocyclic compounds; containing an unfused thiazole ring (whether or not hydrogenated) in the structure"
+    },
+    {
+      "hs6": "293420",
+      "fact": "laHopChatDiVongChuaTrongCauTrucMotHeVongBenzothiazolChuaNgungTuThem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293420",
+      "trich": "293420 Heterocyclic compounds; containing in the structure, a benzothiazole ring-system (whether or not hydrogenated), not further fused"
+    },
+    {
+      "hs6": "293430",
+      "fact": "laHopChatDiVongChuaTrongCauTrucMotHeVongPhenothiazinChuaNgungTuThem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293430",
+      "trich": "293430 Heterocyclic compounds; containing in the structure, a phenothiazine ring-system (whether or not hydrogenated), not further fused"
+    },
+    {
+      "hs6": "293491",
+      "fact": "laHopChatDiVongKhacChuaChiTietO29341Hoac29342Hoac29343",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293491",
+      "trich": "293491 Heterocyclic compounds; other heterocyclic compounds, n.e.c. in 2934.1, 2934.2 and 2934.3"
+    },
+    {
+      "hs6": "293492",
+      "fact": "laHopChatDiVongCacFentanylKhacChuaChiTietO2934VaCacDanXuatCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293492",
+      "trich": "293492 Heterocyclic compounds; other fentanyls n.e.c. in 2934, and their derivatives"
+    },
+    {
+      "hs6": "293499",
+      "fact": "laAxitNucleicVaMuoiCuaChungHoacHopChatDiVongKhacChuaChiTietONoiKhacTrongNhom2934",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293499",
+      "trich": "293499 Nucleic acids and their salts, other heterocyclic compounds, n.e.c. in heading number 2934"
+    }
+  ],
+  "khongTimThay": []
+}

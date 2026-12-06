@@ -1,0 +1,27 @@
+{
+  "nhom": "7203",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "720310",
+      "fact": "laSanPhamChuaSatDuocHoanNguyenTrucTiepTuQuangSatDangCucVienHoacDangTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720310",
+      "trich": "720310 Ferrous products; obtained by direct reduction of iron ore, in lumps, pellets or similar forms"
+    },
+    {
+      "hs6": "720390",
+      "fact": "laSanPhamSatXopVaSatCoDoTinhKhietToiThieu99_94PhanTramTinhTheoKhoiLuongDangCucVienHoacDangTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720390",
+      "trich": "720390 Ferrous products; spongy ferrous products and iron having a minimum purity by weight of 99.94%, in lumps, pellets or similar forms"
+    }
+  ],
+  "khongTimThay": []
+}

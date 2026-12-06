@@ -1,0 +1,126 @@
+{
+  "nhom": "2917",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291711",
+      "fact": "laAxitCarboxylicDaChucMachHoAxitOxalicMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291711",
+      "trich": "291711 Acids; acyclic polycarboxylic acids; oxalic acid, its salts and esters"
+    },
+    {
+      "hs6": "291712",
+      "fact": "laAxitCarboxylicDaChucMachHoAxitAdipicMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291712",
+      "trich": "291712 Acids; acyclic polycarboxylic acids; adipic acid, its salts and esters"
+    },
+    {
+      "hs6": "291713",
+      "fact": "laAxitCarboxylicDaChucMachHoAxitAzelaicAxitSebacicMuoiVaEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291713",
+      "trich": "291713 Acids; acyclic polycarboxylic acids; azelaic acid, sebacic acid, their salts and esters"
+    },
+    {
+      "hs6": "291714",
+      "fact": "laAxitCarboxylicDaChucMachHoAnhydritMaleic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291714",
+      "trich": "291714 Acids; acyclic polycarboxylic acids; maleic anhydride"
+    },
+    {
+      "hs6": "291719",
+      "fact": "laAxitCarboxylicDaChucMachHoChuaChiTietONoiKhacTrongPhanNhom29171",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291719",
+      "trich": "291719 Acids; acyclic polycarboxylic acids; n.e.c. in item no. 2917.1"
+    },
+    {
+      "hs6": "291720",
+      "fact": "laAxitCarboxylicDaChucCuaCyclanicCyclenicHoacCycloterpenicAnhydritHalogenuaPeroxitPeroxyaxitVaDanXuatCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291720",
+      "trich": "291720 Acids; cyclanic, cyclenic or cycloterpenic polycarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and derivatives"
+    },
+    {
+      "hs6": "291732",
+      "fact": "laAxitCarboxylicDaChucThomDioctylOrthophthalates",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291732",
+      "trich": "291732 Acids; aromatic polycarboxylic acids; dioctyl orthophthalates"
+    },
+    {
+      "hs6": "291733",
+      "fact": "laAxitCarboxylicDaChucThomDinonylHoacDidecylOrthophthalates",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291733",
+      "trich": "291733 Acids; aromatic polycarboxylic acids; dinonyl or didecyl orthophthalates"
+    },
+    {
+      "hs6": "291734",
+      "fact": "laAxitCarboxylicDaChucThomEsteKhacCuaAxitOrthophthalic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291734",
+      "trich": "291734 Acids; aromatic polycarboxylic acids; other esters of orthophthalic acids"
+    },
+    {
+      "hs6": "291735",
+      "fact": "laAxitCarboxylicDaChucThomPhthalicAnhydrit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291735",
+      "trich": "291735 Acids; aromatic polycarboxylic acids; phthalic anhydride"
+    },
+    {
+      "hs6": "291736",
+      "fact": "laAxitCarboxylicDaChucThomAxitTerephthalicVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291736",
+      "trich": "291736 Acids; aromatic polycarboxylic acids; terephthalic acid and its salts"
+    },
+    {
+      "hs6": "291737",
+      "fact": "laAxitCarboxylicDaChucThomDimetylTerephthalat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291737",
+      "trich": "291737 Acids; aromatic polycarboxylic acids; dimethyl terephthalate"
+    },
+    {
+      "hs6": "291739",
+      "fact": "laAxitCarboxylicDaChucThomChuaChiTietONoiKhacTrongPhanNhom29173",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291739",
+      "trich": "291739 Acids; aromatic polycarboxylic acids; n.e.c. in item no. 2917.3"
+    }
+  ],
+  "khongTimThay": []
+}
