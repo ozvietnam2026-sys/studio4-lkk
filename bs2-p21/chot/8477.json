@@ -1,0 +1,209 @@
+{
+  "nhom": "8477",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Khuôn thuộc nhóm 68.15",
+      "sangNhom": "6815",
+      "nguon": "nhom8477.nhom",
+      "trich": "(1) Máy đúc lốp hoặc các sản phẩm khác làm từ cao su hoặc plastic loại trừ những khuôn như ở các nhóm 68.15, 69.03 và 84.80).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu trích nguyên văn điểm (1) nhom8477.nhom loại trừ đúng khuôn bằng đá hoặc khoáng chất khác thuộc nhóm 68.15 khỏi nhóm 84.77, chưa có trong daCo.loaiTru."
+      }
+    },
+    {
+      "dieuKien": "Khuôn thuộc nhóm 69.03",
+      "sangNhom": "6903",
+      "nguon": "nhom8477.nhom",
+      "trich": "(1) Máy đúc lốp hoặc các sản phẩm khác làm từ cao su hoặc plastic loại trừ những khuôn như ở các nhóm 68.15, 69.03 và 84.80).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu trích nguyên văn điểm (1) nhom8477.nhom loại trừ đúng khuôn gốm sứ chịu lửa thuộc nhóm 69.03 khỏi nhóm 84.77, chưa có trong daCo.loaiTru."
+      }
+    },
+    {
+      "dieuKien": "Khuôn thuộc nhóm 84.80",
+      "sangNhom": "8480",
+      "nguon": "nhom8477.nhom",
+      "trich": "(1) Máy đúc lốp hoặc các sản phẩm khác làm từ cao su hoặc plastic loại trừ những khuôn như ở các nhóm 68.15, 69.03 và 84.80).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu trích nguyên văn điểm (1) nhom8477.nhom loại trừ đúng khuôn đúc cao su hoặc plastic thuộc nhóm 84.80 khỏi nhóm 84.77, chưa có trong daCo.loaiTru."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là thiết bị bọc nhựa để lắp ráp các thiết bị bán dẫn thuộc nhóm 84.86 không?",
+      "neuCo": "8486",
+      "neuKhong": "8477",
+      "nguon": "nhom8477.nhom",
+      "trich": "Tuy nhiên, nhóm này không bao gồm các các thiết bị bọc nhựa để lắp ráp các thiết bị bán dẫn (nhóm 84.86).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt đúng thiết bị bọc nhựa dùng lắp ráp thiết bị bán dẫn (8486) với máy gia công plastic thông thường (8477) theo nguyên văn nhom8477.nhom."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là khuôn đúc thuộc nhóm 84.80 (chứ không phải máy đúc lốp hoặc sản phẩm từ cao su hoặc plastic) không?",
+      "neuCo": "8480",
+      "neuKhong": "8477",
+      "nguon": "nhom8477.nhom",
+      "trich": "(1) Máy đúc lốp hoặc các sản phẩm khác làm từ cao su hoặc plastic loại trừ những khuôn như ở các nhóm 68.15, 69.03 và 84.80).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi tách đúng khuôn đúc thuộc nhóm 84.80 với máy đúc lốp hoặc sản phẩm cao su, plastic thuộc nhóm 84.77 theo điểm (1) nguyên văn trong nhom8477.nhom."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "847710",
+      "fact": "laMayDucPhunDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847710",
+      "trich": "847710 Machinery; injection-moulding machines, for working rubber or plastics or for the manufacture of products from these materials",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xác định đúng máy đúc phun gia công cao su hoặc plastic theo nguyên văn wco.847710."
+      }
+    },
+    {
+      "hs6": "847720",
+      "fact": "laMayDunDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847720",
+      "trich": "847720 Machinery; extruders, for working rubber or plastics or for the manufacture of products from these materials",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xác định đúng máy đùn gia công cao su hoặc plastic theo nguyên văn wco.847720."
+      }
+    },
+    {
+      "hs6": "847730",
+      "fact": "laMayDucThoiDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847730",
+      "trich": "847730 Machinery; blow moulding machines, for working rubber or plastics or for the manufacture of products from these materials",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xác định đúng máy đúc thổi gia công cao su hoặc plastic theo nguyên văn wco.847730."
+      }
+    },
+    {
+      "hs6": "847740",
+      "fact": "laMayDucChanKhongVaMayTaoHinhBangNhietKhacDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847740",
+      "trich": "847740 Machinery; vacuum moulding machines and other thermoforming machines, for working rubber or plastics or for the manufacture of products from these materials",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng liên từ Va giữa MayDucChanKhong và MayTaoHinhBangNhietKhac dễ hiểu thành điều kiện đồng thời; sửa thành Hoac để bao quát từng loại máy thuộc phân nhóm 8477.40.",
+        "sua": {
+          "hs6": "847740",
+          "fact": "laMayDucChanKhongHoacMayTaoHinhBangNhietKhacDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNay",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.847740",
+          "trich": "847740 Machinery; vacuum moulding machines and other thermoforming machines, for working rubber or plastics or for the manufacture of products from these materials"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va thành Hoac giữa máy đúc chân không và máy tạo hình bằng nhiệt khác cho phân nhóm 8477.40, câu trích trong sua đúng nguyên văn wco.847740."
+      }
+    },
+    {
+      "hs6": "847751",
+      "fact": "laMayDeDucHoacDapLaiLopHoiHoacDeDucHoacTaoHinhLoaiSamKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84775100",
+      "trich": "84775100 - - Để đúc hoặc đắp lại lốp hơi hoặc để đúc hoặc tạo hình loại săm khác",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Bản dịch tax.84775100 ghi 'tạo hình loại săm khác' làm lệch nghĩa 'otherwise forming inner tubes' (tạo hình săm theo cách khác ngoài đúc); chuyển sang wco.847751 và sửa tên fact cho chuẩn nghĩa.",
+        "sua": {
+          "hs6": "847751",
+          "fact": "laMayDeDucHoacDapLaiLopHoiHoacDeDucHoacTaoHinhSam",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.847751",
+          "trich": "847751 Machinery; for moulding or retreading pneumatic tyres or for moulding or otherwise forming inner tubes"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý chuyển nguồn sang wco.847751 và sửa fact thành laMayDeDucHoacDapLaiLopHoiHoacDeDucHoacTaoHinhSam để phản ánh chính xác 'moulding or otherwise forming inner tubes', câu trích trong sua đúng nguyên văn."
+      }
+    },
+    {
+      "hs6": "847759",
+      "fact": "laMayDeDucHoacTaoHinhKhacDeGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNayChuaDuocChiTietONoiKhacTrongChuong84",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847759",
+      "trich": "847759 Machinery; for moulding or forming, for working rubber or plastics or for the manufacture of products from these materials, n.e.c. in this chapter",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phản ánh chính xác máy đúc hoặc tạo hình khác dùng cho cao su hoặc plastic chưa được chi tiết ở nơi khác theo wco.847759."
+      }
+    },
+    {
+      "hs6": "847780",
+      "fact": "laMayGiaCongCaoSuHoacPlasticHoacDeSanXuatSanPhamTuCacVatLieuNayChuaDuocChiTietONoiKhacTrongChuong84",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847780",
+      "trich": "847780 Machinery; for working rubber or plastics or for the manufacture of products from these materials, n.e.c. in this chapter",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phản ánh chính xác các máy gia công cao su hoặc plastic khác thuộc phân nhóm 8477.80 theo nguyên văn wco.847780."
+      }
+    },
+    {
+      "hs6": "847790",
+      "fact": "laBoPhanCuaMayThuocNhom8477",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847790",
+      "trich": "847790 Machinery; parts of the machines of heading no. 8477, n.e.c. in item no. 8477.90",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xác định đúng bộ phận của các máy thuộc nhóm 84.77 theo nguyên văn wco.847790."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

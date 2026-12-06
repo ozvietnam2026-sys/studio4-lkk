@@ -1,0 +1,36 @@
+{
+  "nhom": "8546",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "854610",
+      "fact": "laVatCachDienBangThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854610",
+      "trich": "854610 Electrical insulators; of glass"
+    },
+    {
+      "hs6": "854620",
+      "fact": "laVatCachDienBangGomSu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854620",
+      "trich": "854620 Electrical insulators; of ceramics"
+    },
+    {
+      "hs6": "854690",
+      "fact": "laVatCachDienBangVatLieuKhacTruThuyTinhVaGomSu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854690",
+      "trich": "854690 Electrical insulators; other than of glass and ceramics"
+    }
+  ],
+  "khongTimThay": []
+}

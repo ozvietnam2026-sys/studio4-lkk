@@ -1,0 +1,175 @@
+{
+  "nhom": "8509",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là các tủ lạnh thuộc nhóm 84.18 không?",
+      "neuCo": "8418",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(b) Các tủ lạnh (nhóm 84.18).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt tủ lạnh sang nhóm 84.18 trích nguyên văn mục (b) phần loại trừ của chú giải nhóm 85.09 và bổ sung đúng cặp đối chiếu còn thiếu trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy sấy khô quần áo bằng li tâm thuộc nhóm 84.21 không?",
+      "neuCo": "8421",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(d) Các máy sấy khô quần áo bằng li tâm (nhóm 84.21) và các máy giặt gia đình (nhóm 84.50).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt máy sấy khô quần áo bằng ly tâm sang nhóm 84.21 bám sát Chú giải 4 Chương 85 và mục (d) chú giải nhóm 85.09, chưa trùng lặp với daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy giặt gia đình thuộc nhóm 84.50 không?",
+      "neuCo": "8450",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(d) Các máy sấy khô quần áo bằng li tâm (nhóm 84.21) và các máy giặt gia đình (nhóm 84.50).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi tách riêng vế máy giặt gia đình sang nhóm 84.50 theo mục (d) chú giải nhóm 85.09 và Chú giải 4 Chương 85, trích dẫn nguyên văn và chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy rửa bát đĩa thuộc nhóm 84.22 không?",
+      "neuCo": "8422",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(e) Các máy rửa bát đĩa (nhóm 84.22).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt máy rửa bát đĩa sang nhóm 84.22 đúng Chú giải 4 Chương 85 và trích nguyên văn mục (e) chú giải nhóm 85.09, bổ sung thiếu sót của daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy cắt cỏ thuộc nhóm 84.33 không?",
+      "neuCo": "8433",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(f) Các máy cắt cỏ (nhóm 84.33).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt máy cắt cỏ sang nhóm 84.33 trích nguyên văn mục (f) phần loại trừ của chú giải nhóm 85.09 và chưa xuất hiện trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy đánh kem tươi từ sữa thuộc nhóm 84.34 không?",
+      "neuCo": "8434",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(g) Các máy đánh kem tươi từ sữa (nhóm 84.34).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt máy đánh kem tươi từ sữa (dairy butter-churns/cream separators) sang nhóm 84.34 trích nguyên văn mục (g) chú giải nhóm 85.09, giúp tránh nhầm với máy trộn thực phẩm gia dụng."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy khâu thuộc nhóm 84.52 không?",
+      "neuCo": "8452",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(k) Các máy khâu (nhóm 84.52).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt máy khâu sang nhóm 84.52 đúng Chú giải 4 Chương 85 và trích nguyên văn mục (k) chú giải nhóm 85.09, chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là kéo điện thuộc nhóm 84.67 không?",
+      "neuCo": "8467",
+      "neuKhong": "8509",
+      "nguon": "ch85.chuong",
+      "trich": "máy khâu (nhóm 84.52), kéo điện (nhóm 84.67) hoặc các dụng cụ nhiệt điện (nhóm 85.16).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt kéo điện sang nhóm 84.67 trích nguyên văn Chú giải 4 Chương 85 trong ch85.chuong và bổ sung đúng trường hợp loại trừ chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là các thiết bị để cắt tóc thuộc nhóm 85.10 không?",
+      "neuCo": "8510",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(l) Các thiết bị để cắt tóc (nhóm 85.10).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt thiết bị cắt tóc (tông đơ điện) sang nhóm 85.10 trích nguyên văn mục (l) chú giải nhóm 85.09 và chưa trùng với daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "850940",
+      "fact": "laMayNghienVaTronThucAnHoacMayEpQuaHoacRau",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85094000",
+      "trich": "85094000 - Máy nghiền và trộn thức ăn; máy ép quả hoặc rau",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng liên từ Va (MayNghienVaTronThucAn) dễ làm hiểu nhầm thiết bị phải đồng thời vừa nghiền vừa trộn, trong khi mục (A)(2) chú giải nhóm 85.09 bao gồm cả máy chỉ xay/nghiền (như máy xay cà phê, xay thịt) hoặc máy chỉ trộn/nhào (như máy lắc sữa, máy nhào bột); cần đổi sang Hoac và nêu rõ phạm vi gia dụng có lắp động cơ điện theo wco.850940.",
+        "sua": {
+          "hs6": "850940",
+          "fact": "laMayNghienHoacTronThucAnHoacMayEpQuaHoacRauGiaDungCoLapDongCoDien",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.850940",
+          "trich": "850940 Electro-mechanical domestic appliances; food grinders and mixers, fruit or vegetable juice extractors, with self-contained electric motor"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong MayNghienHoacTronThucAn và chuyển nguồn sang wco.850940, câu trích trong sua đúng nguyên văn."
+      }
+    },
+    {
+      "hs6": "850980",
+      "fact": "laThietBiCoDienGiaDungCoLapDongCoDienTruMayHutBuiThuocNhom8508ChuaDuocChiTietONoiKhacTrongNhom8509",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850980",
+      "trich": "850980 Electro-mechanical domestic appliances; with self-contained electric motor, other than vacuum cleaners of heading 85.08, n.e.c. in heading no. 8509",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù cho phân nhóm 8509.80 (thiết bị cơ điện gia dụng có lắp động cơ điện khác chưa được chi tiết ở nơi khác trong nhóm 85.09, gồm 8509.80.10, 8509.80.20, 8509.80.90) khớp nguyên văn wco.850980."
+      }
+    },
+    {
+      "hs6": "850990",
+      "fact": "laBoPhanCuaThietBiCoDienGiaDungThuocNhom8509",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850990",
+      "trich": "850990 Electro-mechanical domestic appliances; parts for the appliances of heading no. 8509",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí bộ phận của các thiết bị cơ điện gia dụng thuộc nhóm 85.09 cho phân nhóm 8509.90 (bao quát 8509.90.10 và 8509.90.90) chính xác và trích dẫn nguyên văn wco.850990."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

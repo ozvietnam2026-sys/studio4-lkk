@@ -1,0 +1,311 @@
+{
+  "nhom": "8428",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là máy lựa chọn, sàng, rửa đất, đá, quặng hoặc các chất khoáng rắn khác không?",
+      "neuCo": "8474",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(b) Các máy lựa chọn, sàng, rửa đất, đá, quặng hoặc các chất khoáng rắn khác (nhóm 84.74).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (b) trong nhom8428.nhom; bổ sung câu hỏi phanBiet giữa 8428 và 8474 đang thiếu trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là cầu di chuyển hành khách không?",
+      "neuCo": "8479",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(c) Cầu di chuyển hành khách (nhóm 84.79).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (c) trong nhom8428.nhom; bổ sung đúng câu hỏi phân biệt cầu di chuyển hành khách sang nhóm 84.79 chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy móc và thiết bị chỉ dùng hoặc chủ yếu dùng cho nâng hạ, giữ, xếp hoặc dỡ các khối, tấm, thiết bị bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt không?",
+      "neuCo": "8486",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(d) Máy móc và thiết bị chỉ dùng hoặc chủ yếu dùng cho nâng hạ, giữ, xếp hoặc dỡ các khối, tấm, thiết bị bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt (nhóm 84.86).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (d) trong nhom8428.nhom; bổ sung câu hỏi phân biệt quan trọng giữa 8428 và 8486 theo ưu tiên Chú giải 11 Chương 84, không trùng daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là bàn quay thuộc nhóm 86.08 không?",
+      "neuCo": "8608",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(e) Bàn quay thuộc nhóm 86.08.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (e) trong nhom8428.nhom; bổ sung câu hỏi phanBiet giữa 8428 và 8608 đang khuyết trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là xe (thiết bị) tự đổ không?",
+      "neuCo": "8704",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "(f) Xe (thiết bị) tự đổ (nhóm 87.04).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (f) trong nhom8428.nhom; bổ sung câu hỏi phân biệt 8428 với xe tự đổ nhóm 87.04 chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là máy nạp nhiên liệu cơ khí, các ghi lò cơ khí và các thiết bị tương tự không?",
+      "neuCo": "8416",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "Cần chú ý rằng các máy nạp nhiên liệu cơ khí, các ghi lò cơ khí và các thiết bị tương tự bị loại trừ khỏi nhóm này (nhóm 84.16).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn câu loại trừ sang nhóm 84.16 trong nhom8428.nhom; bổ sung câu hỏi phanBiet tương ứng đang thiếu trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là bộ phận của các máy móc hoặc thiết bị thuộc nhóm 84.28 không?",
+      "neuCo": "8431",
+      "neuKhong": "8428",
+      "nguon": "nhom8428.nhom",
+      "trich": "các bộ phận của các máy móc hoặc thiết bị thuộc nhóm này được xếp trong nhóm 84.31.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn quy định bộ phận trong nhom8428.nhom; daCo.phanBiet mới có câu đối chiếu giữa 8431 và 7308 mà chưa có câu phân biệt bộ phận chung giữa 8428 và 8431."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "842810",
+      "fact": "laThangMayHoacToiNangKieuGauNang",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842810",
+      "trich": "842810 Lifts and skip hoists",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842810, đúng khuôn chuẩn và tách rõ thang máy hoặc tời nâng kiểu gầu nâng (skip hoists) thuộc phân nhóm 8428.10."
+      }
+    },
+    {
+      "hs6": "842820",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongBangKhiNen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842820",
+      "trich": "842820 Elevators and conveyors; pneumatic",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842820, đúng khuôn chuẩn và xác định đúng thiết bị nâng/băng chuyền hoạt động bằng khí nén thuộc phân nhóm 8428.20."
+      }
+    },
+    {
+      "hs6": "842831",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongLienTucChoHangHoaVaVatLieuThietKeChuyenSuDungDuoiLongDatTruLoaiKhiNen842820",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842831",
+      "trich": "842831 Elevators and conveyors; continuous-action, for goods and materials, specially designed for underground use, n.e.c. in item no. 8428.20",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842831, nêu đầy đủ các điều kiện thiết bị nâng/băng chuyền hoạt động liên tục cho hàng hóa/vật liệu, thiết kế chuyên dùng dưới lòng đất (trừ loại khí nén 8428.20) của phân nhóm 8428.31."
+      }
+    },
+    {
+      "hs6": "842831",
+      "fact": "thietKeChuyenSuDungDuoiLongDat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84283100",
+      "trich": "84283100 - - Thiết kế chuyên sử dụng dưới lòng đất ",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng phân nhóm 8428.31 với tieuChi6[2] (wco.842831) và câu trích/fact làm mất điều kiện cha bắt buộc \"thiết bị nâng và băng chuyền hoạt động liên tục dùng cho hàng hóa hoặc vật liệu\" (tời thùng kíp hầm lò thuộc 8428.10 và thiết bị đẩy xe goòng hầm mỏ thuộc 8428.90 cũng dùng dưới lòng đất nhưng không vào 8428.31)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng phân nhóm 842831 với tieuChi6[2] (wco.842831) và câu trích tax.84283100 thiếu điều kiện cha thiết bị nâng và băng chuyền hoạt động liên tục dùng cho hàng hóa hoặc vật liệu."
+      }
+    },
+    {
+      "hs6": "842832",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongLienTucChoHangHoaHoacVatLieuKieuGauTru842820Va842831",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842832",
+      "trich": "842832 Elevators and conveyors; continuous-action, for goods or materials, bucket type, n.e.c. in item no. 8428.20 or 8428.31",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842832, phản ánh đầy đủ điều kiện băng chuyền/thiết bị nâng hoạt động liên tục kiểu gầu ngoài 8428.20 và 8428.31 cho phân nhóm 8428.32."
+      }
+    },
+    {
+      "hs6": "842833",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongLienTucChoHangHoaHoacVatLieuKieuDaiTru842820Va842831",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842833",
+      "trich": "842833 Elevators and conveyors; continuous-action, for goods or materials, belt type, n.e.c. in item no. 8428.20 or 8428.31",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842833, phản ánh đầy đủ điều kiện băng chuyền/thiết bị nâng hoạt động liên tục kiểu đai ngoài 8428.20 và 8428.31 cho phân nhóm 8428.33."
+      }
+    },
+    {
+      "hs6": "842839",
+      "fact": "laThietBiNangHoacBangChuyenHoatDongLienTucChoHangHoaHoacVatLieuKhacTru842820Va842831Va842832Va842833",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842839",
+      "trich": "842839 Elevators and conveyors; continuous-action, for goods or materials, n.e.c. in item no. 8428.20, 8428.31, 8428.32 or 8428.33",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842839, tách chính xác phần bù thiết bị nâng/băng chuyền hoạt động liên tục loại khác (ngoài 8428.20, 8428.31, 8428.32, 8428.33) thuộc phân nhóm 8428.39."
+      }
+    },
+    {
+      "hs6": "842840",
+      "fact": "laThangCuonHoacBangTaiTuDongDungChoNguoiDiBo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842840",
+      "trich": "842840 Escalators and moving walkways",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842840, đúng khuôn chuẩn và tách rõ thang cuốn hoặc băng tải tự động cho người đi bộ thuộc phân nhóm 8428.40."
+      }
+    },
+    {
+      "hs6": "842840",
+      "fact": "laThangCuonVaBangTaiTuDongDungChoNguoiDiBoTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84284000",
+      "trich": "84284000 - Thang cuốn và băng tải tự động dùng cho người đi bộ",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8428.40 với tieuChi6[7] (wco.842840), tên fact gắn hậu tố giả tạo TheoBieuThue và dùng \"Va\" thay vì \"Hoac\"."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng tiêu chí phân nhóm 842840 với tieuChi6[7] (wco.842840)."
+      }
+    },
+    {
+      "hs6": "842860",
+      "fact": "laThungCapTreoGheTreoCoCauKeoNguoiTruotTuyetHoacCoCauKeoDungChoDuongSatLeoNui",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842860",
+      "trich": "842860 Teleferics, chair-lifts, ski-draglines, traction mechanisms for funiculars",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842860, đúng khuôn chuẩn và liệt kê đầy đủ các thiết bị thuộc phân nhóm 8428.60."
+      }
+    },
+    {
+      "hs6": "842860",
+      "fact": "laThungCapTreoGheTreoCoCauKeoNguoiTruotTuyetLenCaoHoacCoCauKeoDungChoDuongSatLeoNuiTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84286000",
+      "trich": "84286000 - Thùng cáp treo, ghế treo, cơ cấu kéo người trượt tuyết lên cao dùng trong môn trượt tuyết; cơ cấu kéo dùng cho đường sắt leo núi",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8428.60 với tieuChi6[9] (wco.842860), không bổ sung thêm điều kiện pháp lý mới."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng tiêu chí phân nhóm 842860 với tieuChi6[9] (wco.842860)."
+      }
+    },
+    {
+      "hs6": "842870",
+      "fact": "laRoBotCongNghiep",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842870",
+      "trich": "842870 Industrial robots",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842870, đúng khuôn chuẩn và xác định đúng rô bốt công nghiệp (thuộc phạm vi nâng/xếp dỡ của nhóm 84.28) vào phân nhóm 8428.70."
+      }
+    },
+    {
+      "hs6": "842870",
+      "fact": "laRoBotCongNghiepTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84287000",
+      "trich": "84287000 - Rô bốt công nghiệp",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn tiêu chí phân nhóm 8428.70 với tieuChi6[11] (wco.842870), tên fact gắn hậu tố TheoBieuThue để tránh trùng lặp."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: trùng tiêu chí phân nhóm 842870 với tieuChi6[11] (wco.842870)."
+      }
+    },
+    {
+      "hs6": "842890",
+      "fact": "laMayNangXepDoBocDoHangKhacChuaChiTietONoiKhacTrongNhom8425Den8428",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842890",
+      "trich": "842890 Lifting, handling, loading or unloading machinery; n.e.c. in heading no. 8425, 8426, 8427 or 8428",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842890, đúng khuôn chuẩn và tách rõ phân nhóm còn lại 8428.90 cho các máy nâng, xếp dỡ chưa chi tiết ở phân nhóm khác."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

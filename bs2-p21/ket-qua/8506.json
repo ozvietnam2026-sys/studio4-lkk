@@ -1,0 +1,132 @@
+{
+ "nhom": "8506",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hóa có phải là phần đầu nối điện thuộc nhóm 85.36 không?",
+   "neuCo": "8536",
+   "neuKhong": "8506",
+   "nguon": "nhom8506.nhom",
+   "trich": "Nhóm này không bao gồm:\n\n(a) Phần đầu nối điện (nhóm 85.36).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn mục loại trừ (a) trong nhom8506.nhom (chưa có trong daCo.phanBiet); câu hỏi phân biệt đúng phần đầu nối điện thuộc nhóm 85.36 với nhóm 85.06."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là điện cực cacbon thuộc nhóm 85.45 không?",
+   "neuCo": "8545",
+   "neuKhong": "8506",
+   "nguon": "nhom8506.nhom",
+   "trich": "Nhóm này không bao gồm:\n\n(a) Phần đầu nối điện (nhóm 85.36).\n\n(b) Pin mặt trời (nhóm 85.41)\n\n(c) Điện cực cacbon (nhóm 85.45).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn đoạn loại trừ mục (c) trong nhom8506.nhom (chưa có trong daCo.phanBiet); câu hỏi phân biệt đúng điện cực cacbon thuộc nhóm 85.45 với pin thuộc nhóm 85.06."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "850610",
+   "fact": "laPinHoacBoPinNguyenCapBangDioxitMangan",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.850610",
+   "trich": "850610 Cells and batteries; primary, manganese dioxide",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.850610; fact dùng toán tử Hoac tách đúng phân nhóm 8506.10 cho pin hoặc bộ pin nguyên cấp bằng đioxit mangan."
+   }
+  },
+  {
+   "hs6": "850630",
+   "fact": "laPinHoacBoPinNguyenCapBangOxitThuyNgan",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.850630",
+   "trich": "850630 Cells and batteries; primary, mercuric oxide",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.850630 (khớp tax.85063000); fact dùng toán tử Hoac tách đúng phân nhóm 8506.30 cho pin hoặc bộ pin nguyên cấp bằng oxit thủy ngân."
+   }
+  },
+  {
+   "hs6": "850640",
+   "fact": "laPinHoacBoPinNguyenCapBangOxitBac",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.850640",
+   "trich": "850640 Cells and batteries; primary, silver oxide",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.850640 (khớp tax.85064000); fact dùng toán tử Hoac tách đúng phân nhóm 8506.40 cho pin hoặc bộ pin nguyên cấp bằng oxit bạc."
+   }
+  },
+  {
+   "hs6": "850650",
+   "fact": "laPinHoacBoPinNguyenCapBangLiti",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.850650",
+   "trich": "850650 Cells and batteries; primary, lithium",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.850650 (khớp tax.85065000); fact dùng toán tử Hoac tách đúng phân nhóm 8506.50 cho pin hoặc bộ pin nguyên cấp bằng liti."
+   }
+  },
+  {
+   "hs6": "850660",
+   "fact": "laPinHoacBoPinNguyenCapKhongKhiKem",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.850660",
+   "trich": "850660 Cells and batteries; primary, air-zinc",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.850660; fact dùng toán tử Hoac tách đúng phân nhóm 8506.60 cho pin hoặc bộ pin nguyên cấp không khí - kẽm."
+   }
+  },
+  {
+   "hs6": "850680",
+   "fact": "laPinHoacBoPinNguyenCapKhacKhongBangDioxitManganOxitThuyNganOxitBacLitiHoacKhongKhiKem",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.850680",
+   "trich": "850680 Cells and batteries; primary, (other than manganese dioxide, mercuric oxide, silver oxide, lithium or air-zinc)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.850680; tiêu chí phần bù loại trừ đầy đủ 5 nhóm vật liệu điện hóa phía trên để tách chính xác phân nhóm 8506.80."
+   }
+  },
+  {
+   "hs6": "850690",
+   "fact": "laBoPhanCuaPinHoacBoPinNguyenCap",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.850690",
+   "trich": "850690 Cells and batteries; primary, parts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích dẫn nguyên văn wco.850690 (khớp tax.85069000); tiêu chí tách đúng phân nhóm 8506.90 cho bộ phận của pin hoặc bộ pin nguyên cấp."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

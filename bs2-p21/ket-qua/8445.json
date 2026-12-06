@@ -1,0 +1,230 @@
+{
+ "nhom": "8445",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Máy cắt vải vụn được sử dụng trong chế biến giấy",
+   "sangNhom": "8439",
+   "nguon": "nhom8445.nhom",
+   "trich": "nhưng loại trừ máy cắt vải vụn được sử dụng trong chế biến giấy (nhóm 8439).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Mục loại trừ trích nguyên văn nhom8445.nhom cho máy cắt vải vụn dùng trong chế biến giấy sang nhóm 84.39, chưa có trong daCo.loaiTru."
+   }
+  },
+  {
+   "dieuKien": "Máy chuyên dùng để làm dây thừng",
+   "sangNhom": "8479",
+   "nguon": "nhom8445.nhom",
+   "trich": "tuy nhiên, loại trừ các máy chuyên dùng để làm dây thừng (nhóm 84.79).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Mục loại trừ khớp nguyên văn nhom8445.nhom đối với máy chuyên dùng để làm dây thừng chuyển sang nhóm 84.79, chưa có trong daCo.loaiTru."
+   }
+  },
+  {
+   "dieuKien": "Máy dùng để cuộn dây thừng và dây cáp",
+   "sangNhom": "8479",
+   "nguon": "nhom8445.nhom",
+   "trich": "Máy dùng để cuộn dây thừng và dây cáp được phân vào nhóm 84.79.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Mục loại trừ trích nguyên văn câu điều hướng trong nhom8445.nhom đưa máy dùng để cuộn dây thừng và dây cáp sang nhóm 84.79, chưa có trong daCo.loaiTru."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hoá có phải là máy cắt vải vụn được sử dụng trong chế biến giấy thuộc nhóm 84.39 không?",
+   "neuCo": "8439",
+   "neuKhong": "8445",
+   "nguon": "nhom8445.nhom",
+   "trich": "nhưng loại trừ máy cắt vải vụn được sử dụng trong chế biến giấy (nhóm 8439).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt bám sát nguyên văn nhom8445.nhom giúp tách máy cắt vải vụn dùng trong chế biến giấy (nhóm 84.39) khỏi máy cắt vải vụn ngành dệt thuộc 84.45."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là máy chuyên dùng để làm dây thừng thuộc nhóm 84.79 không?",
+   "neuCo": "8479",
+   "neuKhong": "8445",
+   "nguon": "nhom8445.nhom",
+   "trich": "tuy nhiên, loại trừ các máy chuyên dùng để làm dây thừng (nhóm 84.79).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt khớp nguyên văn nhom8445.nhom để tách máy chuyên dùng làm dây thừng (nhóm 84.79) khỏi máy se, đẩu sợi dệt của nhóm 84.45."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là máy dùng để cuộn dây thừng và dây cáp thuộc nhóm 84.79 không?",
+   "neuCo": "8479",
+   "neuKhong": "8445",
+   "nguon": "nhom8445.nhom",
+   "trich": "Máy dùng để cuộn dây thừng và dây cáp được phân vào nhóm 84.79.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt trích nguyên văn nhom8445.nhom để tách máy cuộn dây thừng, dây cáp (nhóm 84.79) khỏi máy đánh ống, guồng sợi dệt của nhóm 84.45."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là các máy hồ bột cỡ khác (ví dụ dùng để hồ bột sợi khác kể cả sợi ngang trong các nùi chỉ hoặc như các sợi rời) thuộc nhóm 84.51 không?",
+   "neuCo": "8451",
+   "neuKhong": "8445",
+   "nguon": "nhom8445.nhom",
+   "trich": "Nhóm này không bao gồm các máy hồ bột cỡ khác, ví dụ, dùng để hồ bột sợi khác (kể cả sợi ngang) trong các nùi chỉ hoặc như các sợi rời (nhóm 84.51).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt trích nguyên văn nhom8445.nhom cho các máy hồ bột sợi khác (không phải hồ sợi dọc chuẩn bị dệt) sang nhóm 84.51, bổ sung đúng phần daCo.phanBiet đang thiếu."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là máy nối sợi dọc được sử dụng để nối các sợi chỉ dọc bị đứt trong khi dệt thuộc nhóm 84.48 không?",
+   "neuCo": "8448",
+   "neuKhong": "8445",
+   "nguon": "nhom8445.nhom",
+   "trich": "Nhóm này không bao gồm máy nối sợi dọc được sử dụng để nối các sợi chỉ dọc bị đứt trong khi dệt (nhóm 84.48).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt khớp nguyên văn nhom8445.nhom để tách máy nối sợi dọc bị đứt trong khi dệt (máy phụ trợ thuộc 84.48) khỏi máy chuẩn bị sợi dọc trước khi dệt của 84.45."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "844511",
+   "fact": "laMayChaiThoDungDeChuanBiXoSoiDet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844511",
+   "trich": "844511 Textile machinery; carding machines for preparing textile fibres",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phản ánh chính xác mô tả wco.844511 cho máy chải thô dùng để chuẩn bị xơ sợi dệt."
+   }
+  },
+  {
+   "hs6": "844512",
+   "fact": "laMayChaiKyDungDeChuanBiXoSoiDet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844512",
+   "trich": "844512 Textile machinery; combing machines for preparing textile fibres",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.844512 cho máy chải kỹ dùng để chuẩn bị xơ sợi dệt."
+   }
+  },
+  {
+   "hs6": "844513",
+   "fact": "laMayGhepCuiHoacMaySoiThoDungDeChuanBiXoSoiDet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844513",
+   "trich": "844513 Textile machinery; drawing or roving machines for preparing textile fibres",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Dòng 2 gạch tax.84451300 thiếu ngữ cảnh bậc 1 gạch ('chuẩn bị xơ sợi dệt'); chuyển sang wco.844513 và cập nhật tên fact có đủ phạm vi 'DungDeChuanBiXoSoiDet' đồng bộ với 8445.11, 8445.12 và 8445.19.",
+    "sua": {
+     "hs6": "844513",
+     "fact": "laMayGhepCuiHoacMaySoiThoDungDeChuanBiXoSoiDet",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.844513",
+     "trich": "844513 Textile machinery; drawing or roving machines for preparing textile fibres"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý chuyển sang nguồn nguyên văn wco.844513 và bổ sung phạm vi DungDeChuanBiXoSoiDet trong tên fact để đầy đủ ngữ cảnh bậc 1 gạch."
+   }
+  },
+  {
+   "hs6": "844519",
+   "fact": "laMayChuanBiXoSoiDetKhacChuaDuocChiTietTaiNhom8445",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844519",
+   "trich": "844519 Textile machinery; n.e.c. in heading no. 8445, for preparing textile fibres",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.844519 cho các máy chuẩn bị xơ sợi dệt khác chưa được chi tiết ở các phân nhóm 8445.11–8445.13."
+   }
+  },
+  {
+   "hs6": "844520",
+   "fact": "laMayKeoSoiDet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844520",
+   "trich": "844520 Textile machinery; spinning machines",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.844520 cho máy kéo sợi dệt."
+   }
+  },
+  {
+   "hs6": "844530",
+   "fact": "laMayXeSoiHoacMayDauSoiDet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844530",
+   "trich": "844530 Textile machinery; doubling or twisting machines",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phản ánh đúng mô tả wco.844530 với liên từ 'Hoac' cho máy đẩu sợi hoặc máy xe (xoắn) sợi dệt."
+   }
+  },
+  {
+   "hs6": "844540",
+   "fact": "laMayDanhOngKeCaMayCuonSoiNgangHoacMayGuongSoiDet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844540",
+   "trich": "844540 Textile machinery; winding (including weft-winding) or reeling machines",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.844540 cho máy đánh ống (kể cả máy cuộn sợi ngang) hoặc máy guồng sợi dệt."
+   }
+  },
+  {
+   "hs6": "844590",
+   "fact": "laMayKhacLienQuanDenChuanBiXoSoiDetHoacSoiDetChuaDuocChiTietTaiNhom8445",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.844590",
+   "trich": "844590 Textile machinery; involved in textile fibre or textile yarn preparation and n.e.c. in heading no. 8445",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn wco.844590 cho máy khác liên quan đến chuẩn bị xơ sợi dệt hoặc chuẩn bị sợi dệt (để dùng trên máy nhóm 84.46 hoặc 84.47) chưa được chi tiết ở các phân nhóm trước."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

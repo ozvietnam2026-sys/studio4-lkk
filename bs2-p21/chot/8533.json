@@ -1,0 +1,164 @@
+{
+  "nhom": "8533",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "853310",
+      "fact": "laDienTroThanCoDinhLoaiHamLuongHoacLoaiMangTruDienTroNungNong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853310",
+      "trich": "853310 Electrical resistors; fixed carbon resistors, composition or film types (including rheostats and potentiometers but excluding heating resistors)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dịch sai thuật ngữ 'composition types' thành LoaiHamLuong (hàm lượng không phải tên loại điện trở; thuật ngữ biểu thuế của 'carbon composition' là loại tổng hợp/thành phần); cần sửa thành LoaiTongHopHoacLoaiMang.",
+        "sua": {
+          "hs6": "853310",
+          "fact": "laDienTroThanCoDinhLoaiTongHopHoacLoaiMangKhongPhaiDienTroNungNong",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.853310",
+          "trich": "853310 Electrical resistors; fixed carbon resistors, composition or film types (including rheostats and potentiometers but excluding heating resistors)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa LoaiHamLuong thành LoaiTongHop cho 'composition types' thuộc phân nhóm 8533.10, câu trích trong sua đúng nguyên văn wco.853310."
+      }
+    },
+    {
+      "hs6": "853321",
+      "fact": "laDienTroCoDinhKhacTruDienTroThanVaDienTroNungNongCoCongSuatDanhDinhKhongQua20W",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853321",
+      "trich": "853321 Electrical resistors; fixed, for a power handling capacity not exceeding 20W (including rheostats and potentiometers but excluding heating resistors and carbon resistors)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact mắc lỗi phủ định De Morgan (TruDienTroThanVaDienTroNungNong dùng liên từ Va trong mệnh đề loại trừ) và cần đối ứng chính xác với điện trở than thuộc phân nhóm 8533.10 hoặc điện trở nung nóng.",
+        "sua": {
+          "hs6": "853321",
+          "fact": "laDienTroCoDinhKhacKhongPhaiDienTroThanThuocPhanNhom853310HoacDienTroNungNongCoCongSuatDanhDinhKhongQua20W",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.853321",
+          "trich": "853321 Electrical resistors; fixed, for a power handling capacity not exceeding 20W (including rheostats and potentiometers but excluding heating resistors and carbon resistors)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa vế phủ định thành KhongPhaiDienTroThanThuocPhanNhom853310HoacDienTroNungNong cho phân nhóm 8533.21, câu trích trong sua đúng nguyên văn wco.853321."
+      }
+    },
+    {
+      "hs6": "853329",
+      "fact": "laDienTroCoDinhKhacTruDienTroThanVaDienTroNungNongCoCongSuatDanhDinhTren20W",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853329",
+      "trich": "853329 Electrical resistors; fixed, for a power handling capacity exceeding 20W (including rheostats and potentiometers but excluding heating resistors and carbon resistors)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng liên từ Va trong cụm phủ định TruDienTroThanVaDienTroNungNong dễ gây hiểu sai phủ định hội; cần đổi sang KhongPhaiDienTroThanThuocPhanNhom853310HoacDienTroNungNong đồng bộ với 8533.21.",
+        "sua": {
+          "hs6": "853329",
+          "fact": "laDienTroCoDinhKhacKhongPhaiDienTroThanThuocPhanNhom853310HoacDienTroNungNongCoCongSuatDanhDinhTren20W",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.853329",
+          "trich": "853329 Electrical resistors; fixed, for a power handling capacity exceeding 20W (including rheostats and potentiometers but excluding heating resistors and carbon resistors)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa vế phủ định thành KhongPhaiDienTroThanThuocPhanNhom853310HoacDienTroNungNong cho phân nhóm 8533.29, câu trích trong sua đúng nguyên văn wco.853329."
+      }
+    },
+    {
+      "hs6": "853331",
+      "fact": "laDienTroBienDoiDayQuanKeCaBienTroVaChietApTruDienTroNungNongCoCongSuatDanhDinhKhongQua20W",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853331",
+      "trich": "853331 Electrical resistors; wirewound variable, including rheostats and potentiometers, for a power handling capacity not exceeding 20W (excluding heating)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí điện trở biến đổi dây quấn (kể cả biến trở và chiết áp, trừ điện trở nung nóng) có công suất danh định không quá 20 W cho phân nhóm 8533.31 đầy đủ và trích nguyên văn wco.853331."
+      }
+    },
+    {
+      "hs6": "853339",
+      "fact": "laDienTroBienDoiDayQuanKeCaBienTroVaChietApTruDienTroNungNongCoCongSuatDanhDinhTren20W",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853339",
+      "trich": "853339 Electrical resistors; wirewound variable, including rheostats and potentiometers, for a power handling capacity exceeding 20W (excluding heating)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí điện trở biến đổi dây quấn (kể cả biến trở và chiết áp, trừ điện trở nung nóng) có công suất danh định trên 20 W cho phân nhóm 8533.39 chính xác và trích nguyên văn wco.853339."
+      }
+    },
+    {
+      "hs6": "853340",
+      "fact": "laDienTroBienDoiKhacKeCaBienTroVaChietAp",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85334000",
+      "trich": "85334000 - Điện trở biến đổi khác, kể cả biến trở và chiết áp ",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact chỉ ghi 'DienTroBienDoiKhac' mà không nêu phần bù loại trừ điện trở biến đổi dây quấn (đã thuộc 8533.31/8533.39) và điện trở nung nóng; cần làm rõ điều kiện KhongPhaiLoaiDayQuan.",
+        "sua": {
+          "hs6": "853340",
+          "fact": "laDienTroBienDoiKhacKhongPhaiLoaiDayQuanKeCaBienTroVaChietApKhongPhaiDienTroNungNong",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "tax.85334000",
+          "trich": "85334000 - Điện trở biến đổi khác, kể cả biến trở và chiết áp"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý làm rõ điều kiện KhongPhaiLoaiDayQuan và KhongPhaiDienTroNungNong cho phân nhóm 8533.40, câu trích trong sua là chuỗi con nguyên văn của tax.85334000."
+      }
+    },
+    {
+      "hs6": "853390",
+      "fact": "laBoPhanCuaDienTroThuocNhom8533",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853390",
+      "trich": "853390 Resistors; parts of the resistors of heading no. 8533",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí bộ phận của các loại điện trở thuộc nhóm 85.33 cho phân nhóm 8533.90 chính xác theo chú giải nhóm và trích nguyên văn wco.853390."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

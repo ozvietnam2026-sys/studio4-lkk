@@ -1,0 +1,121 @@
+{
+  "nhom": "8507",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là phần đầu nối điện thuộc nhóm 85.36 không?",
+      "neuCo": "8536",
+      "neuKhong": "8507",
+      "nguon": "nhom8507.nhom",
+      "trich": "Nhóm này không bao gồm:\n(a) Phần đầu nối điện (nhóm 85.36).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn mục loại trừ (a) trong nhom8507.nhom (chưa có trong daCo.phanBiet); câu hỏi phân biệt đúng phần đầu nối điện rời thuộc nhóm 85.36 với ắc quy điện thuộc nhóm 85.07."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "850710",
+      "fact": "laAcQuyDienBangChiAxitLoaiDungDeKhoiDongDongCoPitTong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850710",
+      "trich": "850710 Electric accumulators; lead-acid, of a kind used for starting piston engines, including separators, whether or not rectangular (including square)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.850710; tiêu chí tách đúng phân nhóm 8507.10 cho ắc quy điện bằng chì - axit loại dùng để khởi động động cơ pít-tông."
+      }
+    },
+    {
+      "hs6": "850720",
+      "fact": "laAcQuyDienBangChiAxitLoaiKhacKhongDungDeKhoiDongDongCoPitTong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850720",
+      "trich": "850720 Electric accumulators; lead-acid, (other than for starting piston engines), including separators, whether or not rectangular (including square)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.850720; tiêu chí phần bù tách đúng phân nhóm 8507.20 cho các loại ắc quy điện bằng chì - axit khác không dùng để khởi động động cơ pít-tông."
+      }
+    },
+    {
+      "hs6": "850730",
+      "fact": "laAcQuyDienBangNikenCadimi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850730",
+      "trich": "850730 Electric accumulators; nickel-cadmium, including separators, whether or not rectangular (including square)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.850730; tiêu chí tách đúng phân nhóm 8507.30 cho ắc quy điện bằng niken - cadimi."
+      }
+    },
+    {
+      "hs6": "850750",
+      "fact": "laAcQuyDienBangNikenKimLoaiHydrua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850750",
+      "trich": "850750 Electric accumulators; nickel-metal hydride, including separators, whether or not rectangular (including square)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.850750; tiêu chí tách đúng phân nhóm 8507.50 cho ắc quy điện bằng niken - kim loại hyđrua."
+      }
+    },
+    {
+      "hs6": "850760",
+      "fact": "laAcQuyDienBangIonLiti",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850760",
+      "trich": "850760 Electric accumulators; lithium-ion, including separators, whether or not rectangular (including square)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.850760; tiêu chí tách đúng phân nhóm 8507.60 cho ắc quy điện bằng ion liti."
+      }
+    },
+    {
+      "hs6": "850780",
+      "fact": "laAcQuyDienKhacKhongBangChiAxitNikenCadimiNikenKimLoaiHydruaHoacIonLiti",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850780",
+      "trich": "850780 Electric accumulators; other than lead-acid, nickel-cadmium, nickel-metal hydride and lithium-ion, including separators, whether or not rectangular (including square)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.850780; tiêu chí phần bù dùng toán tử Hoac loại trừ đúng 4 hệ điện hóa phía trên để tách phân nhóm 8507.80."
+      }
+    },
+    {
+      "hs6": "850790",
+      "fact": "laBoPhanCuaAcQuyDienThuocNhom8507",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850790",
+      "trich": "850790 Electric accumulators; parts n.e.c. in heading no. 8507",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.850790; tiêu chí tách đúng phân nhóm 8507.90 cho các bộ phận (kể cả vách ngăn) của ắc quy điện thuộc nhóm 85.07."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}
