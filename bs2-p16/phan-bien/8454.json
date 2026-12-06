@@ -1,0 +1,84 @@
+{
+  "nhom": "8454",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "845410",
+      "fact": "laLoThoiLoaiDungTrongLuyenKimHoacDucKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845410",
+      "trich": "845410 Converters; of a type used in metallurgy or in metal foundries",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn mô tả pháp lý wco.845410 cho lò thổi loại dùng trong luyện kim hoặc đúc kim loại."
+      }
+    },
+    {
+      "hs6": "845420",
+      "fact": "laKhuonDucThoiVaNoiRotLoaiDungTrongLuyenKimHoacDucKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845420",
+      "trich": "845420 Ingot moulds and ladles; of a kind used in metallurgy or in metal foundries",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Một mặt hàng đơn lẻ thuộc phân nhóm 8454.20 là khuôn đúc thỏi hoặc là nồi rót chứ không đồng thời là cả hai; sửa liên từ 'Va' trong tên fact thành 'Hoac'.",
+        "sua": {
+          "hs6": "845420",
+          "fact": "laKhuonDucThoiHoacNoiRotLoaiDungTrongLuyenKimHoacDucKimLoai",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.845420",
+          "trich": "845420 Ingot moulds and ladles; of a kind used in metallurgy or in metal foundries"
+        }
+      }
+    },
+    {
+      "hs6": "845430",
+      "fact": "laMayDucLoaiDungTrongLuyenKimHoacDucKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845430",
+      "trich": "845430 Casting machines; of a kind used in metallurgy or in metal foundries",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.845430 cho máy đúc loại dùng trong luyện kim hoặc đúc kim loại."
+      }
+    },
+    {
+      "hs6": "845490",
+      "fact": "laBoPhanCuaLoThoiNoiRotKhuonDucThoiVaMayDucLoaiDungTrongLuyenKimHoacDucKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.845490",
+      "trich": "845490 Machines; parts of converters, ladles, ingot moulds and casting machines, of a kind used in metallurgy or in metal foundries",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Một bộ phận cụ thể thuộc 8454.90 là bộ phận của lò thổi, nồi rót, khuôn đúc thỏi hoặc máy đúc chứ không bắt buộc dùng chung đồng thời cho cả bốn loại thiết bị; đổi 'Va' thành 'Hoac' trong tên fact.",
+        "sua": {
+          "hs6": "845490",
+          "fact": "laBoPhanCuaLoThoiNoiRotKhuonDucThoiHoacMayDucLoaiDungTrongLuyenKimHoacDucKimLoai",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.845490",
+          "trich": "845490 Machines; parts of converters, ladles, ingot moulds and casting machines, of a kind used in metallurgy or in metal foundries"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

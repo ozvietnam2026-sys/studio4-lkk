@@ -1,0 +1,80 @@
+{
+  "nhom": "8485",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "848510",
+      "fact": "laMaySanXuatBoiDapBangLangDongKimLoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848510",
+      "trich": "848510 Machines for additive manufacturing; by metal deposit",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848510 (khớp tax.84851000); tiêu chí tách đúng phân nhóm 8485.10 cho máy sản xuất bồi đắp bằng lắng đọng kim loại."
+      }
+    },
+    {
+      "hs6": "848520",
+      "fact": "laMaySanXuatBoiDapBangLangDongPlasticHoacCaoSu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848520",
+      "trich": "848520 Machines for additive manufacturing; by plastic or rubber deposit",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848520 (khớp tax.84852000); fact dùng toán tử Hoac phản ánh đúng phân nhóm 8485.20 cho máy sản xuất bồi đắp bằng lắng đọng plastic hoặc cao su."
+      }
+    },
+    {
+      "hs6": "848530",
+      "fact": "laMaySanXuatBoiDapBangLangDongThachCaoXiMangGomSuHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848530",
+      "trich": "848530 Machines for additive manufacturing; by plaster, cement, ceramics or glass deposit",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848530; fact dùng toán tử Hoac bao quát đầy đủ các vật liệu thạch cao, xi măng, gốm sứ hoặc thủy tinh của phân nhóm 8485.30."
+      }
+    },
+    {
+      "hs6": "848580",
+      "fact": "laMaySanXuatBoiDapBangLangDongVatLieuKhacTruKimLoaiPlasticCaoSuThachCaoXiMangGomSuHoacThuyTinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848580",
+      "trich": "848580 Machines for additive manufacturing; by other than metal, plastic, rubber, plaster, cement, ceramics or glass deposits",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848580; tiêu chí phần bù loại trừ đầy đủ các vật liệu của các phân nhóm 8485.10, 8485.20 và 8485.30 để tách đúng phân nhóm 8485.80."
+      }
+    },
+    {
+      "hs6": "848590",
+      "fact": "laBoPhanCuaMaySanXuatBoiDapThuocNhom8485",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848590",
+      "trich": "848590 Machines for additive manufacturing; parts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích dẫn nguyên văn wco.848590; tiêu chí tách đúng phân nhóm 8485.90 cho bộ phận của máy sản xuất bồi đắp thuộc nhóm 84.85."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

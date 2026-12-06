@@ -1,0 +1,100 @@
+{
+  "nhom": "8509",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là các tủ lạnh thuộc nhóm 84.18 không?",
+      "neuCo": "8418",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(b) Các tủ lạnh (nhóm 84.18)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy sấy khô quần áo bằng li tâm thuộc nhóm 84.21 không?",
+      "neuCo": "8421",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(d) Các máy sấy khô quần áo bằng li tâm (nhóm 84.21) và các máy giặt gia đình (nhóm 84.50)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy giặt gia đình thuộc nhóm 84.50 không?",
+      "neuCo": "8450",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(d) Các máy sấy khô quần áo bằng li tâm (nhóm 84.21) và các máy giặt gia đình (nhóm 84.50)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy rửa bát đĩa thuộc nhóm 84.22 không?",
+      "neuCo": "8422",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(e) Các máy rửa bát đĩa (nhóm 84.22)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy cắt cỏ thuộc nhóm 84.33 không?",
+      "neuCo": "8433",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(f) Các máy cắt cỏ (nhóm 84.33)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy đánh kem tươi từ sữa thuộc nhóm 84.34 không?",
+      "neuCo": "8434",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(g) Các máy đánh kem tươi từ sữa (nhóm 84.34)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các máy khâu thuộc nhóm 84.52 không?",
+      "neuCo": "8452",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(k) Các máy khâu (nhóm 84.52)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là kéo điện thuộc nhóm 84.67 không?",
+      "neuCo": "8467",
+      "neuKhong": "8509",
+      "nguon": "ch85.chuong",
+      "trich": "máy khâu (nhóm 84.52), kéo điện (nhóm 84.67) hoặc các dụng cụ nhiệt điện (nhóm 85.16)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các thiết bị để cắt tóc thuộc nhóm 85.10 không?",
+      "neuCo": "8510",
+      "neuKhong": "8509",
+      "nguon": "nhom8509.nhom",
+      "trich": "(l) Các thiết bị để cắt tóc (nhóm 85.10)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "850940",
+      "fact": "laMayNghienVaTronThucAnHoacMayEpQuaHoacRau",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85094000",
+      "trich": "85094000 - Máy nghiền và trộn thức ăn; máy ép quả hoặc rau"
+    },
+    {
+      "hs6": "850980",
+      "fact": "laThietBiCoDienGiaDungCoLapDongCoDienTruMayHutBuiThuocNhom8508ChuaDuocChiTietONoiKhacTrongNhom8509",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850980",
+      "trich": "850980 Electro-mechanical domestic appliances; with self-contained electric motor, other than vacuum cleaners of heading 85.08, n.e.c. in heading no. 8509"
+    },
+    {
+      "hs6": "850990",
+      "fact": "laBoPhanCuaThietBiCoDienGiaDungThuocNhom8509",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850990",
+      "trich": "850990 Electro-mechanical domestic appliances; parts for the appliances of heading no. 8509"
+    }
+  ],
+  "khongTimThay": []
+}

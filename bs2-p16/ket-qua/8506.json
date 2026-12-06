@@ -1,0 +1,87 @@
+{
+  "nhom": "8506",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là phần đầu nối điện thuộc nhóm 85.36 không?",
+      "neuCo": "8536",
+      "neuKhong": "8506",
+      "nguon": "nhom8506.nhom",
+      "trich": "Nhóm này không bao gồm:\n\n(a) Phần đầu nối điện (nhóm 85.36)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là điện cực cacbon thuộc nhóm 85.45 không?",
+      "neuCo": "8545",
+      "neuKhong": "8506",
+      "nguon": "nhom8506.nhom",
+      "trich": "Nhóm này không bao gồm:\n\n(a) Phần đầu nối điện (nhóm 85.36).\n\n(b) Pin mặt trời (nhóm 85.41)\n\n(c) Điện cực cacbon (nhóm 85.45)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "850610",
+      "fact": "laPinHoacBoPinNguyenCapBangDioxitMangan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850610",
+      "trich": "850610 Cells and batteries; primary, manganese dioxide"
+    },
+    {
+      "hs6": "850630",
+      "fact": "laPinHoacBoPinNguyenCapBangOxitThuyNgan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850630",
+      "trich": "850630 Cells and batteries; primary, mercuric oxide"
+    },
+    {
+      "hs6": "850640",
+      "fact": "laPinHoacBoPinNguyenCapBangOxitBac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850640",
+      "trich": "850640 Cells and batteries; primary, silver oxide"
+    },
+    {
+      "hs6": "850650",
+      "fact": "laPinHoacBoPinNguyenCapBangLiti",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850650",
+      "trich": "850650 Cells and batteries; primary, lithium"
+    },
+    {
+      "hs6": "850660",
+      "fact": "laPinHoacBoPinNguyenCapKhongKhiKem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850660",
+      "trich": "850660 Cells and batteries; primary, air-zinc"
+    },
+    {
+      "hs6": "850680",
+      "fact": "laPinHoacBoPinNguyenCapKhacKhongBangDioxitManganOxitThuyNganOxitBacLitiHoacKhongKhiKem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850680",
+      "trich": "850680 Cells and batteries; primary, (other than manganese dioxide, mercuric oxide, silver oxide, lithium or air-zinc)"
+    },
+    {
+      "hs6": "850690",
+      "fact": "laBoPhanCuaPinHoacBoPinNguyenCap",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.850690",
+      "trich": "850690 Cells and batteries; primary, parts thereof"
+    }
+  ],
+  "khongTimThay": []
+}

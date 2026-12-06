@@ -1,0 +1,174 @@
+{
+ "nhom": "8439",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Máy lọc bột giấy hoạt động bằng lực ly tâm",
+   "sangNhom": "8421",
+   "nguon": "nhom8439.nhom",
+   "trich": "(B) Máy lọc. Trong những máy này bột giấy loãng xuyên qua những tấm màn để lại bất cứ sợi nào bị lỗi và bất cứ mắt gỗ, cục, bụi bẩn, v.v.. Tuy nhiên, loại trừ những máy hoạt động bằng lực ly tâm (nhóm 84.21).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích bị cắt cụt mất phần đầu mục (B) nên tự thân câu trích không thể hiện ngữ cảnh 'máy lọc bột giấy loãng' nêu trong dieuKien; bổ sung trọn đoạn (B) nguyên văn từ nhom8439.nhom.",
+    "sua": {
+     "dieuKien": "Máy lọc bột giấy hoạt động bằng lực ly tâm",
+     "sangNhom": "8421",
+     "nguon": "nhom8439.nhom",
+     "trich": "(B) Máy lọc. Trong những máy này bột giấy loãng xuyên qua những tấm màn để lại bất cứ sợi nào bị lỗi và bất cứ mắt gỗ, cục, bụi bẩn, v.v.. Tuy nhiên, loại trừ những máy hoạt động bằng lực ly tâm (nhóm 84.21)."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý mở rộng trich nguyên văn trọn đoạn (B) trong nhom8439.nhom để tự thân câu trích thể hiện đầy đủ ngữ cảnh máy lọc bột giấy."
+   }
+  },
+  {
+   "dieuKien": "Máy cán các loại (để làm mịn giấy, tráng giấy, trang trí giấy bằng hình nổi...) hiện diện riêng rẽ (không hiện diện cùng trong một tổ hợp máy liên hợp thuộc nhóm 84.39)",
+   "sangNhom": "8420",
+   "nguon": "nhom8439.nhom",
+   "trich": "Máy liên hợp thuộc nhóm này đôi khi kết hợp một số máy rơi vào các nhóm khác của chương này (ví dụ, máy lọc để thu hồi sợi và vật liệu mang từ khối nước thải (nhóm 84.21), máy cán các loại (để làm mịn giấy, tráng giấy, trang trí giấy bằng hình nổi...) (nhóm 84.20), máy cắt giấy (nhóm 84.41)). Với điều kiện chúng được hiện diện cùng trong một tổ hợp, các máy phụ trợ như vậy được phân loại cùng với các máy liên hợp trong nhóm này, nhưng nếu chúng được hiện diện riêng rẽ thì những máy này được phân vào các nhóm tương ứng của chúng.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo đoạn quy định về máy liên hợp ngay bên dưới trong nhom8439.nhom, máy cán các loại (kể cả trang trí giấy bằng hình nổi) chỉ chuyển sang nhóm 8420 khi hiện diện riêng rẽ và vẫn thuộc nhóm 8439 nếu hiện diện cùng trong một tổ hợp máy liên hợp; sửa dieuKien và trích đoạn đầy đủ để không loại trừ nhầm máy cán tích hợp trong tổ hợp.",
+    "sua": {
+     "dieuKien": "Máy cán các loại (để làm mịn giấy, tráng giấy, trang trí giấy bằng hình nổi...) hiện diện riêng rẽ (không hiện diện cùng trong một tổ hợp máy liên hợp thuộc nhóm 84.39)",
+     "sangNhom": "8420",
+     "nguon": "nhom8439.nhom",
+     "trich": "Máy liên hợp thuộc nhóm này đôi khi kết hợp một số máy rơi vào các nhóm khác của chương này (ví dụ, máy lọc để thu hồi sợi và vật liệu mang từ khối nước thải (nhóm 84.21), máy cán các loại (để làm mịn giấy, tráng giấy, trang trí giấy bằng hình nổi...) (nhóm 84.20), máy cắt giấy (nhóm 84.41)). Với điều kiện chúng được hiện diện cùng trong một tổ hợp, các máy phụ trợ như vậy được phân loại cùng với các máy liên hợp trong nhóm này, nhưng nếu chúng được hiện diện riêng rẽ thì những máy này được phân vào các nhóm tương ứng của chúng."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý sửa dieuKien và trích nguyên văn đoạn quy định máy liên hợp trong nhom8439.nhom để làm rõ điều kiện máy cán chuyển sang nhóm 84.20 khi hiện diện riêng rẽ."
+   }
+  },
+  {
+   "dieuKien": "Máy cắt giấy hiện diện riêng rẽ (không hiện diện cùng trong một tổ hợp máy liên hợp thuộc nhóm 84.39)",
+   "sangNhom": "8441",
+   "nguon": "nhom8439.nhom",
+   "trich": "Máy liên hợp thuộc nhóm này đôi khi kết hợp một số máy rơi vào các nhóm khác của chương này (ví dụ, máy lọc để thu hồi sợi và vật liệu mang từ khối nước thải (nhóm 84.21), máy cán các loại (để làm mịn giấy, tráng giấy, trang trí giấy bằng hình nổi...) (nhóm 84.20), máy cắt giấy (nhóm 84.41)). Với điều kiện chúng được hiện diện cùng trong một tổ hợp, các máy phụ trợ như vậy được phân loại cùng với các máy liên hợp trong nhóm này, nhưng nếu chúng được hiện diện riêng rẽ thì những máy này được phân vào các nhóm tương ứng của chúng.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Điều kiện loại trừ máy cắt giấy khi hiện diện riêng rẽ sang nhóm 8441 phản ánh đầy đủ ngoại lệ tổ hợp máy liên hợp và trích nguyên văn nhom8439.nhom."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hoá có phải là những dây đai vô tận bằng vật liệu dệt cho máy xeo giấy sàng dọc hoặc máy xeo đôi, bọc ngoài trục lăn bằng nỉ thuộc nhóm 59.11 không?",
+   "neuCo": "5911",
+   "neuKhong": "8439",
+   "nguon": "nhom8439.nhom",
+   "trich": "(a) Những dây đai vô tận bằng vật liệu dệt cho máy xeo giấy sàng dọc hoặc máy xeo đôi, bọc ngoài trục lăn bằng nỉ (nhóm 59.11).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (a) phần CÁC BỘ PHẬN trong nhom8439.nhom chuyển dây đai vô tận bằng vật liệu dệt và bọc ngoài trục lăn bằng nỉ sang nhóm 5911."
+   }
+  },
+  {
+   "hoi": "Hàng hoá có phải là dây đai vô tận của dây đồng dệt hoặc dây bạc (ví dụ dây của máy xeo giấy sàng dọc) thuộc nhóm 74.19 không?",
+   "neuCo": "7419",
+   "neuKhong": "8439",
+   "nguon": "nhom8439.nhom",
+   "trich": "(c) Dây đai vô tận của dây đồng dệt hoặc dây bạc (ví dụ dây của máy xeo giấy sàng dọc) (nhóm 74.19).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (c) phần CÁC BỘ PHẬN trong nhom8439.nhom chuyển dây đai vô tận bằng dây đồng dệt hoặc dây bạc sang nhóm 7419."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "843910",
+   "fact": "laMayCheBienBotGiayTuVatLieuSoiXenlulo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.84391000",
+   "trich": "84391000 - Máy chế biến bột giấy từ vật liệu sợi xenlulô",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn dòng biểu thuế 1 gạch không chia tiếp tax.84391000 cho máy chế biến bột giấy từ vật liệu sợi xenlulô."
+   }
+  },
+  {
+   "hs6": "843920",
+   "fact": "laMayDungSanXuatGiayHoacBia",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.84392000",
+   "trich": "84392000 - Máy dùng sản xuất giấy hoặc bìa",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn dòng biểu thuế 1 gạch không chia tiếp tax.84392000 cho máy dùng sản xuất giấy hoặc bìa."
+   }
+  },
+  {
+   "hs6": "843930",
+   "fact": "laMayDungDeHoanThienGiayHoacBia",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.84393000",
+   "trich": "84393000 - Máy dùng để hoàn thiện giấy hoặc bìa",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn dòng biểu thuế 1 gạch không chia tiếp tax.84393000 cho máy dùng để hoàn thiện giấy hoặc bìa."
+   }
+  },
+  {
+   "hs6": "843991",
+   "fact": "laBoPhanCuaMayCheBienBotGiayTuVatLieuSoiXenlulo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843991",
+   "trich": "843991 Machinery; parts of machinery for making pulp of fibrous cellulosic material",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích tax.84399100 là dòng 2 gạch bị khuyết dòng cha 1 gạch nên không có chữ 'Bộ phận' trong câu trích; đổi sang nguồn wco.843991 có nguyên văn 'parts of machinery for making pulp of fibrous cellulosic material'.",
+    "sua": {
+     "hs6": "843991",
+     "fact": "laBoPhanCuaMayCheBienBotGiayTuVatLieuSoiXenlulo",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.843991",
+     "trich": "843991 Machinery; parts of machinery for making pulp of fibrous cellulosic material"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi sang nguồn nguyên văn wco.843991 có đủ chữ \"parts\" thay cho dòng 2 gạch tax.84399100 khuyết dòng cha 1 gạch \"Bộ phận\"."
+   }
+  },
+  {
+   "hs6": "843999",
+   "fact": "laBoPhanCuaMayDungSanXuatHoacHoanThienGiayHoacBia",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843999",
+   "trich": "843999 Machinery; parts of machinery for making or finishing paper or paperboard",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí khớp nguyên văn mô tả phân nhóm wco.843999 cho bộ phận của máy sản xuất hoặc hoàn thiện giấy hoặc bìa."
+   }
+  }
+ ],
+ "khongTimThay": []
+}
