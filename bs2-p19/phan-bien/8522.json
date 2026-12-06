@@ -1,0 +1,56 @@
+{
+  "nhom": "8522",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "852210",
+      "fact": "laCumDauDocGhi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85221000",
+      "trich": "85221000 - Cụm đầu đọc - ghi",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact laCumDauDocGhi quá chung chung, dễ gây nhầm lẫn các đầu đọc từ tính (8522.90.50) hoặc cơ cấu đọc quang học đĩa compact (8522.90.40) vào 8522.10; theo mục (1) nhom8522.nhom và wco.852210 (pick-up cartridges), 8522.10 chỉ gồm cụm đầu đọc-ghi cơ học dùng cho đĩa hát hoặc cuộn phim âm thanh ghi cơ học.",
+        "sua": {
+          "hs6": "852210",
+          "fact": "laCumDauDocGhiPickUpCartridgeSuDungChoDiaHoacCuonPhimAmThanhDuocGhiBangKyThuatCoHocThuocNhom8522",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom8522.nhom",
+          "trich": "(1) Cụm đầu đọc-ghi sử dụng cho đĩa hoặc cho các cuộn phim âm thanh được ghi bằng kỹ thuật cơ học. Chúng biến đổi các rung động cơ học (thu được bằng cách cho đầu kim của thiết bị chạy theo đường rãnh trên môi trường ghi) thành các xung điện."
+        }
+      }
+    },
+    {
+      "hs6": "852290",
+      "fact": "laBoPhanVaPhuKienCuaThietBiGhiHoacTaiTaoAmThanhHoacVideoTruCumDauDocGhi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852290",
+      "trich": "852290 Sound or video recording or reproducing apparatus; parts and accessories thereof, other than pick-up cartridges",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact dùng liên từ Va (BoPhanVaPhuKien) sai logic và mở rộng quá mức sang mọi thiết bị âm thanh/video thay vì giới hạn ở bộ phận hoặc phụ kiện chỉ dùng hoặc chủ yếu dùng với thiết bị thuộc nhóm 85.19 hoặc 85.21 (khác bộ phận của 85.25-85.28 thuộc nhóm 85.29/85.17).",
+        "sua": {
+          "hs6": "852290",
+          "fact": "laBoPhanHoacPhuKienChiDungHoacChuYeuDungVoiThietBiThuocNhom8519Hoac8521KhongPhaiCumDauDocGhiThuocPhanNhom852210",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.852290",
+          "trich": "852290 Sound or video recording or reproducing apparatus; parts and accessories thereof, other than pick-up cartridges"
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

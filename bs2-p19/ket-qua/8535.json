@@ -1,0 +1,78 @@
+{
+  "nhom": "8535",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Thiết bị đóng ngắt mạch hay bảo vệ dòng điện hoặc dùng để đấu nối hay lắp trong mạch điện có điện áp trên 1000V không?",
+      "neuCo": "8535",
+      "neuKhong": "8536",
+      "nguon": "nhom8535.nhom",
+      "trich": "Nhóm này bao gồm các thiết bị đã được mô tả trong phần Chú giải chi tiết nhóm 85.36 khi điện áp trên 1000V."
+    },
+    {
+      "hoi": "Hàng hóa có phải là bộ phận của các thiết bị thuộc nhóm 85.35 không?",
+      "neuCo": "8538",
+      "neuKhong": "8535",
+      "nguon": "nhom8535.nhom",
+      "trich": "BỘ PHẬN Theo quy tắc chung về phân loại các bộ phận (xem Chú giải Chi tiết Tổng quát phần XVI), các bộ phận của các thiết bị thuộc nhóm này được phân loại ở nhóm 85.38."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "853510",
+      "fact": "laCauChiDungChoDienApTren1000V",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853510",
+      "trich": "853510 Electrical apparatus; fuses, for a voltage exceeding 1000 volts"
+    },
+    {
+      "hs6": "853521",
+      "fact": "laBoNgatMachTuDongDungChoDienApTren1000VNhungDuoi72_5kV",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853521",
+      "trich": "853521 Electrical apparatus; automatic circuit breakers, for a voltage exceeding 1000 volts but less than 72.5kV"
+    },
+    {
+      "hs6": "853529",
+      "fact": "laBoNgatMachTuDongDungChoDienApTu72_5kVTroLen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853529",
+      "trich": "853529 Electrical apparatus; automatic circuit breakers, for a voltage of 72.5kV or more"
+    },
+    {
+      "hs6": "853530",
+      "fact": "laCauDaoCachLyVaThietBiDongNgatDungChoDienApTren1000V",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853530",
+      "trich": "853530 Electrical apparatus; isolating and make-and-break switches, for a voltage exceeding 1000 volts"
+    },
+    {
+      "hs6": "853540",
+      "fact": "laBoChongSetBoKhongCheDienApVaBoTrietXungDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85354000",
+      "trich": "85354000 - Bộ chống sét, bộ khống chế điện áp và bộ triệt xung điện"
+    },
+    {
+      "hs6": "853590",
+      "fact": "laThietBiDienDeDongNgatHoacBaoVeMachDienDungChoDienApTren1000VChuaDuocChiTietONoiKhacTrongNhom8535",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853590",
+      "trich": "853590 Electrical apparatus; n.e.c. in heading no. 8535, for switching or protecting electrical circuits, for a voltage exceeding 1000 volts"
+    }
+  ],
+  "khongTimThay": []
+}

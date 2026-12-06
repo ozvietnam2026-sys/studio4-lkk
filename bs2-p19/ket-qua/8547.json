@@ -1,0 +1,36 @@
+{
+  "nhom": "8547",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "854710",
+      "fact": "laPhuKienCachDienBangGomSu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85471000",
+      "trich": "85471000 - Phụ kiện cách điện bằng gốm sứ"
+    },
+    {
+      "hs6": "854720",
+      "fact": "laPhuKienCachDienBangPlastic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85472000",
+      "trich": "85472000 - Phụ kiện cách điện bằng plastic"
+    },
+    {
+      "hs6": "854790",
+      "fact": "laPhuKienCachDienKhacTruBangGomSuHoacPlasticDungChoMayDienThietBiDienTruVatCachDienThuocNhom8546",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854790",
+      "trich": "854790 Insulating fittings; (other than of ceramics or plastics), for electrical machines, appliances and equipment, excluding insulators of heading no. 8546"
+    }
+  ],
+  "khongTimThay": []
+}

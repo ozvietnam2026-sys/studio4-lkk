@@ -1,0 +1,387 @@
+{
+  "nhom": "2903",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "290311",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoClorometanVaCloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290311",
+      "trich": "290311 Saturated chlorinated derivatives of acyclic hydrocarbons; chloromethane (methyl chloride) and chloroethane (ethyl chloride)"
+    },
+    {
+      "hs6": "290312",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoDiclorometan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290312",
+      "trich": "290312 Saturated chlorinated derivatives of acyclic hydrocarbons; dichloromethane (methylene chloride)"
+    },
+    {
+      "hs6": "290313",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoCloroformTriclorometan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290313",
+      "trich": "290313 Saturated chlorinated derivatives of acyclic hydrocarbons; chloroform (trichloromethane)"
+    },
+    {
+      "hs6": "290314",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoCacbonTetraclorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290314",
+      "trich": "290314 Saturated chlorinated derivatives of acyclic hydrocarbons; carbon tetrachloride"
+    },
+    {
+      "hs6": "290315",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoEtylenDiclorua12Dicloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290315",
+      "trich": "290315 Saturated chlorinated derivatives of acyclic hydrocarbons; ethylene dichloride (ISO) (1,2-dichloroethane)"
+    },
+    {
+      "hs6": "290319",
+      "fact": "laDanXuatCloHoaBaoHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29031",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290319",
+      "trich": "290319 Saturated chlorinated derivatives of acyclic hydrocarbons; n.e.c. in item no. 2903.1"
+    },
+    {
+      "hs6": "290321",
+      "fact": "laDanXuatCloHoaKhongBaoHoaCuaHydrocarbonMachHoVinylCloruaCloroetylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290321",
+      "trich": "290321 Unsaturated chlorinated derivatives of acyclic hydrocarbons; vinyl chloride (chloroethylene)"
+    },
+    {
+      "hs6": "290322",
+      "fact": "laDanXuatCloHoaKhongBaoHoaCuaHydrocarbonMachHoTricloroetylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290322",
+      "trich": "290322 Unsaturated chlorinated derivatives of acyclic hydrocarbons; trichloroethylene"
+    },
+    {
+      "hs6": "290323",
+      "fact": "laDanXuatCloHoaKhongBaoHoaCuaHydrocarbonMachHoTetracloroetylenPercloroetylen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290323",
+      "trich": "290323 Unsaturated chlorinated derivatives of acyclic hydrocarbons; tetrachloroethylene (perchloroethylene)"
+    },
+    {
+      "hs6": "290329",
+      "fact": "laDanXuatCloHoaKhongBaoHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29032",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290329",
+      "trich": "290329 Unsaturated chlorinated derivatives of acyclic hydrocarbons; n.e.c. in item no. 2903.2"
+    },
+    {
+      "hs6": "290341",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoTriflorometanHfc23",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290341",
+      "trich": "290341 Saturated fluorinated derivatives of acyclic hydrocarbons; trifluoromethane (HFC-23)"
+    },
+    {
+      "hs6": "290342",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoDiflorometanHfc32",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290342",
+      "trich": "290342 Saturated fluorinated derivatives of acyclic hydrocarbons; difluoromethane (HFC-32)"
+    },
+    {
+      "hs6": "290343",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoFlorometan12DifloroetanVa11Difloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290343",
+      "trich": "290343 Saturated fluorinated derivatives of acyclic hydrocarbons; fluoromethane (HFC-41), 1,2-difluoroethane (HFC-152) and 1,1-difluoroethane (HFC-152a)"
+    },
+    {
+      "hs6": "290344",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoPentafloroetan111TrifloroetanVa112Trifloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290344",
+      "trich": "290344 Saturated fluorinated derivatives of acyclic hydrocarbons; pentafluoroethane (HFC-125), 1,1,1-trifluoroethane (HFC-143a) and 1,1,2-trifluoroethane (HFC-143)"
+    },
+    {
+      "hs6": "290345",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHo1112TetrafloroetanVa1122Tetrafloroetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290345",
+      "trich": "290345 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,2-tetrafluoroethane (HFC-134a) and 1,1,2,2-tetrafluoroethane (HFC-134)"
+    },
+    {
+      "hs6": "290346",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoHfc227eaHfc236cbHfc236eaVaHfc236fa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290346",
+      "trich": "290346 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,2,3,3,3-heptafluoropropane (HFC-227ea), 1,1,1,2,2,3-hexafluoropropane (HFC-236cb), 1,1,1,2,3,3-hexafluoropropane (HFC-236ea) and 1,1,1,3,3,3-hexafluoropropane (HFC-236fa)"
+    },
+    {
+      "hs6": "290347",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHo11133PentafloropropanVa11223Pentafloropropan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290347",
+      "trich": "290347 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,3,3-pentafluoropropane (HFC-245fa) and 1,1,2,2,3-pentafluoropropane (HFC-245ca)"
+    },
+    {
+      "hs6": "290348",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoHfc365mfcVaHfc4310mee",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290348",
+      "trich": "290348 Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,3,3-pentafluorobutane (HFC-365mfc) and 1,1,1,2,2,3,4,5,5,5-decafluoropentane (HFC-43-10mee)"
+    },
+    {
+      "hs6": "290349",
+      "fact": "laDanXuatFloHoaBaoHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29034",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290349",
+      "trich": "290349 Saturated fluorinated derivatives of acyclic hydrocarbons; n.e.c. in item no 2903.4"
+    },
+    {
+      "hs6": "290351",
+      "fact": "laDanXuatFloHoaKhongBaoHoaCuaHydrocarbonMachHoHfo1234yfHfo1234zeVaHfo1336mzz",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290351",
+      "trich": "290351 Unsaturated fluorinated derivatives of acyclic hydrocarbons; 2,3,3,3-tetrafluoropropene (HFO-1234yf), 1,3,3,3-tetrafluoropropene (HFO-1234ze) and (Z)-1,1,1,4,4,4-hexafluoro-2-butene (HFO-1336mzz)"
+    },
+    {
+      "hs6": "290359",
+      "fact": "laDanXuatFloHoaKhongBaoHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29035",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290359",
+      "trich": "290359 Unsaturated fluorinated derivatives of acyclic hydrocarbons; n.e.c. in item no. 2903.5"
+    },
+    {
+      "hs6": "290361",
+      "fact": "laDanXuatBromHoaHoacIodHoaCuaHydrocarbonMachHoMetylBromuaBromometan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290361",
+      "trich": "290361 Brominated or iodinated derivatives of acyclic hydrocarbons; methyl bromide (bromomethane)"
+    },
+    {
+      "hs6": "290362",
+      "fact": "laDanXuatBromHoaHoacIodHoaCuaHydrocarbonMachHoEtylenDibromua12Dibromoetan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290362",
+      "trich": "290362 Brominated or iodinated derivatives of acyclic hydrocarbons; ethylene dibromide (ISO) (1,2-dibromoethane)"
+    },
+    {
+      "hs6": "290369",
+      "fact": "laDanXuatBromHoaHoacIodHoaCuaHydrocarbonMachHoChuaChiTietONoiKhacTrongPhanNhom29036",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290369",
+      "trich": "290369 Brominated or iodinated derivatives of acyclic hydrocarbons; n.e.c. in item no. 2903.6"
+    },
+    {
+      "hs6": "290371",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenClorodiflorometanHcfc22",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290371",
+      "trich": "290371 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; chlorodifluoromethane (HCFC-22)"
+    },
+    {
+      "hs6": "290372",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenDiclorotrifloroetanHcfc123",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290372",
+      "trich": "290372 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; dichlorotrifluoroethane (HCFC-123)"
+    },
+    {
+      "hs6": "290373",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenDiclorofloroetanHcfc141Va141b",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290373",
+      "trich": "290373 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; dichlorofluoroethanes (HCFC-141, 141b)"
+    },
+    {
+      "hs6": "290374",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenClorodifloroetanHcfc142Va142b",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290374",
+      "trich": "290374 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; chlorodifluoroethanes HCFC-142, 142b)"
+    },
+    {
+      "hs6": "290375",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenDicloropentafloropropanHcfc225Va225caVa225cb",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290375",
+      "trich": "290375 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; dichloropentafluoropropanes (HCFC-225, 225ca, 225cb)"
+    },
+    {
+      "hs6": "290376",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenHalon1211Halon1301VaHalon2402",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290376",
+      "trich": "290376 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301), and dibromotetrafluoroethanes (Halon-2402)"
+    },
+    {
+      "hs6": "290377",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenPerhalogenHoaChiVoiFloVaCloKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290377",
+      "trich": "290377 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; n.e.c. in headings 290371 to 290376, perhalogenated only with fluorine and chlorine"
+    },
+    {
+      "hs6": "290378",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenPerhalogenHoaKhacNgoaiFloVaClo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290378",
+      "trich": "290378 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; perhalogenated derivatives, other than those only with fluorine and chlorine, n.e.c. in item no. 2903.71 to 2903.76"
+    },
+    {
+      "hs6": "290379",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonMachHoChuaHaiHalogenKhacNhauTroLenChuaChiTietONoiKhacTrongPhanNhom29037",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290379",
+      "trich": "290379 Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens; n.e.c. in item no. 2903.7"
+    },
+    {
+      "hs6": "290381",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenic123456HexaclorocyclohexanHchKeCaLindan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290381",
+      "trich": "290381 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; 1,2,3,4,5,6-Hexachlorocyclohexane (HCH (ISO)), including lindane (ISO, INN)"
+    },
+    {
+      "hs6": "290382",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenicAldrinClordanVaHeptaclo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290382",
+      "trich": "290382 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; aldrin (ISO), chlordane (ISO), and heptachlor (ISO)"
+    },
+    {
+      "hs6": "290383",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenicMirex",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290383",
+      "trich": "290383 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; mirex (ISO)"
+    },
+    {
+      "hs6": "290389",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonCyclanicCyclenicHoacCycloterpenicChuaChiTietONoiKhacTrongPhanNhom29038",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290389",
+      "trich": "290389 Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons; n.e.c. in item no. 2903.8"
+    },
+    {
+      "hs6": "290391",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomClorobenzenODiclorobenzenVaPDiclorobenzen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290391",
+      "trich": "290391 Halogenated derivatives of aromatic hydrocarbons; chlorobenzene, o-dichlorobenzene, and p-dichlorobenzene"
+    },
+    {
+      "hs6": "290392",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomHexaclorobenzenVaDdt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290392",
+      "trich": "290392 Halogenated derivatives of aromatic hydrocarbons; hexachlorobenzene (ISO) and DDT (ISO) (clofenotane (INN), and 1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane)"
+    },
+    {
+      "hs6": "290393",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomPentaclorobenzen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290393",
+      "trich": "290393 Halogenated derivatives of aromatic hydrocarbons; pentachlorobenzene (ISO)"
+    },
+    {
+      "hs6": "290394",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomHexabromobiphenyls",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290394",
+      "trich": "290394 Halogenated derivatives of aromatic hydrocarbons; hexabromobiphenyls"
+    },
+    {
+      "hs6": "290399",
+      "fact": "laDanXuatHalogenHoaCuaHydrocarbonThomChuaChiTietO290391Den290394",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.290399",
+      "trich": "290399 Halogenated derivatives of aromatic hydrocarbons; n.e.c. in item no. 2903.91, 2903.92, 2903.93 and 2903.94"
+    }
+  ],
+  "khongTimThay": []
+}

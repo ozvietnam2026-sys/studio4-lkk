@@ -1,0 +1,181 @@
+{
+  "nhom": "8401",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các loại lò không chạy điện dùng để tách theo phương pháp nhiệt học luyện kim của các chất cháy hạt nhân bị bức xạ",
+      "sangNhom": "8417",
+      "nguon": "nhom8401.nhom",
+      "trich": "(a) Các loại lò dùng để tách theo phương pháp nhiệt học luyện kim của các chất cháy hạt nhân bị bức xạ (tùy theo từng trường hợp chúng có thể thuộc các nhóm 84.17 hoặc 85.14).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích chỉ nêu chung \"tùy theo từng trường hợp chúng có thể thuộc các nhóm 84.17 hoặc 85.14\", hoàn toàn không có chữ \"không chạy điện\" hay tiêu chí tách riêng sang 84.17 trong gói nguồn; điều kiện \"lò không chạy điện\" là suy diễn từ trí nhớ biểu thuế ngoài câu trích."
+      }
+    },
+    {
+      "dieuKien": "Các loại lò điện dùng để tách theo phương pháp nhiệt học luyện kim của các chất cháy hạt nhân bị bức xạ",
+      "sangNhom": "8514",
+      "nguon": "nhom8401.nhom",
+      "trich": "(a) Các loại lò dùng để tách theo phương pháp nhiệt học luyện kim của các chất cháy hạt nhân bị bức xạ (tùy theo từng trường hợp chúng có thể thuộc các nhóm 84.17 hoặc 85.14).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích chỉ ghi \"tùy theo từng trường hợp chúng có thể thuộc các nhóm 84.17 hoặc 85.14\" chứ không hề quy định \"lò điện\" thuộc nhóm 85.14; việc tự gán điều kiện \"lò điện\" không có căn cứ nguyên văn trong gói nguồn của nhóm 8401."
+      }
+    },
+    {
+      "dieuKien": "Các ống chứa nhiên liệu nhỏ được bao bọc bởi nhiều lớp nhiên liệu như carbon và cacbua silic dùng để đưa vào trong các bộ phận chứa nhiên liệu hình cầu hoặc hình lăng trụ",
+      "sangNhom": "2844",
+      "nguon": "nhom8401.nhom",
+      "trich": "Các ống chứa nhiên liệu nhỏ được bao bọc bởi nhiều lớp nhiên liệu như carbon và các bit silic, được dùng để đưa vào trong các bộ phận chứa nhiên liệu hình cầu hoặc hình lăng trụ, và các bộ phận chứa nhiên liệu (bị bức xạ), đã qua sử dụng thuộc nhóm 28.44.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đoạn cuối mục (III) trong nhom8401.nhom; daCo.loaiTru mới chỉ tách vế sau (bộ phận chứa nhiên liệu bị bức xạ đã qua sử dụng) nên mục này bổ sung đúng vế đầu (các ống chứa nhiên liệu nhỏ bọc carbon/các bit silic) sang nhóm 28.44."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là lò điện dùng để tách theo phương pháp nhiệt học luyện kim của các chất cháy hạt nhân bị bức xạ?",
+      "neuCo": "8514",
+      "neuKhong": "8401",
+      "nguon": "nhom8401.nhom",
+      "trich": "(a) Các loại lò dùng để tách theo phương pháp nhiệt học luyện kim của các chất cháy hạt nhân bị bức xạ (tùy theo từng trường hợp chúng có thể thuộc các nhóm 84.17 hoặc 85.14).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích không nêu tiêu chí \"lò điện\" cho nhóm 85.14; mặt khác nếu hàng là lò tách nhiệt luyện kim không chạy điện (nhóm 84.17) thì trả lời Không sẽ đẩy sai về 8401, và câu loại trừ (a) này cũng đã được khai thác trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hoá là các ống chứa nhiên liệu nhỏ được bao bọc bởi nhiều lớp nhiên liệu như carbon và cacbua silic dùng để đưa vào trong bộ phận chứa nhiên liệu hình cầu hoặc hình lăng trụ (hoặc bộ phận chứa nhiên liệu đã qua sử dụng bị bức xạ)?",
+      "neuCo": "2844",
+      "neuKhong": "8401",
+      "nguon": "nhom8401.nhom",
+      "trich": "Các ống chứa nhiên liệu nhỏ được bao bọc bởi nhiều lớp nhiên liệu như carbon và các bit silic, được dùng để đưa vào trong các bộ phận chứa nhiên liệu hình cầu hoặc hình lăng trụ, và các bộ phận chứa nhiên liệu (bị bức xạ), đã qua sử dụng thuộc nhóm 28.44.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi có/không rõ ràng, trích nguyên văn từ nhom8401.nhom, bổ sung đúng nhánh các ống chứa nhiên liệu nhỏ bọc nhiều lớp (carbon, các bit silic) sang nhóm 2844 mà daCo.phanBiet đang bỏ sót."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "840110",
+      "fact": "laLoPhanUngHatNhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840110",
+      "trich": "840110 Nuclear reactors",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840110, đúng phân nhóm 840110 trong dong8 và số hoá chính xác định danh lò phản ứng hạt nhân."
+      }
+    },
+    {
+      "hs6": "840110",
+      "fact": "laToanBoMayMocVaThietBiLoPhanUngHatNhanNamTrongKhuVucCheChanBoiTamBaoVeSinhHoc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8401.nhom",
+      "trich": "Theo cách thông thường, thuật ngữ lò phản ứng hạt nhân dùng để chỉ toàn bộ máy móc và thiết bị nằm trong khu vực được che chắn bởi tấm bảo vệ sinh học bao gồm, trong trường hợp thích hợp, chính tấm bảo vệ đó. Nó cũng bao gồm các loại máy và dụng cụ khác nằm ngoài khu vực này, theo cách chúng có thể gắn liền với các máy nằm trong màn bảo vệ.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Fact không khớp câu trích và thu hẹp sai phạm vi 840110: câu trích mở đầu bằng \"Theo cách thông thường\" (chỉ nêu cấu hình thông thường, trong khi phần dưới mục (I) còn gồm cả lò phản ứng nghiên cứu dưới mức tới hạn) và câu thứ hai nêu rõ bao gồm cả máy/dụng cụ nằm ngoài màn bảo vệ gắn liền với máy bên trong, nhưng fact lại bó hẹp thành = true đối với \"nằm trong khu vực che chắn bởi tấm bảo vệ sinh học\"."
+      }
+    },
+    {
+      "hs6": "840120",
+      "fact": "laMayVaThietBiDeTachChatDongViHoacBoPhanCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840120",
+      "trich": "840120 Machinery and apparatus; for isotopic separation, and parts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840120, bao quát đầy đủ cả máy, thiết bị để tách chất đồng vị lẫn bộ phận của chúng trong phân nhóm 840120."
+      }
+    },
+    {
+      "hs6": "840120",
+      "fact": "laMayMocThietBiThietKeDacBietDeLamGiauNguyenToBangChatDongViHoacTachChatDongVi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8401.nhom",
+      "trich": "Nhóm này bao gồm tất cả các loại máy móc và thiết bị cơ khí, nhiệt hoặc điện, được thiết kế một cách đặc biệt để làm giàu một nguyên tố hoá học hoặc một hợp chất của nguyên tố này bằng một chất đồng vị của nó hoặc có thể để tách toàn bộ các chất đồng vị cấu thành.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Thu hẹp sai phạm vi phân nhóm 840120: phân nhóm 8401.20 bao gồm cả \"bộ phận của chúng\" (bộ phận của máy tách đồng vị thuộc 8401.20 chứ không thuộc 8401.40), nhưng việc gắn fact chỉ là máy móc thiết bị (= true) từ đoạn đầu mục (II) làm loại sai các bộ phận trình bày riêng của máy tách chất đồng vị."
+      }
+    },
+    {
+      "hs6": "840130",
+      "fact": "laBoPhanChuaNhienLieuCartridgesKhongBiBucXa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840130",
+      "trich": "840130 Fuel elements (cartridges); non-irradiated",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840130, số hoá chính xác tiêu chí phân nhóm 840130 là bộ phận chứa nhiên liệu (cartridges) không bị bức xạ."
+      }
+    },
+    {
+      "hs6": "840130",
+      "fact": "laBoPhanChuaNhienLieuKhongBiBucXaDungChoLoPhanUngHatNhanTaoBoiChatLieuCoTheTachHoacTongHopTrongOngGen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8401.nhom",
+      "trich": "Các bộ phận chứa nhiên liệu (cartridges) không bị bức xạ dùng cho lò phản ứng hạt nhân được tạo bởi một chất liệu có thể tách hoặc tổng hợp nằm trong một loại ống gen, thường bằng kim loại cơ bản (ví dụ: kẽm, nhôm, magiê, thép không gỉ), được kết nối đặc biệt để điều khiển.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn câu định nghĩa mở đầu mục (III) trong nhom8401.nhom, làm rõ cấu tạo bản chất của bộ phận chứa nhiên liệu (cartridges) không bị bức xạ thuộc phân nhóm 840130 và không gán cứng chất liệu ví dụ."
+      }
+    },
+    {
+      "hs6": "840140",
+      "fact": "laBoPhanCuaLoPhanUngHatNhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840140",
+      "trich": "840140 Nuclear reactors; parts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840140, đúng phân nhóm 840140 trong dong8 và số hoá chính xác tiêu chí các bộ phận của lò phản ứng hạt nhân."
+      }
+    },
+    {
+      "hs6": "840140",
+      "fact": "laBoPhanTrongLoPhanUngHatNhanNhuThanhDieuKhienThanhAnToanNguonNeutronNoiLuoiChanBoPhanDieuAp",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8401.nhom",
+      "trich": "Do đó, trong nhóm này bao gồm các bộ phận trong lò phản ứng hạt nhân, chủ yếu là các thanh điều khiển hoặc thanh an toàn và các cơ chế tương ứng, các nguồn neutron được lắp ráp để thực hiện phản ứng đốt của lò phản ứng, nồi, lưới chắn để lắp ráp các bộ phận chứa nhiên liệu (cartridges) và bộ phận điều áp dùng cho phản ứng nước không có áp suất.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đoạn quy định bộ phận của lò phản ứng hạt nhân trong nhom8401.nhom, dùng đúng dạng liệt kê minh hoạ (\"Nhu...\") giúp nhận diện các bộ phận đặc thù thuộc phân nhóm 840140."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

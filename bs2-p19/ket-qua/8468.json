@@ -1,0 +1,132 @@
+{
+ "nhom": "8468",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Mỏ hàn bằng tay",
+   "sangNhom": "8205",
+   "nguon": "nhom8468.nhom",
+   "trich": "(1) Máy móc và thiết bị cơ khí để hàn bằng cách dùng bánh xe có rãnh hoặc bàn là được nung nóng, trừ mỏ hàn bằng tay (nhóm 82.05) và trừ các thiết bị điện thuộc nhóm 85.15.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu trích nguyên văn mục (III)(1) của nhom8468.nhom loại trừ đúng mỏ hàn bằng tay sang nhóm 82.05, bổ sung cho daCo.loaiTru vốn mới chỉ có đèn xì và đèn hàn."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hóa có phải là mỏ hàn bằng tay thuộc nhóm 82.05 không?",
+   "neuCo": "8205",
+   "neuKhong": "8468",
+   "nguon": "nhom8468.nhom",
+   "trich": "(1) Máy móc và thiết bị cơ khí để hàn bằng cách dùng bánh xe có rãnh hoặc bàn là được nung nóng, trừ mỏ hàn bằng tay (nhóm 82.05) và trừ các thiết bị điện thuộc nhóm 85.15.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt đúng mỏ hàn bằng tay (8205) với máy và thiết bị hàn cơ khí của nhóm 8468 theo nguyên văn nhom8468.nhom và chưa trùng với daCo.phanBiet."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "846810",
+   "fact": "laOngXiCamTay",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.84681000",
+   "trich": "84681000 - Ống xì cầm tay",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Dòng 1 gạch tax.84681000 xác định rõ ống xì cầm tay (hand-held blow pipes) thuộc phân nhóm 8468.10, ngắn gọn và chính xác trong phạm vi nhóm 84.68."
+   }
+  },
+  {
+   "hs6": "846820",
+   "fact": "laMayHoacThietBiHoatDongBangKhiDotKhacTruPhanNhom846810DeHanThiecHanDongHoacHanNhiet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.846820",
+   "trich": "846820 Machinery and apparatus; gas operated machinery and apparatus n.e.c. in item no. 8468.10, for soldering, brazing or welding, whether or not capable of cutting",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va trong MayVaThietBi dễ hiểu nhầm hàng hóa phải đồng thời là cả máy lẫn thiết bị; đổi thành MayHoacThietBi để phản ánh đúng hợp các loại thuộc phân nhóm 8468.20.",
+    "sua": {
+     "hs6": "846820",
+     "fact": "laMayHoacThietBiHoatDongBangKhiDotKhacTruPhanNhom846810DeHanThiecHanDongHoacHanNhiet",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.846820",
+     "trich": "846820 Machinery and apparatus; gas operated machinery and apparatus n.e.c. in item no. 8468.10, for soldering, brazing or welding, whether or not capable of cutting"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi MayVaThietBi thành MayHoacThietBi để đúng logic một mặt hàng thuộc phân nhóm 8468.20 chỉ cần là máy hoặc thiết bị, câu trích trong sua đúng nguyên văn wco.846820."
+   }
+  },
+  {
+   "hs6": "846880",
+   "fact": "laMayHoacThietBiDeHanThiecHanDongHoacHanNhietChuaDuocChiTietONoiKhacTrongNhom8468",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.846880",
+   "trich": "846880 Machinery and apparatus; for soldering, brazing or welding, whether or not capable of cutting, n.e.c. in heading no. 8468",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng MayVaThietBi mang nghĩa giao (AND) thay vì hợp các chủng loại máy hoặc thiết bị hàn chưa được chi tiết ở nơi khác trong nhóm 84.68; sửa thành MayHoacThietBi.",
+    "sua": {
+     "hs6": "846880",
+     "fact": "laMayHoacThietBiDeHanThiecHanDongHoacHanNhietChuaDuocChiTietONoiKhacTrongNhom8468",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.846880",
+     "trich": "846880 Machinery and apparatus; for soldering, brazing or welding, whether or not capable of cutting, n.e.c. in heading no. 8468"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi MayVaThietBi thành MayHoacThietBi cho phân nhóm 8468.80, câu trích trong sua đúng nguyên văn wco.846880."
+   }
+  },
+  {
+   "hs6": "846890",
+   "fact": "laBoPhanCuaMayHoacThietBiHanThiecHanDongHoacHanNhietCoHoacKhongCoKhaNangCat",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.846890",
+   "trich": "846890 Machinery and apparatus; parts, soldering, brazing or welding, whether or not capable of cutting, parts thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng CuaMayVaThietBi có liên từ Va thay vì Hoac cho bộ phận của máy hoặc thiết bị thuộc nhóm 84.68; sửa thành CuaMayHoacThietBi theo đúng logic phân loại.",
+    "sua": {
+     "hs6": "846890",
+     "fact": "laBoPhanCuaMayHoacThietBiHanThiecHanDongHoacHanNhietCoHoacKhongCoKhaNangCat",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.846890",
+     "trich": "846890 Machinery and apparatus; parts, soldering, brazing or welding, whether or not capable of cutting, parts thereof"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi CuaMayVaThietBi thành CuaMayHoacThietBi cho bộ phận thuộc phân nhóm 8468.90, câu trích trong sua đúng nguyên văn wco.846890."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

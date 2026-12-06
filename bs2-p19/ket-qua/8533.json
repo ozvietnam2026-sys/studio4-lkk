@@ -1,0 +1,72 @@
+{
+  "nhom": "8533",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "853310",
+      "fact": "laDienTroThanCoDinhLoaiHamLuongHoacLoaiMangTruDienTroNungNong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853310",
+      "trich": "853310 Electrical resistors; fixed carbon resistors, composition or film types (including rheostats and potentiometers but excluding heating resistors)"
+    },
+    {
+      "hs6": "853321",
+      "fact": "laDienTroCoDinhKhacTruDienTroThanVaDienTroNungNongCoCongSuatDanhDinhKhongQua20W",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853321",
+      "trich": "853321 Electrical resistors; fixed, for a power handling capacity not exceeding 20W (including rheostats and potentiometers but excluding heating resistors and carbon resistors)"
+    },
+    {
+      "hs6": "853329",
+      "fact": "laDienTroCoDinhKhacTruDienTroThanVaDienTroNungNongCoCongSuatDanhDinhTren20W",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853329",
+      "trich": "853329 Electrical resistors; fixed, for a power handling capacity exceeding 20W (including rheostats and potentiometers but excluding heating resistors and carbon resistors)"
+    },
+    {
+      "hs6": "853331",
+      "fact": "laDienTroBienDoiDayQuanKeCaBienTroVaChietApTruDienTroNungNongCoCongSuatDanhDinhKhongQua20W",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853331",
+      "trich": "853331 Electrical resistors; wirewound variable, including rheostats and potentiometers, for a power handling capacity not exceeding 20W (excluding heating)"
+    },
+    {
+      "hs6": "853339",
+      "fact": "laDienTroBienDoiDayQuanKeCaBienTroVaChietApTruDienTroNungNongCoCongSuatDanhDinhTren20W",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853339",
+      "trich": "853339 Electrical resistors; wirewound variable, including rheostats and potentiometers, for a power handling capacity exceeding 20W (excluding heating)"
+    },
+    {
+      "hs6": "853340",
+      "fact": "laDienTroBienDoiKhacKeCaBienTroVaChietAp",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85334000",
+      "trich": "85334000 - Điện trở biến đổi khác, kể cả biến trở và chiết áp "
+    },
+    {
+      "hs6": "853390",
+      "fact": "laBoPhanCuaDienTroThuocNhom8533",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.853390",
+      "trich": "853390 Resistors; parts of the resistors of heading no. 8533"
+    }
+  ],
+  "khongTimThay": []
+}

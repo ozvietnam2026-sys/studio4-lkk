@@ -1,0 +1,109 @@
+{
+  "nhom": "2920",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "“Este” của hydro halogenua",
+      "sangNhom": "2903",
+      "nguon": "nhom2920.nhom",
+      "trich": "(a) “Este” của hydro halogenua (thường thuộc nhóm 29.03), và"
+    },
+    {
+      "dieuKien": "Este của axit isocyanic (isocyanates)",
+      "sangNhom": "2929",
+      "nguon": "nhom2920.nhom",
+      "trich": "este của axit isocyanic) (isocyanates) (nhóm 29.29)"
+    },
+    {
+      "dieuKien": "“Ester” của hydro sulphua",
+      "sangNhom": "2930",
+      "nguon": "nhom2920.nhom",
+      "trich": "“ester” của hydro sulphua (thường thuộc nhóm 29.30)."
+    }
+  ],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "292011",
+      "fact": "laEsteThiophosphoricPhosphorothioatMuoiVaDanXuatCuaChungParathionVaParathionMethyl",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292011",
+      "trich": "292011 Esters; thiophosphoric esters (phosphorothioates) and their salts, their halogenated, sulphonated, nitrated or nitrosated derivatives, parathion (ISO) and parathion-methyl (ISO) (methyl-parathion)"
+    },
+    {
+      "hs6": "292019",
+      "fact": "laEsteThiophosphoricPhosphorothioatVaMuoiCuaChungNgoaiParathionVaParathionMethyl",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292019",
+      "trich": "292019 Esters; thiophosphoric esters (phosphorothioates) and their salts; other than parathion (ISO) and parathion-methyl (ISO) (methyl-parathion)"
+    },
+    {
+      "hs6": "292021",
+      "fact": "laEstePhosphiteMuoiVaDanXuatCuaChungDimethylPhosphite",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292021",
+      "trich": "292021 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, dimethyl phosphite"
+    },
+    {
+      "hs6": "292022",
+      "fact": "laEstePhosphiteMuoiVaDanXuatCuaChungDiethylPhosphite",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292022",
+      "trich": "292022 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, diethyl phosphite"
+    },
+    {
+      "hs6": "292023",
+      "fact": "laEstePhosphiteMuoiVaDanXuatCuaChungTrimethylPhosphite",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292023",
+      "trich": "292023 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, trimethyl phosphite"
+    },
+    {
+      "hs6": "292024",
+      "fact": "laEstePhosphiteMuoiVaDanXuatCuaChungTriethylPhosphite",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292024",
+      "trich": "292024 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, triethyl phosphite"
+    },
+    {
+      "hs6": "292029",
+      "fact": "laEstePhosphiteMuoiVaDanXuatCuaChungChuaChiTietONoiKhacTrongNhom2920",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292029",
+      "trich": "292029 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2920"
+    },
+    {
+      "hs6": "292030",
+      "fact": "laEsteCuaAxitVoCoKhacCuaPhiKimMuoiVaDanXuatCuaChungEndosulfan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292030",
+      "trich": "292030 Esters; of other inorganic acids of non-metals (excluding esters of hydrogen halides) and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, endosulfan (ISO)"
+    },
+    {
+      "hs6": "292090",
+      "fact": "laEsteKhacNgoaiEsteThiophosphoricVaEstePhosphiteMuoiVaDanXuatCuaChungChuaChiTietONoiKhacTrongNhom2920",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292090",
+      "trich": "292090 Esters; other than thiophosphoric esters (phosphorothioates) and phosphite esters and their salts, their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2920"
+    }
+  ],
+  "khongTimThay": []
+}

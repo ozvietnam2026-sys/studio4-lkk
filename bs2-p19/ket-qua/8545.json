@@ -1,0 +1,60 @@
+{
+  "nhom": "8545",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là bộ phận giữ chổi than (đã hoặc chưa phù hợp với chổi than) thuộc nhóm 85.03 không?",
+      "neuCo": "8503",
+      "neuKhong": "8545",
+      "nguon": "nhom8545.nhom",
+      "trich": "Bộ phận giữ chổi than (đã hoặc chưa phù hợp với chổi than) được phân loại như các bộ phận của máy (ví dụ nhóm 85.03)."
+    },
+    {
+      "hoi": "Hàng hóa có phải là các điện trở than thuộc nhóm 85.33 không?",
+      "neuCo": "8533",
+      "neuKhong": "8545",
+      "nguon": "nhom8545.nhom",
+      "trich": "(b) Các điện trở than (nhóm 85.33)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "854511",
+      "fact": "laDienCucThanCoHoacKhongCoKimLoaiLoaiDungChoLoNung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854511",
+      "trich": "854511 Carbon electrodes; with or without metal, of a kind used for furnaces"
+    },
+    {
+      "hs6": "854519",
+      "fact": "laDienCucThanCoHoacKhongCoKimLoaiTruLoaiDungChoLoNung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854519",
+      "trich": "854519 Carbon electrodes; with or without metal, of a kind used for other than furnaces"
+    },
+    {
+      "hs6": "854520",
+      "fact": "laChoiThanCoHoacKhongCoKimLoaiDungChoMucDichDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854520",
+      "trich": "854520 Carbon brushes; with or without metal, used for electrical purposes"
+    },
+    {
+      "hs6": "854590",
+      "fact": "laThanDenThanPinVaSanPhamKhacBangGraphitHoacCarbonKhacCoHoacKhongCoKimLoaiDungChoMucDichDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854590",
+      "trich": "854590 Carbon; lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal, of a kind used for electrical purposes"
+    }
+  ],
+  "khongTimThay": []
+}

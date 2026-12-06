@@ -1,0 +1,126 @@
+{
+  "nhom": "8549",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "854911",
+      "fact": "laPheLieuVaPheThaiCuaAcQuyChiAxitHoacAcQuyChiAxitDaSuDungHet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854911",
+      "trich": "854911 Waste and scrap of lead-acid accumulators; spent lead-acid accumulators"
+    },
+    {
+      "hs6": "854912",
+      "fact": "laPheLieuVaPheThaiCuaPinBoPinVaAcQuyDienDaSuDungHetHoacChuaCoChuaChiCadimiHoacThuyNganTruAcQuyChiAxit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854912",
+      "trich": "854912 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, containing lead, cadmium or mercury, other than lead-acid accumulators"
+    },
+    {
+      "hs6": "854913",
+      "fact": "laPheLieuVaPheThaiCuaPinBoPinVaAcQuyDienDaSuDungHetHoacChuaDaDuocPhanLoaiTheoLoaiHoaChatVaKhongChuaChiCadimiHoacThuyNgan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854913",
+      "trich": "854913 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, sorted by chemical type and not containing lead, cadmium or mercury"
+    },
+    {
+      "hs6": "854914",
+      "fact": "laPheLieuVaPheThaiCuaPinBoPinVaAcQuyDienDaSuDungHetHoacChuaChuaDuocPhanLoaiVaKhongChuaChiCadimiHoacThuyNgan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854914",
+      "trich": "854914 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, unsorted and not containing lead, cadmium or mercury"
+    },
+    {
+      "hs6": "854919",
+      "fact": "laPheLieuVaPheThaiCuaPinBoPinVaAcQuyDienChuaDuocChiTietOPhanNhomKhacThuoc85491",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854919",
+      "trich": "854919 Waste and scrap; of primary cells, primary batteries and electric accumulators, n.e.c. in item no 8549.1"
+    },
+    {
+      "hs6": "854921",
+      "fact": "laRacDienTuChuaKimLoaiQuyHoacHopChatKimLoaiQuyDungChuYeuDeThuHoiKimLoaiQuy",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8549.nhom",
+      "trich": "Các phân nhóm 8549.21 và 8549.29 Các phân nhóm này bao gồm rác điện tử có chứa kim loại quý hoặc hợp chất của kim loại quý và thuộc loại được sử dụng chủ yếu để thu hồi các kim loại quý này."
+    },
+    {
+      "hs6": "854921",
+      "fact": "chuaPinBoPinAcQuiDienCongTacThuyNganThuyTinhTuOngTiaCaTotHoacThuyTinhHoatHoaKhacHoacThanhPhanDienHoacDienTuCoChuaCadimiThuyNganChiHoacPCB",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85492100",
+      "trich": "85492100 - - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cađimi, thủy ngân, chì hoặc polychlorinated biphenyls (PCB) "
+    },
+    {
+      "hs6": "854929",
+      "fact": "laPheLieuVaPheThaiLoaiDungChuYeuDeThuHoiKimLoaiQuyKhongThuocPhanNhom854921",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854929",
+      "trich": "854929 Waste and scrap; of a kind used principally for the recovery of precious metal n.e.c. in item no 8549.21"
+    },
+    {
+      "hs6": "854931",
+      "fact": "laPheLieuVaPheThaiCumLapRapDienVaDienTuVaTamMachInTruLoaiDungChuYeuDeThuHoiKimLoaiQuyChuaPinBoPinAcQuyDienCongTacThuyNgan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854931",
+      "trich": "854931 Electrical and electronic waste and scrap; electrical and electronic assemblies and printed circuit boards, other than those used principally for the recovery of precious metal, containing primary cells and batteries, electric accumulators, mercury-switch"
+    },
+    {
+      "hs6": "854931",
+      "fact": "chuaPinBoPinAcQuiDienCongTacThuyNganThuyTinhTuOngTiaCaTotHoacThuyTinhHoatHoaKhacHoacThanhPhanDienHoacDienTuCoChuaCadmiumThuyNganChiHoacPCB",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.85493100",
+      "trich": "85493100 - - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cadmium, thủy ngân, chì hoặc polychlorinated biphenyls (PCB) "
+    },
+    {
+      "hs6": "854939",
+      "fact": "laPheLieuVaPheThaiCumLapRapDienVaDienTuVaTamMachInTruLoaiDungChuYeuDeThuHoiKimLoaiQuyKhongThuocPhanNhom854931",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854939",
+      "trich": "854939 Waste and scrap; electrical and electronic assemblies and printed circuit boards, other than those used principally for the recovery of precious metal n.e.c. in item no 8549.31"
+    },
+    {
+      "hs6": "854991",
+      "fact": "laRacDienTuKhacCoChuaPinBoPinAcQuyDienTrongHoacCungVoiRacDienTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8549.nhom",
+      "trich": "Các phân nhóm 8549.21, 8549.31 và 8549.91 Theo mục đích của các phân nhóm này, thuật ngữ “chứa pin, bộ pin, ắc quy điện” có nghĩa là pin, bộ pin và ắc quy điện, đã sử dụng hết hay còn hoạt động, và còn nguyên vẹn về mặt vật lý hoặc ở tình trạng đã bị loại bỏ (ví dụ, bị vỡ, bị cắt rời, hoặc bị mòn hoặc bị phá hủy), được chứa trong hoặc cùng với rác điện tử."
+    },
+    {
+      "hs6": "854999",
+      "fact": "laPheLieuVaPheThaiDienVaDienTuKhacKhongThuocPhanNhom854991",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.854999",
+      "trich": "854999 Waste and scrap; n.e.c. in item no 8549.91"
+    }
+  ],
+  "khongTimThay": []
+}

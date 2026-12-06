@@ -1,0 +1,172 @@
+{
+ "nhom": "8426",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Các phần cấu trúc tĩnh (như bệ đỡ cần trục, dàn cẩu) hiện diện riêng biệt, không được gắn và không được thiết kế để gắn với các đặc trưng cơ khí cần thiết để vận hành các phần chuyển động của máy đã lắp ráp hoàn thiện",
+   "sangNhom": "7308",
+   "nguon": "nhom8426.nhom",
+   "trich": "Khi được hiện diện riêng biệt, chúng sẽ được xếp trong nhóm 84.31 với điều kiện chúng được gắn hoặc thiết kế để gắn với các đặc trưng cơ khí cần thiết để vận hành các phần chuyển động của máy đã lắp ráp hoàn thiện (ví dụ: bánh xe, con lăn, puly, rãnh trượt hoặc ray dẫn hướng...). Nếu không, các thành phần kết cấu này được phân loại vào nhóm 73.08.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn quy định trong nhom8426.nhom loại trừ thành phần kết cấu tĩnh hiện diện riêng biệt và không có/không thiết kế để gắn đặc trưng cơ khí sang nhóm 73.08; daCo.loaiTru đang khuyết nhánh 7308."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Đối với phần cấu trúc tĩnh của máy nâng xếp dỡ không được gắn (và không được thiết kế để gắn) các đặc trưng cơ khí cần thiết để vận hành phần chuyển động, hàng hóa có được hiện diện riêng biệt (thay vì xuất trình như bộ phận của máy xếp dỡ hoàn thiện hoặc chưa hoàn thiện) không?",
+   "neuCo": "7308",
+   "neuKhong": "8426",
+   "nguon": "nhom8426.nhom",
+   "trich": "Các phần cấu trúc tĩnh này (ví dụ: các bệ đỡ cần trục và dàn cẩu) được phân loại trong nhóm này khi chúng được hiện diện (xuất trình) như bộ phận của máy xếp dỡ hoàn thiện hoặc chưa hoàn thiện.\n\nKhi được hiện diện riêng biệt, chúng sẽ được xếp trong nhóm 84.31 với điều kiện chúng được gắn hoặc thiết kế để gắn với các đặc trưng cơ khí cần thiết để vận hành các phần chuyển động của máy đã lắp ráp hoàn thiện (ví dụ: bánh xe, con lăn, puly, rãnh trượt hoặc ray dẫn hướng...). Nếu không, các thành phần kết cấu này được phân loại vào nhóm 73.08.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu hỏi gộp hai điều kiện bằng phép VÀ nên nhánh neuKhong = 8426 bị sai logic đối với trường hợp kết cấu tĩnh hiện diện riêng biệt nhưng CÓ gắn đặc trưng cơ khí (theo câu trích phải sang 84.31 chứ không về 84.26). Cần đặt tiền đề kết cấu tĩnh không có đặc trưng cơ khí rồi hỏi có hiện diện riêng biệt hay xuất trình như bộ phận của máy hoàn thiện/chưa hoàn thiện.",
+    "sua": {
+     "hoi": "Đối với phần cấu trúc tĩnh của máy nâng xếp dỡ không được gắn (và không được thiết kế để gắn) các đặc trưng cơ khí cần thiết để vận hành phần chuyển động, hàng hóa có được hiện diện riêng biệt (thay vì xuất trình như bộ phận của máy xếp dỡ hoàn thiện hoặc chưa hoàn thiện) không?",
+     "neuCo": "7308",
+     "neuKhong": "8426",
+     "nguon": "nhom8426.nhom",
+     "trich": "Các phần cấu trúc tĩnh này (ví dụ: các bệ đỡ cần trục và dàn cẩu) được phân loại trong nhóm này khi chúng được hiện diện (xuất trình) như bộ phận của máy xếp dỡ hoàn thiện hoặc chưa hoàn thiện.\n\nKhi được hiện diện riêng biệt, chúng sẽ được xếp trong nhóm 84.31 với điều kiện chúng được gắn hoặc thiết kế để gắn với các đặc trưng cơ khí cần thiết để vận hành các phần chuyển động của máy đã lắp ráp hoàn thiện (ví dụ: bánh xe, con lăn, puly, rãnh trượt hoặc ray dẫn hướng...). Nếu không, các thành phần kết cấu này được phân loại vào nhóm 73.08."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý sửa trường hoi để cố định tiền đề phần cấu trúc tĩnh không gắn đặc trưng cơ khí, đảm bảo hai nhánh trả lời Có (7308) và Không (8426) chặt chẽ theo câu trích nguyên văn nhom8426.nhom."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "842611",
+   "fact": "laCanTrucCauDiChuyenTrenDeCoDinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842611",
+   "trich": "842611 Cranes; overhead travelling cranes on fixed support",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842611, đúng khuôn chuẩn và xác định rõ tiêu chí cần trục cầu di chuyển trên đế cố định cho phân nhóm 8426.11."
+   }
+  },
+  {
+   "hs6": "842612",
+   "fact": "laKhungNangDiDongBangBanhLopXeHoacXeChuyenChoKieuKhungDoCotChong",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842612",
+   "trich": "842612 Cranes; mobile lifting frames on tyres and straddle carriers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842612, tên fact dùng phép Hoac phản ánh đúng bản chất mặt hàng thuộc một trong hai loại thiết bị của phân nhóm 8426.12."
+   }
+  },
+  {
+   "hs6": "842619",
+   "fact": "laCanTrucVanTaiCongTrucHoacCauTrucKhac",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842619",
+   "trich": "842619 Cranes; transporter, gantry and bridge cranes",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842619 xác định đúng nhóm cần trục vận tải, cổng trục và cầu trục khác thuộc phân nhóm 8426.19 (ngoài 8426.11 và 8426.12)."
+   }
+  },
+  {
+   "hs6": "842620",
+   "fact": "laCanTrucThap",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842620",
+   "trich": "842620 Cranes; tower cranes",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842620, đúng khuôn chuẩn và tách chính xác cần trục tháp thuộc phân nhóm 8426.20."
+   }
+  },
+  {
+   "hs6": "842630",
+   "fact": "laCanTrucCongHoacCanTrucCanhXoayTrenBeDo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842630",
+   "trich": "842630 Cranes; portal or pedestal jib cranes",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842630, thể hiện chuẩn xác điều kiện cần trục cổng hoặc cần trục cánh xoay đặt trên bệ đỡ (portal or pedestal jib cranes) của phân nhóm 8426.30."
+   }
+  },
+  {
+   "hs6": "842641",
+   "fact": "laCanTrucVaCanCauDeRicTuHanhChayBanhLopKhac",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842641",
+   "trich": "842641 Cranes; self-propelled derricks and cranes, on tyres, n.e.c. in heading no. 8426",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842641, tách đúng loại cần trục/cần cẩu tự hành khác chạy bánh lốp thuộc phân nhóm 8426.41."
+   }
+  },
+  {
+   "hs6": "842649",
+   "fact": "laCanTrucVaCanCauDeRicTuHanhKhongChayBanhLopKhac",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842649",
+   "trich": "842649 Cranes; self-propelled derricks and cranes, not on tyres, n.e.c. in heading no. 8426",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842649, tách đúng phần bù cần trục/cần cẩu tự hành khác không chạy bánh lốp (như bánh xích) thuộc phân nhóm 8426.49."
+   }
+  },
+  {
+   "hs6": "842691",
+   "fact": "laCanTrucVaCanCauDeRicThietKeDeLapTrenXeDuongBo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842691",
+   "trich": "842691 Cranes and derricks; designed for mounting on road vehicles",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842691, xác định chính xác bản chất pháp lý chuẩn WCO của phân nhóm 8426.91 là cần trục/cần cẩu không tự hành thiết kế để lắp trên phương tiện đường bộ."
+   }
+  },
+  {
+   "hs6": "842699",
+   "fact": "laCanTrucVaCanCauDeRicKhacKhongThietKeDeLapTrenXeDuongBo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.842699",
+   "trich": "842699 Cranes and derricks; for other than mounting on road vehicles, n.e.c. in heading no. 8426",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.842699, tách đúng phần bù máy nâng/cần trục khác không tự hành và không thiết kế để lắp trên phương tiện đường bộ thuộc phân nhóm 8426.99."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

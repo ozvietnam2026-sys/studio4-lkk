@@ -1,0 +1,63 @@
+{
+  "nhom": "2910",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291010",
+      "fact": "laOxiranEtylenOxit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29101000",
+      "trich": "29101000 - Oxiran (etylen oxit)"
+    },
+    {
+      "hs6": "291020",
+      "fact": "laMetyloxiranPropylenOxit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29102000",
+      "trich": "29102000 - Metyloxiran (propylen oxit)"
+    },
+    {
+      "hs6": "291030",
+      "fact": "la1Chloro23EpoxypropaneEpichlorohydrin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29103000",
+      "trich": "29103000 - 1-Chloro-2,3-epoxypropane (epichlorohydrin)"
+    },
+    {
+      "hs6": "291040",
+      "fact": "laDieldrin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29104000",
+      "trich": "29104000 - Dieldrin (ISO, INN)"
+    },
+    {
+      "hs6": "291050",
+      "fact": "laEndrin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.29105000",
+      "trich": "29105000 - Endrin (ISO)"
+    },
+    {
+      "hs6": "291090",
+      "fact": "laEpoxitRuoUEpoxyPhenolEpoxyVaEteEpoxyCoVongBaCanhVaCacDanXuatCuaChungChuaChiTietONoiKhacTrongNhom2910",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291090",
+      "trich": "291090 Epoxides, epoxyalcohols, epoxyphenols and epoxyethers; with a three-membered ring and their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2910"
+    }
+  ],
+  "khongTimThay": []
+}

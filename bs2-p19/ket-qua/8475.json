@@ -1,0 +1,155 @@
+{
+ "nhom": "8475",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Lò nung không dùng điện thuộc nhóm 84.17",
+   "sangNhom": "8417",
+   "nguon": "nhom8475.nhom",
+   "trich": "Nhóm này cũng bao gồm những máy để sản xuất hoặc gia công nóng thuỷ tinh hoặc đồ thủy tinh (trừ lò nung thuộc nhóm 84.17 hoặc 85.14).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu trích nguyên văn từ nhom8475.nhom loại trừ đúng lò nung công nghiệp không dùng điện thuộc nhóm 84.17 khỏi nhóm 84.75, chưa có trong daCo.loaiTru."
+   }
+  },
+  {
+   "dieuKien": "Lò nung điện thuộc nhóm 85.14",
+   "sangNhom": "8514",
+   "nguon": "nhom8475.nhom",
+   "trich": "Nhóm này cũng bao gồm những máy để sản xuất hoặc gia công nóng thuỷ tinh hoặc đồ thủy tinh (trừ lò nung thuộc nhóm 84.17 hoặc 85.14).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu trích nguyên văn từ nhom8475.nhom loại trừ đúng lò nung điện thuộc nhóm 85.14 khỏi nhóm 84.75, chưa có trong daCo.loaiTru."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hóa có phải là lò nung thuộc nhóm 84.17 không?",
+   "neuCo": "8417",
+   "neuKhong": "8475",
+   "nguon": "nhom8475.nhom",
+   "trich": "Nhóm này cũng bao gồm những máy để sản xuất hoặc gia công nóng thuỷ tinh hoặc đồ thủy tinh (trừ lò nung thuộc nhóm 84.17 hoặc 85.14).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt đúng lò nung thuộc nhóm 84.17 với máy sản xuất hoặc gia công nóng thủy tinh của nhóm 84.75 theo nguyên văn nhom8475.nhom."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là lò nung thuộc nhóm 85.14 không?",
+   "neuCo": "8514",
+   "neuKhong": "8475",
+   "nguon": "nhom8475.nhom",
+   "trich": "Nhóm này cũng bao gồm những máy để sản xuất hoặc gia công nóng thuỷ tinh hoặc đồ thủy tinh (trừ lò nung thuộc nhóm 84.17 hoặc 85.14).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt đúng lò nung thuộc nhóm 85.14 với máy sản xuất hoặc gia công nóng thủy tinh của nhóm 84.75 theo nguyên văn nhom8475.nhom."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "847510",
+   "fact": "laMayDeLapRapDenDienHoacDenDienTuDenOngHoacDenDienTuChanKhongHoacDenFlashVoiVoBocBangThuyTinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.84751000",
+   "trich": "84751000 - Máy để lắp ráp đèn điện hoặc đèn điện tử, đèn ống hoặc đèn điện tử chân không hoặc đèn flash, với vỏ bọc bằng thủy tinh",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Dòng 1 gạch tax.84751000 tự thân đầy đủ ngữ cảnh và khớp với wco.847510, dùng đúng liên từ Hoac cho các loại đèn có vỏ bọc thủy tinh."
+   }
+  },
+  {
+   "hs6": "847521",
+   "fact": "laMaySanXuatHoacGiaCongNongThuyTinhHoacDoThuyTinhDeSanXuatSoiQuangHocHoacPhoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.847521",
+   "trich": "847521 Machines; for manufacturing or hot working glass or glassware, for making optical fibres and preforms thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va trong SoiQuangHocVaPhoiTaoHinhTruoc khiến máy chỉ tạo phôi hoặc chỉ kéo sợi quang học có thể bị loại nhầm; đổi thành Hoac và ghi đủ ThuyTinhHoacDoThuyTinh theo wco.847521.",
+    "sua": {
+     "hs6": "847521",
+     "fact": "laMaySanXuatHoacGiaCongNongThuyTinhHoacDoThuyTinhDeSanXuatSoiQuangHocHoacPhoiCuaChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.847521",
+     "trich": "847521 Machines; for manufacturing or hot working glass or glassware, for making optical fibres and preforms thereof"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong SoiQuangHocHoacPhoiCuaChung và bổ sung HoacDoThuyTinh cho phân nhóm 8475.21, câu trích trong sua đúng nguyên văn wco.847521."
+   }
+  },
+  {
+   "hs6": "847529",
+   "fact": "laMaySanXuatHoacGiaCongNongThuyTinhHoacDoThuyTinhKhongPhaiDeSanXuatSoiQuangHocHoacPhoiCuaChung",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.847529",
+   "trich": "847529 Machines; for manufacturing or hot working glass or glassware, not for making optical fibres and preforms thereof",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Trong vế phủ định KhongPhaiDeSanXuatSoiQuangHocVaPhoiCuaChung, liên từ Va tạo lỗi De Morgan (máy chỉ làm sợi quang hoặc chỉ làm phôi vẫn thỏa phủ định của phép giao); sửa thành Hoac để loại trừ cả hai.",
+    "sua": {
+     "hs6": "847529",
+     "fact": "laMaySanXuatHoacGiaCongNongThuyTinhHoacDoThuyTinhKhongPhaiDeSanXuatSoiQuangHocHoacPhoiCuaChung",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.847529",
+     "trich": "847529 Machines; for manufacturing or hot working glass or glassware, not for making optical fibres and preforms thereof"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý sửa Va thành Hoac trong vế phủ định của phân nhóm 8475.29 để loại trừ cả máy làm sợi quang học lẫn máy làm phôi của chúng, câu trích trong sua đúng nguyên văn wco.847529."
+   }
+  },
+  {
+   "hs6": "847590",
+   "fact": "laBoPhanCuaMayLapRapDenCoVoBocThuyTinhHoacMaySanXuatHoacGiaCongNongThuyTinhHoacDoThuyTinh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.847590",
+   "trich": "847590 Machines; parts, of those for assembling electric or electronic lamps, tubes, valves or flash-bulbs, in glass envelopes and manufacturing or hot working glass or glassware",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng VaMaySanXuat dễ hiểu nhầm bộ phận phải dùng chung cho cả máy lắp ráp đèn lẫn máy gia công nóng thủy tinh; sửa thành HoacMaySanXuat để phản ánh đúng hợp các bộ phận thuộc 8475.90.",
+    "sua": {
+     "hs6": "847590",
+     "fact": "laBoPhanCuaMayLapRapDenCoVoBocThuyTinhHoacMaySanXuatHoacGiaCongNongThuyTinhHoacDoThuyTinh",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.847590",
+     "trich": "847590 Machines; parts, of those for assembling electric or electronic lamps, tubes, valves or flash-bulbs, in glass envelopes and manufacturing or hot working glass or glassware"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi VaMaySanXuat thành HoacMaySanXuat cho các bộ phận thuộc phân nhóm 8475.90, câu trích trong sua đúng nguyên văn wco.847590."
+   }
+  }
+ ],
+ "khongTimThay": []
+}
