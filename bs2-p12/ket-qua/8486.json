@@ -1,0 +1,54 @@
+{
+  "nhom": "8486",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "848610",
+      "fact": "laMayVaThietBiLoaiChiDungHoacChuYeuDungDeSanXuatKhoiBanDanHoacTamBanDanMong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848610",
+      "trich": "848610 Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers"
+    },
+    {
+      "hs6": "848620",
+      "fact": "laMayVaThietBiLoaiChiDungHoacChuYeuDungDeSanXuatThietBiBanDanHoacMachDienTuTichHop",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848620",
+      "trich": "848620 Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor devices or of electronic integrated circuits"
+    },
+    {
+      "hs6": "848630",
+      "fact": "laMayVaThietBiLoaiChiDungHoacChuYeuDungDeSanXuatManHinhDet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848630",
+      "trich": "848630 Machines and apparatus of a kind used solely or principally for the manufacture of flat panel displays"
+    },
+    {
+      "hs6": "848640",
+      "fact": "laMayVaThietBiLoaiChiDungHoacChuYeuDungDeSanXuatHoacSuaChuaManVaLuoiQuangLapGhepThietBiBanDanHoacMachDienTuTichHopHoacNangGiuXepVaoHoacThaoDoHangHoaThuocNhom8486",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848640",
+      "trich": "848640 Machines and apparatus of a kind used solely or principally for the manufacture or repair of masks and reticles, assembling semiconductor devices or electronic integrated circuits, or for lifting, handling, loading or unloading items of heading 8486"
+    },
+    {
+      "hs6": "848690",
+      "fact": "laBoPhanVaPhuKienCuaMayVaThietBiThuocNhom8486",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.848690",
+      "trich": "848690 Machines and apparatus of heading 8486; parts and accessories"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,60 @@
+{
+  "nhom": "8468",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Mỏ hàn bằng tay",
+      "sangNhom": "8205",
+      "nguon": "nhom8468.nhom",
+      "trich": "(1) Máy móc và thiết bị cơ khí để hàn bằng cách dùng bánh xe có rãnh hoặc bàn là được nung nóng, trừ mỏ hàn bằng tay (nhóm 82.05) và trừ các thiết bị điện thuộc nhóm 85.15."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là mỏ hàn bằng tay thuộc nhóm 82.05 không?",
+      "neuCo": "8205",
+      "neuKhong": "8468",
+      "nguon": "nhom8468.nhom",
+      "trich": "(1) Máy móc và thiết bị cơ khí để hàn bằng cách dùng bánh xe có rãnh hoặc bàn là được nung nóng, trừ mỏ hàn bằng tay (nhóm 82.05) và trừ các thiết bị điện thuộc nhóm 85.15."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "846810",
+      "fact": "laOngXiCamTay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84681000",
+      "trich": "84681000 - Ống xì cầm tay"
+    },
+    {
+      "hs6": "846820",
+      "fact": "laMayVaThietBiHoatDongBangKhiDotKhacTruPhanNhom846810DeHanThiecHanDongHoacHanNhiet",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846820",
+      "trich": "846820 Machinery and apparatus; gas operated machinery and apparatus n.e.c. in item no. 8468.10, for soldering, brazing or welding, whether or not capable of cutting"
+    },
+    {
+      "hs6": "846880",
+      "fact": "laMayVaThietBiDeHanThiecHanDongHoacHanNhietChuaDuocChiTietONoiKhacTrongNhom8468",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846880",
+      "trich": "846880 Machinery and apparatus; for soldering, brazing or welding, whether or not capable of cutting, n.e.c. in heading no. 8468"
+    },
+    {
+      "hs6": "846890",
+      "fact": "laBoPhanCuaMayVaThietBiHanThiecHanDongHoacHanNhietCoHoacKhongCoKhaNangCat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.846890",
+      "trich": "846890 Machinery and apparatus; parts, soldering, brazing or welding, whether or not capable of cutting, parts thereof"
+    }
+  ],
+  "khongTimThay": []
+}

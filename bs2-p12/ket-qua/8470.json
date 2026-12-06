@@ -1,0 +1,72 @@
+{
+  "nhom": "8470",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "847010",
+      "fact": "laMayTinhDienTuCoTheHoatDongKhongCanNguonDienNgoaiHoacMayGhiTaiTaoVaHienThiDuLieuLoaiBoTuiCoChucNangTinhToan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84701000",
+      "trich": "84701000 - Máy tính điện tử có thể hoạt động không cần nguồn điện ngoài và máy ghi, tái tạo và hiển thị dữ liệu, loại bỏ túi có chức năng tính toán"
+    },
+    {
+      "hs6": "847010",
+      "fact": "kichThuocMayLoaiBoTuiKhongQua170x100x45mm",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "ch84.chuong",
+      "trich": "9. Theo nội dung của nhóm 84.70, khái niệm “loại bỏ túi” chỉ áp dụng cho máy móc có kích thước không quá 170 mm x 100 mm x 45 mm."
+    },
+    {
+      "hs6": "847021",
+      "fact": "laMayTinhDienTuCoLapBoPhanInCanNguonDienNgoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847021",
+      "trich": "847021 Calculating machines; electronic, incorporating a printing device, needing an external source of power"
+    },
+    {
+      "hs6": "847029",
+      "fact": "laMayTinhDienTuKhongLapBoPhanInCanNguonDienNgoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847029",
+      "trich": "847029 Calculating machines; electronic, (not incorporating a printing device), needing an external power source"
+    },
+    {
+      "hs6": "847030",
+      "fact": "laMayTinhKhongPhaiLoaiDienTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847030",
+      "trich": "847030 Calculating machines; non-electronic"
+    },
+    {
+      "hs6": "847050",
+      "fact": "laMayTinhTien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84705000",
+      "trich": "84705000 - Máy tính tiền"
+    },
+    {
+      "hs6": "847090",
+      "fact": "laMayCoGanBoPhanTinhToanChuaDuocChiTietONoiKhacTrongNhom8470",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847090",
+      "trich": "847090 Machines incorporating a calculating device; n.e.c. in heading no. 8470"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,249 @@
+{
+  "nhom": "8415",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là thiết bị làm nóng không khí và phân phối không khí nóng thuộc nhóm 73.22 (kể cả loại cũng có thể phân phối khí trời hoặc không khí đã được điều hoà) không?",
+      "neuCo": "7322",
+      "neuKhong": "8415",
+      "nguon": "nhom8415.nhom",
+      "trich": "(a) Các thiết bị làm nóng không khí và phân phối không khí nóng thuộc nhóm 73.22, loại cũng có thể phân phối khí trời hoặc không khí đã được điều hoà.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (a) trong nhom8415.nhom; daCo mới có loaiTru sang 7322 nhưng chưa có mục phanBiet đối chiếu tương ứng giữa 8415 và 7322."
+      }
+    },
+    {
+      "hoi": "Hàng hóa có phải là bơm nhiệt không đảo chiều hoặc thiết bị làm lạnh cho máy điều hòa không khí không?",
+      "neuCo": "8418",
+      "neuKhong": "8415",
+      "nguon": "nhom8415.nhom",
+      "trich": "(b) Bơm nhiệt không đảo chiều và thiết bị làm lạnh cho máy điều hòa không khí (nhóm 84.18).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn điểm loại trừ (b) trong nhom8415.nhom; bổ sung đúng câu hỏi phân biệt 8415 với 8418 đang khuyết trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Thiết bị có phải là thiết bị làm lạnh được thiết kế để duy trì nhiệt độ cố định luôn dưới 0° C trong một không gian kín (trong đó chức năng làm nóng chỉ là thứ yếu để giữ sản phẩm dễ hư hỏng được lạnh khi vận chuyển) không?",
+      "neuCo": "8418",
+      "neuKhong": "8415",
+      "nguon": "nhom8415.nhom",
+      "trich": "Tuy nhiên, nhóm này không bao gồm các thiết bị làm lạnh được thiết kế để duy trì nhiệt độ cố định luôn dưới 0° C trong một không gian kín (ví dụ: xe tải, xe moóc hoặc công ten nơ), và có gắn hệ thống làm nóng để tăng nhiệt độ trong không gian kín, trong giới hạn nhất định, khi nhiệt độ bên ngoài giảm xuống quá thấp. Những thiết bị này có thể được phân loại trong nhóm 84.18 như thiết bị làm lạnh hoặc làm đông lạnh, trong đó chức năng làm nóng chỉ là thứ yếu so với chức năng chính của loại thiết bị này là giữ cho sản phẩm dễ bị hư hỏng được lạnh trong quá trình vận chuyển.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn quy định phân biệt thiết bị lạnh vận chuyển duy trì dưới 0°C có sưởi phụ trợ (nhóm 84.18) với máy điều hòa không gian kín thuộc nhóm 84.15; không trùng daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "841510",
+      "fact": "loaiThietKeDeLapVaoCuaSoTuongTranHoacSanMotKhoiHoacTachBiet",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841510",
+      "trich": "841510 Air conditioning machines; comprising a motor-driven fan and elements for changing the temperature and humidity, of a kind designed to be fixed to a window, wall, ceiling or floor, self-contained or split-system",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng hoàn toàn nội dung tiêu chí khẳng định của phân nhóm 8415.10 với tieuChi6[1] (Chú giải phân nhóm 8415.10 bằng tiếng Việt trong nhom8415.nhom đã nêu đầy đủ và giải thích rõ hơn kiểu một khối và nhiều khối chức năng), đồng thời ghi sai trường \"giaTri\"."
+      }
+    },
+    {
+      "hs6": "841510",
+      "fact": "laMayDieuHoaLapCuaSoTuongTranSanKieuMotKhoiHoacNhieuKhoiChucNang",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "nhom8415.nhom",
+      "trich": "Phân nhóm 8415.10 Phân nhóm này bao gồm máy điều hoà không khí loại thiết kế để lắp vào cửa sổ, tường, trần hoặc sàn, kiểu một khối (lắp liền trong cùng một vỏ, một cục) hoặc \"hệ thống nhiều khối chức năng\" (cục nóng, cục lạnh tách biệt).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Trích nguyên văn Chú giải phân nhóm 8415.10 trong nhom8415.nhom và xác định đúng phạm vi 8415.10, nhưng cần sửa \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null theo khuôn chuẩn AGENTS.md.",
+        "sua": {
+          "hs6": "841510",
+          "fact": "laMayDieuHoaLapCuaSoTuongTranSanKieuMotKhoiHoacNhieuKhoiChucNang",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom8415.nhom",
+          "trich": "Phân nhóm 8415.10 Phân nhóm này bao gồm máy điều hoà không khí loại thiết kế để lắp vào cửa sổ, tường, trần hoặc sàn, kiểu một khối (lắp liền trong cùng một vỏ, một cục) hoặc \"hệ thống nhiều khối chức năng\" (cục nóng, cục lạnh tách biệt)."
+        }
+      }
+    },
+    {
+      "hs6": "841510",
+      "fact": "laHeThongDieuHoaTrungTamSuDungOngDanKhi",
+      "op": "=",
+      "giaTri": "khong",
+      "nguon": "nhom8415.nhom",
+      "trich": "Tuy nhiên, phân nhóm này loại trừ hệ thống điều hòa không khí trung tâm có sử dụng ống dẫn khí để đưa khí lạnh từ thiết bị làm bay hơi đến các khu vực cần được làm mát.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Trích nguyên văn câu loại trừ cấp phân nhóm của 8415.10 đối với hệ thống điều hòa trung tâm dùng ống dẫn khí (chuyển sang 8415.8x), nhưng cần sửa \"giaTri\": \"khong\" thành \"value\": false, \"donVi\": null đúng chuẩn khuôn.",
+        "sua": {
+          "hs6": "841510",
+          "fact": "laHeThongDieuHoaTrungTamSuDungOngDanKhi",
+          "op": "=",
+          "value": false,
+          "donVi": null,
+          "nguon": "nhom8415.nhom",
+          "trich": "Tuy nhiên, phân nhóm này loại trừ hệ thống điều hòa không khí trung tâm có sử dụng ống dẫn khí để đưa khí lạnh từ thiết bị làm bay hơi đến các khu vực cần được làm mát."
+        }
+      }
+    },
+    {
+      "hs6": "841520",
+      "fact": "loaiDungChoNguoiTrongXeCoDongCo",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841520",
+      "trich": "841520 Air conditioning machines; comprising a motor driven fan and elements for changing the temperature and humidity, of a kind used for persons, in motor vehicles",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng tiêu chí phân nhóm 8415.20 với tieuChi6[4] (Chú giải phân nhóm 8415.20 trong nhom8415.nhom đã bao quát đầy đủ cả xe chở người lẫn điều hòa cabin/khoang chở người trên phương tiện có động cơ khác) và ghi sai trường \"giaTri\"."
+      }
+    },
+    {
+      "hs6": "841520",
+      "fact": "dungDieuHoaKhongKhiTrongCabinHoacKhoangChoNguoiCuaPhuongTienCoGanDongCo",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "nhom8415.nhom",
+      "trich": "Phân nhóm 8415.20 Phân nhóm này gồm thiết bị được dùng chủ yếu cho tất cả các loại phương tiện vận chuyển hành khách có gắn động cơ, nhưng cũng có thể là các thiết bị được lắp đặt trong các loại phương tiện có gắn động cơ khác, dùng để điều hoà không khí trong ca bin hoặc trong khoang chở người.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Trích nguyên văn Chú giải phân nhóm 8415.20 trong nhom8415.nhom xác định đầy đủ phạm vi điều hòa cho người trên xe có động cơ, nhưng cần đổi \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null.",
+        "sua": {
+          "hs6": "841520",
+          "fact": "dungDieuHoaKhongKhiTrongCabinHoacKhoangChoNguoiCuaPhuongTienCoGanDongCo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom8415.nhom",
+          "trich": "Phân nhóm 8415.20 Phân nhóm này gồm thiết bị được dùng chủ yếu cho tất cả các loại phương tiện vận chuyển hành khách có gắn động cơ, nhưng cũng có thể là các thiết bị được lắp đặt trong các loại phương tiện có gắn động cơ khác, dùng để điều hoà không khí trong ca bin hoặc trong khoang chở người."
+        }
+      }
+    },
+    {
+      "hs6": "841581",
+      "fact": "coGanThietBiLamLanhVaVanDaoChieuChuTrinhNongLanh",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841581",
+      "trich": "841581 Air conditioning machines; containing a motor driven fan, other than window or wall types, incorporating a refrigerating unit and a valve for reversal of the cooling/heat cycle (reversible heat pumps)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.841581 nguyên văn, nhưng cần sửa \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null và làm rõ trong tên fact điều kiện loại khác ngoài loại cửa sổ/tường để không nhầm với máy điều hòa hai chiều thuộc 8415.10.",
+        "sua": {
+          "hs6": "841581",
+          "fact": "laMayDieuHoaKhongPhaiLoaiCuaSoHoacTuongCoGanThietBiLamLanhVaVanDaoChieuChuTrinhNongLanh",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.841581",
+          "trich": "841581 Air conditioning machines; containing a motor driven fan, other than window or wall types, incorporating a refrigerating unit and a valve for reversal of the cooling/heat cycle (reversible heat pumps)"
+        }
+      }
+    },
+    {
+      "hs6": "841582",
+      "fact": "loaiKhacCoGanThietBiLamLanh",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841582",
+      "trich": "841582 Air conditioning machines; containing a motor driven fan, other than window or wall types, incorporating a refrigerating unit",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.841582 nguyên văn, nhưng bản soạn ghi sai trường \"giaTri\": \"co\" thay vì \"value\": true, \"donVi\": null và tên fact \"loaiKhac...\" quá mơ hồ so với câu trích (cần ghi rõ không phải loại cửa sổ/tường, có gắn thiết bị làm lạnh).",
+        "sua": {
+          "hs6": "841582",
+          "fact": "laMayDieuHoaKhongPhaiLoaiCuaSoHoacTuongCoGanThietBiLamLanhKhac",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.841582",
+          "trich": "841582 Air conditioning machines; containing a motor driven fan, other than window or wall types, incorporating a refrigerating unit"
+        }
+      }
+    },
+    {
+      "hs6": "841583",
+      "fact": "loaiKhacKhongGanThietBiLamLanh",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841583",
+      "trich": "841583 Air conditioning machines; containing a motor driven fan, other than window or wall types, not incorporating a refrigerating unit",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.841583 nguyên văn xác định đúng phân nhóm 8415.83 (không gắn thiết bị làm lạnh), nhưng cần đổi \"giaTri\": \"co\" sang \"value\": true, \"donVi\": null và làm rõ tên fact sát câu trích.",
+        "sua": {
+          "hs6": "841583",
+          "fact": "laMayDieuHoaKhongPhaiLoaiCuaSoHoacTuongKhongGanThietBiLamLanh",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.841583",
+          "trich": "841583 Air conditioning machines; containing a motor driven fan, other than window or wall types, not incorporating a refrigerating unit"
+        }
+      }
+    },
+    {
+      "hs6": "841590",
+      "fact": "laBoPhanCuaMayDieuHoaKhongKhi",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.841590",
+      "trich": "841590 Air conditioning machines; with motor driven fan and elements for temperature control, parts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.841590 nguyên văn xác định đúng phân nhóm bộ phận 8415.90, nhưng cần sửa \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null theo đúng khuôn chuẩn.",
+        "sua": {
+          "hs6": "841590",
+          "fact": "laBoPhanCuaMayDieuHoaKhongKhi",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.841590",
+          "trich": "841590 Air conditioning machines; with motor driven fan and elements for temperature control, parts thereof"
+        }
+      }
+    },
+    {
+      "hs6": "841590",
+      "fact": "laBoPhanLapTrongNhaHoacNgoaiTroiTrinhBayRiengBietCuaHeThongNhieuKhoi841510",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "nhom8415.nhom",
+      "trich": "Phân nhóm 8415.90 Phân nhóm này bao gồm cả các bộ phận lắp trong nhà và lắp ngoài trời dùng cho máy điều hòa không khí dạng hệ thống nhiều khối chức năng tách biệt thuộc phân nhóm 8415.10 khi chúng được trình bày riêng biệt Các thiết bị này được thiết kế để kết nối bởi dây điện và ống nối bằng đồng để lưu thông chất làm lạnh giữa các thiết bị lắp trong nhà và lắp ngoài trời.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Trích nguyên văn Chú giải phân nhóm 8415.90 về quy tắc xếp cục nóng/cục lạnh trình bày riêng biệt của hệ thống điều hòa 8415.10 vào 8415.90, nhưng cần đổi \"giaTri\": \"co\" sang \"value\": true, \"donVi\": null.",
+        "sua": {
+          "hs6": "841590",
+          "fact": "laBoPhanLapTrongNhaHoacNgoaiTroiTrinhBayRiengBietCuaHeThongNhieuKhoi841510",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom8415.nhom",
+          "trich": "Phân nhóm 8415.90 Phân nhóm này bao gồm cả các bộ phận lắp trong nhà và lắp ngoài trời dùng cho máy điều hòa không khí dạng hệ thống nhiều khối chức năng tách biệt thuộc phân nhóm 8415.10 khi chúng được trình bày riêng biệt Các thiết bị này được thiết kế để kết nối bởi dây điện và ống nối bằng đồng để lưu thông chất làm lạnh giữa các thiết bị lắp trong nhà và lắp ngoài trời."
+        }
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

@@ -1,0 +1,54 @@
+{
+  "nhom": "8476",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "847621",
+      "fact": "laMayBanDoUongTuDongCoLapThietBiLamNongHoacLamLanh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847621",
+      "trich": "847621 Machines; automatic beverage-vending machines, incorporating heating or refrigerating devices"
+    },
+    {
+      "hs6": "847629",
+      "fact": "laMayBanDoUongTuDongKhongLapThietBiLamNongHoacLamLanh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847629",
+      "trich": "847629 Machines; automatic beverage-vending machines, not incorporating heating or refrigerating devices"
+    },
+    {
+      "hs6": "847681",
+      "fact": "laMayBanHangTuDongKhacTruMayBanDoUongTuDongCoLapThietBiLamNongHoacLamLanh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847681",
+      "trich": "847681 Machines; automatic goods-vending machines, (e.g. postage stamp, cigarette, food or money-changing machines, excluding beverage-vending machines), incorporating heating or refrigerating devices"
+    },
+    {
+      "hs6": "847689",
+      "fact": "laMayBanHangTuDongKhacTruMayBanDoUongTuDongKhongLapThietBiLamNongHoacLamLanh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847689",
+      "trich": "847689 Machines; automatic goods-vending machines, (e.g. postage stamp, cigarette, food or money-changing machines, excluding beverage-vending machines), not incorporating heating or refrigerating devices"
+    },
+    {
+      "hs6": "847690",
+      "fact": "laBoPhanCuaMayBanHangTuDong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847690",
+      "trich": "847690 Machines; parts of automatic goods-vending machines"
+    }
+  ],
+  "khongTimThay": []
+}

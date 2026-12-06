@@ -1,0 +1,78 @@
+{
+ "nhom": "8435",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hoá có phải là máy ly tâm để tách rượu vang từ bã thuộc nhóm 84.21 không?",
+   "neuCo": "8421",
+   "neuKhong": "8435",
+   "nguon": "nhom8435.nhom",
+   "trich": "(c) Máy ly tâm để tách rượu vang từ bã (nhóm 84.21).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu hỏi phân biệt khớp nguyên văn điểm loại trừ (c) trong nhom8435.nhom chuyển máy ly tâm tách rượu vang từ bã sang nhóm 8421 và chưa có câu trích này trong daCo.phanBiet."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "843510",
+   "fact": "laMayEpMayNghienHoacMayTuongTuDungTrongSanXuatRuouVangRuouTaoNuocHoaQuaHoacDoUongTuongTu",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843510",
+   "trich": "843510 Presses, crushers and similar machinery; used in the manufacture of wine, cider, fruit juices or similar beverages",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va giữa máy ép, máy nghiền và máy tương tự khiến một máy đơn lẻ phải kiêm cả ba loại mới thoả điều kiện; sửa Va thành Hoac để khớp đúng phạm vi phân nhóm 8435.10.",
+    "sua": {
+     "hs6": "843510",
+     "fact": "laMayEpMayNghienHoacMayTuongTuDungTrongSanXuatRuouVangRuouTaoNuocHoaQuaHoacDoUongTuongTu",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.843510",
+     "trich": "843510 Presses, crushers and similar machinery; used in the manufacture of wine, cider, fruit juices or similar beverages"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong tên fact để một máy ép, máy nghiền hoặc máy tương tự đơn lẻ đều khớp phân nhóm 843510, câu trích wco.843510 giữ nguyên văn."
+   }
+  },
+  {
+   "hs6": "843590",
+   "fact": "laBoPhanCuaMayEpMayNghienHoacMayTuongTuDungTrongSanXuatRuouVangRuouTaoNuocHoaQuaHoacDoUongTuongTu",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843590",
+   "trich": "843590 Presses, crushers and similar machinery; parts, used in the manufacture of wine, cider, fruit juices or similar beverages",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va giữa máy ép, máy nghiền và máy tương tự dễ hiểu thành bộ phận phải dùng chung cho cả ba loại máy; sửa Va thành Hoac để đồng bộ với 8435.10 và đúng bản chất phân nhóm bộ phận 8435.90.",
+    "sua": {
+     "hs6": "843590",
+     "fact": "laBoPhanCuaMayEpMayNghienHoacMayTuongTuDungTrongSanXuatRuouVangRuouTaoNuocHoaQuaHoacDoUongTuongTu",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.843590",
+     "trich": "843590 Presses, crushers and similar machinery; parts, used in the manufacture of wine, cider, fruit juices or similar beverages"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va thành Hoac trong tên fact để đồng bộ với 843510 và đúng phạm vi bộ phận thuộc phân nhóm 843590, câu trích wco.843590 giữ nguyên văn."
+   }
+  }
+ ],
+ "khongTimThay": []
+}
