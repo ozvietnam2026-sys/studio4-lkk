@@ -1,0 +1,135 @@
+{
+  "nhom": "8432",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "843210",
+      "fact": "laMayCayLamDat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843210",
+      "trich": "843210 Ploughs; for soil preparation"
+    },
+    {
+      "hs6": "843210",
+      "fact": "laMayCayTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84321000",
+      "trich": "84321000 - Máy cày"
+    },
+    {
+      "hs6": "843221",
+      "fact": "laBuaDia",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843221",
+      "trich": "843221 Harrows; disc harrows"
+    },
+    {
+      "hs6": "843221",
+      "fact": "laBuaDiaTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84322100",
+      "trich": "84322100 - - Bừa đĩa"
+    },
+    {
+      "hs6": "843229",
+      "fact": "laBuaKhacTruBuaDiaMayCaoMayXoiMayLamCoHoacMayCuoc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843229",
+      "trich": "843229 Harrows; (excluding disc), scarifiers, cultivators, weeders and hoes"
+    },
+    {
+      "hs6": "843231",
+      "fact": "laMayGieoHatMayTrongCayHoacMayCayTrucTiepKhongCanXoiDat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843231",
+      "trich": "843231 Seeders, planters and transplanters; no-till direct seeders, planters and transplanters"
+    },
+    {
+      "hs6": "843231",
+      "fact": "laMayGieoHatMayTrongCayVaMayCayTrucTiepKhongCanXoiDatNoTillTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84323100",
+      "trich": "84323100 - - Máy gieo hạt, máy trồng cây và máy cấy trực tiếp không cần xới đất (no-till)"
+    },
+    {
+      "hs6": "843239",
+      "fact": "laMayGieoHatMayTrongCayHoacMayCayKhacTruLoaiTrucTiepKhongCanXoiDat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843239",
+      "trich": "843239 Seeders, planters and transplanters; other than no-till direct seeders, planters and transplanters"
+    },
+    {
+      "hs6": "843241",
+      "fact": "laMayRaiPhanHuuCo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843241",
+      "trich": "843241 Spreaders and distributors; for manure and fertilizers, for agricultural, horticultural or forestry use; manure spreaders"
+    },
+    {
+      "hs6": "843241",
+      "fact": "laMayRaiPhanHuuCoTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84324100",
+      "trich": "84324100 - - Máy rải phân hữu cơ"
+    },
+    {
+      "hs6": "843242",
+      "fact": "laMayRacPhanBon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843242",
+      "trich": "843242 Spreaders and distributors; for manure and fertilizers, for agricultural, horticultural or forestry use; fertiliser distributors"
+    },
+    {
+      "hs6": "843242",
+      "fact": "laMayRacPhanBonTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84324200",
+      "trich": "84324200 - - Máy rắc phân bón"
+    },
+    {
+      "hs6": "843280",
+      "fact": "laMayCanBaiCoHoacSanTheThaoVaMayKhacThuocNhom8432",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843280",
+      "trich": "843280 Rollers; for lawns or sports-grounds"
+    },
+    {
+      "hs6": "843290",
+      "fact": "laBoPhanCuaMayLamDatTrongTrotHoacMayCanBaiCoSanTheThao",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843290",
+      "trich": "843290 Machinery; parts of machinery for soil preparation or cultivation or for rollers for lawns or sports-grounds"
+    }
+  ],
+  "khongTimThay": []
+}

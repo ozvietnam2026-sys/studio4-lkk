@@ -1,0 +1,150 @@
+{
+  "nhom": "8426",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các phần cấu trúc tĩnh (như bệ đỡ cần trục, dàn cẩu) hiện diện riêng biệt, không được gắn và không được thiết kế để gắn với các đặc trưng cơ khí cần thiết để vận hành các phần chuyển động của máy đã lắp ráp hoàn thiện",
+      "sangNhom": "7308",
+      "nguon": "nhom8426.nhom",
+      "trich": "Khi được hiện diện riêng biệt, chúng sẽ được xếp trong nhóm 84.31 với điều kiện chúng được gắn hoặc thiết kế để gắn với các đặc trưng cơ khí cần thiết để vận hành các phần chuyển động của máy đã lắp ráp hoàn thiện (ví dụ: bánh xe, con lăn, puly, rãnh trượt hoặc ray dẫn hướng...). Nếu không, các thành phần kết cấu này được phân loại vào nhóm 73.08."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Phần cấu trúc tĩnh của máy nâng xếp dỡ có được hiện diện riêng biệt và không được gắn (không được thiết kế để gắn) với các đặc trưng cơ khí cần thiết để vận hành các phần chuyển động của máy đã lắp ráp hoàn thiện không?",
+      "neuCo": "7308",
+      "neuKhong": "8426",
+      "nguon": "nhom8426.nhom",
+      "trich": "Các phần cấu trúc tĩnh này (ví dụ: các bệ đỡ cần trục và dàn cẩu) được phân loại trong nhóm này khi chúng được hiện diện (xuất trình) như bộ phận của máy xếp dỡ hoàn thiện hoặc chưa hoàn thiện.\n\nKhi được hiện diện riêng biệt, chúng sẽ được xếp trong nhóm 84.31 với điều kiện chúng được gắn hoặc thiết kế để gắn với các đặc trưng cơ khí cần thiết để vận hành các phần chuyển động của máy đã lắp ráp hoàn thiện (ví dụ: bánh xe, con lăn, puly, rãnh trượt hoặc ray dẫn hướng...). Nếu không, các thành phần kết cấu này được phân loại vào nhóm 73.08."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "842611",
+      "fact": "laCanTrucCauDiChuyenTrenDeCoDinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842611",
+      "trich": "842611 Cranes; overhead travelling cranes on fixed support"
+    },
+    {
+      "hs6": "842611",
+      "fact": "laCanTrucCauDiChuyenTrenDeCoDinhTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84261100",
+      "trich": "84261100 - - Cần trục cầu di chuyển trên đế cố định"
+    },
+    {
+      "hs6": "842612",
+      "fact": "laKhungNangDiDongBangBanhLopXeHoacXeChuyenChoKieuKhungDoCotChong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842612",
+      "trich": "842612 Cranes; mobile lifting frames on tyres and straddle carriers"
+    },
+    {
+      "hs6": "842612",
+      "fact": "laKhungNangDiDongBangBanhLopXeVaXeChuyenChoKieuKhungDoCotChong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84261200",
+      "trich": "84261200 - - Khung nâng di động bằng bánh lốp xe và xe chuyên chở kiểu khung đỡ cột chống"
+    },
+    {
+      "hs6": "842619",
+      "fact": "laCanTrucVanTaiCongTrucHoacCauTrucKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842619",
+      "trich": "842619 Cranes; transporter, gantry and bridge cranes"
+    },
+    {
+      "hs6": "842620",
+      "fact": "laCanTrucThap",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842620",
+      "trich": "842620 Cranes; tower cranes"
+    },
+    {
+      "hs6": "842620",
+      "fact": "laCanTrucThapTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84262000",
+      "trich": "84262000 - Cần trục tháp"
+    },
+    {
+      "hs6": "842630",
+      "fact": "laCanTrucCongHoacCanTrucCanhXoayTrenBeDo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842630",
+      "trich": "842630 Cranes; portal or pedestal jib cranes"
+    },
+    {
+      "hs6": "842630",
+      "fact": "laCanTrucCongHoacCanTrucCanhXoay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84263000",
+      "trich": "84263000 - Cần trục cổng hoặc cần trục cánh xoay"
+    },
+    {
+      "hs6": "842641",
+      "fact": "laCanTrucVaCanCauDeRicTuHanhChayBanhLopKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842641",
+      "trich": "842641 Cranes; self-propelled derricks and cranes, on tyres, n.e.c. in heading no. 8426"
+    },
+    {
+      "hs6": "842649",
+      "fact": "laCanTrucVaCanCauDeRicTuHanhKhongChayBanhLopKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842649",
+      "trich": "842649 Cranes; self-propelled derricks and cranes, not on tyres, n.e.c. in heading no. 8426"
+    },
+    {
+      "hs6": "842691",
+      "fact": "laCanTrucVaCanCauDeRicThietKeDeLapTrenXeDuongBo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842691",
+      "trich": "842691 Cranes and derricks; designed for mounting on road vehicles"
+    },
+    {
+      "hs6": "842691",
+      "fact": "thietKeDeNangXeCoGioiDuongBo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84269100",
+      "trich": "84269100 - - Thiết kế để nâng xe cơ giới đường bộ"
+    },
+    {
+      "hs6": "842699",
+      "fact": "laCanTrucVaCanCauDeRicKhacKhongThietKeDeLapTrenXeDuongBo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842699",
+      "trich": "842699 Cranes and derricks; for other than mounting on road vehicles, n.e.c. in heading no. 8426"
+    }
+  ],
+  "khongTimThay": []
+}

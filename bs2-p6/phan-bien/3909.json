@@ -1,0 +1,251 @@
+{
+  "nhom": "3909",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các polyme (như nhựa phenol) đã bị biến đổi về mặt hóa học (ví dụ bởi epichlorohydrin) để tạo ra các nhóm epoxy hoạt động trở thành nhựa epoxy",
+      "sangNhom": "3907",
+      "nguon": "ch39.chuong",
+      "trich": "Các poly me đã bị biến đổi về mặt hóa học để tạo ra các nhóm epoxy hoạt động, chúng trở thành nhựa epoxy (xem Chú giải chi tiết nhóm 39.07) thì được phân loại vào nhóm 39.07. Ví dụ, các nhựa phenol đã bị biến đổi về mặt hóa học bởi epichlorohydrin được phân loại như nhựa epoxy và không được phân loại như nhựa phenol đã bị biến đổi về mặt hóa học thuộc nhóm 39.09.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đoạn giải thích Chú giải 5 trong ch39.chuong, không trùng daCo và loại trừ chính xác nhựa phenol đã biến đổi hoá học tạo nhóm epoxy hoạt động (như bởi epichlorohydrin) sang nhóm 39.07."
+      }
+    },
+    {
+      "dieuKien": "Các chế phẩm được chế tạo đặc biệt để sử dụng như chất dính chứa thêm chất phụ gia ngoài Chương 39 (ví dụ sáp) hoặc đóng gói để bán lẻ như chất keo, chất dính với trọng lượng tịnh không quá 1 kg",
+      "sangNhom": "3506",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đoạn loại trừ (b) cuối Chú giải tổng quát trong ch39.chuong (cũng được nhom3909.nhom dẫn chiếu trực tiếp đối với keo nhựa amino/polyurethane), loại trừ đúng sang nhóm 35.06."
+      }
+    },
+    {
+      "dieuKien": "Các resite (nhựa phenolic phản ứng nhiệt sau khi phản ứng kết thúc) ở dạng bán thành phẩm hoặc thành phẩm như tấm, phiến, que, ống hoặc các sản phẩm khác (thuộc các nhóm 39.16 đến 39.26)",
+      "sangNhom": "3916",
+      "nguon": "nhom3909.nhom",
+      "trich": "Thứ hai, các resitol ở dạng bột đúc khuôn, và cuối cùng, sau khi phản ứng kết thúc, là các resite, thông thường ở dạng thành phẩm chẳng hạn như dạng tấm, phiến, que, ống hoặc các sản phẩm khác, nói chung được phân loại ở các nhóm 39.16 đến 39.26.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích chỉ dẫn sang cả dải \"các nhóm 39.16 đến 39.26\" chứ không nói mọi dạng tấm, phiến, que, ống hoặc các sản phẩm khác đều thuộc 39.16 (thực tế ống thuộc 39.17, tấm/phiến thuộc 39.20–39.21, thành phẩm khác thuộc 39.22–39.26); việc gán cứng sangNhom = \"3916\" làm phân loại sai nhóm đích."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Nhựa phenol đã bị biến đổi về mặt hóa học (ví dụ bởi epichlorohydrin) để tạo ra các nhóm epoxy hoạt động trở thành nhựa epoxy hay vẫn là nhựa phenolic thuộc nhóm 39.09?",
+      "neuCo": "3907",
+      "neuKhong": "3909",
+      "nguon": "ch39.chuong",
+      "trich": "Các poly me đã bị biến đổi về mặt hóa học để tạo ra các nhóm epoxy hoạt động, chúng trở thành nhựa epoxy (xem Chú giải chi tiết nhóm 39.07) thì được phân loại vào nhóm 39.07. Ví dụ, các nhựa phenol đã bị biến đổi về mặt hóa học bởi epichlorohydrin được phân loại như nhựa epoxy và không được phân loại như nhựa phenol đã bị biến đổi về mặt hóa học thuộc nhóm 39.09.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Ý phân biệt giữa 39.07 và 39.09 là đúng theo câu trích nguyên văn trong ch39.chuong, nhưng trường hoi đang đặt dưới dạng câu hỏi lựa chọn \"A hay B?\" thay vì câu hỏi có/không theo quy định khuôn phanBiet. Cần sửa lại hoi thành câu hỏi có/không rõ nghĩa cho hai nhánh neuCo (3907) và neuKhong (3909).",
+        "sua": {
+          "hoi": "Nhựa phenol (hoặc polyme khác) đã bị biến đổi về mặt hóa học (ví dụ bởi epichlorohydrin) để tạo ra các nhóm epoxy hoạt động trở thành nhựa epoxy?",
+          "neuCo": "3907",
+          "neuKhong": "3909",
+          "nguon": "ch39.chuong",
+          "trich": "Các poly me đã bị biến đổi về mặt hóa học để tạo ra các nhóm epoxy hoạt động, chúng trở thành nhựa epoxy (xem Chú giải chi tiết nhóm 39.07) thì được phân loại vào nhóm 39.07. Ví dụ, các nhựa phenol đã bị biến đổi về mặt hóa học bởi epichlorohydrin được phân loại như nhựa epoxy và không được phân loại như nhựa phenol đã bị biến đổi về mặt hóa học thuộc nhóm 39.09."
+        }
+      }
+    },
+    {
+      "hoi": "Hàng là chế phẩm keo/chất dính chứa thêm chất phụ gia ngoài Chương 39 (như sáp) hoặc được đóng gói để bán lẻ như chất keo/chất dính với trọng lượng tịnh không quá 1 kg?",
+      "neuCo": "3506",
+      "neuKhong": "3909",
+      "nguon": "ch39.chuong",
+      "trich": "(b) Các chế phẩm được chế tạo một cách đặc biệt để sử dụng như các chất dính, bao gồm các polyme hoặc hỗn hợp của nó thuộc các nhóm từ 39.01 đến 39.13 mà, ngoài các chất phụ gia được phép thêm vào các sản phẩm thuộc Chương này (các chất độn, các chất hóa dẻo, các dung môi, các thuốc màu...), chứa các chất phụ gia được thêm vào khác không thuộc Chương này (ví dụ, các sáp) và các sản phẩm thuộc các nhóm 39.01 đến 39.13 được đóng gói để bán lẻ như các chất keo hoặc các chất dính, trọng lượng tịnh không quá 1 kg (nhóm 35.06).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi có/không chuẩn xác, rẽ nhánh đúng sang 3506 hoặc ở lại 3909 dựa trên đoạn loại trừ (b) nguyên văn trong ch39.chuong."
+      }
+    },
+    {
+      "hoi": "Nhựa phenolic phản ứng nhiệt đã kết thúc phản ứng thành resite ở dạng tấm, phiến, que, ống hoặc các thành phẩm khác (nhóm 39.16 đến 39.26) hay đang ở dạng nguyên sinh (resol, resitol bột đúc khuôn)?",
+      "neuCo": "3916",
+      "neuKhong": "3909",
+      "nguon": "nhom3909.nhom",
+      "trich": "Thứ hai, các resitol ở dạng bột đúc khuôn, và cuối cùng, sau khi phản ứng kết thúc, là các resite, thông thường ở dạng thành phẩm chẳng hạn như dạng tấm, phiến, que, ống hoặc các sản phẩm khác, nói chung được phân loại ở các nhóm 39.16 đến 39.26.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai nhóm đích ở vế neuCo và sai dạng câu hỏi: câu trích nêu các resite dạng tấm, phiến, que, ống hoặc sản phẩm khác thuộc cả dải \"nhóm 39.16 đến 39.26\", việc đẩy tất cả sang neuCo = \"3916\" làm sai mã của tấm/phiến (39.20–39.21), ống (39.17) và thành phẩm khác (39.22–39.26); ngoài ra câu hỏi đặt dạng \"A hay B?\" không phải câu hỏi có/không."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "390910",
+      "fact": "laNhuaUreHoacNhuaThioureDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390910",
+      "trich": "390910 Amino-resins; urea and thiourea resins, in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.390910, số hoá chính xác tiêu chí phân nhóm 3909.10 là nhựa ure và nhựa thioure ở dạng nguyên sinh."
+      }
+    },
+    {
+      "hs6": "390910",
+      "fact": "donViMonomeUreTroiHonDonViMonomePhenolTrongPolymeDaNgungTuUrePhenolFormaldehyde",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "ch39.chuong",
+      "trich": "Do đó, ví dụ, các polyme đa ngưng tụ của ure và phenol với formaldehyde (là các polyme thuộc nhóm 39.09) thì được phân loại trong phân nhóm 3909.10 nếu đơn vị monome của ure trội hơn đơn vị monome phenol, và thuộc phân nhóm 3909.40 nếu đơn vị monome phenol vượt trội, bởi vì không có phân nhóm tên là \"Loại khác\" trong các phân nhóm cùng cấp.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Biến ví dụ hẹp thành điều kiện bắt buộc cho toàn phân nhóm 3909.10: câu trích chỉ minh hoạ trường hợp riêng của copolyme đa ngưng tụ ure-phenol-formaldehyde theo Chú giải phân nhóm 1(b)(1), còn gắn fact này = true lên hs6 390910 sẽ loại sai nhựa urea-formaldehyde thông thường (không chứa phenol) và nhựa thiourea-formaldehyde."
+      }
+    },
+    {
+      "hs6": "390920",
+      "fact": "laNhuaMelamineDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390920",
+      "trich": "390920 Amino-resins; melamine resins, in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.390920, số hoá chính xác tiêu chí phân nhóm 3909.20 là nhựa melamine ở dạng nguyên sinh."
+      }
+    },
+    {
+      "hs6": "390931",
+      "fact": "laPolyMethylenePhenylIsocyanateMdiThoHoacPolymericMdiDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390931",
+      "trich": "390931 Amino-resins; n.e.c. in heading no. 3909, in primary forms, poly(methylene phenyl isocyanate) (Crude MDI, polymeric MDI)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.390931, số hoá đúng định danh phân nhóm 3909.31 là poly(methylene phenyl isocyanate) (MDI thô, polymeric MDI) ở dạng nguyên sinh."
+      }
+    },
+    {
+      "hs6": "390931",
+      "fact": "laPolymeBienDoiHoaHocCuaAnilineVaFormaldehydePhanUngPhosgeneTaoChucIsocyanateTuDo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3909.nhom",
+      "trich": "Poly (methylene phenyl isocyanate) (thường được gọi là “MDI thô”, “polymeric MDI” hoặc “poly(diphenylmethane) diisocyanate”) là chất lỏng mờ đục, nâu sẫm tới trong suốt, hơi nâu và được tổng hợp bởi phản ứng của aniline và formaldehyde để tạo thành một hỗn hợp của các oligomer (methylene phenylamine), sau đó phản ứng lại với phosgene và nhiệt để tạo thành chức isocynate tự do.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Bản chất hoá học của polymeric MDI ở 3909.31 là đúng, nhưng tên fact khẳng định \"laPolymeBienDoiHoaHocCuaAnilineVaFormaldehyde...\" trong khi câu trích hiện tại dừng trước câu kế tiếp chứa cụm từ \"một loại polyme đã biến đổi về mặt hóa học của aniline và formaldehyde\". Cần nối thêm câu liền kề trong nhom3909.nhom để trich khớp trọn vẹn với fact.",
+        "sua": {
+          "hs6": "390931",
+          "fact": "laPolymeBienDoiHoaHocCuaAnilineVaFormaldehydePhanUngPhosgeneTaoChucIsocyanateTuDo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom3909.nhom",
+          "trich": "Poly (methylene phenyl isocyanate) (thường được gọi là “MDI thô”, “polymeric MDI” hoặc “poly(diphenylmethane) diisocyanate”) là chất lỏng mờ đục, nâu sẫm tới trong suốt, hơi nâu và được tổng hợp bởi phản ứng của aniline và formaldehyde để tạo thành một hỗn hợp của các oligomer (methylene phenylamine), sau đó phản ứng lại với phosgene và nhiệt để tạo thành chức isocynate tự do. Sản phẩm này là một loại polyme đã biến đổi về mặt hóa học của aniline và formaldehyde (một nhựa amino đã biến đổi về mặt hóa học)."
+        }
+      }
+    },
+    {
+      "hs6": "390939",
+      "fact": "laNhuaAminoKhacNgoaiNhuaUreThioureMelamineVaPolyMethylenePhenylIsocyanateDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390939",
+      "trich": "390939 Amino-resins; n.e.c. in heading no. 3909, in primary forms, other than poly(methylene phenyl isocyanate) (Crude MDI, polymeric MDI)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.390939, số hoá đầy đủ và chính xác tiêu chí phần bù của phân nhóm 3909.39 (nhựa amino khác ngoài nhựa ure, thioure, melamine và polymeric MDI)."
+      }
+    },
+    {
+      "hs6": "390939",
+      "fact": "laNhuaGlyoxalMonoureinThuDuocTuNgungTuGlyoxalVaMonourein",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "sen.39093991",
+      "trich": "Nhựa glyoxal monourein là một polyme thu được bằng cách polyme hóa ngưng tụ monome glyoxal (còn được gọi là oxaldehyde (C2H2O2)) và monome monourein (còn được gọi là 4,5-Dihydroxy-2-imidazolidinone (C3H6N2O3)). Nói chung nhựa glyoxal có trong chất kết dính ở mức khoảng 1-25% tính theo khối lượng của các chất rắn polyme.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai cấp phân nhóm: sen.39093991 chỉ định nghĩa riêng dòng 8 số 3909.39.91 (Nhựa glyoxal monourein), việc gắn fact này = true lên hs6 390939 làm loại sai các mặt hàng khác cùng phân nhóm 3909.39 như hợp chất đúc 3909.39.10 và nhựa aniline-formaldehyde ở 3909.39.99."
+      }
+    },
+    {
+      "hs6": "390940",
+      "fact": "laNhuaPhenolicDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390940",
+      "trich": "390940 Phenolic resins; in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.390940, số hoá chính xác tiêu chí phân nhóm 3909.40 là nhựa phenolic ở dạng nguyên sinh."
+      }
+    },
+    {
+      "hs6": "390940",
+      "fact": "laNhuaPhenolicDaBienDoiHoaHocNhuNhuaPhenolicDaAcetylHoa",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "ch39.chuong",
+      "trich": "Do đó, ví dụ, nhựa phenolic đã acetyl hóa (là các polyme thuộc nhóm 39.09) được phân loại trong phân nhóm 3909.40 như các loại nhựa phenolic, bởi vì không có phân nhóm tên là \"Loại khác\" cùng cấp.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai logic phạm vi phân nhóm: câu trích chỉ nêu nhựa phenolic đã acetyl hoá (biến đổi hoá học) cũng thuộc 3909.40 theo Chú giải phân nhóm 1(b)(2), nhưng gắn fact laNhuaPhenolicDaBienDoiHoaHocNhuNhuaPhenolicDaAcetylHoa = true lên hs6 390940 sẽ loại sai toàn bộ nhựa phenolic chưa biến đổi hoá học (novolak, resol, resitol thông thường)."
+      }
+    },
+    {
+      "hs6": "390950",
+      "fact": "laPolyurethanDangNguyenSinh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.390950",
+      "trich": "390950 Polyurethanes; in primary forms",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.390950, số hoá chính xác định danh phân nhóm 3909.50 là polyurethane ở dạng nguyên sinh."
+      }
+    },
+    {
+      "hs6": "390950",
+      "fact": "laPolymeDieuCheTuHopChatIsocyanateDaChucVoiHopChatPolyhydroxy",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom3909.nhom",
+      "trich": "Loại này bao gồm tất cả các polyme được điều chế bởi phản ứng của các hợp chất isocyanate đa chức với các hợp chất polyhydroxy, chẳng hạn như dầu thầu dầu, butane-1,4-diol, polyete polyols, polyeste polyol.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục (3) Các polyurethane trong nhom3909.nhom, số hoá đúng bản chất phản ứng tạo polyurethane (isocyanate đa chức với hợp chất polyhydroxy) cho phân nhóm 3909.50."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}
