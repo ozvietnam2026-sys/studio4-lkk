@@ -1,0 +1,144 @@
+{
+  "nhom": "7202",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "720211",
+      "fact": "laHopKimFeroFeroManganCoHamLuongCarbonTren2PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720211",
+      "trich": "720211 Ferro-alloys; ferro-manganese, containing by weight more than 2% of carbon"
+    },
+    {
+      "hs6": "720219",
+      "fact": "laHopKimFeroFeroManganCoHamLuongCarbonKhongQua2PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720219",
+      "trich": "720219 Ferro-alloys; ferro-manganese, containing by weight 2% or less of carbon"
+    },
+    {
+      "hs6": "720221",
+      "fact": "laHopKimFeroFeroSilicCoHamLuongSilicTren55PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720221",
+      "trich": "720221 Ferro-alloys; ferro-silicon, containing by weight more than 55% of silicon"
+    },
+    {
+      "hs6": "720229",
+      "fact": "laHopKimFeroFeroSilicCoHamLuongSilicKhongQua55PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720229",
+      "trich": "720229 Ferro-alloys; ferro-silicon, containing by weight 55% or less of silicon"
+    },
+    {
+      "hs6": "720230",
+      "fact": "laHopKimFeroFeroSilicMangan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720230",
+      "trich": "720230 Ferro-alloys; ferro-silico-manganese"
+    },
+    {
+      "hs6": "720241",
+      "fact": "laHopKimFeroFeroCromCoHamLuongCarbonTren4PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720241",
+      "trich": "720241 Ferro-alloys; ferro-chromium, containing by weight more than 4% of carbon"
+    },
+    {
+      "hs6": "720249",
+      "fact": "laHopKimFeroFeroCromCoHamLuongCarbonKhongQua4PhanTramTinhTheoKhoiLuong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720249",
+      "trich": "720249 Ferro-alloys; ferro-chromium, containing by weight 4% or less of carbon"
+    },
+    {
+      "hs6": "720250",
+      "fact": "laHopKimFeroFeroSilicCrom",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720250",
+      "trich": "720250 Ferro-alloys; ferro-silico-chromium"
+    },
+    {
+      "hs6": "720260",
+      "fact": "laHopKimFeroFeroNiken",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720260",
+      "trich": "720260 Ferro-alloys; ferro-nickel"
+    },
+    {
+      "hs6": "720270",
+      "fact": "laHopKimFeroFeroMolipden",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720270",
+      "trich": "720270 Ferro-alloys; ferro-molybdenum"
+    },
+    {
+      "hs6": "720280",
+      "fact": "laHopKimFeroFeroVonframVaFeroSilicVonfram",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720280",
+      "trich": "720280 Ferro-alloys; ferro-tungsten and ferro-silico-tungsten"
+    },
+    {
+      "hs6": "720291",
+      "fact": "laHopKimFeroFeroTitanVaFeroSilicTitan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720291",
+      "trich": "720291 Ferro-alloys; ferro-titanium and ferro-silico-titanium"
+    },
+    {
+      "hs6": "720292",
+      "fact": "laHopKimFeroFeroVanadi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720292",
+      "trich": "720292 Ferro-alloys; ferro-vanadium"
+    },
+    {
+      "hs6": "720293",
+      "fact": "laHopKimFeroFeroNiobi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720293",
+      "trich": "720293 Ferro-alloys; ferro-niobium"
+    },
+    {
+      "hs6": "720299",
+      "fact": "laHopKimFeroChuaChiTietONoiKhacTrongNhom7202",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.720299",
+      "trich": "720299 Ferro-alloys; n.e.c. in heading no. 7202"
+    }
+  ],
+  "khongTimThay": []
+}

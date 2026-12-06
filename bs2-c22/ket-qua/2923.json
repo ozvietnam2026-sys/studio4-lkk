@@ -1,0 +1,54 @@
+{
+  "nhom": "2923",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "292310",
+      "fact": "laCholinHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292310",
+      "trich": "292310 Quaternary ammonium salts and hydroxides; choline and its salts, whether or not chemically defined"
+    },
+    {
+      "hs6": "292320",
+      "fact": "laLecithinHoacPhosphoaminolipidKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292320",
+      "trich": "292320 Lecithins and other phosphoaminolipids, whether or not chemically defined"
+    },
+    {
+      "hs6": "292330",
+      "fact": "laTetraethylammoniumPerfluorooctaneSulphonate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292330",
+      "trich": "292330 Quaternary ammonium salts and hydroxides; tetraethylammonium perfluorooctane sulphonate, whether or not chemically defined"
+    },
+    {
+      "hs6": "292340",
+      "fact": "laDidecyldimethylammoniumPerfluorooctaneSulphonate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292340",
+      "trich": "292340 Quaternary ammonium salts and hydroxides; didecyldimethylammonium perfluorooctane sulphonate, whether or not chemically defined"
+    },
+    {
+      "hs6": "292390",
+      "fact": "laMuoiVaHydroxitAmoniBacBonKhongPhaiCholinHoacMuoiCuaNoHoacTetraethylammoniumPerfluorooctaneSulphonateHoacDidecyldimethylammoniumPerfluorooctaneSulphonate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292390",
+      "trich": "292390 Quaternary ammonium salts and hydroxides; whether or not chemically defined n.e.c. in heading no. 2923"
+    }
+  ],
+  "khongTimThay": []
+}

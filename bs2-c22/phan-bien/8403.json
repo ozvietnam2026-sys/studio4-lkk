@@ -1,0 +1,125 @@
+{
+  "nhom": "8403",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các loại ống dẫn bằng sắt hoặc thép nối nồi hơi với bộ tản nhiệt và phụ tùng của chúng (thuộc các nhóm 73.03 đến 73.07)",
+      "sangNhom": "7303",
+      "nguon": "nhom8403.nhom",
+      "trich": "(a) Các loại ống dẫn nối nồi hơi với bộ tản nhiệt và phụ tùng của chúng (thường ở các nhóm 73.03 đến 73.07).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai mã đích và vượt quá câu trích: câu trích không giới hạn \"bằng sắt hoặc thép\" và dẫn sang dải nhiều nhóm (73.03 đến 73.07), việc gán cứng sangNhom = \"7303\" (chỉ là ống bằng gang đúc) làm phân loại sai ống thép không hàn (73.04), ống thép hàn (73.05, 73.06) và toàn bộ phụ tùng ống nối (73.07)."
+      }
+    },
+    {
+      "dieuKien": "Bình hoặc khoang chứa giãn nở bằng sắt hoặc thép có dung tích trên 300 lít, chưa lắp thiết bị cơ khí hoặc nhiệt",
+      "sangNhom": "7309",
+      "nguon": "nhom8403.nhom",
+      "trich": "(b) Bình hoặc khoang chứa giãn nở (nhóm 73.09 và 73.10 hoặc 84.79).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích chỉ ghi \"(b) Bình hoặc khoang chứa giãn nở (nhóm 73.09 và 73.10 hoặc 84.79).\", hoàn toàn không có các điều kiện \"bằng sắt hoặc thép\", \"dung tích trên 300 lít\" hay \"chưa lắp thiết bị cơ khí hoặc nhiệt\" trong toàn bộ gói nguồn của nhóm 8403."
+      }
+    },
+    {
+      "dieuKien": "Bình hoặc khoang chứa giãn nở bằng sắt hoặc thép có dung tích không quá 300 lít, chưa lắp thiết bị cơ khí hoặc nhiệt",
+      "sangNhom": "7310",
+      "nguon": "nhom8403.nhom",
+      "trich": "(b) Bình hoặc khoang chứa giãn nở (nhóm 73.09 và 73.10 hoặc 84.79).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Câu trích không hề nói điều mục này khẳng định: toàn bộ tiêu chí \"bằng sắt hoặc thép có dung tích không quá 300 lít, chưa lắp thiết bị cơ khí hoặc nhiệt\" được tự suy diễn từ trí nhớ Chương 73 ngoài gói nguồn của nhóm 8403."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là các loại ống dẫn nối nồi hơi với bộ tản nhiệt và phụ tùng ống dẫn của chúng (thuộc các nhóm 73.03 đến 73.07)?",
+      "neuCo": "7303",
+      "neuKhong": "8403",
+      "nguon": "nhom8403.nhom",
+      "trich": "(a) Các loại ống dẫn nối nồi hơi với bộ tản nhiệt và phụ tùng của chúng (thường ở các nhóm 73.03 đến 73.07).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai nhóm đích neuCo: câu hỏi gộp toàn bộ ống dẫn và phụ tùng ống dẫn thuộc các nhóm từ 73.03 đến 73.07 nhưng lại rẽ cứng neuCo = \"7303\", đẩy sai ống thép (73.04–73.06) và phụ kiện đường ống (73.07) vào nhóm 73.03."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là bình hoặc khoang chứa giãn nở bằng sắt hoặc thép thuộc nhóm 73.09 hoặc 73.10?",
+      "neuCo": "7309",
+      "neuKhong": "8403",
+      "nguon": "nhom8403.nhom",
+      "trich": "(b) Bình hoặc khoang chứa giãn nở (nhóm 73.09 và 73.10 hoặc 84.79).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Sai cả hai nhánh và vượt câu trích: câu trích không nêu \"bằng sắt hoặc thép\", nhánh neuCo = \"7309\" đẩy sai cả hàng thuộc 73.10 sang 73.09, còn nhánh neuKhong = \"8403\" đẩy sai bình giãn nở cơ khí thuộc 84.79 vào 84.03 (câu này cũng đã có mục tương ứng trong daCo.phanBiet)."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "840310",
+      "fact": "laNoiHoiDunSuoiTrungTamTruNhungLoaiThuocNhom8402",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840310",
+      "trich": "840310 Boilers; central heating boilers (excluding those of heading no. 8402)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840310, đúng phân nhóm 840310 trong dong8 và số hoá chính xác định danh nồi hơi đun sưởi trung tâm (trừ loại thuộc nhóm 84.02)."
+      }
+    },
+    {
+      "hs6": "840310",
+      "fact": "laNoiHoiNuocTrungTamSuoiAmBangSuTuanHoanCuaNuocHoacHoatDongBangDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8403.nhom",
+      "trich": "Nhóm này bao gồm các loại nồi hơi nước trung tâm đủ mọi kích cỡ (trừ các loại bếp có nồi hơi phụ của nhóm 73.21) dùng với bất kỳ loại nhiên liệu nào, (ví dụ: gỗ, than đá, than cốc, khí ga, dầu nhiên liệu, .v.v..) được dùng để sưởi ấm nhà ở, căn hộ, nhà máy, xưởng sản xuất, nhà kính v.v.. bằng sự tuần hoàn của nước; nhóm này cũng bao gồm nồi hơi nước sưởi trung tâm hoạt động bằng điện.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn đoạn định nghĩa mở đầu nhom8403.nhom, làm rõ bản chất hoạt động của nồi hơi đun sưởi trung tâm thuộc phân nhóm 840310 (dùng mọi nhiên liệu tuần hoàn nước hoặc hoạt động bằng điện)."
+      }
+    },
+    {
+      "hs6": "840390",
+      "fact": "laBoPhanCuaNoiHoiDunSuoiTrungTamThuocNhom8403",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.840390",
+      "trich": "840390 Boilers; parts of central heating boilers (excluding those of heading no. 8402)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.840390, đúng phân nhóm 840390 trong dong8 và số hoá chuẩn xác tiêu chí bộ phận của nồi hơi đun sưởi trung tâm thuộc nhóm 84.03."
+      }
+    },
+    {
+      "hs6": "840390",
+      "fact": "laBoPhanCuaNoiHoiNuocSuoiTrungTamNhuVoDayDaiNapDay",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "nhom8403.nhom",
+      "trich": "BỘ PHẬN Theo những quy tắc chung về phân loại các bộ phận (xem Chú giải Khái quát của phần XVI), nhóm này bao gồm các bộ phận của nồi hơi nước sưởi trung tâm như vỏ, đáy, đai, nắp đậy...",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục BỘ PHẬN trong nhom8403.nhom, nêu đúng dạng ví dụ minh hoạ (\"như vỏ, đáy, đai, nắp đậy...\") cho phân nhóm 840390 mà không gắn nhầm tiêu chí SEN cấp 8 số."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

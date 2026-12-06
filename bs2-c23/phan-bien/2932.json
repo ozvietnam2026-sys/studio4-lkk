@@ -1,0 +1,242 @@
+{
+  "nhom": "2932",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Polyme vòng của thioaldehyt",
+      "sangNhom": "2930",
+      "nguon": "nhom2932.nhom",
+      "trich": "hoặc của thioaldehyt (nhóm 29.30).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Mục loại trừ polyme vòng của thioaldehyt sang nhóm 29.30 đã có sẵn trong daCo.loaiTru ('sangNhom': '2912|2930'), và đoạn trích 'hoặc của thioaldehyt (nhóm 29.30).' bị cắt cụt mất chủ ngữ 'Polyme vòng' để lách kiểm trùng daCo."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là polyme vòng của thioaldehyt thuộc nhóm 29.30?",
+      "neuCo": "2930",
+      "neuKhong": "2932",
+      "nguon": "nhom2932.nhom",
+      "trich": "hoặc của thioaldehyt (nhóm 29.30).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Đoạn trích cũ 'hoặc của thioaldehyt (nhóm 29.30).' bị cắt mất chủ ngữ 'Polyme vòng' và câu hỏi chứa sẵn mã đích 29.30; cần trích nguyên văn cả mệnh đề loại trừ trong nhom2932.nhom và bỏ mã đích khỏi câu hỏi.",
+        "sua": {
+          "hoi": "Hàng hoá có phải là polyme vòng của thioaldehyt không?",
+          "neuCo": "2930",
+          "neuKhong": "2932",
+          "nguon": "nhom2932.nhom",
+          "trich": "Polyme vòng của aldehyt (nhóm 29.12) hoặc của thioaldehyt (nhóm 29.30)."
+        }
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "293211",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuTetrahydrofuran",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293211",
+      "trich": "293211 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, tetrahydrofuran",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293211 và định danh chính xác hợp chất tetrahydrofuran thuộc phân nhóm 2932.11."
+      }
+    },
+    {
+      "hs6": "293212",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTu2Furaldehyde",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293212",
+      "trich": "293212 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, 2-furaldehyde (furfuraldehyde)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293212 và định danh chính xác hợp chất 2-furaldehyde (furfuraldehyde)."
+      }
+    },
+    {
+      "hs6": "293213",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuFurfurylAlcoholVaTetrahydrofurfurylAlcohol",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293213",
+      "trich": "293213 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, furfuryl alcohol and tetrahydrofurfuryl alcohol",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt là furfuryl alcohol HOẶC tetrahydrofurfuryl alcohol (không đồng thời là cả hai; hỗn hợp hai rượu khác nhau bị loại trừ khỏi Chương 29), nên cần đổi 'Va' thành 'Hoac'.",
+        "sua": {
+          "hs6": "293213",
+          "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuFurfurylAlcoholHoacTetrahydrofurfurylAlcohol",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.293213",
+          "trich": "293213 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, furfuryl alcohol and tetrahydrofurfuryl alcohol"
+        }
+      }
+    },
+    {
+      "hs6": "293214",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuSucralose",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293214",
+      "trich": "293214 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, sucralose",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293214 và định danh chính xác hợp chất sucralose thuộc phân nhóm 2932.14."
+      }
+    },
+    {
+      "hs6": "293219",
+      "fact": "laHopChatDiVongChiCoDiToOxyChuaVongFuranChuaNgungTuChuaChiTietONoiKhacTrongPhanNhom29321",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293219",
+      "trich": "293219 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, n.e.c. in item no. 2932.1",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù cho các hợp chất dị vòng chỉ có dị tố oxy chứa vòng furan chưa ngưng tụ khác ngoài 2932.11–2932.14 khớp đúng wco.293219."
+      }
+    },
+    {
+      "hs6": "293220",
+      "fact": "laHopChatDiVongChiCoDiToOxyLacton",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293220",
+      "trich": "293220 Heterocyclic compounds; with oxygen hetero-atom(s) only, containing an unfused furan ring (whether or not hydrogenated) in the structure, lactones",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Chuỗi wco.293220 bị lỗi dữ liệu WCO khi chép nhầm nhánh 1 gạch của 2932.1 ('containing an unfused furan ring...') vào phân nhóm 1 gạch '- Lacton' (2932.20), mâu thuẫn trực tiếp với fact và làm sai luật (coumarin, nonalacton, phenolphthalein... không có vòng furan chưa ngưng tụ); cần chuyển sang trích nguyên văn Chú giải Phân nhóm 2932.20 trong nhom2932.nhom.",
+        "sua": {
+          "hs6": "293220",
+          "fact": "laHopChatDiVongChiCoDiToOxyLactonThoaDieuKienPhanNhom293220",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom2932.nhom",
+          "trich": "Phân nhóm 2932.20 Những lacton có chứa thêm một dị nguyên tử, trừ nguyên tử oxy của một nhóm lacton (ví dụ, dilactone), trong cùng vòng sẽ không nên phân loại ở phân nhóm cho các lacton. Trong trường hợp như vậy, dị nguyên tử thêm vào sẽ được xem xét khi xác định phân loại. Ví dụ, anhydromethylenecitric axit sẽ được phân loại ở phân nhóm 2932.99 mà không phân loại vào phân nhóm 2932.20\n\nNếu chức este tạo thành bộ phận của hai hay nhiều vòng và nếu một trong các vòng này không chứa thêm nguyên tử dị tố (trừ nguyên tử ôxy của nhóm lacton) thì phân tử được xem như lacton.\n\nĐể được phân loại vào phân nhóm 2932.20, lacton phải có các nhóm lacton khác nhau được tách ra từ ít nhất một nguyên tử cacbon ở mỗi đầu. Tuy nhiên, phân nhóm này không bao gồm các sản phẩm mà trong đó nguyên tử cacbon phân tách và liền kề với các nhóm lacton tạo nên một nhóm oxo (>C=O), nhóm imino (>C=NH) hoặc nhóm thioxo (>C=S)*."
+        }
+      }
+    },
+    {
+      "hs6": "293291",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacIsosafrole",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293291",
+      "trich": "293291 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), isosafrole",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293291 và định danh chính xác hợp chất isosafrole thuộc phân nhóm 2932.91."
+      }
+    },
+    {
+      "hs6": "293292",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhac113Benzodioxol5Ylpropan2One",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293292",
+      "trich": "293292 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293292 và định danh chính xác hợp chất 1-(1,3-benzodioxol-5-yl)propan-2-one."
+      }
+    },
+    {
+      "hs6": "293293",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacPiperonal",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293293",
+      "trich": "293293 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), piperonal",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293293 và định danh chính xác hợp chất piperonal thuộc phân nhóm 2932.93."
+      }
+    },
+    {
+      "hs6": "293294",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacSafrole",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293294",
+      "trich": "293294 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), safrole",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293294 và định danh chính xác hợp chất safrole thuộc phân nhóm 2932.94."
+      }
+    },
+    {
+      "hs6": "293295",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacTetrahydrocannabinolsTatCaCacDongPhan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293295",
+      "trich": "293295 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), tetrahydrocannabinols (all isomers)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293295 cho tetrahydrocannabinol (tất cả các đồng phân) thuộc phân nhóm 2932.95."
+      }
+    },
+    {
+      "hs6": "293296",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhacCarbofuran",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293296",
+      "trich": "293296 Heterocyclic compounds; with oxygen hetero-atom(s) only, (other than lactones or compounds containing an unfused furan ring (whether or not hydrogenated) in the structure), carbofuran (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293296 và định danh chính xác hợp chất carbofuran (ISO) thuộc phân nhóm 2932.96."
+      }
+    },
+    {
+      "hs6": "293299",
+      "fact": "laHopChatDiVongChiCoDiToOxyKhongLactonHoacVongFuranChuaNgungTuKhacNgoai293291Den293296",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293299",
+      "trich": "293299 Heterocyclic compounds; with oxygen hetero-atom(s) only, no lactones or unfused furan rings in the structure, other than isosafrole, 1-(1,3-benzodiaxol-5-yl) propan-2-one, piperonal, safrole, tetrahydrocannabinols (all isomers), carbofuran (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù cho các hợp chất dị vòng chỉ có dị tố oxy còn lại ngoài 2932.1x, 2932.20 và 2932.91–2932.96 khớp đúng wco.293299."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

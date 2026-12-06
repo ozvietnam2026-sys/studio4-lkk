@@ -1,0 +1,54 @@
+{
+  "nhom": "7214",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "721410",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimDuocRenThuoc721410",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721410",
+      "trich": "721410 Iron or non-alloy steel; bars and rods, forged, hot-rolled, hot-drawn or hot-extruded, but including those twisted after rolling"
+    },
+    {
+      "hs6": "721420",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCoKhiaRangCuaGanRanhHoacBienDangKhacTaoRaTrongQuaTrinhCanHoacDuocXoanSauKhiCan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721420",
+      "trich": "721420 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, containing indentations, ribs, grooves or other deformations produced during the rolling process or twisted after rolling"
+    },
+    {
+      "hs6": "721430",
+      "fact": "laThanhVaQueKhacBangThepKhongHopKimDeCatGotKhongThuoc721410Va721420",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721430",
+      "trich": "721430 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, including those twisted after rolling, of free-cutting steel"
+    },
+    {
+      "hs6": "721491",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCoMatCatNgangHinhChuNhatTruHinhVuongKhongThuoc721410Den721430",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721491",
+      "trich": "721491 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, n.e.c. in heading no. 7214, of rectangular (other than square) cross-section"
+    },
+    {
+      "hs6": "721499",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimCoMatCatNgangKhongPhaiHinhChuNhatTruHinhVuongKhongThuoc721410Den721491",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721499",
+      "trich": "721499 Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, n.e.c. in heading no. 7214, other than of rectangular cross-section"
+    }
+  ],
+  "khongTimThay": []
+}

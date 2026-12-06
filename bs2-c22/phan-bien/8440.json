@@ -1,0 +1,112 @@
+{
+  "nhom": "8440",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối",
+      "sangNhom": "8443",
+      "nguon": "nhom8440.nhom",
+      "trich": "và máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối (nhóm 84.43).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích bị cắt cụt giữa câu từ chữ 'và ', làm mất cụm từ phủ định pháp lý 'nhưng loại trừ' ở mục (14) của nhom8440.nhom; mở rộng trích dẫn nguyên văn chứa đủ cụm loại trừ (bản ghi daCo chỉ mới trích nửa đầu cho nhóm 84.79).",
+        "sua": {
+          "dieuKien": "Máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối",
+          "sangNhom": "8443",
+          "nguon": "nhom8440.nhom",
+          "trich": "nhưng loại trừ những máy nén có công dụng thông thường (nhóm 84.79) và máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối (nhóm 84.43)."
+        }
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là bàn (thường bằng gỗ) với một thiết bị đinh vít để giữ các sợi chỉ vắt ngang, được sử dụng trong việc khâu sách bằng tay thuộc nhóm 44.21 không?",
+      "neuCo": "4421",
+      "neuKhong": "8440",
+      "nguon": "nhom8440.nhom",
+      "trich": "(a) Bàn, thường bằng gỗ, với một thiết bị đinh vít để giữ các sợi chỉ vắt ngang, được sử dụng trong việc khâu sách bằng tay (nhóm 44.21).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt bám sát nguyên văn mục loại trừ (a) trong nhom8440.nhom cho bàn gỗ có đinh vít giữ chỉ khâu sách bằng tay sang nhóm 44.21, chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy cắt vải dệt thuộc nhóm 84.51 không?",
+      "neuCo": "8451",
+      "neuKhong": "8440",
+      "nguon": "nhom8440.nhom",
+      "trich": "(e) Máy cắt vải dệt (nhóm 84.51).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt khớp nguyên văn mục loại trừ (e) trong nhom8440.nhom cho máy cắt vải dệt sang nhóm 84.51, bổ sung đúng phần thiếu của daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là kim của máy khâu thuộc nhóm 84.52 không?",
+      "neuCo": "8452",
+      "neuKhong": "8440",
+      "nguon": "nhom8440.nhom",
+      "trich": "(f) Kim của máy khâu (nhóm 84.52).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt trích nguyên văn mục loại trừ (f) trong nhom8440.nhom cho kim của máy khâu sang nhóm 84.52, chưa có trong daCo.phanBiet."
+      }
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối thuộc nhóm 84.43 không?",
+      "neuCo": "8443",
+      "neuKhong": "8440",
+      "nguon": "nhom8440.nhom",
+      "trich": "và máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối (nhóm 84.43).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích trong phanBiet bị cắt cụt từ chữ 'và ', thiếu cụm từ loại trừ 'nhưng loại trừ' trong mục (14) nhom8440.nhom; mở rộng trích dẫn nguyên văn đầy đủ mệnh đề loại trừ.",
+        "sua": {
+          "hoi": "Hàng hoá có phải là máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối thuộc nhóm 84.43 không?",
+          "neuCo": "8443",
+          "neuKhong": "8440",
+          "nguon": "nhom8440.nhom",
+          "trich": "nhưng loại trừ những máy nén có công dụng thông thường (nhóm 84.79) và máy nén in sử dụng những ký tự có thể thay đổi cho nhau được ghép thành các khối (nhóm 84.43)."
+        }
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "844010",
+      "fact": "laMayDongSachKeCaMayKhauSach",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844010",
+      "trich": "844010 Book-binding machinery; including book-sewing machines",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phản ánh chính xác mô tả pháp lý wco.844010 cho máy đóng sách (kể cả máy khâu sách), tách bạch rõ với phân nhóm bộ phận 8440.90."
+      }
+    },
+    {
+      "hs6": "844090",
+      "fact": "laBoPhanCuaMayDongSachKeCaMayKhauSach",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.844090",
+      "trich": "844090 Book-binding machinery; including book-sewing machines, parts thereof",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.844090 cho bộ phận của máy đóng sách (kể cả máy khâu sách), bao phủ đầy đủ phân nhóm 8440.90."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

@@ -1,0 +1,220 @@
+{
+  "nhom": "2916",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291611",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoAxitAcrylicHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291611",
+      "trich": "291611 Acids; unsaturated acyclic monocarboxylic acids; acrylic acid and its salts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí axit carboxylic đơn chức mạch hở chưa no là axit acrylic (CH2=CHCOOH) hoặc muối của nó tách chính xác phân nhóm 2916.11 theo nguyên văn wco.291611."
+      }
+    },
+    {
+      "hs6": "291612",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoEsteCuaAxitAcrylic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291612",
+      "trich": "291612 Acids; unsaturated acyclic monocarboxylic acids; esters of acrylic acid",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí este của axit acrylic (như metyl/etyl/butyl/2-etylhexyl acrylat thuộc nhóm 29.16 theo Chú giải 5 Chương 29) tách đúng phân nhóm 2916.12 theo wco.291612."
+      }
+    },
+    {
+      "hs6": "291613",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoAxitMetacrylicHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291613",
+      "trich": "291613 Acids; unsaturated acyclic monocarboxylic acids; methacrylic acid and its salts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí axit carboxylic đơn chức mạch hở chưa no là axit metacrylic hoặc muối của nó tách chính xác phân nhóm 2916.13 theo nguyên văn wco.291613."
+      }
+    },
+    {
+      "hs6": "291614",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoEsteCuaAxitMetacrylic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291614",
+      "trich": "291614 Acids; unsaturated acyclic monocarboxylic acids; esters of methacrylic acid",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí este của axit metacrylic (gồm metyl metacrylat 29161410 và các este metacrylat khác 29161490) tách đúng phân nhóm 2916.14 theo nguyên văn wco.291614."
+      }
+    },
+    {
+      "hs6": "291615",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoAxitOleicAxitLinoleicHoacAxitLinolenicHoacMuoiHoacEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291615",
+      "trich": "291615 Acids; unsaturated acyclic monocarboxylic acids; oleic, linoleic or linolenic acids, their salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí axit oleic (>= 85% khô), axit linoleic hoặc axit linolenic (>= 90% khô) hoặc muối hoặc este của chúng tách chính xác phân nhóm 2916.15 theo wco.291615."
+      }
+    },
+    {
+      "hs6": "291616",
+      "fact": "laBinapacrylIso",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291616",
+      "trich": "291616 Acids; unsaturated acyclic monocarboxylic, cyclic monocarboxylic, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives, binapacryl (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hợp chất xác định riêng biệt binapacryl (ISO) tách chính xác phân nhóm 2916.16 theo nguyên văn wco.291616."
+      }
+    },
+    {
+      "hs6": "291619",
+      "fact": "laAxitCarboxylicDonChucMachHoChuaNoHoacAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatCuaChungKhongThuoc291611Den291616",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291619",
+      "trich": "291619 Acids; unsaturated acyclic monocarboxylic, cyclic monocarboxylic, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in item no. 2916.1",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact cũ vừa bỏ sót muối và este của các axit mạch hở chưa no khác (như axit sorbic, kali sorbat, axit crotonic, axit undecylenic theo Chú giải 5 Chương 29 và nhom2916.nhom mục (A)), vừa viết tắt 'DanXuatCuaChung' quá rộng thay vì giới hạn ở dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa theo wco.291619 (dẫn xuất hydroxy/amino sang 29.18/29.22).",
+        "sua": {
+          "hs6": "291619",
+          "fact": "laAxitCarboxylicDonChucMachHoChuaNoHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291611Den291616",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291619",
+          "trich": "291619 Acids; unsaturated acyclic monocarboxylic, cyclic monocarboxylic, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in item no. 2916.1"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291619, bổ sung muối, este và giới hạn đúng các dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa theo Chú giải 4-5 Chương 29."
+      }
+    },
+    {
+      "hs6": "291620",
+      "fact": "laAxitCarboxylicDonChucCyclanicCyclenicHoacCycloterpenicHoacAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291620",
+      "trich": "291620 Acids; cyclanic, cyclenic or cycloterpenic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải 4-5 Chương 29 và nhom2916.nhom mục (B), phân nhóm 2916.20 bao gồm cả muối và este (như các este pyrethroid permethrin, cypermethrin, allethrin) và chỉ gồm các dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa (chứ không phải mọi dẫn xuất có chức oxy/nitơ khác vốn thuộc 29.18/29.22).",
+        "sua": {
+          "hs6": "291620",
+          "fact": "laAxitCarboxylicDonChucCyclanicCyclenicHoacCycloterpenicHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChung",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291620",
+          "trich": "291620 Acids; cyclanic, cyclenic or cycloterpenic monocarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291620, bổ sung muối, este và giới hạn đúng dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa theo nhom2916.nhom mục (B)."
+      }
+    },
+    {
+      "hs6": "291631",
+      "fact": "laAxitCarboxylicDonChucThomAxitBenzoicHoacMuoiHoacEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291631",
+      "trich": "291631 Acids; aromatic monocarboxylic acids, benzoic acid, its salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí axit carboxylic đơn chức thơm là axit benzoic (C6H5COOH) hoặc muối hoặc este của nó tách chính xác phân nhóm 2916.31 theo nguyên văn wco.291631."
+      }
+    },
+    {
+      "hs6": "291632",
+      "fact": "laBenzoylPeroxitHoacBenzoylClorua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291632",
+      "trich": "291632 Acids; aromatic monocarboxylic acids, benzoyl peroxide and benzoyl chloride",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí benzoyl peroxit (29163210) hoặc benzoyl clorua (29163220) tách chính xác phân nhóm 2916.32 theo nguyên văn wco.291632."
+      }
+    },
+    {
+      "hs6": "291634",
+      "fact": "laAxitCarboxylicDonChucThomAxitPhenylaxeticHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291634",
+      "trich": "291634 Acids; aromatic monocarboxylic acids, phenylacetic acid and its salts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí axit phenylaxetic (C6H5CH2COOH) hoặc muối của nó (không gồm este vì este của axit phenylaxetic thuộc 29163920) tách chính xác phân nhóm 2916.34 theo wco.291634."
+      }
+    },
+    {
+      "hs6": "291639",
+      "fact": "laAxitCarboxylicDonChucThomHoacAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatCuaChungKhongPhaiAxitBenzoicMuoiEsteCuaNoHoacBenzoylPeroxitHoacBenzoylCloruaHoacAxitPhenylaxeticMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291639",
+      "trich": "291639 Acids; aromatic monocarboxylic acids, and their anhydrides, halides, peroxides, peroxyacids and their derivatives, other than benzoic acid, its salts and esters, benzoyl peroxide and benzoyl chloride, phenylacetic acid and its salts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Dòng 8 số 29163910 (axit 2,4-diclorophenylaxetic, muối và este), 29163920 (este của axit phenylaxetic) và nhom2916.nhom mục (D) (muối và este của axit cinnamic) đều nằm ở 2916.39; tên fact cũ thiếu MuoiEste ở phần khẳng định và dùng 'DanXuatCuaChung' quá rộng thay vì dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa thuộc nhóm 29.16.",
+        "sua": {
+          "hs6": "291639",
+          "fact": "laAxitCarboxylicDonChucThomHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291631Den291634",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291639",
+          "trich": "291639 Acids; aromatic monocarboxylic acids, and their anhydrides, halides, peroxides, peroxyacids and their derivatives, other than benzoic acid, its salts and esters, benzoyl peroxide and benzoyl chloride, phenylacetic acid and its salts"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291639, bổ sung muối, este của các axit đơn chức thơm khác và giới hạn đúng phạm vi dẫn xuất của nhóm 29.16."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

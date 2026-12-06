@@ -1,0 +1,63 @@
+{
+  "nhom": "2935",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "293510",
+      "fact": "laSulphonamitNMethylperfluorooctaneSulphonamide",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293510",
+      "trich": "293510 Sulphonamides; N-methylperfluorooctane sulphonamide"
+    },
+    {
+      "hs6": "293520",
+      "fact": "laSulphonamitNEthylperfluorooctaneSulphonamide",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293520",
+      "trich": "293520 Sulphonamides; N-ethylperfluorooctane sulphonamide"
+    },
+    {
+      "hs6": "293530",
+      "fact": "laSulphonamitNEthylN2HydroxyethylPerfluorooctaneSulphonamide",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293530",
+      "trich": "293530 Sulphonamides; N-ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide"
+    },
+    {
+      "hs6": "293540",
+      "fact": "laSulphonamitN2HydroxyethylNMethylperfluorooctaneSulphonamide",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293540",
+      "trich": "293540 Sulphonamides; N-(2-hydroxyethyl)-N-methylperfluorooctane sulphonamide"
+    },
+    {
+      "hs6": "293550",
+      "fact": "laPerfluorooctaneSulphonamideKhacKhongThuoc293510Den293540",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293550",
+      "trich": "293550 Sulphonamides; other perfluorooctane sulphonamides"
+    },
+    {
+      "hs6": "293590",
+      "fact": "laSulphonamitKhacKhongPhaiPerfluorooctaneSulphonamide",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293590",
+      "trich": "293590 Sulphonamides; n.e.c. in heading no. 2935"
+    }
+  ],
+  "khongTimThay": []
+}

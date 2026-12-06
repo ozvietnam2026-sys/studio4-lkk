@@ -1,0 +1,141 @@
+{
+  "nhom": "8524",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Mô-đun màn hình dẹt có bộ phận chuyển đổi video thuộc nhóm 85.17",
+      "sangNhom": "8517",
+      "nguon": "nhom8524.nhom",
+      "trich": "(a) Mô-đun màn hình dẹt có bộ phận chuyển đổi video (thường là các sản phẩm thuộc các nhóm 85.17, 85.28 và 85.29).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Điều kiện loại trừ mô-đun màn hình dẹt có trang bị thành phần chuyển đổi tín hiệu video mang đặc tính hàng hóa nhóm 85.17 phù hợp Chú giải 7 Chương 85, trích nguyên văn mục (a) nhom8524.nhom và chưa có trong daCo.loaiTru."
+      }
+    },
+    {
+      "dieuKien": "Mô-đun màn hình dẹt có bộ phận chuyển đổi video thuộc nhóm 85.28",
+      "sangNhom": "8528",
+      "nguon": "nhom8524.nhom",
+      "trich": "(a) Mô-đun màn hình dẹt có bộ phận chuyển đổi video (thường là các sản phẩm thuộc các nhóm 85.17, 85.28 và 85.29).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Điều kiện loại trừ mô-đun màn hình dẹt có bộ phận chuyển đổi video sang nhóm 85.28 (màn hình/máy thu truyền hình) trích nguyên văn mục (a) nhom8524.nhom và bổ sung đúng nhóm đích còn thiếu trong daCo.loaiTru."
+      }
+    },
+    {
+      "dieuKien": "Mô-đun màn hình dẹt có bộ phận chuyển đổi video thuộc nhóm 85.29",
+      "sangNhom": "8529",
+      "nguon": "nhom8524.nhom",
+      "trich": "(a) Mô-đun màn hình dẹt có bộ phận chuyển đổi video (thường là các sản phẩm thuộc các nhóm 85.17, 85.28 và 85.29).",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Điều kiện loại trừ mô-đun màn hình dẹt có bộ phận chuyển đổi video (như IC điều chỉnh tỷ lệ, IC giải mã dùng cho thiết bị 85.25-85.28) sang nhóm 85.29 trích nguyên văn mục (a) nhom8524.nhom, khác với mục bộ phận thông thường trong daCo.loaiTru."
+      }
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là bộ phận của thiết bị thuộc nhóm 85.24 không?",
+      "neuCo": "8529",
+      "neuKhong": "8524",
+      "nguon": "nhom8524.nhom",
+      "trich": "CÁC BỘ PHẬN Theo quy tắc chung phân loại các bộ phận (xem Chú giải Chi tiết Tổng quát Phần XVI), bộ phận của thiết bị thuộc nhóm này được phân loại vào nhóm 85.29.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Câu hỏi phân biệt bộ phận rời của mô-đun màn hình dẹt sang nhóm 85.29 trích nguyên văn phần CÁC BỘ PHẬN trong nhom8524.nhom và bổ sung đúng câu hỏi còn thiếu trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "852411",
+      "fact": "laMoDunManHinhDetBangTinhTheLongKhongCoTrinhDieuKhienHoacMachDieuKhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852411",
+      "trich": "852411 Flat panel display modules, whether or not incorporating touch-sensitive screens; of liquid crystals, without drivers or control circuits",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí mô-đun màn hình dẹt bằng tinh thể lỏng (LCD) không có trình điều khiển hoặc mạch điều khiển cho phân nhóm 8524.11 khớp đúng mục (1) nhom8524.nhom và trích nguyên văn wco.852411."
+      }
+    },
+    {
+      "hs6": "852412",
+      "fact": "laMoDunManHinhDetBangDiOtPhatQuangHuuCoOLEDKhongCoTrinhDieuKhienHoacMachDieuKhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852412",
+      "trich": "852412 Flat panel display modules, whether or not incorporating touch-sensitive screens; of organic light-emitting diodes (OLED), without drivers or control circuits",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí mô-đun màn hình dẹt bằng đi-ốt phát quang hữu cơ (OLED) không có trình điều khiển hoặc mạch điều khiển cho phân nhóm 8524.12 chính xác và trích nguyên văn wco.852412."
+      }
+    },
+    {
+      "hs6": "852419",
+      "fact": "laMoDunManHinhDetTruLoaiBangTinhTheLongHoacDiOtPhatQuangHuuCoOLEDKhongCoTrinhDieuKhienHoacMachDieuKhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852419",
+      "trich": "852419 Flat panel display modules, whether or not incorporating touch-sensitive screens; of other than liquid crystals or organic light-emitting diodes (OLED), without drivers or control circuits",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù cho phân nhóm 8524.19 (mô-đun màn hình dẹt công nghệ khác ngoài LCD hoặc OLED, không có trình điều khiển hoặc mạch điều khiển) dùng đúng liên từ Hoac và trích nguyên văn wco.852419."
+      }
+    },
+    {
+      "hs6": "852491",
+      "fact": "laMoDunManHinhDetBangTinhTheLongCoTrinhDieuKhienHoacMachDieuKhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852491",
+      "trich": "852491 Flat panel display modules, whether or not incorporating touch-sensitive screens; of liquid crystals, with drivers or control circuits",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí mô-đun màn hình dẹt bằng tinh thể lỏng (LCD) có trình điều khiển hoặc mạch điều khiển cho phân nhóm 8524.91 bám sát mục (2) nhom8524.nhom và trích nguyên văn wco.852491."
+      }
+    },
+    {
+      "hs6": "852492",
+      "fact": "laMoDunManHinhDetBangDiOtPhatQuangHuuCoOLEDCoTrinhDieuKhienHoacMachDieuKhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852492",
+      "trich": "852492 Flat panel display modules, whether or not incorporating touch-sensitive screens; of organic light-emitting diodes (OLED), with drivers or control circuits",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí mô-đun màn hình dẹt bằng đi-ốt phát quang hữu cơ (OLED) có trình điều khiển hoặc mạch điều khiển cho phân nhóm 8524.92 chính xác và trích nguyên văn wco.852492."
+      }
+    },
+    {
+      "hs6": "852499",
+      "fact": "laMoDunManHinhDetTruLoaiBangTinhTheLongHoacDiOtPhatQuangHuuCoOLEDCoTrinhDieuKhienHoacMachDieuKhien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.852499",
+      "trich": "852499 Flat panel display modules, whether or not incorporating touch-sensitive screens; of other than liquid crystals or organic light-emitting diodes (OLED), with drivers or control circuits",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù cho phân nhóm 8524.99 (mô-đun màn hình dẹt công nghệ khác ngoài LCD hoặc OLED, có trình điều khiển hoặc mạch điều khiển) chặt chẽ và trích nguyên văn wco.852499."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

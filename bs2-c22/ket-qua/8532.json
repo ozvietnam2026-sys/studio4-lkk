@@ -1,0 +1,205 @@
+{
+ "nhom": "8532",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "853210",
+   "fact": "laTuDienCoDinhThietKeDungTrongMachTanSo50Hoac60HzVaCoGioiHanCongSuatPhanKhangChoPhepKhongDuoi0_5kvar",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.85321000",
+   "trich": "85321000 - Tụ điện cố định được thiết kế dùng trong mạch có tần số 50/60 Hz và có giới hạn công suất phản kháng cho phép không dưới 0,5 kvar (tụ nguồn)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí tụ nguồn cố định dùng trong mạch 50/60 Hz có công suất phản kháng không dưới 0,5 kvar cho phân nhóm 8532.10 phản ánh đúng hai điều kiện bắt buộc đồng thời và trích nguyên văn tax.85321000."
+   }
+  },
+  {
+   "hs6": "853221",
+   "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210LoaiTuTantan",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.853221",
+   "trich": "853221 Electrical capacitors; fixed, tantalum",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Phân nhóm 8532.21 là phân nhóm 2 gạch nằm dưới nhánh 1 gạch '- Tụ điện cố định khác' (ngoài tụ nguồn 8532.10); nếu thiếu điều kiện loại trừ tụ nguồn 8532.10 thì tụ tantan thỏa ngưỡng 8532.10 sẽ bị trùng điều kiện giữa hai phân nhóm.",
+    "sua": {
+     "hs6": "853221",
+     "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210LoaiTuTantan",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.853221",
+     "trich": "853221 Electrical capacitors; fixed, tantalum"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bổ sung điều kiện không phải tụ nguồn thuộc phân nhóm 8532.10 vào fact của 8532.21, câu trích trong sua đúng nguyên văn wco.853221."
+   }
+  },
+  {
+   "hs6": "853222",
+   "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210LoaiTuDienPhanNhom",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.853222",
+   "trich": "853222 Electrical capacitors; fixed, aluminium electrolytic",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Phân nhóm 8532.22 thuộc cụm 2 gạch '- Tụ điện cố định khác', chỉ áp dụng sau khi đã loại trừ tụ nguồn cố định thuộc phân nhóm 8532.10; cần bổ sung điều kiện không phải tụ nguồn 8532.10 vào tên fact để tránh xung đột phân loại.",
+    "sua": {
+     "hs6": "853222",
+     "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210LoaiTuDienPhanNhom",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.853222",
+     "trich": "853222 Electrical capacitors; fixed, aluminium electrolytic"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bổ sung điều kiện không phải tụ nguồn thuộc phân nhóm 8532.10 vào fact của 8532.22, câu trích trong sua đúng nguyên văn wco.853222."
+   }
+  },
+  {
+   "hs6": "853223",
+   "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210VoiChatDienMoiBangGomSuMotLop",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "nhom8532.nhom",
+   "trich": "Phân nhóm 8532.23 Phân nhóm này bao gồm tất cả những tụ điện cố định với chất điện môi bằng gốm sứ một lớp, có dạng đĩa hoặc ống.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Phân nhóm 8532.23 nằm dưới nhánh 1 gạch '- Tụ điện cố định khác'; cần ghi rõ không phải tụ nguồn thuộc phân nhóm 8532.10 trong tên fact để các nhánh 8532.10 và 8532.23 loại trừ lẫn nhau.",
+    "sua": {
+     "hs6": "853223",
+     "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210VoiChatDienMoiBangGomSuMotLop",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "nhom8532.nhom",
+     "trich": "Phân nhóm 8532.23 Phân nhóm này bao gồm tất cả những tụ điện cố định với chất điện môi bằng gốm sứ một lớp, có dạng đĩa hoặc ống."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bổ sung điều kiện không phải tụ nguồn thuộc phân nhóm 8532.10 vào fact của 8532.23, câu trích trong sua đúng nguyên văn nhom8532.nhom."
+   }
+  },
+  {
+   "hs6": "853224",
+   "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210VoiChatDienMoiBangGomSuNhieuLop",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "nhom8532.nhom",
+   "trich": "Phân nhóm 8532.24 Phân nhóm này bao gồm tất cả những tụ điện cố định với chất điện môi bằng gốm sứ nhiều lớp, có nhiều chân nối hoặc có hình dạng giống một chip.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Phân nhóm 8532.24 nằm dưới nhánh 1 gạch '- Tụ điện cố định khác'; cần bổ sung điều kiện không phải tụ nguồn 8532.10 vào tên fact để phản ánh đúng quan hệ cha - con trong cây biểu thuế.",
+    "sua": {
+     "hs6": "853224",
+     "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210VoiChatDienMoiBangGomSuNhieuLop",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "nhom8532.nhom",
+     "trich": "Phân nhóm 8532.24 Phân nhóm này bao gồm tất cả những tụ điện cố định với chất điện môi bằng gốm sứ nhiều lớp, có nhiều chân nối hoặc có hình dạng giống một chip."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bổ sung điều kiện không phải tụ nguồn thuộc phân nhóm 8532.10 vào fact của 8532.24, câu trích trong sua đúng nguyên văn nhom8532.nhom."
+   }
+  },
+  {
+   "hs6": "853225",
+   "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210VoiChatDienMoiBangGiayHoacPlastic",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.853225",
+   "trich": "853225 Electrical capacitors; fixed, dielectric of paper or plastics",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tụ bù/tụ nguồn công nghiệp 50/60 Hz từ 0,5 kvar trở lên phần lớn dùng điện môi màng plastic hoặc giấy tẩm dầu; nếu 8532.25 không loại trừ tụ nguồn 8532.10 thì mặt hàng này sẽ khớp đồng thời cả 8532.10 và 8532.25.",
+    "sua": {
+     "hs6": "853225",
+     "fact": "laTuDienCoDinhKhacKhongPhaiTuNguonThuocPhanNhom853210VoiChatDienMoiBangGiayHoacPlastic",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.853225",
+     "trich": "853225 Electrical capacitors; fixed, dielectric of paper or plastics"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bổ sung điều kiện không phải tụ nguồn thuộc phân nhóm 8532.10 vào fact của 8532.25, câu trích trong sua đúng nguyên văn wco.853225."
+   }
+  },
+  {
+   "hs6": "853229",
+   "fact": "laTuDienCoDinhChuaDuocChiTietONoiKhacTrongNhom8532",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.853229",
+   "trich": "853229 Electrical capacitors; fixed, n.e.c. in heading no. 8532",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù cho phân nhóm 8532.29 (tụ điện cố định chưa được chi tiết ở nơi khác trong nhóm 85.32, như tụ mica, thủy tinh, tụ khí) đã loại trừ cả 8532.10 lẫn 8532.21-8532.25 và khớp nguyên văn wco.853229."
+   }
+  },
+  {
+   "hs6": "853230",
+   "fact": "laTuDienBienDoiHoacTuDienDieuChinhDuocTheoMucDinhTruoc",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.85323000",
+   "trich": "85323000 - Tụ điện biến đổi hoặc tụ điện điều chỉnh được (theo mức định trước)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí tụ điện biến đổi hoặc tụ điện điều chỉnh được theo mức định trước cho phân nhóm 8532.30 dùng đúng liên từ Hoac và trích nguyên văn tax.85323000."
+   }
+  },
+  {
+   "hs6": "853290",
+   "fact": "laBoPhanCuaTuDienThuocNhom8532",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.853290",
+   "trich": "853290 Electrical capacitors; parts of the capacitors of heading no. 8532",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí bộ phận của các tụ điện thuộc nhóm 85.32 cho phân nhóm 8532.90 rõ ràng, đúng chú giải nhóm và trích nguyên văn wco.853290."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

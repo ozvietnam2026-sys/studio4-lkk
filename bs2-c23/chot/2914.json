@@ -1,0 +1,248 @@
+{
+  "nhom": "2914",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291411",
+      "fact": "laXetonMachHoKhongCoChucOxyKhacAxeton",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291411",
+      "trich": "291411 Ketones; acyclic, without other oxygen function, acetone",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xeton mạch hở không có chức oxy khác là axeton (propanon, CH3COCH3) tách chính xác phân nhóm 2914.11 theo nguyên văn wco.291411."
+      }
+    },
+    {
+      "hs6": "291412",
+      "fact": "laXetonMachHoKhongCoChucOxyKhacButanonMetylEtylXeton",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291412",
+      "trich": "291412 Ketones; acyclic, without other oxygen function, butanone (methyl ethyl ketone)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xeton mạch hở không có chức oxy khác là butanon (metyl etyl xeton, CH3COC2H5) tách chính xác phân nhóm 2914.12 theo nguyên văn wco.291412."
+      }
+    },
+    {
+      "hs6": "291413",
+      "fact": "laXetonMachHoKhongCoChucOxyKhac4Metylpentan2OneMetylIsobutylXeton",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291413",
+      "trich": "291413 Ketones; acyclic, without other oxygen function, 4-methylpentan-2-one (methyl isobutyl ketone)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xeton mạch hở không có chức oxy khác là 4-metylpentan-2-one (metyl isobutyl xeton, MIBK) tách chính xác phân nhóm 2914.13 theo nguyên văn wco.291413."
+      }
+    },
+    {
+      "hs6": "291419",
+      "fact": "laXetonMachHoKhongCoChucOxyKhacKhongPhaiAxetonHoacButanonHoac4Metylpentan2One",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291419",
+      "trich": "291419 Ketones; acyclic, without other oxygen function, n.e.c. in item no. 2914.1",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù xeton mạch hở không có chức oxy khác ngoài axeton, butanon và 4-metylpentan-2-one (như mesityl oxit, phoron, pseudoionon, diacetyl, acetylaceton) khớp đúng nhánh 2914.1 theo nguyên văn wco.291419."
+      }
+    },
+    {
+      "hs6": "291422",
+      "fact": "laXetonCyclanicCyclenicHoacCycloterpenicKhongCoChucOxyKhacCyclohexanonHoacMetylcyclohexanon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291422",
+      "trich": "291422 Ketones; cyclanic, cyclenic or cycloterpenic, without other oxygen function, cyclohexanone and methylcyclohexanones",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xeton cyclanic, cyclenic hoặc cycloterpenic không có chức oxy khác là cyclohexanon hoặc metylcyclohexanon (dùng liên từ Hoac đúng Chú giải 1(a) Chương 29) tách đúng phân nhóm 2914.22 theo nguyên văn wco.291422."
+      }
+    },
+    {
+      "hs6": "291423",
+      "fact": "laXetonCyclanicCyclenicHoacCycloterpenicKhongCoChucOxyKhacIononHoacMetylionon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291423",
+      "trich": "291423 Ketones; cyclanic, cyclenic or cycloterpenic, without other oxygen function, ionones and methylionones",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xeton cyclanic, cyclenic hoặc cycloterpenic không có chức oxy khác là ionon (alpha-/beta-ionon) hoặc metylionon tách đúng phân nhóm 2914.23 theo nguyên văn wco.291423."
+      }
+    },
+    {
+      "hs6": "291429",
+      "fact": "laXetonCyclanicCyclenicHoacCycloterpenicKhongCoChucOxyKhacKhongPhaiCyclohexanonHoacMetylcyclohexanonHoacIononHoacMetylionon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291429",
+      "trich": "291429 Ketones; cyclanic, cyclenic or cycloterpenic, without other oxygen function, other than cyclohexanone, methylcyclohexanones, ionones, and methylionones",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù xeton cyclanic, cyclenic hoặc cycloterpenic không có chức oxy khác ngoài cyclohexanon, metylcyclohexanon, ionon và metylionon (như long não 29142910, fenchon, carvon, menthon, cyclopentanon) khớp đúng HS 2022 theo wco.291429."
+      }
+    },
+    {
+      "hs6": "291431",
+      "fact": "laXetonThomKhongCoChucOxyKhacPhenylaxetonPhenylpropan2One",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291431",
+      "trich": "291431 Ketones; aromatic, (without other oxygen function), phenylacetone (phenylpropan-2-one)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xeton thơm không có chức oxy khác là phenylaxeton (phenylpropan-2-one, tiền chất) tách chính xác phân nhóm 2914.31 theo nguyên văn wco.291431."
+      }
+    },
+    {
+      "hs6": "291439",
+      "fact": "laXetonThomKhongCoChucOxyKhacKhongPhaiPhenylaxetonPhenylpropan2One",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291439",
+      "trich": "291439 Ketones; aromatic, (without other oxygen function), excluding phenylacetone (phenylpropan-2-one)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù xeton thơm không có chức oxy khác ngoài phenylaxeton (như axetophenon, benzophenon, propiophenon, benzanthron) tách chính xác phân nhóm 2914.39 theo nguyên văn wco.291439."
+      }
+    },
+    {
+      "hs6": "291440",
+      "fact": "laRuouXetonHoacAldehytXeton",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291440",
+      "trich": "291440 Ketone-alcohols and ketone-aldehydes",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí rượu-xeton (như diacetone alcohol, acetol) hoặc aldehyt-xeton tách chính xác phân nhóm 2914.40 theo nguyên văn wco.291440."
+      }
+    },
+    {
+      "hs6": "291450",
+      "fact": "laPhenolXetonHoacXetonCoChucOxyKhac",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291450",
+      "trich": "291450 Ketone-phenols and ketones with other oxygen function",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo nhom2914.nhom và Chú giải 4 Chương 29, khái niệm 'xeton có chức oxy khác' bao gồm cả chức rượu và chức aldehyt; nếu không loại trừ các rượu-xeton và aldehyt-xeton đã được định danh riêng ở phân nhóm anh em 2914.40 thì mọi rượu-xeton (như diacetone alcohol) đều khớp đồng thời cả 2914.40 và 2914.50.",
+        "sua": {
+          "hs6": "291450",
+          "fact": "laPhenolXetonHoacXetonCoChucOxyKhacNgoaiRuouXetonVaAldehytXetonThuoc291440",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291450",
+          "trich": "291450 Ketone-phenols and ketones with other oxygen function"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291450 và bổ sung loại trừ các rượu-xeton và aldehyt-xeton thuộc phân nhóm anh em 2914.40 theo Chú giải 4 Chương 29."
+      }
+    },
+    {
+      "hs6": "291461",
+      "fact": "laQuinonAnthraquinon",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291461",
+      "trich": "291461 Quinones; anthraquinone",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí quinon là anthraquinon (C6H4(CO)2C6H4) tách chính xác phân nhóm 2914.61 theo nguyên văn wco.291461."
+      }
+    },
+    {
+      "hs6": "291462",
+      "fact": "laQuinonCoenzymeQ10UbidecarenoneInn",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291462",
+      "trich": "291462 Quinones; coenzyme Q10 (ubidecarenone (INN))",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí quinon là coenzyme Q10 (ubidecarenone (INN)) tách chính xác phân nhóm 2914.62 theo nguyên văn wco.291462 và mục (F)(4) nhom2914.nhom."
+      }
+    },
+    {
+      "hs6": "291469",
+      "fact": "laQuinonKhongPhaiAnthraquinonHoacCoenzymeQ10UbidecarenoneInn",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291469",
+      "trich": "291469 Quinones; other than anthraquinone and coenzyme Q10 (ubidecarenone (INN))",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù quinon (kể cả quinon có chức oxy khác theo mục (E)-(F) nhom2914.nhom) ngoài anthraquinon và coenzyme Q10 tách đúng phân nhóm 2914.69 theo nguyên văn wco.291469."
+      }
+    },
+    {
+      "hs6": "291471",
+      "fact": "laDanXuatHalogenHoaSulphoHoaNitratHoaHoacNitrosoHoaCuaXetonHoacQuinonChlordeconeIso",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291471",
+      "trich": "291471 Ketones and quinones; halogenated, sulphonated, nitrated or nitrosated derivatives; chlordecone (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa của xeton hoặc quinon là chlordecone (ISO) tách đúng phân nhóm 2914.71 theo nguyên văn wco.291471."
+      }
+    },
+    {
+      "hs6": "291479",
+      "fact": "laDanXuatHalogenHoaSulphoHoaNitratHoaHoacNitrosoHoaCuaXetonHoacQuinonKhongPhaiChlordeconeIso",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291479",
+      "trich": "291479 Ketones and quinones; halogenated, sulphonated, nitrated or nitrosated derivatives, other than chlordecone (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa (kể cả dẫn xuất kết hợp theo Chú giải 4 Chương 29) của xeton hoặc quinon ngoài chlordecone (ISO) tách đúng phân nhóm 2914.79 theo wco.291479."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

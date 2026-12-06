@@ -1,0 +1,91 @@
+{
+  "nhom": "8408",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "840810",
+      "fact": "laDongCoThuy",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840810",
+      "trich": "840810 Engines; for marine propulsion, compression-ignition internal combustion piston engines (diesel or semi-diesel engines)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.840810 nguyên văn và tách đúng phân nhóm 8408.10 (động cơ đẩy tàu thuyền), nhưng bản soạn ghi sai tên trường giá trị là \"giaTri\": \"co\" thay vì \"value\": true, \"donVi\": null theo khuôn chuẩn AGENTS.md.",
+        "sua": {
+          "hs6": "840810",
+          "fact": "laDongCoThuy",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.840810",
+          "trich": "840810 Engines; for marine propulsion, compression-ignition internal combustion piston engines (diesel or semi-diesel engines)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa trường \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null theo đúng khuôn chuẩn tieuChi6 trong AGENTS.md, câu trích wco.840810 giữ nguyên văn."
+      }
+    },
+    {
+      "hs6": "840820",
+      "fact": "laDongCoDayXeChuong87",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840820",
+      "trich": "840820 Engines; compression-ignition internal combustion piston engines (diesel or semi-diesel engines), of a kind used for the propulsion of vehicles of chapter 87",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.840820 nguyên văn và xác định đúng tiêu chí loại động cơ dùng để đẩy xe thuộc Chương 87 cho phân nhóm 8408.20, nhưng cần sửa \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null đúng chuẩn khuôn tieuChi6.",
+        "sua": {
+          "hs6": "840820",
+          "fact": "laDongCoDayXeChuong87",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.840820",
+          "trich": "840820 Engines; compression-ignition internal combustion piston engines (diesel or semi-diesel engines), of a kind used for the propulsion of vehicles of chapter 87"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa trường \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null theo đúng khuôn chuẩn tieuChi6 trong AGENTS.md, câu trích wco.840820 giữ nguyên văn."
+      }
+    },
+    {
+      "hs6": "840890",
+      "fact": "laDongCoKhongPhaiThuyVaXeChuong87",
+      "op": "=",
+      "giaTri": "co",
+      "nguon": "wco.840890",
+      "trich": "840890 Engines; compression-ignition internal combustion piston engines (diesel or semi-diesel engines), of a kind used for other than marine propulsion or the vehicles of chapter 87",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu trích wco.840890 nguyên văn và tách đúng phần bù phân nhóm 8408.90 (ngoài động cơ đẩy tàu thủy hoặc xe Chương 87), nhưng bản soạn dùng sai trường \"giaTri\": \"co\" thay vì \"value\": true, \"donVi\": null và tên fact nên dùng Hoac rõ nghĩa phủ định kép.",
+        "sua": {
+          "hs6": "840890",
+          "fact": "laDongCoKhongPhaiDayTauThuyHoacXeChuong87",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.840890",
+          "trich": "840890 Engines; compression-ignition internal combustion piston engines (diesel or semi-diesel engines), of a kind used for other than marine propulsion or the vehicles of chapter 87"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa trường \"giaTri\": \"co\" thành \"value\": true, \"donVi\": null đúng khuôn chuẩn và đổi tên fact dùng \"Hoac\" phản ánh chính xác câu trích nguyên văn wco.840890."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

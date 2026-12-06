@@ -1,0 +1,304 @@
+{
+  "nhom": "2917",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291711",
+      "fact": "laAxitCarboxylicDaChucMachHoAxitOxalicMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291711",
+      "trich": "291711 Acids; acyclic polycarboxylic acids; oxalic acid, its salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải 1(a) Chương 29, axit oxalic, muối oxalat (như kali/canxi oxalat) và este oxalat (như dietyl oxalat) là các hợp chất xác định về mặt hóa học riêng biệt; tên fact dùng Va buộc hàng hóa đồng thời là cả ba nên cần đổi sang Hoac.",
+        "sua": {
+          "hs6": "291711",
+          "fact": "laAxitCarboxylicDaChucMachHoAxitOxalicHoacMuoiHoacEsteCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291711",
+          "trich": "291711 Acids; acyclic polycarboxylic acids; oxalic acid, its salts and esters"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291711 và đổi liên từ sang Hoac giữa axit oxalic, muối và este của nó theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291712",
+      "fact": "laAxitCarboxylicDaChucMachHoAxitAdipicMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291712",
+      "trich": "291712 Acids; acyclic polycarboxylic acids; adipic acid, its salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải 1(a) Chương 29, axit adipic, muối của axit adipic và este của axit adipic (như dioctyl adipat 29171210) là các hợp chất riêng biệt nên tên fact phải dùng liên từ Hoac thay vì Va.",
+        "sua": {
+          "hs6": "291712",
+          "fact": "laAxitCarboxylicDaChucMachHoAxitAdipicHoacMuoiHoacEsteCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291712",
+          "trich": "291712 Acids; acyclic polycarboxylic acids; adipic acid, its salts and esters"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291712 và đổi liên từ sang Hoac giữa axit adipic, muối và este của nó theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291713",
+      "fact": "laAxitCarboxylicDaChucMachHoAxitAzelaicAxitSebacicMuoiVaEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291713",
+      "trich": "291713 Acids; acyclic polycarboxylic acids; azelaic acid, sebacic acid, their salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Axit azelaic (C9H16O4), axit sebacic (C10H18O4), muối và este của chúng là các hợp chất xác định riêng biệt theo Chú giải 1(a) Chương 29 (nếu trộn lẫn sẽ bị loại khỏi Chương 29); cần đổi liên từ sang Hoac trong tên fact.",
+        "sua": {
+          "hs6": "291713",
+          "fact": "laAxitCarboxylicDaChucMachHoAxitAzelaicHoacAxitSebacicHoacMuoiHoacEsteCuaChung",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291713",
+          "trich": "291713 Acids; acyclic polycarboxylic acids; azelaic acid, sebacic acid, their salts and esters"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291713 và đổi liên từ sang Hoac giữa axit azelaic, axit sebacic, muối và este của chúng theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291714",
+      "fact": "laAxitCarboxylicDaChucMachHoAnhydritMaleic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291714",
+      "trich": "291714 Acids; acyclic polycarboxylic acids; maleic anhydride",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí anhydrit maleic (anhydrit mạch vòng của axit đa chức vẫn thuộc nhóm 29.17 theo Chú giải 7 Chương 29) tách chính xác phân nhóm 2917.14 theo nguyên văn wco.291714."
+      }
+    },
+    {
+      "hs6": "291719",
+      "fact": "laAxitCarboxylicDaChucMachHoChuaChiTietONoiKhacTrongPhanNhom29171",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291719",
+      "trich": "291719 Acids; acyclic polycarboxylic acids; n.e.c. in item no. 2917.1",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo phạm vi nhóm 29.17 và mục (A) nhom2917.nhom, phân nhóm 2917.19 không chỉ gồm axit đa chức mạch hở khác (axit maleic, malonic, succinic, fumaric) mà còn gồm muối, este (như dietyl malonat), anhydrit (ngoài anhydrit maleic), halogenua (như oxalyl clorua), peroxit, peroxyaxit và dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa chưa thuộc 2917.11-2917.14.",
+        "sua": {
+          "hs6": "291719",
+          "fact": "laAxitCarboxylicDaChucMachHoHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291711Den291714",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291719",
+          "trich": "291719 Acids; acyclic polycarboxylic acids; n.e.c. in item no. 2917.1"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291719 và bao quát đủ axit đa chức mạch hở khác cùng muối, este, anhydrit, halogenua, peroxit, peroxyaxit và dẫn xuất thuộc 2917.19."
+      }
+    },
+    {
+      "hs6": "291720",
+      "fact": "laAxitCarboxylicDaChucCuaCyclanicCyclenicHoacCycloterpenicAnhydritHalogenuaPeroxitPeroxyaxitVaDanXuatCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291720",
+      "trich": "291720 Acids; cyclanic, cyclenic or cycloterpenic polycarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and derivatives",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact cũ dùng Va thay vì Hoac, bỏ sót muối và este (như DINCH theo Chú giải 5 Chương 29 và nhom2917.nhom mục (B)), đồng thời viết 'DanXuatCuaChung' quá rộng thay vì giới hạn ở dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa (như axit/anhydrit chlorendic).",
+        "sua": {
+          "hs6": "291720",
+          "fact": "laAxitCarboxylicDaChucCyclanicCyclenicHoacCycloterpenicHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChung",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291720",
+          "trich": "291720 Acids; cyclanic, cyclenic or cycloterpenic polycarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and derivatives"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291720, dùng liên từ Hoac, bổ sung muối, este và giới hạn đúng phạm vi dẫn xuất thuộc nhóm 29.17."
+      }
+    },
+    {
+      "hs6": "291732",
+      "fact": "laAxitCarboxylicDaChucThomDioctylOrthophthalates",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291732",
+      "trich": "291732 Acids; aromatic polycarboxylic acids; dioctyl orthophthalates",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dioctyl orthophthalates (như di-n-octyl phthalat, diisooctyl phthalat, bis(2-etylhexyl) phthalat DEHP/DOP hoặc hỗn hợp đồng phân theo Chú giải 1(b) Chương 29) tách đúng phân nhóm 2917.32 theo wco.291732."
+      }
+    },
+    {
+      "hs6": "291733",
+      "fact": "laAxitCarboxylicDaChucThomDinonylHoacDidecylOrthophthalates",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291733",
+      "trich": "291733 Acids; aromatic polycarboxylic acids; dinonyl or didecyl orthophthalates",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí dinonyl orthophthalates (DINP) hoặc didecyl orthophthalates (DIDP) tách chính xác phân nhóm 2917.33 theo nguyên văn wco.291733."
+      }
+    },
+    {
+      "hs6": "291734",
+      "fact": "laAxitCarboxylicDaChucThomEsteKhacCuaAxitOrthophthalic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291734",
+      "trich": "291734 Acids; aromatic polycarboxylic acids; other esters of orthophthalic acids",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact chỉ ghi 'EsteKhacCuaAxitOrthophthalic' chưa chỉ rõ phần loại trừ hai phân nhóm anh em 2917.32 (dioctyl orthophthalates) và 2917.33 (dinonyl hoặc didecyl orthophthalates), trong khi dibutyl orthophthalates (29173410), dimetyl/dietyl/dicyclohexyl orthophthalat đều thuộc 2917.34.",
+        "sua": {
+          "hs6": "291734",
+          "fact": "laEsteCuaAxitOrthophthalicKhongPhaiDioctylDinonylHoacDidecylOrthophthalates",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291734",
+          "trich": "291734 Acids; aromatic polycarboxylic acids; other esters of orthophthalic acids"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291734 và chỉ rõ điều kiện loại trừ dioctyl, dinonyl và didecyl orthophthalates thuộc các phân nhóm anh em 2917.32 và 2917.33."
+      }
+    },
+    {
+      "hs6": "291735",
+      "fact": "laAxitCarboxylicDaChucThomPhthalicAnhydrit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291735",
+      "trich": "291735 Acids; aromatic polycarboxylic acids; phthalic anhydride",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí anhydrit phthalic (C6H4(CO)2O, thuộc nhóm 29.17 theo Chú giải 7 Chương 29) tách chính xác phân nhóm 2917.35 theo nguyên văn wco.291735."
+      }
+    },
+    {
+      "hs6": "291736",
+      "fact": "laAxitCarboxylicDaChucThomAxitTerephthalicVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291736",
+      "trich": "291736 Acids; aromatic polycarboxylic acids; terephthalic acid and its salts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Axit terephthalic (PTA) và các muối của nó là những hợp chất hóa học riêng biệt theo Chú giải 1(a) Chương 29; tên fact dùng Va là bất khả thi cho một hợp chất đơn lẻ nên phải đổi sang Hoac.",
+        "sua": {
+          "hs6": "291736",
+          "fact": "laAxitCarboxylicDaChucThomAxitTerephthalicHoacMuoiCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291736",
+          "trich": "291736 Acids; aromatic polycarboxylic acids; terephthalic acid and its salts"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291736 và đổi liên từ sang Hoac giữa axit terephthalic và muối của nó theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291737",
+      "fact": "laAxitCarboxylicDaChucThomDimetylTerephthalat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291737",
+      "trich": "291737 Acids; aromatic polycarboxylic acids; dimethyl terephthalate",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí este dimetyl terephthalat (DMT) tách chính xác phân nhóm 2917.37 theo nguyên văn wco.291737."
+      }
+    },
+    {
+      "hs6": "291739",
+      "fact": "laAxitCarboxylicDaChucThomChuaChiTietONoiKhacTrongPhanNhom29173",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291739",
+      "trich": "291739 Acids; aromatic polycarboxylic acids; n.e.c. in item no. 2917.3",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Dòng 8 số 29173910 (trioctyl trimellitat), 29173920 (dioctyl/dietyl terephthalat theo sen.29173920) và nhom2917.nhom mục (C) cho thấy 2917.39 bao gồm cả muối, este, anhydrit, halogenua, peroxit, peroxyaxit và dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa của axit đa chức thơm chưa thuộc 2917.32-2917.37, không chỉ riêng axit tự do.",
+        "sua": {
+          "hs6": "291739",
+          "fact": "laAxitCarboxylicDaChucThomHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291732Den291737",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291739",
+          "trich": "291739 Acids; aromatic polycarboxylic acids; n.e.c. in item no. 2917.3"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291739 và bổ sung đầy đủ muối, este, anhydrit, halogenua, peroxit, peroxyaxit cùng các dẫn xuất của axit đa chức thơm chưa thuộc 2917.32-2917.37."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

@@ -1,0 +1,36 @@
+{
+  "nhom": "7215",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "721510",
+      "fact": "laThanhVaQueKhacBangThepKhongHopKimDeCatGotChuaGiaCongQuaMucTaoHinhNguoiHoacHoanThienNguoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721510",
+      "trich": "721510 Iron or non-alloy steel; bars and rods, of free-cutting steel, cold-formed or cold-finished, n.e.c. in chapter 72"
+    },
+    {
+      "hs6": "721550",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimKhongPhaiThepDeCatGotChuaGiaCongQuaMucTaoHinhNguoiHoacHoanThienNguoi",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721550",
+      "trich": "721550 Iron or non-alloy steel; bars and rods, n.e.c. in chapter 72, cold-formed or cold-finished, (not free-cutting)"
+    },
+    {
+      "hs6": "721590",
+      "fact": "laThanhVaQueKhacBangSatHoacThepKhongHopKimThuocNhom7215KhongThuoc721510Va721550",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721590",
+      "trich": "721590 Iron or non-alloy steel; bars and rods, n.e.c. in chapter 72, n.e.c. in heading no. 7215"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,67 @@
+{
+  "nhom": "7217",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Dây xe hoặc dây thừng được gia cố với dây kim loại",
+      "sangNhom": "5607",
+      "nguon": "nhom7217.nhom",
+      "trich": "dây xe hoặc dây thừng được gia cố với dây (nhóm 56.07)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng có phải là dây xe hoặc dây thừng được gia cố với dây sắt hoặc thép thuộc nhóm 56.07 không?",
+      "neuCo": "5607",
+      "neuKhong": "7217",
+      "nguon": "nhom7217.nhom",
+      "trich": "dây xe hoặc dây thừng được gia cố với dây (nhóm 56.07)."
+    },
+    {
+      "hoi": "Hàng có phải là dây có răng để sử dụng như kim chải (kim chải bằng thép hoàn toàn) thuộc nhóm 84.48 không?",
+      "neuCo": "8448",
+      "neuKhong": "7217",
+      "nguon": "nhom7217.nhom",
+      "trich": "(f) Dây có răng để sử dụng như kim chải, (kim chải bằng thép hoàn toàn) (nhóm 84.48)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "721710",
+      "fact": "laDaySatHoacThepKhongHopKimChuaMaHoacTrangDaHoacChuaDanhBong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721710",
+      "trich": "721710 Iron or non-alloy steel; wire, (not plated or coated), whether or not polished"
+    },
+    {
+      "hs6": "721720",
+      "fact": "laDaySatHoacThepKhongHopKimDuocMaHoacTrangKem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721720",
+      "trich": "721720 Iron or non-alloy steel; wire, plated or coated with zinc"
+    },
+    {
+      "hs6": "721730",
+      "fact": "laDaySatHoacThepKhongHopKimDuocMaHoacTrangBangKimLoaiCoBanKhacKhongPhaiKem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721730",
+      "trich": "721730 Iron or non-alloy steel; wire, plated or coated with base metals (other than zinc)"
+    },
+    {
+      "hs6": "721790",
+      "fact": "laDaySatHoacThepKhongHopKimDuocMaHoacTrangBangChatKhacKhongPhaiKimLoaiCoBanKhongThuoc721710Den721730",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.721790",
+      "trich": "721790 Iron or non-alloy steel; wire, n.e.c. in heading no. 7217"
+    }
+  ],
+  "khongTimThay": []
+}

@@ -1,0 +1,153 @@
+{
+  "nhom": "7208",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Những sản phẩm được gọi là có gân có một mặt cắt góc cạnh (ví dụ như hình vuông, hình tam giác, hoặc hình thang)",
+      "sangNhom": "7216",
+      "nguon": "nhom7208.nhom",
+      "trich": "Tuy nhiên, nhóm này loại trừ những sản phẩm được gọi là có gân có một mặt cắt góc cạnh (ví dụ như hình vuông, hình tam giác, hoặc hình thang) (thường thuộc nhóm 72.16)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "nhomNay": "7208",
+      "nhomKia": "7216",
+      "tieuChi": "coGanMatCatGocCanh",
+      "hoi": "Sản phẩm có phải là loại được gọi là có gân có một mặt cắt góc cạnh (ví dụ như hình vuông, hình tam giác, hoặc hình thang) thường thuộc nhóm 72.16 không?",
+      "neuCo": "7216",
+      "neuKhong": "7208",
+      "nguon": "nhom7208.nhom",
+      "trich": "Tuy nhiên, nhóm này loại trừ những sản phẩm được gọi là có gân có một mặt cắt góc cạnh (ví dụ như hình vuông, hình tam giác, hoặc hình thang) (thường thuộc nhóm 72.16)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "720810",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "in_coils_with_patterns_in_relief",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, ở dạng cuộn, có hình nổi (in coils, flat-rolled, of a width 600mm or more, hot-rolled, with patterns in relief - phân nhóm 7208.10) không?",
+      "nguon": "wco.720810",
+      "trich": "720810 Iron or non-alloy steel; in coils, flat-rolled, of a width 600mm or more, hot-rolled, with patterns in relief"
+    },
+    {
+      "hs6": "720825",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "in_coils_without_patterns_pickled_thickness_4_75mm_or_more",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, ở dạng cuộn, không có hình nổi, đã tẩy gỉ, chiều dày từ 4,75 mm trở lên (in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, pickled, of a thickness of 4.75mm or more - phân nhóm 7208.25) không?",
+      "nguon": "wco.720825",
+      "trich": "720825 Iron or non-alloy steel; in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, pickled, of a thickness of 4.75mm or more"
+    },
+    {
+      "hs6": "720826",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "in_coils_without_patterns_pickled_thickness_3mm_to_less_than_4_75mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, ở dạng cuộn, không có hình nổi, đã tẩy gỉ, chiều dày từ 3 mm trở lên nhưng dưới 4,75 mm (in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, pickled, of a thickness of 3mm or more but less than 4.75mm - phân nhóm 7208.26) không?",
+      "nguon": "wco.720826",
+      "trich": "720826 Iron or non-alloy steel; in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, pickled, of a thickness of 3mm or more but less than 4.75mm"
+    },
+    {
+      "hs6": "720827",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "in_coils_without_patterns_pickled_thickness_less_than_3mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, ở dạng cuộn, không có hình nổi, đã tẩy gỉ, chiều dày dưới 3 mm (in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, pickled, of a thickness of less than 3mm - phân nhóm 7208.27) không?",
+      "nguon": "wco.720827",
+      "trich": "720827 Iron or non-alloy steel; in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, pickled, of a thickness of less than 3mm"
+    },
+    {
+      "hs6": "720836",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "in_coils_without_patterns_other_thickness_exceeding_10mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, ở dạng cuộn, không có hình nổi, loại khác, chiều dày trên 10 mm (in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, of a thickness exceeding 10mm - phân nhóm 7208.36) không?",
+      "nguon": "wco.720836",
+      "trich": "720836 Iron or non-alloy steel; in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, of a thickness exceeding 10mm"
+    },
+    {
+      "hs6": "720837",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "in_coils_without_patterns_other_thickness_4_75mm_to_10mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, ở dạng cuộn, không có hình nổi, loại khác, chiều dày từ 4,75 mm trở lên nhưng không quá 10 mm (in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, of a thickness of 4.75mm or more but not exceeding 10mm - phân nhóm 7208.37) không?",
+      "nguon": "wco.720837",
+      "trich": "720837 Iron or non-alloy steel; in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, of a thickness of 4.75mm or more but not exceeding 10mm"
+    },
+    {
+      "hs6": "720838",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "in_coils_without_patterns_other_thickness_3mm_to_less_than_4_75mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, ở dạng cuộn, không có hình nổi, loại khác, chiều dày từ 3 mm trở lên nhưng dưới 4,75 mm (in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, of a thickness of 3mm or more but less than 4.75mm - phân nhóm 7208.38) không?",
+      "nguon": "wco.720838",
+      "trich": "720838 Iron or non-alloy steel; in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, of a thickness of 3mm or more but less than 4.75mm"
+    },
+    {
+      "hs6": "720839",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "in_coils_without_patterns_other_thickness_less_than_3mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, ở dạng cuộn, không có hình nổi, loại khác, chiều dày dưới 3 mm (in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, of a thickness of less than 3mm - phân nhóm 7208.39) không?",
+      "nguon": "wco.720839",
+      "trich": "720839 Iron or non-alloy steel; in coils, without patterns in relief, flat-rolled, of a width 600mm or more, hot-rolled, of a thickness of less than 3mm"
+    },
+    {
+      "hs6": "720840",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "not_in_coils_with_patterns_in_relief",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, không ở dạng cuộn, có hình nổi ((not in coils), flat-rolled, of a width 600mm or more, hot-rolled, with patterns in relief - phân nhóm 7208.40) không?",
+      "nguon": "wco.720840",
+      "trich": "720840 Iron or non-alloy steel; (not in coils), flat-rolled, of a width 600mm or more, hot-rolled, with patterns in relief"
+    },
+    {
+      "hs6": "720851",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "not_in_coils_without_patterns_thickness_exceeding_10mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, không ở dạng cuộn, không có hình nổi, chiều dày trên 10 mm ((not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness exceeding 10mm - phân nhóm 7208.51) không?",
+      "nguon": "wco.720851",
+      "trich": "720851 Iron or non-alloy steel; (not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness exceeding 10mm"
+    },
+    {
+      "hs6": "720852",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "not_in_coils_without_patterns_thickness_4_75mm_to_10mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, không ở dạng cuộn, không có hình nổi, chiều dày từ 4,75 mm trở lên nhưng không quá 10 mm ((not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness of 4.75mm or more but not exceeding 10mm - phân nhóm 7208.52) không?",
+      "nguon": "wco.720852",
+      "trich": "720852 Iron or non-alloy steel; (not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness of 4.75mm or more but not exceeding 10mm"
+    },
+    {
+      "hs6": "720853",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "not_in_coils_without_patterns_thickness_3mm_to_less_than_4_75mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, không ở dạng cuộn, không có hình nổi, chiều dày từ 3 mm trở lên nhưng dưới 4,75 mm ((not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness of 3mm or more but less than 4.75mm - phân nhóm 7208.53) không?",
+      "nguon": "wco.720853",
+      "trich": "720853 Iron or non-alloy steel; (not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness of 3mm or more but less than 4.75mm"
+    },
+    {
+      "hs6": "720854",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "not_in_coils_without_patterns_thickness_less_than_3mm",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, chiều rộng từ 600 mm trở lên, cán nóng, không ở dạng cuộn, không có hình nổi, chiều dày dưới 3 mm ((not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness of less than 3mm - phân nhóm 7208.54) không?",
+      "nguon": "wco.720854",
+      "trich": "720854 Iron or non-alloy steel; (not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness of less than 3mm"
+    },
+    {
+      "hs6": "720890",
+      "fact": "loaiSanPhamCanPhangCanNong7208",
+      "op": "=",
+      "value": "other_flat_rolled_hot_rolled_600mm_or_more",
+      "hoi": "Có phải sắt hoặc thép không hợp kim cán phẳng, cán nóng, chiều rộng từ 600 mm trở lên, loại khác chưa được chi tiết ở nơi khác trong nhóm 72.08 (flat-rolled, hot-rolled, of a width 600mm or more, n.e.c. in heading no. 7208 - phân nhóm 7208.90) không?",
+      "nguon": "wco.720890",
+      "trich": "720890 Iron or non-alloy steel; flat-rolled, hot-rolled, of a width 600mm or more, n.e.c. in heading no. 7208"
+    }
+  ],
+  "khongTimThay": []
+}

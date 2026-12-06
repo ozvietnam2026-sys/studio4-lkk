@@ -1,0 +1,89 @@
+{
+  "nhom": "2926",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "292610",
+      "fact": "laHopChatChucNitrilAcrylonitril",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292610",
+      "trich": "292610 Nitrile-function compounds; acrylonitrile",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng đích danh acrylonitril của phân nhóm 2926.10, khớp biểu thuế 29261000."
+      }
+    },
+    {
+      "hs6": "292620",
+      "fact": "laHopChatChucNitril1CyanoguanidineDicyandiamide",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292620",
+      "trich": "292620 Nitrile-function compounds; 1-cyanoguanidine (dicyandiamide)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng đích danh 1-cyanoguanidine (dicyandiamide) của phân nhóm 2926.20, khớp biểu thuế 29262000."
+      }
+    },
+    {
+      "hs6": "292630",
+      "fact": "laHopChatChucNitrilFenproporexVaMuoiCuaNoHoacMethadoneIntermediate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292630",
+      "trich": "292630 Nitrile-function compounds; fenproporex (INN) and its salts; methadone (INN) intermediate (4-cyano-2-dimethylamino-4,4-diphenylbutane)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải 1(a) Chương 29, cần đổi 'FenproporexVaMuoiCuaNo' thành phép tuyển 'Hoac' và nêu rõ tên hóa học 4-cyano-2-dimethylamino-4,4-diphenylbutane của methadone (INN) intermediate theo đúng câu luật.",
+        "sua": {
+          "hs6": "292630",
+          "fact": "laHopChatChucNitrilFenproporexInnHoacMuoiCuaNoHoacMethadoneInnIntermediate4Cyano2Dimethylamino44Diphenylbutane",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.292630",
+          "trich": "292630 Nitrile-function compounds; fenproporex (INN) and its salts; methadone (INN) intermediate (4-cyano-2-dimethylamino-4,4-diphenylbutane)"
+        }
+      }
+    },
+    {
+      "hs6": "292640",
+      "fact": "laHopChatChucNitrilAlphaPhenylacetoacetonitrile",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292640",
+      "trich": "292640 Nitrile-function compounds; alpha-phenylacetoacetonitrile",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng đích danh alpha-phenylacetoacetonitrile của phân nhóm 2926.40, khớp biểu thuế 29264000."
+      }
+    },
+    {
+      "hs6": "292690",
+      "fact": "laHopChatChucNitrilChuaChiTietONoiKhacTrongNhom2926",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.292690",
+      "trich": "292690 Nitrile-function compounds; n.e.c. heading no. 2926",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Đúng phần bù của nhóm 29.26: hợp chất chức nitril chưa được chi tiết ở các phân nhóm từ 2926.10 đến 2926.40."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

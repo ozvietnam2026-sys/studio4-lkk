@@ -1,0 +1,273 @@
+{
+ "nhom": "2920",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Este của axit isocyanic (isocyanates)",
+   "sangNhom": "2929",
+   "nguon": "nhom2920.nhom",
+   "trich": "este của axit isocyanic) (isocyanates) (nhóm 29.29)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Câu trích nguyên văn trong nhom2920.nhom xác định các este của axit isocyanic (isocyanates) không thuộc nhóm 29.20 mà xếp vào nhóm 29.29 (hợp chất chức nitơ khác), chưa có trong daCo.loaiTru."
+   }
+  }
+ ],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "292011",
+   "fact": "laParathionIsoHoacParathionMethylIsoMethylParathion",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292011",
+   "trich": "292011 Esters; thiophosphoric esters (phosphorothioates) and their salts, their halogenated, sulphonated, nitrated or nitrosated derivatives, parathion (ISO) and parathion-methyl (ISO) (methyl-parathion)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Parathion (ISO) và parathion-methyl (ISO) là hai hợp chất riêng biệt theo Chú giải 1(a) Chương 29 (nếu trộn lẫn bị loại sang 38.08) và phân nhóm 2920.11 (tax.29201100) chỉ gồm hai hợp chất này chứ không gồm 'MuoiVaDanXuatCuaChung'; cần đổi sang Hoac và thu gọn đúng tên hai chất.",
+    "sua": {
+     "hs6": "292011",
+     "fact": "laParathionIsoHoacParathionMethylIsoMethylParathion",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292011",
+     "trich": "292011 Esters; thiophosphoric esters (phosphorothioates) and their salts, their halogenated, sulphonated, nitrated or nitrosated derivatives, parathion (ISO) and parathion-methyl (ISO) (methyl-parathion)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292011 và thu gọn đúng hai hợp chất riêng biệt parathion (ISO) hoặc parathion-methyl (ISO) theo tax.29201100 và Chú giải 1(a) Chương 29."
+   }
+  },
+  {
+   "hs6": "292019",
+   "fact": "laEsteThiophosphoricPhosphorothioatHoacMuoiHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChungKhongPhaiParathionIsoHoacParathionMethylIso",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292019",
+   "trich": "292019 Esters; thiophosphoric esters (phosphorothioates) and their salts; other than parathion (ISO) and parathion-methyl (ISO) (methyl-parathion)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Nhánh 2920.1 bao gồm este thiophosphoric (phosphorothioat), muối của chúng và cả các dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa của chúng (như fenitrothion, bromophos); tên fact cũ dùng Va thay vì Hoac và bỏ sót các dẫn xuất này ở phần bù 2920.19.",
+    "sua": {
+     "hs6": "292019",
+     "fact": "laEsteThiophosphoricPhosphorothioatHoacMuoiHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChungKhongPhaiParathionIsoHoacParathionMethylIso",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292019",
+     "trich": "292019 Esters; thiophosphoric esters (phosphorothioates) and their salts; other than parathion (ISO) and parathion-methyl (ISO) (methyl-parathion)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292019, dùng liên từ Hoac và bổ sung đầy đủ dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa của nhánh 2920.1."
+   }
+  },
+  {
+   "hs6": "292021",
+   "fact": "laDimethylPhosphite",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292021",
+   "trich": "292021 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, dimethyl phosphite",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29202100 và Chú giải phân nhóm 1 Chương 29 (do nhánh 2920.2 có phân nhóm Loại khác 2920.29), phân nhóm 2920.21 chỉ gồm hợp chất riêng biệt dimethyl phosphite chứ không bao gồm muối và dẫn xuất của nó; tên fact cũ ghép 'MuoiVaDanXuatCuaChung' kèm Va là sai phạm vi.",
+    "sua": {
+     "hs6": "292021",
+     "fact": "laDimethylPhosphite",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292021",
+     "trich": "292021 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, dimethyl phosphite"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292021 và giới hạn đúng hợp chất dimethyl phosphite theo tax.29202100 và Chú giải phân nhóm 1 Chương 29."
+   }
+  },
+  {
+   "hs6": "292022",
+   "fact": "laDiethylPhosphite",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292022",
+   "trich": "292022 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, diethyl phosphite",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29202200 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2920.22 chỉ gồm hợp chất riêng biệt diethyl phosphite (muối và dẫn xuất thuộc 2920.29); cần bỏ cụm 'MuoiVaDanXuatCuaChung' trong tên fact.",
+    "sua": {
+     "hs6": "292022",
+     "fact": "laDiethylPhosphite",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292022",
+     "trich": "292022 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, diethyl phosphite"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292022 và giới hạn đúng hợp chất diethyl phosphite theo tax.29202200 và Chú giải phân nhóm 1 Chương 29."
+   }
+  },
+  {
+   "hs6": "292023",
+   "fact": "laTrimethylPhosphite",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292023",
+   "trich": "292023 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, trimethyl phosphite",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29202300 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2920.23 chỉ gồm hợp chất riêng biệt trimethyl phosphite (muối và dẫn xuất thuộc 2920.29); cần bỏ cụm 'MuoiVaDanXuatCuaChung' trong tên fact.",
+    "sua": {
+     "hs6": "292023",
+     "fact": "laTrimethylPhosphite",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292023",
+     "trich": "292023 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, trimethyl phosphite"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292023 và giới hạn đúng hợp chất trimethyl phosphite theo tax.29202300 và Chú giải phân nhóm 1 Chương 29."
+   }
+  },
+  {
+   "hs6": "292024",
+   "fact": "laTriethylPhosphite",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292024",
+   "trich": "292024 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, triethyl phosphite",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29202400 và Chú giải phân nhóm 1 Chương 29, phân nhóm 2920.24 chỉ gồm hợp chất riêng biệt triethyl phosphite (muối và dẫn xuất thuộc 2920.29); cần bỏ cụm 'MuoiVaDanXuatCuaChung' trong tên fact.",
+    "sua": {
+     "hs6": "292024",
+     "fact": "laTriethylPhosphite",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292024",
+     "trich": "292024 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, triethyl phosphite"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292024 và giới hạn đúng hợp chất triethyl phosphite theo tax.29202400 và Chú giải phân nhóm 1 Chương 29."
+   }
+  },
+  {
+   "hs6": "292029",
+   "fact": "laEstePhosphiteHoacMuoiHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChungKhongThuoc292021Den292024",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292029",
+   "trich": "292029 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2920",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact cũ dùng Va thay vì Hoac và viết 'DanXuatCuaChung' quá rộng thay vì giới hạn ở dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa của este phosphite ngoài bốn hợp chất ở 2920.21-2920.24.",
+    "sua": {
+     "hs6": "292029",
+     "fact": "laEstePhosphiteHoacMuoiHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChungKhongThuoc292021Den292024",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292029",
+     "trich": "292029 Esters; phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2920"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292029, dùng liên từ Hoac và giới hạn đúng dẫn xuất của este phosphite ngoài 2920.21-2920.24."
+   }
+  },
+  {
+   "hs6": "292030",
+   "fact": "laEndosulfanIso",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292030",
+   "trich": "292030 Esters; of other inorganic acids of non-metals (excluding esters of hydrogen halides) and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, endosulfan (ISO)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo tax.29203000 và Chú giải phân nhóm 1 Chương 29 (do có phân nhóm Loại khác 2920.90 cùng cấp), phân nhóm 2920.30 chỉ định danh riêng endosulfan (ISO) (kể cả đồng phân alpha/beta theo Chú giải 1(b)), không bao gồm 'MuoiVaDanXuatCuaChung'.",
+    "sua": {
+     "hs6": "292030",
+     "fact": "laEndosulfanIso",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292030",
+     "trich": "292030 Esters; of other inorganic acids of non-metals (excluding esters of hydrogen halides) and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives, endosulfan (ISO)"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292030 và giới hạn đúng hợp chất endosulfan (ISO) theo tax.29203000 và Chú giải phân nhóm 1 Chương 29."
+   }
+  },
+  {
+   "hs6": "292090",
+   "fact": "laEsteCuaAxitVoCoKhacCuaPhiKimTruEsteCuaHydroHalogenuaHoacMuoiHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChungKhongThuoc292011Den292030",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.292090",
+   "trich": "292090 Esters; other than thiophosphoric esters (phosphorothioates) and phosphite esters and their salts, their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2920",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact cũ dùng Va thay vì Hoac, chưa nêu rõ bản chất là este của axit vô cơ khác của phi kim (trừ este của hydro halogenua và este phosphoric nhóm 29.19), viết 'DanXuatCuaChung' quá rộng và chưa loại trừ tường minh endosulfan (ISO) thuộc phân nhóm anh em 2920.30.",
+    "sua": {
+     "hs6": "292090",
+     "fact": "laEsteCuaAxitVoCoKhacCuaPhiKimTruEsteCuaHydroHalogenuaHoacMuoiHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChungKhongThuoc292011Den292030",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.292090",
+     "trich": "292090 Esters; other than thiophosphoric esters (phosphorothioates) and phosphite esters and their salts, their halogenated, sulphonated, nitrated or nitrosated derivatives, n.e.c. in heading no. 2920"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý: phần sua trích nguyên văn wco.292090, dùng liên từ Hoac, giới hạn đúng dẫn xuất và loại trừ đầy đủ các phân nhóm từ 2920.11 đến 2920.30."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

@@ -1,0 +1,63 @@
+{
+  "nhom": "0402",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "040210",
+      "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+      "op": "=",
+      "value": "powder_granules_or_other_solid_forms_fat_not_exceeding_1_5_percent",
+      "hoi": "Có phải sữa và kem, cô đặc hoặc đã pha thêm đường hoặc chất tạo ngọt khác, ở dạng bột, hạt hoặc các dạng rắn khác, có hàm lượng chất béo không quá 1,5% tính theo khối lượng (in powder, granules or other solid forms, of a fat content not exceeding 1.5% (by weight) - phân nhóm 0402.10) không?",
+      "nguon": "wco.040210",
+      "trich": "040210 Dairy produce; milk and cream, concentrated or containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content not exceeding 1.5% (by weight)"
+    },
+    {
+      "hs6": "040210",
+      "fact": "khongGomSuaHoacKemCoDacDuoiDangNhao",
+      "op": "=",
+      "value": "true",
+      "hoi": "Theo Chú giải phân nhóm 0402.10, 0402.21 và 0402.29, sản phẩm thuộc phân nhóm 0402.10 có phải không gồm sữa hoặc kem cô đặc dưới dạng nhão (vốn thuộc phân nhóm 0402.91 và 0402.99) không?",
+      "nguon": "nhom0402.nhom",
+      "trich": "Phân nhóm 0402.10, 0402.21 và 0402.29.\n\nNhững phân nhóm này không gồm sữa hoặc kem cô đặc dưới dạng nhão (phân nhóm 0402.91 và 0402.99)."
+    },
+    {
+      "hs6": "040221",
+      "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+      "op": "=",
+      "value": "powder_granules_or_other_solid_forms_fat_exceeding_1_5_percent_not_sweetened",
+      "hoi": "Có phải sữa và kem, cô đặc, chưa pha thêm đường hoặc chất tạo ngọt khác, ở dạng bột, hạt hoặc các dạng rắn khác, có hàm lượng chất béo trên 1,5% tính theo khối lượng (not containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight) - phân nhóm 0402.21) không?",
+      "nguon": "wco.040221",
+      "trich": "040221 Dairy produce; milk and cream, concentrated, not containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight)"
+    },
+    {
+      "hs6": "040229",
+      "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+      "op": "=",
+      "value": "powder_granules_or_other_solid_forms_fat_exceeding_1_5_percent_sweetened",
+      "hoi": "Có phải sữa và kem, đã pha thêm đường hoặc chất tạo ngọt khác, ở dạng bột, hạt hoặc các dạng rắn khác, có hàm lượng chất béo trên 1,5% tính theo khối lượng (containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight) - phân nhóm 0402.29) không?",
+      "nguon": "wco.040229",
+      "trich": "040229 Dairy produce; milk and cream, containing added sugar or other sweetening matter, in powder, granules or other solid forms, of a fat content exceeding 1.5% (by weight)"
+    },
+    {
+      "hs6": "040291",
+      "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+      "op": "=",
+      "value": "other_than_solid_forms_not_sweetened",
+      "hoi": "Có phải sữa và kem, cô đặc, chưa pha thêm đường hoặc chất tạo ngọt khác, trừ dạng bột, hạt hoặc các dạng rắn khác (not containing added sugar or other sweetening matter, other than in powder, granules or other solid forms - phân nhóm 0402.91) không?",
+      "nguon": "wco.040291",
+      "trich": "040291 Dairy produce; milk and cream, concentrated, not containing added sugar or other sweetening matter, other than in powder, granules or other solid forms"
+    },
+    {
+      "hs6": "040299",
+      "fact": "loaiSuaVaKemCoDacHoacPhaDuong0402",
+      "op": "=",
+      "value": "other_than_solid_forms_sweetened",
+      "hoi": "Có phải sữa và kem, đã pha thêm đường hoặc chất tạo ngọt khác, trừ dạng bột, hạt hoặc các dạng rắn khác (containing added sugar or other sweetening matter, other than in powder, granules or other solid forms - phân nhóm 0402.99) không?",
+      "nguon": "wco.040299",
+      "trich": "040299 Dairy produce; milk and cream, containing added sugar or other sweetening matter, other than in powder, granules or other solid forms"
+    }
+  ],
+  "khongTimThay": []
+}

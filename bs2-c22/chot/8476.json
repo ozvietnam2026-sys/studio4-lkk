@@ -1,0 +1,108 @@
+{
+  "nhom": "8476",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "847621",
+      "fact": "laMayBanDoUongTuDongCoLapThietBiLamNongHoacLamLanh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847621",
+      "trich": "847621 Machines; automatic beverage-vending machines, incorporating heating or refrigerating devices",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phản ánh chính xác máy bán đồ uống tự động có lắp thiết bị làm nóng hoặc làm lạnh theo nguyên văn wco.847621."
+      }
+    },
+    {
+      "hs6": "847629",
+      "fact": "laMayBanDoUongTuDongKhongLapThietBiLamNongHoacLamLanh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847629",
+      "trich": "847629 Machines; automatic beverage-vending machines, not incorporating heating or refrigerating devices",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phản ánh chính xác máy bán đồ uống tự động không lắp thiết bị làm nóng hoặc làm lạnh theo nguyên văn wco.847629."
+      }
+    },
+    {
+      "hs6": "847681",
+      "fact": "laMayBanHangTuDongKhacTruMayBanDoUongTuDongCoLapThietBiLamNongHoacLamLanh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847681",
+      "trich": "847681 Machines; automatic goods-vending machines, (e.g. postage stamp, cigarette, food or money-changing machines, excluding beverage-vending machines), incorporating heating or refrigerating devices",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xác định đúng máy bán hàng tự động khác (trừ máy bán đồ uống tự động) có lắp thiết bị làm nóng hoặc làm lạnh theo nguyên văn wco.847681."
+      }
+    },
+    {
+      "hs6": "847689",
+      "fact": "laMayBanHangTuDongKhacTruMayBanDoUongTuDongKhongLapThietBiLamNongHoacLamLanh",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847689",
+      "trich": "847689 Machines; automatic goods-vending machines, (e.g. postage stamp, cigarette, food or money-changing machines, excluding beverage-vending machines), not incorporating heating or refrigerating devices",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Phân nhóm 8476.89 bao gồm cả dòng 8476.89.10 'Máy đổi tiền' (nêu rõ trong wco.847689), trong khi tên fact gốc chỉ ghi máy bán hàng tự động dễ bỏ sót máy đổi tiền; bổ sung HoacMayDoiTien vào fact.",
+        "sua": {
+          "hs6": "847689",
+          "fact": "laMayBanHangTuDongKhacHoacMayDoiTienTruMayBanDoUongTuDongKhongLapThietBiLamNongHoacLamLanh",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.847689",
+          "trich": "847689 Machines; automatic goods-vending machines, (e.g. postage stamp, cigarette, food or money-changing machines, excluding beverage-vending machines), not incorporating heating or refrigerating devices"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bổ sung HoacMayDoiTien vào fact của phân nhóm 8476.89 để khớp đầy đủ với wco.847689."
+      }
+    },
+    {
+      "hs6": "847690",
+      "fact": "laBoPhanCuaMayBanHangTuDong",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847690",
+      "trich": "847690 Machines; parts of automatic goods-vending machines",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Phân nhóm 8476.90 có dòng 8476.90.10 'Của máy đổi tiền' và bao gồm cả cơ cấu cơ khí bán hàng tự động theo nhom8476.nhom; chuyển nguồn sang câu nguyên văn nhom8476.nhom và mở rộng tên fact bao quát đủ máy thuộc nhóm 84.76.",
+        "sua": {
+          "hs6": "847690",
+          "fact": "laBoPhanCuaMayBanHangTuDongHoacMayDoiTienThuocNhom8476",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "nhom8476.nhom",
+          "trich": "nhóm này cũng bao gồm các cơ cấu cơ khí bán hàng tự động của loại được dùng để đặt trước cửa hàng, và bộ phận của các máy thuộc nhóm này."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý mở rộng fact bao quát bộ phận của cả máy bán hàng tự động hoặc máy đổi tiền thuộc nhóm 84.76, câu trích trong sua đúng nguyên văn nhom8476.nhom."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

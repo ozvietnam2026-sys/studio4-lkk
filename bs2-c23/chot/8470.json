@@ -1,0 +1,122 @@
+{
+  "nhom": "8470",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "847010",
+      "fact": "laMayTinhDienTuCoTheHoatDongKhongCanNguonDienNgoaiHoacMayGhiTaiTaoVaHienThiDuLieuLoaiBoTuiCoChucNangTinhToan",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84701000",
+      "trich": "84701000 - Máy tính điện tử có thể hoạt động không cần nguồn điện ngoài và máy ghi, tái tạo và hiển thị dữ liệu, loại bỏ túi có chức năng tính toán",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Dòng 1 gạch tax.84701000 đầy đủ ngữ cảnh và tên fact đã chuyển đúng liên từ giữa hai nhóm sản phẩm thành Hoac cho phân nhóm 8470.10."
+      }
+    },
+    {
+      "hs6": "847010",
+      "fact": "kichThuocMayLoaiBoTuiKhongQua170x100x45mm",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "ch84.chuong",
+      "trich": "9. Theo nội dung của nhóm 84.70, khái niệm “loại bỏ túi” chỉ áp dụng cho máy móc có kích thước không quá 170 mm x 100 mm x 45 mm.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Trong phân nhóm 8470.10, định ngữ 'loại bỏ túi' (Chú giải 9 Chương 84: không quá 170x100x45 mm) chỉ ràng buộc vế máy ghi, tái tạo và hiển thị dữ liệu có chức năng tính toán, không áp cho máy tính điện tử để bàn dùng pin/năng lượng mặt trời không cần nguồn điện ngoài; sửa fact thành điều kiện kéo theo để không loại nhầm máy tính điện tử để bàn khỏi 8470.10.",
+        "sua": {
+          "hs6": "847010",
+          "fact": "neuLaMayGhiTaiTaoVaHienThiDuLieuCoChucNangTinhToanThiKichThuocKhongQua170x100x45mm",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "ch84.chuong",
+          "trich": "9. Theo nội dung của nhóm 84.70, khái niệm “loại bỏ túi” chỉ áp dụng cho máy móc có kích thước không quá 170 mm x 100 mm x 45 mm."
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa fact thành điều kiện kéo theo cho loại máy ghi, tái tạo và hiển thị dữ liệu có chức năng tính toán (loại bỏ túi), câu trích Chú giải 9 Chương 84 trong sua đúng nguyên văn."
+      }
+    },
+    {
+      "hs6": "847021",
+      "fact": "laMayTinhDienTuCoLapBoPhanInCanNguonDienNgoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847021",
+      "trich": "847021 Calculating machines; electronic, incorporating a printing device, needing an external source of power",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xác định đúng máy tính điện tử cần nguồn điện ngoài và có lắp bộ phận in theo nguyên văn wco.847021."
+      }
+    },
+    {
+      "hs6": "847029",
+      "fact": "laMayTinhDienTuKhongLapBoPhanInCanNguonDienNgoai",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847029",
+      "trich": "847029 Calculating machines; electronic, (not incorporating a printing device), needing an external power source",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí xác định đúng máy tính điện tử cần nguồn điện ngoài và không lắp bộ phận in theo nguyên văn wco.847029."
+      }
+    },
+    {
+      "hs6": "847030",
+      "fact": "laMayTinhKhongPhaiLoaiDienTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847030",
+      "trich": "847030 Calculating machines; non-electronic",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phản ánh chính xác máy tính không phải loại điện tử thuộc phân nhóm 8470.30 theo nguyên văn wco.847030."
+      }
+    },
+    {
+      "hs6": "847050",
+      "fact": "laMayTinhTien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84705000",
+      "trich": "84705000 - Máy tính tiền",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Dòng 1 gạch tax.84705000 tự thân đầy đủ nghĩa và khớp hoàn toàn với wco.847050 cho máy tính tiền."
+      }
+    },
+    {
+      "hs6": "847090",
+      "fact": "laMayCoGanBoPhanTinhToanChuaDuocChiTietONoiKhacTrongNhom8470",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.847090",
+      "trich": "847090 Machines incorporating a calculating device; n.e.c. in heading no. 8470",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phản ánh đúng các máy khác có gắn bộ phận tính toán chưa được chi tiết ở nơi khác trong nhóm 84.70 theo nguyên văn wco.847090."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

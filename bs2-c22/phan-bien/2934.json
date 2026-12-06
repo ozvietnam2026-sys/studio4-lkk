@@ -1,0 +1,136 @@
+{
+  "nhom": "2934",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "293410",
+      "fact": "laHopChatDiVongChuaMotVongThiazolChuaNgungTuTrongCauTruc",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293410",
+      "trich": "293410 Heterocyclic compounds; containing an unfused thiazole ring (whether or not hydrogenated) in the structure",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293410 cho hợp chất dị vòng chứa một vòng thiazol chưa ngưng tụ (đã hoặc chưa hydro hóa)."
+      }
+    },
+    {
+      "hs6": "293420",
+      "fact": "laHopChatDiVongChuaTrongCauTrucMotHeVongBenzothiazolChuaNgungTuThem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293420",
+      "trich": "293420 Heterocyclic compounds; containing in the structure, a benzothiazole ring-system (whether or not hydrogenated), not further fused",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293420 cho hợp chất dị vòng chứa hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm."
+      }
+    },
+    {
+      "hs6": "293430",
+      "fact": "laHopChatDiVongChuaTrongCauTrucMotHeVongPhenothiazinChuaNgungTuThem",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293430",
+      "trich": "293430 Heterocyclic compounds; containing in the structure, a phenothiazine ring-system (whether or not hydrogenated), not further fused",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí khớp nguyên văn wco.293430 cho hợp chất dị vòng chứa hệ vòng phenothiazin (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm."
+      }
+    },
+    {
+      "hs6": "293491",
+      "fact": "laHopChatDiVongKhacChuaChiTietO29341Hoac29342Hoac29343",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293491",
+      "trich": "293491 Heterocyclic compounds; other heterocyclic compounds, n.e.c. in 2934.1, 2934.2 and 2934.3",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Nguồn wco.293491 bị lỗi làm rơi toàn bộ danh sách 13 chất kiểm soát của 2934.91, khiến fact biến 2934.91 thành nhánh vét chung (đẩy nhầm thiophene, sultone, sultam... của 2934.99 vào 2934.91); phải chuyển sang trích nguyên văn tax.29349100 gồm đúng 13 chất INN hoặc muối của chúng.",
+        "sua": {
+          "hs6": "293491",
+          "fact": "laAminorexHoacBrotizolamHoacClotiazepamHoacCloxazolamHoacDextromoramideHoacHaloxazolamHoacKetazolamHoacMesocarbHoacOxazolamHoacPemolineHoacPhendimetrazineHoacPhenmetrazineHoacSufentanilHoacMuoiCuaChung",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "tax.29349100",
+          "trich": "29349100 - - Aminorex (INN), brotizolam (INN), clotiazepam (INN), cloxazolam (INN), dextromoramide (INN), haloxazolam (INN), ketazolam (INN), mesocarb (INN), oxazolam (INN), pemoline (INN), phendimetrazine (INN), phenmetrazine (INN) và sufentanil (INN); muối của chúng"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: chuỗi wco.293491 bị lỗi thiếu danh mục 13 chất kiểm soát của phân nhóm 2934.91; phần sua dùng tax.29349100 liệt kê đầy đủ 13 chất INN và muối của chúng nối bằng Hoac hoàn toàn đúng chữ luật."
+      }
+    },
+    {
+      "hs6": "293492",
+      "fact": "laHopChatDiVongCacFentanylKhacChuaChiTietO2934VaCacDanXuatCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293492",
+      "trich": "293492 Heterocyclic compounds; other fentanyls n.e.c. in 2934, and their derivatives",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải 1(a) Chương 29, mỗi mặt hàng thuộc 2934.92 là fentanyl khác (ngoài 2934.10–2934.91, như ngoài sufentanil ở 2934.91) HOẶC dẫn xuất của chúng, không đồng thời là cả hai nên cần đổi 'Va' thành 'Hoac'.",
+        "sua": {
+          "hs6": "293492",
+          "fact": "laHopChatDiVongFentanylKhacNgoai293410Den293491HoacDanXuatCuaChung",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.293492",
+          "trich": "293492 Heterocyclic compounds; other fentanyls n.e.c. in 2934, and their derivatives"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, mỗi hợp chất riêng biệt thuộc 2934.92 là fentanyl khác ngoài 2934.10–2934.91 HOẶC dẫn xuất của chúng."
+      }
+    },
+    {
+      "hs6": "293499",
+      "fact": "laAxitNucleicVaMuoiCuaChungHoacHopChatDiVongKhacChuaChiTietONoiKhacTrongNhom2934",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293499",
+      "trich": "293499 Nucleic acids and their salts, other heterocyclic compounds, n.e.c. in heading number 2934",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Fact cũ dùng 'laAxitNucleicVaMuoiCuaChung...'; cần đổi 'Va' thành 'Hoac' vì mặt hàng là axit nucleic HOẶC muối của chúng HOẶC hợp chất dị vòng khác chưa chi tiết ở 2934.10–2934.92.",
+        "sua": {
+          "hs6": "293499",
+          "fact": "laAxitNucleicHoacMuoiCuaChungHoacHopChatDiVongKhacKhongThuoc293410Den293492",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.293499",
+          "trich": "293499 Nucleic acids and their salts, other heterocyclic compounds, n.e.c. in heading number 2934"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: theo Chú giải 1(a) Chương 29, mặt hàng thuộc 2934.99 là axit nucleic HOẶC muối của chúng HOẶC hợp chất dị vòng khác chưa chi tiết ở 2934.10–2934.92."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

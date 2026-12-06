@@ -1,0 +1,54 @@
+{
+  "nhom": "7222",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "722211",
+      "fact": "loaiThanhQueGocKhuonHinhThepKhongGi7222",
+      "op": "=",
+      "value": "bars_and_rods_hot_rolled_hot_drawn_extruded_circular_cross_section",
+      "hoi": "Có phải thanh và que bằng thép không gỉ, chưa được gia công quá mức cán nóng, kéo nóng hoặc ép đùn qua khuôn, có mặt cắt ngang hình tròn (Steel, stainless; bars and rods, hot-rolled, hot-drawn or extruded, of circular cross-section - phân nhóm 7222.11) không?",
+      "nguon": "wco.722211",
+      "trich": "722211 Steel, stainless; bars and rods, hot-rolled, hot-drawn or extruded, of circular cross-section"
+    },
+    {
+      "hs6": "722219",
+      "fact": "loaiThanhQueGocKhuonHinhThepKhongGi7222",
+      "op": "=",
+      "value": "bars_and_rods_hot_rolled_hot_drawn_extruded_other_than_circular_cross_section",
+      "hoi": "Có phải thanh và que bằng thép không gỉ, chưa được gia công quá mức cán nóng, kéo nóng hoặc ép đùn qua khuôn, có mặt cắt ngang không phải hình tròn (Steel, stainless; bars and rods, hot-rolled, hot-drawn or extruded, other than of circular cross-section - phân nhóm 7222.19) không?",
+      "nguon": "wco.722219",
+      "trich": "722219 Steel, stainless; bars and rods, hot-rolled, hot-drawn or extruded, other than of circular cross-section"
+    },
+    {
+      "hs6": "722220",
+      "fact": "loaiThanhQueGocKhuonHinhThepKhongGi7222",
+      "op": "=",
+      "value": "bars_and_rods_cold_formed_or_cold_finished",
+      "hoi": "Có phải thanh và que bằng thép không gỉ, chưa được gia công quá mức tạo hình nguội hoặc hoàn thiện nguội (Steel, stainless; bars and rods, cold-formed or cold-finished - phân nhóm 7222.20) không?",
+      "nguon": "wco.722220",
+      "trich": "722220 Steel, stainless; bars and rods, cold-formed or cold-finished"
+    },
+    {
+      "hs6": "722230",
+      "fact": "loaiThanhQueGocKhuonHinhThepKhongGi7222",
+      "op": "=",
+      "value": "bars_and_rods_nec_in_7222",
+      "hoi": "Có phải thanh và que khác bằng thép không gỉ chưa được chi tiết ở nơi khác trong nhóm 72.22 (Steel, stainless; bars and rods, n.e.c. in heading no. 7222 - phân nhóm 7222.30) không?",
+      "nguon": "wco.722230",
+      "trich": "722230 Steel, stainless; bars and rods, n.e.c. in heading no. 7222"
+    },
+    {
+      "hs6": "722240",
+      "fact": "loaiThanhQueGocKhuonHinhThepKhongGi7222",
+      "op": "=",
+      "value": "angles_shapes_and_sections",
+      "hoi": "Có phải thép góc, khuôn và hình bằng thép không gỉ (Steel, stainless; angles, shapes and sections - phân nhóm 7222.40) không?",
+      "nguon": "wco.722240",
+      "trich": "722240 Steel, stainless; angles, shapes and sections"
+    }
+  ],
+  "khongTimThay": []
+}

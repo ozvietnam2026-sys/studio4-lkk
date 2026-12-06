@@ -1,0 +1,27 @@
+{
+  "nhom": "7224",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "722410",
+      "fact": "loaiSanPhamThepHopKimKhac7224",
+      "op": "=",
+      "value": "ingots_and_other_primary_forms",
+      "hoi": "Có phải thép hợp kim khác ở dạng thỏi đúc và dạng thô khác (Steel, alloy; ingots and other primary forms - phân nhóm 7224.10) không?",
+      "nguon": "wco.722410",
+      "trich": "722410 Steel, alloy; ingots and other primary forms"
+    },
+    {
+      "hs6": "722490",
+      "fact": "loaiSanPhamThepHopKimKhac7224",
+      "op": "=",
+      "value": "semi_finished_products",
+      "hoi": "Có phải bán thành phẩm bằng thép hợp kim khác (Steel, alloy; semi-finished products - phân nhóm 7224.90) không?",
+      "nguon": "wco.722490",
+      "trich": "722490 Steel, alloy; semi-finished products"
+    }
+  ],
+  "khongTimThay": []
+}

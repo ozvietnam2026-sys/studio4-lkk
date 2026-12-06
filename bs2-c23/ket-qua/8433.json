@@ -1,0 +1,285 @@
+{
+ "nhom": "8433",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Thiết bị nâng, điều khiển, vận chuyển phụ (như băng tải, tời kéo rơm rạ và chuỗi gầu) của máy thu hoạch, máy gặt đập liên hợp, máy đập, máy đóng bó hoặc máy lựa chọn khi được trình bày riêng biệt",
+   "sangNhom": "8428",
+   "nguon": "nhom8433.nhom",
+   "trich": "*** Những máy thuộc loại này nằm trong nhóm này (ví dụ: máy thu hoạch, máy gặt đập liên hợp, máy đập, máy thu hoạch và bó, máy ép bó, máy lựa chọn) thường kết hợp với thiết bị nâng, điều khiển, vận chuyển phụ (ví dụ: băng tải, tời kéo rơm rạ và chuỗi gầu); những thiết bị này\n\nđược phân loại cùng với máy, với điều kiện chúng được trình bày cùng nhau; khi được trình bày riêng biệt chúng thuộc nhóm 84.28.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Ý loại trừ sang 84.28 là đúng, nhưng trich chỉ chép từ \"những thiết bị này...\" giữa câu nên thiếu vế đầu quy định rõ những thiết bị nâng, điều khiển, vận chuyển phụ (băng tải, tời kéo rơm rạ, chuỗi gầu) đi kèm máy thu hoạch, máy gặt đập liên hợp, máy đập, máy ép bó, máy lựa chọn mà dieuKien đang viện dẫn. Cần mở rộng trich nguyên văn trọn câu trong nhom8433.nhom.",
+    "sua": {
+     "dieuKien": "Thiết bị nâng, điều khiển, vận chuyển phụ (như băng tải, tời kéo rơm rạ và chuỗi gầu) của máy thu hoạch, máy gặt đập liên hợp, máy đập, máy đóng bó hoặc máy lựa chọn khi được trình bày riêng biệt",
+     "sangNhom": "8428",
+     "nguon": "nhom8433.nhom",
+     "trich": "*** Những máy thuộc loại này nằm trong nhóm này (ví dụ: máy thu hoạch, máy gặt đập liên hợp, máy đập, máy thu hoạch và bó, máy ép bó, máy lựa chọn) thường kết hợp với thiết bị nâng, điều khiển, vận chuyển phụ (ví dụ: băng tải, tời kéo rơm rạ và chuỗi gầu); những thiết bị này\n\nđược phân loại cùng với máy, với điều kiện chúng được trình bày cùng nhau; khi được trình bày riêng biệt chúng thuộc nhóm 84.28."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý mở rộng trich nguyên văn trọn câu trong nhom8433.nhom để có đầy đủ chủ ngữ và đối tượng thiết bị nâng, điều khiển, vận chuyển phụ được viện dẫn trong dieuKien."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Hàng hóa có phải là máy cầm tay để cắt tỉa cỏ bãi, cắt cỏ (có động cơ đốt trong gắn trong khung kim loại nhẹ hoặc mô tơ điện đặt trên tay đẩy kim loại, với thiết bị cắt thường bao gồm một hoặc nhiều sợi nylon mỏng) không?",
+   "neuCo": "8467",
+   "neuKhong": "8433",
+   "nguon": "nhom8433.nhom",
+   "trich": "Tuy nhiên, nhóm này không bao gồm những máy cầm tay để cắt tỉa cỏ bãi, cắt cỏ, ví dụ, dọc những bức tường, dậu hoặc dưới bụi cây. Những máy này có một động cơ đốt trong có đủ các bộ phận trong một khung kim loại nhẹ, hoặc một mô tơ điện được đặt trên một tay đẩy kim loại, và một thiết bị cắt thường bao gồm một hoặc nhiều sợi nylon mỏng, được phân loại ở nhóm 84.67.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu luật nêu \"một thiết bị cắt thường bao gồm một hoặc nhiều sợi nylon mỏng\", nhưng hoi lược mất chữ \"thường\" biến sợi nylon mỏng thành điều kiện bắt buộc, dễ làm máy cắt cỏ cầm tay đeo vai lắp lưỡi dao kim loại bị đẩy sai về neuKhong = 8433 thay vì 8467. Cần giữ chữ \"thường\" trong hoi đúng nguyên văn câu luật.",
+    "sua": {
+     "hoi": "Hàng hóa có phải là máy cầm tay để cắt tỉa cỏ bãi, cắt cỏ (có động cơ đốt trong gắn trong khung kim loại nhẹ hoặc mô tơ điện đặt trên tay đẩy kim loại, với thiết bị cắt thường bao gồm một hoặc nhiều sợi nylon mỏng) không?",
+     "neuCo": "8467",
+     "neuKhong": "8433",
+     "nguon": "nhom8433.nhom",
+     "trich": "Tuy nhiên, nhóm này không bao gồm những máy cầm tay để cắt tỉa cỏ bãi, cắt cỏ, ví dụ, dọc những bức tường, dậu hoặc dưới bụi cây. Những máy này có một động cơ đốt trong có đủ các bộ phận trong một khung kim loại nhẹ, hoặc một mô tơ điện được đặt trên một tay đẩy kim loại, và một thiết bị cắt thường bao gồm một hoặc nhiều sợi nylon mỏng, được phân loại ở nhóm 84.67."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý giữ chữ \"thường\" trong trường hoi (\"với thiết bị cắt thường bao gồm một hoặc nhiều sợi nylon mỏng\") đúng nguyên văn câu luật trong nhom8433.nhom."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là lưỡi cắt và bộ phận lưỡi của máy xén cỏ không?",
+   "neuCo": "8208",
+   "neuKhong": "8433",
+   "nguon": "nhom8433.nhom",
+   "trich": "(a) Lưỡi cắt và bộ phận lưỡi của máy xén cỏ (nhóm 82.08).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm loại trừ (a) trong nhom8433.nhom; bổ sung câu hỏi phanBiet giữa bộ phận máy xén cỏ nhóm 8433 và lưỡi cắt nhóm 8208 đang thiếu trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là máy chặt cây, máy nhổ rễ, máy cắt rơm loại dùng trong trang trại, máy cắt rễ, máy xay ngũ cốc hoặc máy kiểm tra trứng không?",
+   "neuCo": "8436",
+   "neuKhong": "8433",
+   "nguon": "nhom8433.nhom",
+   "trich": "(c) Máy chặt cây hoặc máy nhổ rễ và máy cắt rơm loại dùng trong trang trại, máy cắt rễ, máy xay ngũ cốc và máy kiểm tra trứng (nhóm 84.36).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm loại trừ (c) trong nhom8433.nhom; bổ sung câu hỏi phanBiet giữa 8433 và các máy nông trại nhóm 8436 chưa có trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là máy làm sạch, phân loại, hoặc lựa chọn hạt giống, hạt hoặc đậu khô không?",
+   "neuCo": "8437",
+   "neuKhong": "8433",
+   "nguon": "nhom8433.nhom",
+   "trich": "Loại trừ máy làm sạch, phân loại, hoặc lựa chọn hạt giống, hạt hoặc đậu khô (nhóm 84.37).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn câu loại trừ sang nhóm 84.37 tại phần (B) của nhom8433.nhom; bổ sung câu hỏi phanBiet cốt yếu tách máy phân loại hạt giống/ngũ cốc/đậu khô (8437) với máy phân loại trứng/hoa quả/nông sản khác (8433)."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là máy tỉa hạt bông không?",
+   "neuCo": "8445",
+   "neuKhong": "8433",
+   "nguon": "nhom8433.nhom",
+   "trich": "(e) Máy tỉa hạt bông (nhóm 84.45).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm loại trừ (e) trong nhom8433.nhom; bổ sung câu hỏi phanBiet giữa máy hái bông (8433) và máy tỉa hạt bông (8445) chưa có trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là máy tước cọng lá thuốc lá hoặc thái lá không?",
+   "neuCo": "8478",
+   "neuKhong": "8433",
+   "nguon": "nhom8433.nhom",
+   "trich": "(f) Máy tước cọng lá thuốc lá hoặc thái lá) (nhóm 84.78).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm loại trừ (f) trong nhom8433.nhom; bổ sung câu hỏi phanBiet giữa 8433 và máy chế biến lá thuốc lá nhóm 8478 đang thiếu trong daCo.phanBiet."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "843311",
+   "fact": "laMayCatCoBaiCoCongVienHoacSanTheThaoChayBangDongCoVoiChiTietCatQuayTrenMatPhangNgang",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843311",
+   "trich": "843311 Mowers; lawn, parks or sports-grounds, powered, with the cutting device rotating in a horizontal plane",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843311, nêu đầy đủ cả ba điều kiện (dùng cho bãi cỏ/công viên/sân thể thao, chạy bằng động cơ, chi tiết cắt quay trên mặt phẳng ngang) của phân nhóm 8433.11."
+   }
+  },
+  {
+   "hs6": "843319",
+   "fact": "laMayCatCoBaiCoCongVienHoacSanTheThaoKhacTruLoaiChiTietCatQuayTrenMatPhangNgang",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843319",
+   "trich": "843319 Mowers; for lawns, parks or sports-grounds, other than with the cutting device rotating in a horizontal plane",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843319, phản ánh đúng phần bù của máy cắt cỏ bãi cỏ, công viên hoặc sân thể thao thuộc phân nhóm 8433.19."
+   }
+  },
+  {
+   "hs6": "843320",
+   "fact": "laMayCatCoKhacKeCaThanhCatLapVaoMayKeo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843320",
+   "trich": "843320 Mowers; n.e.c. in item no. 8433.1 (including cutter bars for tractor mounting)",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843320, đúng khuôn chuẩn và tách rõ máy cắt cỏ khác ngoài phân nhóm 1 gạch đầu (kể cả thanh cắt lắp vào máy kéo) thuộc 8433.20."
+   }
+  },
+  {
+   "hs6": "843330",
+   "fact": "laMayDonCoKhoKhac",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.84333000",
+   "trich": "84333000 - Máy dọn cỏ khô khác",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích tax.84333000 bảo toàn đúng chữ \"khác\" của phân nhóm 1 gạch 8433.30 (loại trừ máy cắt cỏ khô 8433.20 và máy đóng bó cỏ khô 8433.40), nhưng tên fact gắn hậu tố giả tạo TheoBieuThue. Cần bỏ hậu tố TheoBieuThue để tên fact chuẩn xác.",
+    "sua": {
+     "hs6": "843330",
+     "fact": "laMayDonCoKhoKhac",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "tax.84333000",
+     "trich": "84333000 - Máy dọn cỏ khô khác"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bỏ hậu tố giả tạo TheoBieuThue trong tên fact thành laMayDonCoKhoKhac, câu trích tax.84333000 giữ nguyên văn."
+   }
+  },
+  {
+   "hs6": "843340",
+   "fact": "laMayDongBoBanhRomHoacCoKhoKeCaMayThuLuomBo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843340",
+   "trich": "843340 Balers; straw or fodder balers, including pick-up balers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843340, phản ánh chính xác máy đóng bó/bánh rơm hoặc cỏ khô kể cả máy thu lượm và bó (pick-up balers) thuộc phân nhóm 8433.40."
+   }
+  },
+  {
+   "hs6": "843351",
+   "fact": "laMayGatDapLienHop",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843351",
+   "trich": "843351 Combine harvester-threshers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843351, đúng khuôn chuẩn và tách chính xác máy gặt đập liên hợp thuộc phân nhóm 8433.51."
+   }
+  },
+  {
+   "hs6": "843352",
+   "fact": "laMayDapKhacTruMayGatDapLienHop",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843352",
+   "trich": "843352 Threshing machinery; other than combine harvester-threshers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843352, tách chính xác máy đập khác (ngoài máy gặt đập liên hợp) thuộc phân nhóm 8433.52."
+   }
+  },
+  {
+   "hs6": "843353",
+   "fact": "laMayThuHoachSanPhamCuHoacRe",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843353",
+   "trich": "843353 Harvesting machinery; for roots or tubers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843353, đúng khuôn chuẩn và xác định rõ máy thu hoạch sản phẩm củ hoặc rễ thuộc phân nhóm 8433.53."
+   }
+  },
+  {
+   "hs6": "843359",
+   "fact": "laMayThuHoachKhacChuaChiTietONoiKhacTrongNhom8433",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843359",
+   "trich": "843359 Harvesting machinery; n.e.c. in heading no. 8433",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843359, xác định đúng phần bù máy thu hoạch khác chưa được chi tiết ở các phân nhóm trước thuộc 8433.59."
+   }
+  },
+  {
+   "hs6": "843360",
+   "fact": "laMayLamSachPhanLoaiHoacLuaChonTrungHoaQuaHoacNongSanKhac",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843360",
+   "trich": "843360 Machines; for cleaning, sorting or grading eggs, fruit or other agricultural produce",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843360, đúng khuôn chuẩn và tách rõ máy làm sạch, phân loại hoặc lựa chọn trứng, hoa quả hoặc nông sản khác thuộc phân nhóm 8433.60."
+   }
+  },
+  {
+   "hs6": "843390",
+   "fact": "laBoPhanCuaMayThuHoachMayDapMayDongBoRomCoKhoHoacMayCatCo",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843390",
+   "trich": "843390 Harvesting machinery; parts, including parts of threshing machinery, straw or fodder balers and grass or hay mowers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843390, đúng khuôn chuẩn và khớp nội dung câu nguồn về bộ phận thuộc phân nhóm 8433.90."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

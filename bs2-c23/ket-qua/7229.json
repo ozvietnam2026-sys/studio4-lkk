@@ -1,0 +1,27 @@
+{
+  "nhom": "7229",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "722920",
+      "fact": "loaiDayThepHopKimKhac7229",
+      "op": "=",
+      "value": "of_silico_manganese_steel",
+      "hoi": "Có phải dây bằng thép hợp kim khác là thép silic-mangan (Steel, alloy; wire, of silico-manganese steel - phân nhóm 7229.20) không?",
+      "nguon": "wco.722920",
+      "trich": "722920 Steel, alloy; wire, of silico-manganese steel"
+    },
+    {
+      "hs6": "722990",
+      "fact": "loaiDayThepHopKimKhac7229",
+      "op": "=",
+      "value": "of_materials_other_than_silico_manganese_steel",
+      "hoi": "Có phải dây bằng thép hợp kim khác không phải thép silic-mangan (Steel, alloy; wire, of materials other than silico-manganese steel - phân nhóm 7229.90) không?",
+      "nguon": "wco.722990",
+      "trich": "722990 Steel, alloy; wire, of materials other than silico-manganese steel"
+    }
+  ],
+  "khongTimThay": []
+}

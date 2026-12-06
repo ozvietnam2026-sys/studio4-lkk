@@ -1,0 +1,402 @@
+{
+  "nhom": "2918",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291811",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitLacticMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291811",
+      "trich": "291811 Acids; carboxylic acids, (with alcohol function but without other oxygen function), lactic acid, its salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo Chú giải 1(a) Chương 29, axit lactic, muối lactat (trừ thủy ngân lactat thuộc 28.52 ở daCo) và este lactat là các hợp chất hóa học riêng biệt nên tên fact phải dùng liên từ Hoac thay vì Va.",
+        "sua": {
+          "hs6": "291811",
+          "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitLacticHoacMuoiHoacEsteCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291811",
+          "trich": "291811 Acids; carboxylic acids, (with alcohol function but without other oxygen function), lactic acid, its salts and esters"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291811 và đổi liên từ sang Hoac giữa axit lactic, muối và este của nó theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291812",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitTartaric",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291812",
+      "trich": "291812 Acids; carboxylic acids, (with alcohol function but without other oxygen function), tartaric acid",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí axit tartaric (HOOCCH(OH)CH(OH)COOH) tách chính xác phân nhóm 2918.12 theo nguyên văn wco.291812."
+      }
+    },
+    {
+      "hs6": "291813",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacMuoiVaEsteCuaAxitTartaric",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291813",
+      "trich": "291813 Acids; carboxylic acids, (with alcohol function but without other oxygen function); salts and esters of tartaric acid",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Muối của axit tartaric (như kem tartar tinh chế, muối Seignette) và este của axit tartaric (như etyl/butyl tartrat) là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29; cần đổi Va sang Hoac trong tên fact.",
+        "sua": {
+          "hs6": "291813",
+          "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacMuoiHoacEsteCuaAxitTartaric",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291813",
+          "trich": "291813 Acids; carboxylic acids, (with alcohol function but without other oxygen function); salts and esters of tartaric acid"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291813 và đổi liên từ sang Hoac giữa muối và este của axit tartaric theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291814",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitCitric",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291814",
+      "trich": "291814 Acids; carboxylic acids, (with alcohol function but without other oxygen function), citric acid",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí axit citric tách chính xác phân nhóm 2918.14 theo nguyên văn wco.291814."
+      }
+    },
+    {
+      "hs6": "291815",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacMuoiVaEsteCuaAxitCitric",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291815",
+      "trich": "291815 Acids; carboxylic acids, (with alcohol function but without other oxygen function), salts and esters of citric acid",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Muối của axit citric (như canxi citrat tinh chế 29181510, natri citrat) và este của axit citric (như trietyl/tributyl citrat) là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29; cần đổi Va sang Hoac trong tên fact.",
+        "sua": {
+          "hs6": "291815",
+          "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacMuoiHoacEsteCuaAxitCitric",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291815",
+          "trich": "291815 Acids; carboxylic acids, (with alcohol function but without other oxygen function), salts and esters of citric acid"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291815 và đổi liên từ sang Hoac giữa muối và este của axit citric theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291816",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitGluconicMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291816",
+      "trich": "291816 Acids; carboxylic acids, (with alcohol function but without other oxygen function), gluconic acid, its salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Axit gluconic, các muối gluconat (như canxi/natri gluconat) và este của axit gluconic là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29; cần đổi Va sang Hoac trong tên fact.",
+        "sua": {
+          "hs6": "291816",
+          "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxitGluconicHoacMuoiHoacEsteCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291816",
+          "trich": "291816 Acids; carboxylic acids, (with alcohol function but without other oxygen function), gluconic acid, its salts and esters"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291816 và đổi liên từ sang Hoac giữa axit gluconic, muối và este của nó theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291817",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacAxit22Diphenyl2HydroxyaceticAxitBenzilic",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291817",
+      "trich": "291817 Acids; carboxylic acids, (with alcohol function but without other oxygen function), 2,2-Diphenyl-2-hydroxyacetic acid (benzilic acid)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hợp chất riêng biệt axit 2,2-diphenyl-2-hydroxyacetic (axit benzilic, không bao gồm muối và este do có phân nhóm Loại khác 2918.19 theo Chú giải phân nhóm 1 Chương 29) tách đúng 2918.17 theo wco.291817."
+      }
+    },
+    {
+      "hs6": "291818",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacChlorobenzilate",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291818",
+      "trich": "291818 Acids; carboxylic acids, (with alcohol function but without other oxygen function), chlorobenzilate (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hợp chất riêng biệt chlorobenzilate (ISO) tách chính xác phân nhóm 2918.18 theo nguyên văn wco.291818."
+      }
+    },
+    {
+      "hs6": "291819",
+      "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacNgoaiAxitLacticTartaricCitricGluconicVaMuoiVaEsteCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291819",
+      "trich": "291819 Acids; carboxylic acids, (with alcohol function but without other oxygen function), other than lactic, tartaric, citric, and gluconic acids and their salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Câu wco.291819 trong gói là câu mô tả cũ chưa cập nhật việc tách 2918.17 (axit benzilic) và 2918.18 (chlorobenzilate), khiến tên fact cũ trùng trực tiếp với 2918.17 và 2918.18, đồng thời thiếu muối, este, anhydrit, halogenua, peroxit, peroxyaxit và dẫn xuất halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa của nhánh 2918.1; cần đổi sang trích tax.29181900 và loại trừ đủ 2918.11-2918.18.",
+        "sua": {
+          "hs6": "291819",
+          "fact": "laAxitCarboxylicCoChucRuouKhongCoChucOxyKhacHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291811Den291818",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "tax.29181900",
+          "trich": "29181900 - - Loại khác"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn tax.29181900 và loại trừ đầy đủ các phân nhóm anh em từ 2918.11 đến 2918.18 (kể cả axit benzilic 2918.17 và chlorobenzilate 2918.18)."
+      }
+    },
+    {
+      "hs6": "291821",
+      "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacAxitSalicylicVaMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291821",
+      "trich": "291821 Acids; carboxylic acids, (with phenol function but without other oxygen function), salicylic acid and its salts",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Axit salicylic và các muối của nó (như natri salicylat, bismut salicylat) là những hợp chất riêng biệt theo Chú giải 1(a) Chương 29 nên tên fact phải dùng liên từ Hoac thay vì Va.",
+        "sua": {
+          "hs6": "291821",
+          "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacAxitSalicylicHoacMuoiCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291821",
+          "trich": "291821 Acids; carboxylic acids, (with phenol function but without other oxygen function), salicylic acid and its salts"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291821 và đổi liên từ sang Hoac giữa axit salicylic và muối của nó theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291822",
+      "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacAxitOAxetylsalicylicMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291822",
+      "trich": "291822 Acids; carboxylic acids, (with phenol function but without other oxygen function), o-acetylsalicylic acid, its salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Axit o-axetylsalicylic (aspirin), muối và este của nó là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29 nên tên fact phải dùng Hoac thay vì Va.",
+        "sua": {
+          "hs6": "291822",
+          "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacAxitOAxetylsalicylicHoacMuoiHoacEsteCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291822",
+          "trich": "291822 Acids; carboxylic acids, (with phenol function but without other oxygen function), o-acetylsalicylic acid, its salts and esters"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291822 và đổi liên từ sang Hoac giữa axit o-axetylsalicylic, muối và este của nó theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291823",
+      "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacEsteKhacCuaAxitSalicylicVaMuoiCuaChungChuaChiTietONoiKhacTrongPhanNhom29182",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291823",
+      "trich": "291823 Acids; carboxylic acids, (with phenol function but without other oxygen function), other esters of salicylic acid and its salts n.e.c. in item no. 2918.2",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Phân nhóm 2918.23 gồm các este khác của axit salicylic (như metyl salicylat, phenyl salicylat/salol, benzyl salicylat ngoài nhóm 2918.22) hoặc muối của các este đó; tên fact dùng Va thay vì Hoac và chưa nêu rõ loại trừ 2918.22.",
+        "sua": {
+          "hs6": "291823",
+          "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacEsteCuaAxitSalicylicHoacMuoiCuaChungKhongThuoc291822",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291823",
+          "trich": "291823 Acids; carboxylic acids, (with phenol function but without other oxygen function), other esters of salicylic acid and its salts n.e.c. in item no. 2918.2"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291823, dùng liên từ Hoac và loại trừ tường minh phân nhóm 2918.22."
+      }
+    },
+    {
+      "hs6": "291829",
+      "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacAnhydritHalogenuaPeroxitPeroxyaxitVaDanXuatCuaChungChuaChiTietONoiKhacTrongPhanNhom29182",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291829",
+      "trich": "291829 Acids; carboxylic acids, (with phenol function but without other oxygen function), their anhydrides, halides, peroxides, peroxyacids and their derivatives, n.e.c. in item no. 2918.2",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact cũ dùng Va thay vì Hoac, bỏ sót muối và este của các axit-phenol khác (như metyl/propyl p-hydroxybenzoat paraben, bismut gallat, propyl gallat nêu tại nhom2918.nhom mục (B) và dòng 29182910), đồng thời cần giới hạn dẫn xuất ở halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa.",
+        "sua": {
+          "hs6": "291829",
+          "fact": "laAxitCarboxylicCoChucPhenolKhongCoChucOxyKhacHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291821Den291823",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291829",
+          "trich": "291829 Acids; carboxylic acids, (with phenol function but without other oxygen function), their anhydrides, halides, peroxides, peroxyacids and their derivatives, n.e.c. in item no. 2918.2"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291829, bổ sung muối, este của các axit-phenol khác và giới hạn đúng phạm vi dẫn xuất thuộc 2918.29."
+      }
+    },
+    {
+      "hs6": "291830",
+      "fact": "laAxitCarboxylicCoChucAldehytHoacChucXetonKhongCoChucOxyKhacAnhydritHalogenuaPeroxitPeroxyaxitVaDanXuatCuaChung",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291830",
+      "trich": "291830 Acids; carboxylic acids, (with aldehyde or ketone function but without other oxygen function), their anhydrides, halides, peroxides, peroxyacids and their derivatives",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Theo nhom2918.nhom mục (C), mặt hàng quan trọng nhất của 2918.30 là este etyl axetoaxetat và dẫn xuất natri của nó; tên fact cũ dùng Va thay vì Hoac, bỏ sót MuoiEste và chưa giới hạn dẫn xuất ở halogen hóa, sulphonat hóa, nitrat hóa hoặc nitroso hóa.",
+        "sua": {
+          "hs6": "291830",
+          "fact": "laAxitCarboxylicCoChucAldehytHoacChucXetonKhongCoChucOxyKhacHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaCuaChung",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291830",
+          "trich": "291830 Acids; carboxylic acids, (with aldehyde or ketone function but without other oxygen function), their anhydrides, halides, peroxides, peroxyacids and their derivatives"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291830, bổ sung muối, este (như etyl axetoaxetat theo nhom2918.nhom mục (C)) và giới hạn đúng phạm vi dẫn xuất."
+      }
+    },
+    {
+      "hs6": "291891",
+      "fact": "laAxitCarboxylicCoThemChucOxyKhongPhaiRuouPhenolAldehytXeton245TMuoiVaEsteCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291891",
+      "trich": "291891 Acids; carboxylic acids, with additional oxygen function (not alcohol, phenol, aldehyde or ketone) and their anhydrides, halides, peroxides and peroxyacids; 2,4,5-T (ISO) (2,4,5-trichlorophenoxyacetic acid), its salts and esters",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "2,4,5-T (ISO) (axit 2,4,5-triclorophenoxyaxetic), muối và este của nó là các hợp chất riêng biệt theo Chú giải 1(a) Chương 29 nên tên fact phải dùng Hoac thay vì Va.",
+        "sua": {
+          "hs6": "291891",
+          "fact": "la245TIsoAxit245TriclorophenoxyaxeticHoacMuoiHoacEsteCuaNo",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291891",
+          "trich": "291891 Acids; carboxylic acids, with additional oxygen function (not alcohol, phenol, aldehyde or ketone) and their anhydrides, halides, peroxides and peroxyacids; 2,4,5-T (ISO) (2,4,5-trichlorophenoxyacetic acid), its salts and esters"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291891 và đổi liên từ sang Hoac giữa 2,4,5-T (ISO), muối và este của nó theo Chú giải 1(a) Chương 29."
+      }
+    },
+    {
+      "hs6": "291899",
+      "fact": "laAxitCarboxylicCoThemChucOxyKhongPhaiRuouPhenolAldehytXetonAnhydritHalogenuaPeroxitPeroxyaxitVaDanXuatNgoai245T",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291899",
+      "trich": "291899 Acids; carboxylic acids, with additional oxygen function (not alcohol, phenol, aldehyde or ketone) and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives; other than 2,4,5-T (ISO)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "SUA",
+        "lyDo": "Tên fact cũ mắc 4 lỗi: dùng Va thay vì Hoac; bỏ sót muối và este (như muối/este của 2,4-D, axit anisic); chỉ loại trừ 2,4,5-T mà quên loại trừ muối và este của 2,4,5-T thuộc 2918.91; và viết 'KhongPhaiRuouPhenolAldehytXeton' làm rơi các axit có đồng thời từ hai chức oxy khác loại trở lên (như axit vanillic vừa có chức phenol vừa có chức ete, vốn không thuộc 2918.1-2918.3 nên vào 2918.99).",
+        "sua": {
+          "hs6": "291899",
+          "fact": "laAxitCarboxylicCoThemChucOxyHoacMuoiEsteAnhydritHalogenuaPeroxitPeroxyaxitHoacDanXuatHalogenHoaSulphonatHoaNitratHoaNitrosoHoaKhongThuoc291811Den291891",
+          "op": "=",
+          "value": true,
+          "donVi": null,
+          "nguon": "wco.291899",
+          "trich": "291899 Acids; carboxylic acids, with additional oxygen function (not alcohol, phenol, aldehyde or ketone) and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives; other than 2,4,5-T (ISO)"
+        }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý: phần sua trích nguyên văn wco.291899, bổ sung muối, este và loại trừ đầy đủ toàn bộ các phân nhóm từ 2918.11 đến 2918.91."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

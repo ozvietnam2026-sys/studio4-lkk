@@ -1,0 +1,150 @@
+{
+  "nhom": "2912",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "291211",
+      "fact": "laAldehytMachHoKhongCoChucOxyKhacMetanalFormaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291211",
+      "trich": "291211 Aldehydes; acyclic, without other oxygen function, methanal (formaldehyde)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí aldehyt mạch hở không có chức oxy khác là metanal (formaldehyt, kể cả dung dịch nước formalin có metanol làm chất ổn định theo Chú giải 1(d),(f) Chương 29) tách đúng phân nhóm 2912.11 theo nguyên văn wco.291211."
+      }
+    },
+    {
+      "hs6": "291212",
+      "fact": "laAldehytMachHoKhongCoChucOxyKhacEtanalAxetaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291212",
+      "trich": "291212 Aldehydes; acyclic, without other oxygen function, ethanal (acetaldehyde)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí aldehyt mạch hở không có chức oxy khác là etanal (axetaldehyt, CH3CHO) tách chính xác phân nhóm 2912.12 theo nguyên văn wco.291212."
+      }
+    },
+    {
+      "hs6": "291219",
+      "fact": "laAldehytMachHoKhongCoChucOxyKhacKhongPhaiMetanalHoacEtanal",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291219",
+      "trich": "291219 Aldehydes; acyclic, without other oxygen function, n.e.c. in item no. 2912.1",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù aldehyt mạch hở không có chức oxy khác ngoài metanal và etanal (như butanal, heptanal, octanal, propenal/acrolein, crotonaldehyt, citral) khớp chính xác các phân nhóm anh em còn lại của nhánh 2912.1 trong HS 2022 theo wco.291219."
+      }
+    },
+    {
+      "hs6": "291221",
+      "fact": "laAldehytMachVongKhongCoChucOxyKhacBenzaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291221",
+      "trich": "291221 Aldehydes; cyclic, without other oxygen function, benzaldehyde",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí aldehyt mạch vòng không có chức oxy khác là benzaldehyt (C6H5CHO) tách đúng phân nhóm 2912.21 theo nguyên văn wco.291221."
+      }
+    },
+    {
+      "hs6": "291229",
+      "fact": "laAldehytMachVongKhongCoChucOxyKhacKhongPhaiBenzaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291229",
+      "trich": "291229 Aldehydes; cyclic, without other oxygen function, other than benzaldehyde",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù aldehyt mạch vòng (cyclanic, cyclenic, cycloterpenic hoặc thơm) không có chức oxy khác ngoài benzaldehyt (như cinnamaldehyt, phenylaxetaldehyt, perillaldehyt) khớp chính xác phân nhóm 2912.29 theo nguyên văn wco.291229."
+      }
+    },
+    {
+      "hs6": "291241",
+      "fact": "laVanillin4Hydroxy3Methoxybenzaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291241",
+      "trich": "291241 Aldehydes; aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function, vanillin (4-hydroxy-3-methoxybenzaldehyde)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hợp chất xác định riêng biệt vanillin (4-hydroxy-3-methoxybenzaldehyt) tách chính xác phân nhóm 2912.41 theo nguyên văn wco.291241."
+      }
+    },
+    {
+      "hs6": "291242",
+      "fact": "laEthylvanillin3Ethoxy4Hydroxybenzaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291242",
+      "trich": "291242 Aldehydes; aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function, ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí hợp chất xác định riêng biệt ethylvanillin (3-ethoxy-4-hydroxybenzaldehyt) tách chính xác phân nhóm 2912.42 theo nguyên văn wco.291242."
+      }
+    },
+    {
+      "hs6": "291249",
+      "fact": "laAldehytRuouHoacAldehytEteHoacAldehytPhenolHoacAldehytCoChucOxyKhacKhongPhaiVanillinHoacEthylvanillin",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291249",
+      "trich": "291249 Aldehyde-alcohols, aldehyde-ethers, aldehyde-phenols and aldehydes with other oxygen function; other than vanillin (4-hydroxy-3-methoxybenzaldehyde) and ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde)",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí phần bù aldehyt-rượu, aldehyt-ete, aldehyt-phenol hoặc aldehyt có chức oxy khác (theo Chú giải 4 Chương 29) ngoài vanillin và ethylvanillin tách chính xác phân nhóm 2912.49 theo nguyên văn wco.291249."
+      }
+    },
+    {
+      "hs6": "291250",
+      "fact": "laPolymeMachVongCuaAldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291250",
+      "trich": "291250 Aldehydes; cyclic polymers of aldehydes",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí polyme mạch vòng của aldehyt (như trioxan, paraldehyt, metaldehyt dạng bột/tinh thể thuộc nhóm 29.12 theo Chú giải 7 Chương 29) tách đúng phân nhóm 2912.50 theo nguyên văn wco.291250."
+      }
+    },
+    {
+      "hs6": "291260",
+      "fact": "laParaformaldehyt",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.291260",
+      "trich": "291260 Paraformaldehyde",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Tiêu chí paraformaldehyt (HO(CH2O)nH, ngoại lệ của hợp chất xác định riêng biệt được nêu trực tiếp tại tên nhóm 29.12) tách đúng phân nhóm 2912.60 theo nguyên văn wco.291260."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

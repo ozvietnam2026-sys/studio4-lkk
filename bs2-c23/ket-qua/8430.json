@@ -1,0 +1,332 @@
+{
+ "nhom": "8430",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [
+  {
+   "dieuKien": "Các loại máy xúc... được lắp trên các toa tàu hoặc toa chở hàng thích hợp để nối vào một đoàn tàu trên tuyến đường sắt có khoảng ray bất kỳ, hoặc phương tiện tự hành dùng để bảo dưỡng hoặc dùng trong các dịch vụ ngành đường sắt",
+   "sangNhom": "8604",
+   "nguon": "nhom8430.nhom",
+   "trich": "Các loại máy xúc..., được phân loại trong nhóm 86.04 nếu chúng được lắp trên các toa tàu hoặc toa chở hàng, loại thích hợp để nối vào một đoàn tàu trên một tuyến đường sắt có khoảng ray bất kỳ. Các máy đập và sàng đá thường được lắp trên các xe kiểu này. Mặt khác, các máy xúc..., lắp trên khung, bệ hoặc xe kéo mà không thỏa mãn đặc điểm của một phương tiện di chuyển trên đường sắt vẫn được phân loại ở nhóm này. Những phương tiện tự hành dừng để bảo dưỡng hoặc dùng trong các dịch vụ ngành đường sắt thuộc nhóm 86.04.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Ý loại trừ sang 86.04 là đúng, nhưng dieuKien nêu cả hai vế (máy xúc lắp trên toa tàu/toa chở hàng đường sắt VÀ phương tiện tự hành dùng để bảo dưỡng hoặc dùng trong dịch vụ ngành đường sắt), trong khi trich chỉ mới chép câu đầu mà bỏ sót câu cuối đoạn về phương tiện tự hành bảo dưỡng/dịch vụ đường sắt. Cần mở rộng trich nguyên văn trọn đoạn trong nhom8430.nhom.",
+    "sua": {
+     "dieuKien": "Các loại máy xúc... được lắp trên các toa tàu hoặc toa chở hàng thích hợp để nối vào một đoàn tàu trên tuyến đường sắt có khoảng ray bất kỳ, hoặc phương tiện tự hành dùng để bảo dưỡng hoặc dùng trong các dịch vụ ngành đường sắt",
+     "sangNhom": "8604",
+     "nguon": "nhom8430.nhom",
+     "trich": "Các loại máy xúc..., được phân loại trong nhóm 86.04 nếu chúng được lắp trên các toa tàu hoặc toa chở hàng, loại thích hợp để nối vào một đoàn tàu trên một tuyến đường sắt có khoảng ray bất kỳ. Các máy đập và sàng đá thường được lắp trên các xe kiểu này. Mặt khác, các máy xúc..., lắp trên khung, bệ hoặc xe kéo mà không thỏa mãn đặc điểm của một phương tiện di chuyển trên đường sắt vẫn được phân loại ở nhóm này. Những phương tiện tự hành dừng để bảo dưỡng hoặc dùng trong các dịch vụ ngành đường sắt thuộc nhóm 86.04."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý mở rộng trich nguyên văn trọn đoạn trong nhom8430.nhom để bao quát cả hai vế trong dieuKien (máy xúc lắp trên toa đường sắt và phương tiện tự hành bảo dưỡng/dịch vụ đường sắt)."
+   }
+  },
+  {
+   "dieuKien": "Máy kéo với các thiết bị hoạt động của nó (khi công cụ làm việc của nhóm 84.30 được gắn trên máy kéo loại cơ bản)",
+   "sangNhom": "8701",
+   "nguon": "nhom8430.nhom",
+   "trich": "(1) Các máy lắp trên máy kéo loại cơ bản.\n\nMột số bộ phận làm việc (như lưỡi ủi, gầu xúc) của các máy thuộc nhóm này có thể được gắn trên máy kéo, được thiết kế chủ yếu để kéo hoặc đẩy các xe cộ, các phương tiện, hoặc hàng hóa, nhưng được thiết kế giống như máy kéo dùng trong nông nghiệp, được gắn với các thiết bị đơn giản để vận hành các công cụ làm việc. Các công cụ làm việc như vậy là các thiết bị phụ trợ cho những công việc không thường xuyên. Nhìn chung, chúng tương đối nhẹ và có thể được gắn hoặc thay đổi ở chỗ hoạt động bởi chính người sử dụng. Trong trường hợp như vậy, các công cụ làm việc vẫn thuộc nhóm này với điều kiện chúng tạo thành máy của nhóm này, hoặc thuộc nhóm 84.31 nếu chúng là bộ phận của các máy đó, ngay cả khi hiện diện cùng với máy kéo (có hoặc không được gắn trên đó), trong khi máy kéo với các thiết bị hoạt động của nó được phân loại riêng vào nhóm 87.01.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích hiện tại bị cắt cụt thành mệnh đề phụ (\"trong khi máy kéo...\"), thiếu hoàn toàn tiền đề trong ngoặc của dieuKien về trường hợp công cụ làm việc gắn trên máy kéo loại cơ bản (để phân biệt với cơ cấu đẩy thiết kế đặc biệt thành khối cơ khí đồng nhất vẫn thuộc 84.30). Cần mở rộng trich nguyên văn cả mục (1) trong nhom8430.nhom.",
+    "sua": {
+     "dieuKien": "Máy kéo với các thiết bị hoạt động của nó (khi công cụ làm việc của nhóm 84.30 được gắn trên máy kéo loại cơ bản)",
+     "sangNhom": "8701",
+     "nguon": "nhom8430.nhom",
+     "trich": "(1) Các máy lắp trên máy kéo loại cơ bản.\n\nMột số bộ phận làm việc (như lưỡi ủi, gầu xúc) của các máy thuộc nhóm này có thể được gắn trên máy kéo, được thiết kế chủ yếu để kéo hoặc đẩy các xe cộ, các phương tiện, hoặc hàng hóa, nhưng được thiết kế giống như máy kéo dùng trong nông nghiệp, được gắn với các thiết bị đơn giản để vận hành các công cụ làm việc. Các công cụ làm việc như vậy là các thiết bị phụ trợ cho những công việc không thường xuyên. Nhìn chung, chúng tương đối nhẹ và có thể được gắn hoặc thay đổi ở chỗ hoạt động bởi chính người sử dụng. Trong trường hợp như vậy, các công cụ làm việc vẫn thuộc nhóm này với điều kiện chúng tạo thành máy của nhóm này, hoặc thuộc nhóm 84.31 nếu chúng là bộ phận của các máy đó, ngay cả khi hiện diện cùng với máy kéo (có hoặc không được gắn trên đó), trong khi máy kéo với các thiết bị hoạt động của nó được phân loại riêng vào nhóm 87.01."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý mở rộng trich nguyên văn trọn mục (1) trong nhom8430.nhom để có đầy đủ tiền đề pháp lý về công cụ làm việc gắn trên máy kéo loại cơ bản."
+   }
+  },
+  {
+   "dieuKien": "Các máy (như máy đóng cọc và nhổ cọc, máy khoan dầu...) lắp ráp trên một khung của xe ô tô tải có ít nhất động cơ đẩy, hộp số và bộ điều khiển tốc độ, bộ phận chỉnh hướng và phanh tạo thành phương tiện chuyên dùng (trừ trường hợp một hoặc nhiều thành phần đẩy/điều khiển nêu trên đặt trong buồng lái của máy gắn trên khung có bánh xe, hoặc khung gầm và máy thi công được thiết kế đặc biệt tạo thành một khối cơ khí thống nhất mà khung gầm không thể dùng cho mục đích khác)",
+   "sangNhom": "8705",
+   "nguon": "nhom8430.nhom",
+   "trich": "Một số loại máy thuộc nhóm này (ví dụ: máy đóng cọc và nhổ cọc, máy khoan dầu...) thường được lắp ráp trên một khung của xe ô tô tải, có ít nhất các bộ phận cơ khí sau: động cơ đẩy, hộp số và các bộ điều khiển tốc độ, các bộ phận chỉnh hướng và phanh. Các lắp ráp như vậy có thể được xếp trong nhóm 87.05 như những phương tiện chuyên dùng.\n\nMặt khác, nhóm này bao gồm các loại máy tự hành, trong đó một hoặc nhiều thành phần đẩy hoặc điều khiển ở trên được đặt trong buồng lái của máy gắn trên khung có bánh xe, toàn bộ máy có thể được hoặc không được điều khiển để di chuyển trên đường bằng chính động cơ của chính nó.\n\nNhóm này cũng bao gồm các máy có bánh di chuyển tự hành mà trong đó các khung gầm và các máy thi công được thiết kế đặc biệt phù hợp với nhau để tạo nên một khối cơ khí thống nhất. Trong trường hợp này, máy không chỉ đơn giản được gắn trên một khung gầm di chuyển giống như các máy đã được diễn tả ở đoạn đầu tiên, mà được gắn hoàn toàn với một khung gầm mà không thể sử dụng cho các mục đích khác và có thể kết hợp các đặc trưng phương tiện thiết yếu nêu ở đoạn trên.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu đầu của mục (2) chỉ nêu \"có thể được xếp trong nhóm 87.05\", còn hai đoạn ngay sau quy định rõ nếu một hoặc nhiều thành phần đẩy/điều khiển đặt trong buồng lái của máy làm việc hoặc khung gầm và máy thi công thiết kế đặc biệt thành khối cơ khí thống nhất không thể dùng cho mục đích khác thì VẪN thuộc 84.30. Cần bổ sung ngoại lệ này vào dieuKien và mở rộng trich nguyên văn đủ 3 đoạn mục (2) để không đẩy nhầm máy khoan/đóng cọc tự hành nguyên khối sang 87.05.",
+    "sua": {
+     "dieuKien": "Các máy (như máy đóng cọc và nhổ cọc, máy khoan dầu...) lắp ráp trên một khung của xe ô tô tải có ít nhất động cơ đẩy, hộp số và bộ điều khiển tốc độ, bộ phận chỉnh hướng và phanh tạo thành phương tiện chuyên dùng (trừ trường hợp một hoặc nhiều thành phần đẩy/điều khiển nêu trên đặt trong buồng lái của máy gắn trên khung có bánh xe, hoặc khung gầm và máy thi công được thiết kế đặc biệt tạo thành một khối cơ khí thống nhất mà khung gầm không thể dùng cho mục đích khác)",
+     "sangNhom": "8705",
+     "nguon": "nhom8430.nhom",
+     "trich": "Một số loại máy thuộc nhóm này (ví dụ: máy đóng cọc và nhổ cọc, máy khoan dầu...) thường được lắp ráp trên một khung của xe ô tô tải, có ít nhất các bộ phận cơ khí sau: động cơ đẩy, hộp số và các bộ điều khiển tốc độ, các bộ phận chỉnh hướng và phanh. Các lắp ráp như vậy có thể được xếp trong nhóm 87.05 như những phương tiện chuyên dùng.\n\nMặt khác, nhóm này bao gồm các loại máy tự hành, trong đó một hoặc nhiều thành phần đẩy hoặc điều khiển ở trên được đặt trong buồng lái của máy gắn trên khung có bánh xe, toàn bộ máy có thể được hoặc không được điều khiển để di chuyển trên đường bằng chính động cơ của chính nó.\n\nNhóm này cũng bao gồm các máy có bánh di chuyển tự hành mà trong đó các khung gầm và các máy thi công được thiết kế đặc biệt phù hợp với nhau để tạo nên một khối cơ khí thống nhất. Trong trường hợp này, máy không chỉ đơn giản được gắn trên một khung gầm di chuyển giống như các máy đã được diễn tả ở đoạn đầu tiên, mà được gắn hoàn toàn với một khung gầm mà không thể sử dụng cho các mục đích khác và có thể kết hợp các đặc trưng phương tiện thiết yếu nêu ở đoạn trên."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bổ sung điều kiện ngoại trừ trong dieuKien và trích nguyên văn đủ 3 đoạn của mục (2) trong nhom8430.nhom để phản ánh chính xác ranh giới pháp lý giữa 87.05 và 84.30."
+   }
+  },
+  {
+   "dieuKien": "Các dàn khoan nổi hoặc ngầm tìm kiếm hoặc khai thác dầu hoặc khí tự nhiên ngoài biển",
+   "sangNhom": "8905",
+   "nguon": "nhom8430.nhom",
+   "trich": "Dàn khoan cố định được sử dụng để tìm kiếm hoặc khai thác dầu hoặc khí tự nhiên ngoài biển cũng được phân loại ở đây. Các dàn nổi hoặc ngầm được phân loại ở nhóm 89.05.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn nhom8430.nhom, không trùng daCo.loaiTru và phản ánh chính xác ranh giới loại trừ dàn khoan nổi hoặc ngầm ngoài biển sang nhóm 89.05."
+   }
+  },
+  {
+   "dieuKien": "Các máy móc, thiết bị hút bùn nổi trên mặt nước",
+   "sangNhom": "8905",
+   "nguon": "nhom8430.nhom",
+   "trich": "Các máy móc, thiết bị hút bùn nổi trên mặt nước bị loại trừ (thuộc nhóm 89.05).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm (V)(B) trong nhom8430.nhom, bổ sung đúng điều kiện loại trừ thiết bị hút bùn nổi trên mặt nước sang nhóm 89.05 đang thiếu trong daCo.loaiTru."
+   }
+  },
+  {
+   "dieuKien": "Bộ phận của các loại máy thuộc nhóm 84.30",
+   "sangNhom": "8431",
+   "nguon": "nhom8430.nhom",
+   "trich": "CÁC BỘ PHẬN Theo các quy tắc về phân loại các bộ phận (xem phần Chú giải tổng quát Phần XVI), các bộ phận của các loại máy thuộc nhóm này được phân loại nhóm 84.31.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn quy định phân loại bộ phận trong nhom8430.nhom chuyển bộ phận của máy nhóm 84.30 sang nhóm 84.31, bổ sung đúng khoản đang khuyết ở daCo.loaiTru."
+   }
+  }
+ ],
+ "phanBiet": [
+  {
+   "hoi": "Máy xúc hoặc thiết bị khai phá đất có được lắp trên toa tàu hoặc toa chở hàng thích hợp để nối vào đoàn tàu trên tuyến đường sắt không?",
+   "neuCo": "8604",
+   "neuKhong": "8430",
+   "nguon": "nhom8430.nhom",
+   "trich": "Các loại máy xúc..., được phân loại trong nhóm 86.04 nếu chúng được lắp trên các toa tàu hoặc toa chở hàng, loại thích hợp để nối vào một đoàn tàu trên một tuyến đường sắt có khoảng ray bất kỳ.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn nhom8430.nhom; câu hỏi có/không rõ ràng phân biệt máy lắp trên toa đường sắt (8604) với máy lắp trên khung/bệ không chạy đường sắt (8430)."
+   }
+  },
+  {
+   "hoi": "Dàn khoan tìm kiếm hoặc khai thác dầu hoặc khí tự nhiên ngoài biển có phải là dàn nổi hoặc ngầm (thay vì dàn khoan cố định) không?",
+   "neuCo": "8905",
+   "neuKhong": "8430",
+   "nguon": "nhom8430.nhom",
+   "trich": "Dàn khoan cố định được sử dụng để tìm kiếm hoặc khai thác dầu hoặc khí tự nhiên ngoài biển cũng được phân loại ở đây. Các dàn nổi hoặc ngầm được phân loại ở nhóm 89.05.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Theo quy tắc khuôn phanBiet, hoi phải là câu hỏi có/không trực tiếp về bản chất hàng chứ không đặt câu hỏi lựa chọn \"A hay B (nếu B chọn Có)?\". Cần viết lại hoi thành câu hỏi có/không chuẩn xác tương ứng với neuCo = 8905 và neuKhong = 8430.",
+    "sua": {
+     "hoi": "Dàn khoan tìm kiếm hoặc khai thác dầu hoặc khí tự nhiên ngoài biển có phải là dàn nổi hoặc ngầm (thay vì dàn khoan cố định) không?",
+     "neuCo": "8905",
+     "neuKhong": "8430",
+     "nguon": "nhom8430.nhom",
+     "trich": "Dàn khoan cố định được sử dụng để tìm kiếm hoặc khai thác dầu hoặc khí tự nhiên ngoài biển cũng được phân loại ở đây. Các dàn nổi hoặc ngầm được phân loại ở nhóm 89.05."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý sửa trường hoi từ câu hỏi lựa chọn sang câu hỏi nhị phân Có/Không trực tiếp để khớp chuẩn với neuCo: 8905 và neuKhong: 8430."
+   }
+  },
+  {
+   "hoi": "Thiết bị hút bùn có phải là máy móc, thiết bị hút bùn nổi trên mặt nước không?",
+   "neuCo": "8905",
+   "neuKhong": "8430",
+   "nguon": "nhom8430.nhom",
+   "trich": "Các máy móc, thiết bị hút bùn nổi trên mặt nước bị loại trừ (thuộc nhóm 89.05).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm (V)(B) trong nhom8430.nhom; câu hỏi phân biệt đúng thiết bị hút bùn nổi trên mặt nước (8905) với máy hút bùn không nổi thuộc 8430."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là súng thủy lực được thiết kế để tách quặng khỏi sườn đồi bằng cách phun bắn tia nước áp lực không?",
+   "neuCo": "8424",
+   "neuKhong": "8430",
+   "nguon": "nhom8430.nhom",
+   "trich": "(a) Súng thủy lực được thiết kế để tách quặng (ví dụ vàng sa khoáng) khỏi sườn đồi..., bằng cách phun bắn tia nước áp lực (nhóm 84.24).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm loại trừ (a) cuối nhom8430.nhom; bổ sung câu hỏi phanBiet giữa 8430 và 8424 chưa có trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là xe cán dùng trong nông nghiệp không?",
+   "neuCo": "8432",
+   "neuKhong": "8430",
+   "nguon": "nhom8430.nhom",
+   "trich": "(b) Xe cán dùng trong nông nghiệp, bao gồm một trục cán đất tương đối nhẹ và dài với đường kính nhỏ, trong một vài trường hợp được đẩy bởi một động cơ đốt trong nhỏ (nhóm 84.32).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm loại trừ (b) cuối nhom8430.nhom; bổ sung câu hỏi phanBiet giữa 8430 và 8432 đang thiếu trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là dụng cụ động lực (như đục, đầm và khoan) hoạt động cầm tay không?",
+   "neuCo": "8467",
+   "neuKhong": "8430",
+   "nguon": "nhom8430.nhom",
+   "trich": "(c) Dụng cụ động lực (ví dụ, đục, đầm và khoan) hoạt động cầm tay, thuộc nhóm 84.67.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm loại trừ (c) cuối nhom8430.nhom; bổ sung câu hỏi phanBiet giữa máy công trường nhóm 8430 và dụng cụ cầm tay nhóm 8467 chưa có trong daCo.phanBiet."
+   }
+  },
+  {
+   "hoi": "Hàng hóa có phải là thiết bị cắt miếng đá hoặc bê tông sử dụng nhiệt độ cao sinh ra bằng cách đốt sắt hoặc thép trong dòng khí oxy không?",
+   "neuCo": "8479",
+   "neuKhong": "8430",
+   "nguon": "nhom8430.nhom",
+   "trich": "(d) Thiết bị để cắt miếng đá hoặc bê tông, sử dụng nhiệt độ cao được sinh ra bằng cách đốt sắt hoặc thép trong dòng khí oxy (nhóm 84.79).",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn điểm loại trừ (d) cuối nhom8430.nhom; bổ sung câu hỏi phanBiet giữa 8430 và thiết bị cắt nhiệt oxy nhóm 8479 chưa có trong daCo.phanBiet."
+   }
+  }
+ ],
+ "tieuChi6": [
+  {
+   "hs6": "843010",
+   "fact": "laMayDongCocHoacMayNhoCoc",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843010",
+   "trich": "843010 Pile-drivers and pile-extractors",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843010, đúng khuôn chuẩn và dùng phép Hoac phản ánh chính xác hàng hóa là máy đóng cọc hoặc máy nhổ cọc thuộc phân nhóm 8430.10."
+   }
+  },
+  {
+   "hs6": "843020",
+   "fact": "laMayXoiVaDonTuyet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843020",
+   "trich": "843020 Snow-ploughs and snow-blowers",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843020, đúng khuôn chuẩn và xác định rõ nhóm máy xới và dọn tuyết (snow-ploughs/snow-blowers) thuộc phân nhóm 8430.20."
+   }
+  },
+  {
+   "hs6": "843031",
+   "fact": "laMayCatThanDaHoacMayDaoDuongHamLoaiTuHanh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843031",
+   "trich": "843031 Coal or rock cutters and tunnelling machinery; self-propelled",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843031, tách chính xác máy cắt than/đá hoặc máy đào đường hầm loại tự hành thuộc phân nhóm 8430.31."
+   }
+  },
+  {
+   "hs6": "843039",
+   "fact": "laMayCatThanDaHoacMayDaoDuongHamKhongTuHanh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843039",
+   "trich": "843039 Coal or rock cutters and tunnelling machinery; not self-propelled",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843039, tách chính xác máy cắt than/đá hoặc máy đào đường hầm loại không tự hành thuộc phân nhóm 8430.39."
+   }
+  },
+  {
+   "hs6": "843041",
+   "fact": "laMayKhoanHoacMayDaoGiengKhacLoaiTuHanh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843041",
+   "trich": "843041 Boring or sinking machinery; self-propelled, n.e.c. in heading no. 8430",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843041, đúng khuôn chuẩn và thể hiện đủ điều kiện máy khoan/đào giếng khác (ngoài 8430.31) loại tự hành của phân nhóm 8430.41."
+   }
+  },
+  {
+   "hs6": "843049",
+   "fact": "laMayKhoanHoacMayDaoGiengKhacKhongTuHanh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843049",
+   "trich": "843049 Boring and sinking machinery; not self-propelled",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843049, đúng khuôn chuẩn và xác định rõ máy khoan/đào giếng khác loại không tự hành thuộc phân nhóm 8430.49."
+   }
+  },
+  {
+   "hs6": "843050",
+   "fact": "laMayXuLyDatKhoangSanHoacQuangKhacLoaiTuHanh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843050",
+   "trich": "843050 Machinery; for handling earth, minerals or ores, self-propelled, n.e.c. in heading no. 8430",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843050, thể hiện đầy đủ phạm vi máy tự hành khác dùng cho đất, khoáng sản hoặc quặng chưa chi tiết ở các phân nhóm trước thuộc 8430.50."
+   }
+  },
+  {
+   "hs6": "843061",
+   "fact": "laMayDamHoacMayNenKhongTuHanh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843061",
+   "trich": "843061 Machinery; for tamping or compacting, not self-propelled",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843061, nêu đầy đủ cả hai điều kiện máy đầm/nén và không tự hành của phân nhóm 8430.61."
+   }
+  },
+  {
+   "hs6": "843069",
+   "fact": "laMayDiChuyenSanCapBoiXucDatKhoangSanHoacQuangKhacKhongTuHanh",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.843069",
+   "trich": "843069 Machinery; for moving, levelling, scraping, grading, excavating earth minerals or ores; not self propelled n.e.c in 84.30",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Trích nguyên văn wco.843069, phản ánh đầy đủ điều kiện máy không tự hành khác (ngoài các phân nhóm trước của 84.30) thuộc phân nhóm 8430.69."
+   }
+  }
+ ],
+ "khongTimThay": []
+}

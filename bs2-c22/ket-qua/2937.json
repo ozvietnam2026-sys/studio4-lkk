@@ -1,0 +1,103 @@
+{
+  "nhom": "2937",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Các hỗn hợp hoặc chế phẩm hormon đã được pha trộn có chủ định thuộc nhóm 30.03",
+      "sangNhom": "3003",
+      "nguon": "nhom2937.nhom",
+      "trich": "Các hỗn hợp hoặc chế phẩm đã được pha trộn có chủ định thì bị loại trừ (thường vào nhóm 30.03 hoặc 30.04)."
+    },
+    {
+      "dieuKien": "Các hỗn hợp hoặc chế phẩm hormon đã được pha trộn có chủ định thuộc nhóm 30.04",
+      "sangNhom": "3004",
+      "nguon": "nhom2937.nhom",
+      "trich": "Các hỗn hợp hoặc chế phẩm đã được pha trộn có chủ định thì bị loại trừ (thường vào nhóm 30.03 hoặc 30.04)."
+    }
+  ],
+  "phanBiet": [],
+  "tieuChi6": [
+    {
+      "hs6": "293711",
+      "fact": "laHormonPolypeptitProteinHoacGlycoproteinSomatotropinDanXuatHoacChatCoCauTrucTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293711",
+      "trich": "293711 Polypeptide hormones, protein hormones and glycoprotein hormones, their derivatives and structural analogues; somatotropin, its derivatives and structural analogues"
+    },
+    {
+      "hs6": "293712",
+      "fact": "laHormonPolypeptitProteinHoacGlycoproteinInsulinHoacMuoiCuaNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293712",
+      "trich": "293712 Polypeptide hormones, protein hormones and glycoprotein hormones, their derivatives and structural analogues; insulin and its salts"
+    },
+    {
+      "hs6": "293719",
+      "fact": "laHormonPolypeptitProteinHoacGlycoproteinDanXuatHoacChatTuongTuKhacKhongThuoc293711Va293712",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293719",
+      "trich": "293719 Polypeptide hormones, protein hormones and glycoprotein hormones, their derivatives and structural analogues; other than somatotropin, (its derivatives and structural anaologues) and insulin and its salts"
+    },
+    {
+      "hs6": "293721",
+      "fact": "laHormonSteroitCortisoneHydrocortisonePrednisoneHoacPrednisolone",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293721",
+      "trich": "293721 Steroidal hormones, their derivatives and structural analogues; cortisone, hydrocortisone, prednisone (dehydrocortisone) and prednisolone (dehydrohydrocortisone)"
+    },
+    {
+      "hs6": "293722",
+      "fact": "laDanXuatHalogenHoaCuaHormonCorticosteroit",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293722",
+      "trich": "293722 Steroidal hormones, their derivatives and structural analogues; halogenated derivatives of corticosteroidal hormones"
+    },
+    {
+      "hs6": "293723",
+      "fact": "laHormonSteroitOestrogenHoacProgestogen",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293723",
+      "trich": "293723 Steroidal hormones, their derivatives and structural analogues; oestrogens and progestogens"
+    },
+    {
+      "hs6": "293729",
+      "fact": "laHormonSteroitDanXuatHoacChatTuongTuKhacKhongThuoc293721Den293723",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293729",
+      "trich": "293729 Steroidal hormones, their derivatives and structural analogues; other than cortisone, hydrocortisone, prednisone (dehydrocortisone), prednisolone (dehydrohydrocortisone), halogenated derivatives of corticosteroidal hormones, oestrogen and progestogens"
+    },
+    {
+      "hs6": "293750",
+      "fact": "laProstaglandinThromboxanHoacLeukotrienDanXuatHoacChatCoCauTrucTuongTu",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293750",
+      "trich": "293750 Prostaglandins, thromboxanes and leukotrienes, their derivatives and structural analogues"
+    },
+    {
+      "hs6": "293790",
+      "fact": "laHormonDanXuatHoacChatCoCauTrucTuongTuKhacKhongThuoc293711Den293750",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.293790",
+      "trich": "293790 Hormones, prostaglandins, thromboxanes and leukotrienes, natural or reproduced by synthesis; derivatives and structural analogues thereof, including chain modified polypeptides, used primarily as hormones, n.e.c. in heading 2937"
+    }
+  ],
+  "khongTimThay": []
+}

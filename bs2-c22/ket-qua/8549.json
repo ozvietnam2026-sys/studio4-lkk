@@ -1,0 +1,303 @@
+{
+ "nhom": "8549",
+ "moHinh": "gemini-4-argon",
+ "loaiTru": [],
+ "phanBiet": [],
+ "tieuChi6": [
+  {
+   "hs6": "854911",
+   "fact": "laPheLieuVaPheThaiCuaAcQuyChiAxitHoacAcQuyChiAxitDaSuDungHet",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854911",
+   "trich": "854911 Waste and scrap of lead-acid accumulators; spent lead-acid accumulators",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phế liệu và phế thải của ắc quy chì-axit hoặc ắc quy chì-axit đã sử dụng hết dùng đúng liên từ Hoac và trích nguyên văn wco.854911."
+   }
+  },
+  {
+   "hs6": "854912",
+   "fact": "laPheLieuVaPheThaiCuaPinBoPinHoacAcQuyDienDaSuDungHetHoacChuaCoChuaChiCadimiHoacThuyNganKhongPhaiAcQuyChiAxit",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854912",
+   "trich": "854912 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, containing lead, cadmium or mercury, other than lead-acid accumulators",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng liên từ Va trong CuaPinBoPinVaAcQuyDien dễ hiểu nhầm lô hàng phải gồm đồng thời cả pin, bộ pin lẫn ắc quy điện, trong khi các dòng 8 số (8549.12.10 của pin/bộ pin, 8549.12.20/90 của ắc quy điện) tách riêng từng loại; sửa thành Hoac.",
+    "sua": {
+     "hs6": "854912",
+     "fact": "laPheLieuVaPheThaiCuaPinBoPinHoacAcQuyDienDaSuDungHetHoacChuaCoChuaChiCadimiHoacThuyNganKhongPhaiAcQuyChiAxit",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.854912",
+     "trich": "854912 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, containing lead, cadmium or mercury, other than lead-acid accumulators"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ Va sang Hoac giữa pin, bộ pin hoặc ắc quy điện và ghi rõ KhongPhaiAcQuyChiAxit; phần sửa trích đúng nguyên văn wco.854912."
+   }
+  },
+  {
+   "hs6": "854913",
+   "fact": "laPheLieuVaPheThaiCuaPinBoPinHoacAcQuyDienDaSuDungHetHoacChuaDaDuocPhanLoaiTheoLoaiHoaChatVaKhongChuaChiCadimiHoacThuyNgan",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854913",
+   "trich": "854913 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, sorted by chemical type and not containing lead, cadmium or mercury",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Phân nhóm 8549.13 áp cho lô hàng đã phân loại theo loại hóa chất (8549.13.10 của pin/bộ pin, 8549.13.20/90 của ắc quy điện) nên chỉ thuộc một chủng loại pin hoặc ắc quy thay vì đồng thời gồm cả pin, bộ pin và ắc quy điện; đổi VaAcQuyDien thành HoacAcQuyDien.",
+    "sua": {
+     "hs6": "854913",
+     "fact": "laPheLieuVaPheThaiCuaPinBoPinHoacAcQuyDienDaSuDungHetHoacChuaDaDuocPhanLoaiTheoLoaiHoaChatVaKhongChuaChiCadimiHoacThuyNgan",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.854913",
+     "trich": "854913 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, sorted by chemical type and not containing lead, cadmium or mercury"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi VaAcQuyDien sang HoacAcQuyDien để bao quát lô phế liệu của riêng pin/bộ pin hoặc riêng ắc quy điện; phần sửa trích đúng nguyên văn wco.854913."
+   }
+  },
+  {
+   "hs6": "854914",
+   "fact": "laPheLieuVaPheThaiCuaPinBoPinHoacAcQuyDienDaSuDungHetHoacChuaChuaDuocPhanLoaiVaKhongChuaChiCadimiHoacThuyNgan",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854914",
+   "trich": "854914 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, unsorted and not containing lead, cadmium or mercury",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Trong phân nhóm 8549.14, các dòng 8 số tách riêng của pin/bộ pin (8549.14.10) và của ắc quy điện (8549.14.20/90) nên việc dùng VaAcQuyDien trong tên fact gây hẹp nghĩa sai; cần đổi thành HoacAcQuyDien.",
+    "sua": {
+     "hs6": "854914",
+     "fact": "laPheLieuVaPheThaiCuaPinBoPinHoacAcQuyDienDaSuDungHetHoacChuaChuaDuocPhanLoaiVaKhongChuaChiCadimiHoacThuyNgan",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.854914",
+     "trich": "854914 Waste and scrap; of primary cells, primary batteries and electric accumulators, spent or not, unsorted and not containing lead, cadmium or mercury"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi VaAcQuyDien sang HoacAcQuyDien khớp với các dòng 8 số trong phân nhóm 8549.14; phần sửa trích đúng nguyên văn wco.854914."
+   }
+  },
+  {
+   "hs6": "854919",
+   "fact": "laPheLieuVaPheThaiCuaPinBoPinHoacAcQuyDienChuaDuocChiTietOPhanNhomKhacThuoc85491",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854919",
+   "trich": "854919 Waste and scrap; of primary cells, primary batteries and electric accumulators, n.e.c. in item no 8549.1",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tương tự các phân nhóm anh em trong cụm 8549.1, phân nhóm 8549.19 bao gồm riêng của pin/bộ pin (8549.19.10) hoặc của ắc quy điện (8549.19.20/90); đổi VaAcQuyDien sang HoacAcQuyDien để không đòi hỏi lô hàng phải trộn cả hai.",
+    "sua": {
+     "hs6": "854919",
+     "fact": "laPheLieuVaPheThaiCuaPinBoPinHoacAcQuyDienChuaDuocChiTietOPhanNhomKhacThuoc85491",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.854919",
+     "trich": "854919 Waste and scrap; of primary cells, primary batteries and electric accumulators, n.e.c. in item no 8549.1"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi VaAcQuyDien sang HoacAcQuyDien cho phân nhóm 8549.19; phần sửa trích đúng nguyên văn wco.854919."
+   }
+  },
+  {
+   "hs6": "854921",
+   "fact": "laRacDienTuChuaKimLoaiQuyHoacHopChatKimLoaiQuyDungChuYeuDeThuHoiKimLoaiQuy",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "nhom8549.nhom",
+   "trich": "Các phân nhóm 8549.21 và 8549.29 Các phân nhóm này bao gồm rác điện tử có chứa kim loại quý hoặc hợp chất của kim loại quý và thuộc loại được sử dụng chủ yếu để thu hồi các kim loại quý này.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí điều kiện cha 1 gạch (rác điện tử chứa kim loại quý hoặc hợp chất kim loại quý dùng chủ yếu để thu hồi kim loại quý) trích nguyên văn nhom8549.nhom, kết hợp đúng với điều kiện 2 gạch ở mục kế tiếp cho 8549.21."
+   }
+  },
+  {
+   "hs6": "854921",
+   "fact": "chuaPinBoPinAcQuiDienCongTacThuyNganThuyTinhTuOngTiaCaTotHoacThuyTinhHoatHoaKhacHoacThanhPhanDienHoacDienTuCoChuaCadimiThuyNganChiHoacPCB",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.85492100",
+   "trich": "85492100 - - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cađimi, thủy ngân, chì hoặc polychlorinated biphenyls (PCB) ",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí điều kiện 2 gạch trích nguyên văn đầy đủ từ tax.85492100 (khắc phục việc chuỗi wco.854921 bị cắt cụt giữa chừng) và dùng đúng liên từ Hoac cho các thành phần nguy hại."
+   }
+  },
+  {
+   "hs6": "854929",
+   "fact": "laPheLieuVaPheThaiLoaiDungChuYeuDeThuHoiKimLoaiQuyKhongThuocPhanNhom854921",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854929",
+   "trich": "854929 Waste and scrap; of a kind used principally for the recovery of precious metal n.e.c. in item no 8549.21",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí phần bù loại dùng chủ yếu để thu hồi kim loại quý không thuộc phân nhóm 8549.21 phản ánh chính xác ranh giới phân nhóm 8549.29 theo nguyên văn wco.854929."
+   }
+  },
+  {
+   "hs6": "854931",
+   "fact": "laPheLieuVaPheThaiCumLapRapDienHoacDienTuHoacTamMachInKhongPhaiLoaiDungChuYeuDeThuHoiKimLoaiQuy",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854931",
+   "trich": "854931 Electrical and electronic waste and scrap; electrical and electronic assemblies and printed circuit boards, other than those used principally for the recovery of precious metal",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Chuỗi wco.854931 bị cắt cụt ở chữ mercury-switch nên việc đưa phần đuôi cụt ChuaPinBoPinAcQuyDienCongTacThuyNgan vào fact này (khi giao AND với tieuChi6[9]) làm loại sai tấm mạch in/cụm lắp ráp chỉ chứa thủy tinh CRT hoặc thành phần chứa Cd/Hg/Pb/PCB mà không có pin hay công tắc thủy ngân, đồng thời VaTamMachIn cần đổi sang HoacTamMachIn.",
+    "sua": {
+     "hs6": "854931",
+     "fact": "laPheLieuVaPheThaiCumLapRapDienHoacDienTuHoacTamMachInKhongPhaiLoaiDungChuYeuDeThuHoiKimLoaiQuy",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.854931",
+     "trich": "854931 Electrical and electronic waste and scrap; electrical and electronic assemblies and printed circuit boards, other than those used principally for the recovery of precious metal"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý tách điều kiện cha 1 gạch (cụm lắp ráp điện hoặc điện tử hoặc tấm mạch in không phải loại dùng chủ yếu để thu hồi kim loại quý) để kết hợp với danh mục thành phần nguy hại đầy đủ ở tiêu chí kế tiếp; phần sửa trích đúng nguyên văn từ wco.854931."
+   }
+  },
+  {
+   "hs6": "854931",
+   "fact": "chuaPinBoPinAcQuiDienCongTacThuyNganThuyTinhTuOngTiaCaTotHoacThuyTinhHoatHoaKhacHoacThanhPhanDienHoacDienTuCoChuaCadmiumThuyNganChiHoacPCB",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "tax.85493100",
+   "trich": "85493100 - - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cadmium, thủy ngân, chì hoặc polychlorinated biphenyls (PCB) ",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "GIU",
+    "lyDo": "Tiêu chí 2 gạch trích nguyên văn đầy đủ danh mục thành phần nguy hại của phân nhóm 8549.31 từ tax.85493100, kết hợp hoàn chỉnh với điều kiện cha 1 gạch ở mục trên."
+   }
+  },
+  {
+   "hs6": "854939",
+   "fact": "laPheLieuVaPheThaiCumLapRapDienHoacDienTuHoacTamMachInKhongPhaiLoaiDungChuYeuDeThuHoiKimLoaiQuyVaKhongThuocPhanNhom854931",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854939",
+   "trich": "854939 Waste and scrap; electrical and electronic assemblies and printed circuit boards, other than those used principally for the recovery of precious metal n.e.c. in item no 8549.31",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Tên fact dùng VaTamMachIn dễ hiểu sai lô phế liệu phải gồm đồng thời cả cụm lắp ráp điện/điện tử lẫn tấm mạch in; cần đổi sang HoacTamMachIn cho khớp phạm vi hợp của phân nhóm 8549.39.",
+    "sua": {
+     "hs6": "854939",
+     "fact": "laPheLieuVaPheThaiCumLapRapDienHoacDienTuHoacTamMachInKhongPhaiLoaiDungChuYeuDeThuHoiKimLoaiQuyVaKhongThuocPhanNhom854931",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.854939",
+     "trich": "854939 Waste and scrap; electrical and electronic assemblies and printed circuit boards, other than those used principally for the recovery of precious metal n.e.c. in item no 8549.31"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý đổi liên từ sang Hoac giữa cụm lắp ráp điện, điện tử hoặc tấm mạch in cho phân nhóm 8549.39; phần sửa trích đúng nguyên văn wco.854939."
+   }
+  },
+  {
+   "hs6": "854991",
+   "fact": "laRacDienTuKhacKhongThuocCacPhanNhom854911Den854939CoChuaPinBoPinHoacAcQuyDienTrongHoacCungVoiRacDienTu",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "nhom8549.nhom",
+   "trich": "Các phân nhóm 8549.21, 8549.31 và 8549.91 Theo mục đích của các phân nhóm này, thuật ngữ “chứa pin, bộ pin, ắc quy điện” có nghĩa là pin, bộ pin và ắc quy điện, đã sử dụng hết hay còn hoạt động, và còn nguyên vẹn về mặt vật lý hoặc ở tình trạng đã bị loại bỏ (ví dụ, bị vỡ, bị cắt rời, hoặc bị mòn hoặc bị phá hủy), được chứa trong hoặc cùng với rác điện tử.",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Câu trích nêu chung cho cả 8549.21, 8549.31 và 8549.91 nên cụm RacDienTuKhac trong tên fact chưa loại trừ rõ các phân nhóm 8549.11 đến 8549.39 (dễ trùng với 8549.21 và 8549.31), đồng thời cần ghi rõ liên từ Hoac cho pin, bộ pin hoặc ắc quy điện.",
+    "sua": {
+     "hs6": "854991",
+     "fact": "laRacDienTuKhacKhongThuocCacPhanNhom854911Den854939CoChuaPinBoPinHoacAcQuyDienTrongHoacCungVoiRacDienTu",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "nhom8549.nhom",
+     "trich": "Các phân nhóm 8549.21, 8549.31 và 8549.91 Theo mục đích của các phân nhóm này, thuật ngữ “chứa pin, bộ pin, ắc quy điện” có nghĩa là pin, bộ pin và ắc quy điện, đã sử dụng hết hay còn hoạt động, và còn nguyên vẹn về mặt vật lý hoặc ở tình trạng đã bị loại bỏ (ví dụ, bị vỡ, bị cắt rời, hoặc bị mòn hoặc bị phá hủy), được chứa trong hoặc cùng với rác điện tử."
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý ghi rõ điều kiện loại trừ các phân nhóm 8549.11 đến 8549.39 và dùng liên từ Hoac cho pin, bộ pin hoặc ắc quy điện; phần sửa trích đúng nguyên văn nhom8549.nhom."
+   }
+  },
+  {
+   "hs6": "854999",
+   "fact": "laPheLieuVaPheThaiDienVaDienTuKhacKhongThuocCacPhanNhom854911Den854939Va854991",
+   "op": "=",
+   "value": true,
+   "donVi": null,
+   "nguon": "wco.854999",
+   "trich": "854999 Waste and scrap; n.e.c. in item no 8549.91",
+   "phanBien": {
+    "nguoiPhanBien": "gemini-4-carbon",
+    "ketLuan": "SUA",
+    "lyDo": "Phân nhóm 8549.99 là nhánh 'Loại khác' ở cả cấp 1 gạch và 2 gạch; tên fact chỉ ghi KhongThuocPhanNhom854991 (bỏ sót phủ định các phân nhóm 8549.11 đến 8549.39) sẽ khiến phế liệu thuộc 8549.11–8549.39 cũng thỏa mãn 8549.99.",
+    "sua": {
+     "hs6": "854999",
+     "fact": "laPheLieuVaPheThaiDienVaDienTuKhacKhongThuocCacPhanNhom854911Den854939Va854991",
+     "op": "=",
+     "value": true,
+     "donVi": null,
+     "nguon": "wco.854999",
+     "trich": "854999 Waste and scrap; n.e.c. in item no 8549.91"
+    }
+   },
+   "chotNguoiDoc": {
+    "nguoiChot": "gemini-4-argon",
+    "dongYPhanBien": true,
+    "lyDo": "Đồng ý bổ sung điều kiện loại trừ các phân nhóm từ 8549.11 đến 8549.39 cùng với 8549.91 cho phân nhóm 8549.99; phần sửa trích đúng nguyên văn wco.854999."
+   }
+  }
+ ],
+ "khongTimThay": []
+}
