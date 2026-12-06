@@ -1,0 +1,79 @@
+{
+  "nhom": "8427",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hóa có phải là bộ phận của các loại phương tiện thuộc nhóm 84.27 không?",
+      "neuCo": "8431",
+      "neuKhong": "8427",
+      "nguon": "nhom8427.nhom",
+      "trich": "CÁC BỘ PHẬN Theo các quy tắc về phân loại các bộ phận (xem phần chú giải tổng quát của Phần XVI), các bộ phận của các loại phương tiện thuộc nhóm này được xếp vào nhóm 84.31.",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn mục CÁC BỘ PHẬN trong nhom8427.nhom; bổ sung đúng câu hỏi phanBiet giữa 8427 và 8431 đang thiếu trong daCo.phanBiet."
+      }
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "842710",
+      "fact": "laXeTuHanhChayBangMoToDienCoGanThietBiNangHoacXepDo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842710",
+      "trich": "842710 Fork-lift and other works trucks; fitted with lifting or handling equipment, self-propelled by electric motor",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842710, nêu đầy đủ cả hai điều kiện xe công xưởng có gắn thiết bị nâng/xếp dỡ và tự hành bằng mô tơ điện cho phân nhóm 8427.10."
+      }
+    },
+    {
+      "hs6": "842710",
+      "fact": "laXeTuHanhChayBangMoToDien",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84271000",
+      "trich": "84271000 - Xe tự hành chạy bằng mô tơ điện",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "BO",
+        "lyDo": "Trùng tiêu chí phân nhóm 8427.10 với tieuChi6[0] (wco.842710) và câu trích/fact thiếu điều kiện bắt buộc \"có gắn thiết bị nâng hoặc xếp dỡ\" (xe công xưởng tự hành chạy điện không gắn thiết bị nâng xếp dỡ thuộc nhóm 87.09)."
+      }
+    },
+    {
+      "hs6": "842720",
+      "fact": "laXeTuHanhKhongChayBangMoToDienCoGanThietBiNangHoacXepDo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842720",
+      "trich": "842720 Fork-lift and other works trucks; fitted with lifting or handling equipment, self-propelled by other than electric motor",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842720, đúng khuôn chuẩn và tách chính xác xe tự hành không chạy bằng mô tơ điện thuộc phân nhóm 8427.20."
+      }
+    },
+    {
+      "hs6": "842790",
+      "fact": "laXeKhongTuHanhCoGanThietBiNangHoacXepDo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.842790",
+      "trich": "842790 Fork-lift and other works trucks; fitted with lifting or handling equipment, not self-propelled",
+      "phanBien": {
+        "nguoiPhanBien": "gemini-4-carbon",
+        "ketLuan": "GIU",
+        "lyDo": "Trích nguyên văn wco.842790, đúng khuôn chuẩn và tách rõ các xe không tự hành có gắn thiết bị nâng hoặc xếp dỡ thuộc phân nhóm 8427.90."
+      }
+    }
+  ],
+  "khongTimThay": [],
+  "thieuPhanBien": []
+}

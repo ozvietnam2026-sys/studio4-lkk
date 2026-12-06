@@ -1,0 +1,78 @@
+{
+  "nhom": "8434",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Đệm cao su của máy vắt sữa",
+      "sangNhom": "4016",
+      "nguon": "nhom8434.nhom",
+      "trich": "Thùng, nắp, máy kích thích mạch động, núm và các bộ phận (trừ những đệm cao su, v.v.. - nhóm 40.16) của máy vắt sữa; thùng làm bơ; ống lăn và bàn để tạo bơ; khuôn cho máy đổ khuôn bơ và pho mát."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Bộ phận của máy vắt sữa có phải là đệm cao su thuộc nhóm 40.16 không?",
+      "neuCo": "4016",
+      "neuKhong": "8434",
+      "nguon": "nhom8434.nhom",
+      "trich": "Thùng, nắp, máy kích thích mạch động, núm và các bộ phận (trừ những đệm cao su, v.v.. - nhóm 40.16) của máy vắt sữa; thùng làm bơ; ống lăn và bàn để tạo bơ; khuôn cho máy đổ khuôn bơ và pho mát."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "843410",
+      "fact": "laMayVatSua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843410",
+      "trich": "843410 Milking machines"
+    },
+    {
+      "hs6": "843410",
+      "fact": "laMayVatSuaTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84341000",
+      "trich": "84341000 - Máy vắt sữa"
+    },
+    {
+      "hs6": "843420",
+      "fact": "laMayCheBienSua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843420",
+      "trich": "843420 Dairy machinery"
+    },
+    {
+      "hs6": "843420",
+      "fact": "laMayCheBienSuaTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84342000",
+      "trich": "84342000 - Máy chế biến sữa"
+    },
+    {
+      "hs6": "843490",
+      "fact": "laBoPhanCuaMayVatSuaHoacMayCheBienSua",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843490",
+      "trich": "843490 Milking machines and dairy machinery; parts thereof"
+    },
+    {
+      "hs6": "843490",
+      "fact": "laBoPhanTheoBieuThue",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84349000",
+      "trich": "84349000 - Bộ phận"
+    }
+  ],
+  "khongTimThay": []
+}

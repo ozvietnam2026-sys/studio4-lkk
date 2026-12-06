@@ -1,0 +1,141 @@
+{
+  "nhom": "8436",
+  "moHinh": "gemini-4-argon",
+  "loaiTru": [
+    {
+      "dieuKien": "Tổ ong được phân loại theo vật liệu cấu thành (thường thuộc nhóm 44.21)",
+      "sangNhom": "4421",
+      "nguon": "nhom8436.nhom",
+      "trich": "(a) Tổ ong, được phân loại theo vật liệu cấu thành (thường thuộc nhóm 44.21)."
+    }
+  ],
+  "phanBiet": [
+    {
+      "hoi": "Hàng hoá có phải là những lưỡi dao hoặc dao cắt cho máy thái củ, máy cắt rơm thuộc nhóm 82.08 không?",
+      "neuCo": "8208",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(a) Những lưỡi dao hoặc dao cắt cho máy thái củ, máy cắt rơm, v.v.. (nhóm 82.08)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là thiết bị cơ khí để phun bắn, phun rải hoặc phun áp lực chất lỏng hoặc chất bột thuộc nhóm 84.24 không?",
+      "neuCo": "8424",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(c) Thiết bị cơ khí để phun bắn, phun rải hoặc phun áp lực chất lỏng hoặc chất bột (nhóm 84.24)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy thái củ cải đường loại dùng trong công nghiệp thuộc nhóm 84.38 không?",
+      "neuCo": "8438",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(f) Máy thái củ cải đường loại dùng trong công nghiệp (nhóm 84.38)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy chặt củi thuộc nhóm 84.39 không?",
+      "neuCo": "8439",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(g) Máy chặt củi thuộc nhóm 84.39."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy hút chân không loại thiết bị dùng để chải lông cho ngựa hoặc gia súc thuộc nhóm 85.08 không?",
+      "neuCo": "8508",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(k) Máy hút chân không loại thiết bị dùng để chải lông cho ngựa hoặc gia súc (nhóm 85.08)"
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy kéo được thiết kế chuyên để kéo khúc gỗ (khúc củi) thuộc nhóm 87.01 không?",
+      "neuCo": "8701",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(l) Máy kéo được thiết kế chuyên để kéo khúc gỗ (khúc củi) (nhóm 87.01)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy dùng để chăm sóc cho bê non mới sinh thuộc nhóm 90.18 không?",
+      "neuCo": "9018",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(m) Máy dùng để chăm sóc cho bê non mới sinh (nhóm 90.18)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là súng bắn để chống mưa đá thuộc nhóm 93.03 không?",
+      "neuCo": "9303",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(n) Súng bắn để chống mưa đá (nhóm 93.03)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là bể nước nóng để làm nóng chảy lại các tầng ong (kể cả những máy có trục vít ép) thuộc nhóm 84.19 không?",
+      "neuCo": "8419",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(b) Bể nước nóng để làm nóng chảy lại các tầng ong, kể cả những máy có trục vít ép (nhóm 84.19)."
+    },
+    {
+      "hoi": "Hàng hoá có phải là máy chiết xuất mật ong loại li tâm thuộc nhóm 84.21 không?",
+      "neuCo": "8421",
+      "neuKhong": "8436",
+      "nguon": "nhom8436.nhom",
+      "trich": "(c) Máy chiết xuất mật ong loại li tâm (nhóm 84.21)."
+    }
+  ],
+  "tieuChi6": [
+    {
+      "hs6": "843610",
+      "fact": "laMayCheBienThucAnChoDongVat",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843610",
+      "trich": "843610 Machinery; for preparing animal feeding stuffs"
+    },
+    {
+      "hs6": "843621",
+      "fact": "laMayApTrungGiaCamVaThietBiSuoiAmGiaCamMoiNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843621",
+      "trich": "843621 Poultry incubators and brooders"
+    },
+    {
+      "hs6": "843629",
+      "fact": "laMayChanNuoiGiaCamTruMayApTrungVaThietBiSuoiAmGiaCamMoiNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843629",
+      "trich": "843629 Poultry-keeping machinery; other than incubators and brooders"
+    },
+    {
+      "hs6": "843680",
+      "fact": "laMayKhacDungTrongNongNghiepLamVuonHoacLamNghiepChuaDuocChiTietTaiNhom8436",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843680",
+      "trich": "843680 Machinery; for agricultural, horticultural or forestry use and n.e.c. in heading no. 8436"
+    },
+    {
+      "hs6": "843691",
+      "fact": "laBoPhanCuaMayChamSocGiaCamHoacMayApTrungGiaCamVaThietBiSuoiAmGiaCamMoiNo",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "tax.84369100",
+      "trich": "84369100 - - Của máy chăm sóc gia cầm hoặc máy ấp trứng gia cầm và thiết bị sưởi ấm gia cầm mới nở"
+    },
+    {
+      "hs6": "843699",
+      "fact": "laBoPhanCuaMayDungTrongNongNghiepLamVuonHoacLamNghiepChuaDuocChiTietTaiNhom8436",
+      "op": "=",
+      "value": true,
+      "donVi": null,
+      "nguon": "wco.843699",
+      "trich": "843699 Machinery; parts of that machinery for agricultural, horticultural or forestry use n.e.c. in heading no. 8436"
+    }
+  ],
+  "khongTimThay": []
+}
